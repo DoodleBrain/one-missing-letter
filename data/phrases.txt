@@ -1,0 +1,682 @@
+woda|szklanka wody|a glass of water|물 한 잔
+woda|pić wodę|to drink water|물을 마시다
+chleb|kromka chleba|a slice of bread|빵 한 조각
+chleb|chleb z masłem|bread and butter|버터 바른 빵
+mleko|kawa z mlekiem|coffee with milk|우유 넣은 커피
+mleko|butelka mleka|a bottle of milk|우유 한 병
+kawa|filiżanka kawy|a cup of coffee|커피 한 잔
+kawa|iść na kawę|to go for a coffee|커피 마시러 가다
+herbata|herbata z cytryną|tea with lemon|레몬을 넣은 차
+herbata|zrobić herbatę|to make tea|차를 끓이다
+jabłko|zjeść jabłko|to eat an apple|사과를 먹다
+jabłko|kilo jabłek|a kilo of apples|사과 1킬로
+matka|Dzień Matki|Mother's Day|어머니날
+matka|dzwonić do matki|to call one's mother|어머니께 전화하다
+ojciec|ojciec i syn|father and son|아버지와 아들
+ojciec|pomagać ojcu|to help one's father|아버지를 돕다
+brat|starszy brat|older brother|형, 오빠
+brat|młodszy brat|younger brother|남동생
+siostra|starsza siostra|older sister|누나, 언니
+siostra|młodsza siostra|younger sister|여동생
+pies|wyjść z psem|to take the dog out|개를 산책시키다
+pies|pies sąsiada|the neighbor's dog|이웃집 개
+szkoła|iść do szkoły|to go to school|학교에 가다
+szkoła|w szkole|at school|학교에서
+praca|iść do pracy|to go to work|출근하다
+praca|szukać pracy|to look for a job|일자리를 찾다
+dzień|dzień dobry|good morning, hello|안녕하세요
+dzień|cały dzień|all day|하루 종일
+jeść|jeść śniadanie|to eat breakfast|아침을 먹다
+jeść|jeść obiad w domu|to have lunch at home|집에서 점심을 먹다
+mieszkać|mieszkać w Polsce|to live in Poland|폴란드에 살다
+mieszkać|mieszkać z rodzicami|to live with one's parents|부모님과 함께 살다
+lubić|lubić kawę|to like coffee|커피를 좋아하다
+lubić|lubić czytać|to like reading|읽는 것을 좋아하다
+kupić|kupić bilet|to buy a ticket|표를 사다
+kupić|kupić coś w sklepie|to buy something in a shop|가게에서 뭔가를 사다
+czytać|czytać książkę|to read a book|책을 읽다
+czytać|czytać na głos|to read aloud|소리 내어 읽다
+okno|otworzyć okno|to open the window|창문을 열다
+okno|przy oknie|by the window|창가에
+stół|na stole|on the table|탁자 위에
+stół|siedzieć przy stole|to sit at the table|식탁에 앉아 있다
+miasto|w centrum miasta|in the city centre|시내 중심가에서
+miasto|mieszkać w mieście|to live in the city|도시에 살다
+sklep|iść do sklepu|to go to the shop|가게에 가다
+sklep|sklep spożywczy|grocery store|식료품점
+dom|w domu|at home|집에서
+dom|wracać do domu|to go back home|집에 돌아가다
+mąż|mój mąż|my husband|제 남편
+mąż|wyjść za mąż|to get married (of a woman)|(여자가) 결혼하다
+żona|moja żona|my wife|제 아내
+żona|mąż i żona|husband and wife|남편과 아내
+syn|najstarszy syn|the eldest son|장남
+syn|mieć syna|to have a son|아들이 있다
+córka|mieć córkę|to have a daughter|딸이 있다
+córka|córka sąsiadów|the neighbors' daughter|이웃집 딸
+dziecko|mieć dziecko|to have a child|아이가 있다
+dziecko|opiekować się dzieckiem|to look after a child|아이를 돌보다
+rodzina|cała rodzina|the whole family|온 가족
+rodzina|z rodziną|with the family|가족과 함께
+babcia|u babci|at grandma's|할머니 댁에서
+babcia|odwiedzić babcię|to visit grandma|할머니를 찾아뵙다
+dziadek|dziadek i babcia|grandpa and grandma|할아버지와 할머니
+dziadek|pomagać dziadkowi|to help grandpa|할아버지를 돕다
+kot|karmić kota|to feed the cat|고양이에게 밥을 주다
+kot|mieć kota|to have a cat|고양이를 키우다
+ryba|łowić ryby|to fish|낚시하다
+ryba|ryba z frytkami|fish and chips|피시 앤 칩스
+mięso|jeść mięso|to eat meat|고기를 먹다
+mięso|bez mięsa|without meat|고기 없이
+ser|kanapka z serem|a cheese sandwich|치즈 샌드위치
+ser|kawałek sera|a piece of cheese|치즈 한 조각
+jajko|jajko na twardo|a hard-boiled egg|완숙 달걀
+jajko|jajko sadzone|a fried egg|달걀 프라이
+zupa|talerz zupy|a bowl of soup|수프 한 그릇
+zupa|zupa pomidorowa|tomato soup|토마토 수프
+sok|sok pomarańczowy|orange juice|오렌지 주스
+sok|szklanka soku|a glass of juice|주스 한 잔
+piwo|iść na piwo|to go for a beer|맥주 한잔하러 가다
+piwo|zimne piwo|a cold beer|시원한 맥주
+wino|kieliszek wina|a glass of wine|와인 한 잔
+wino|czerwone wino|red wine|레드 와인
+cukier|kawa bez cukru|coffee without sugar|설탕 없는 커피
+cukier|łyżeczka cukru|a teaspoon of sugar|설탕 한 티스푼
+sól|szczypta soli|a pinch of salt|소금 한 꼬집
+sól|podać sól|to pass the salt|소금을 건네주다
+owoc|świeże owoce|fresh fruit|신선한 과일
+owoc|jeść owoce|to eat fruit|과일을 먹다
+pomidor|sałatka z pomidorów|tomato salad|토마토 샐러드
+pomidor|kilo pomidorów|a kilo of tomatoes|토마토 1킬로
+ziemniak|obierać ziemniaki|to peel potatoes|감자 껍질을 벗기다
+ziemniak|ziemniaki z masłem|potatoes with butter|버터 감자
+śniadanie|jeść śniadanie|to eat breakfast|아침을 먹다
+śniadanie|na śniadanie|for breakfast|아침으로
+obiad|jeść obiad|to have lunch|점심을 먹다
+obiad|na obiad|for lunch|점심으로
+kolacja|zaprosić na kolację|to invite to dinner|저녁 식사에 초대하다
+kolacja|po kolacji|after supper|저녁 식사 후에
+pokój|pokój dzienny|living room|거실
+pokój|wejść do pokoju|to enter the room|방에 들어가다
+łóżko|iść do łóżka|to go to bed|잠자리에 들다
+łóżko|leżeć w łóżku|to lie in bed|침대에 누워 있다
+drzwi|zamknąć drzwi|to close the door|문을 닫다
+drzwi|pukać do drzwi|to knock on the door|문을 두드리다
+krzesło|usiąść na krześle|to sit down on a chair|의자에 앉다
+krzesło|wolne krzesło|a free chair|빈 의자
+ulica|na ulicy|in the street|길에서
+ulica|przejść przez ulicę|to cross the street|길을 건너다
+samochód|jechać samochodem|to go by car|차로 가다
+samochód|prowadzić samochód|to drive a car|운전하다
+autobus|jechać autobusem|to go by bus|버스를 타고 가다
+autobus|czekać na autobus|to wait for the bus|버스를 기다리다
+rower|jeździć na rowerze|to ride a bike|자전거를 타다
+rower|jechać rowerem do pracy|to cycle to work|자전거로 출근하다
+książka|czytać książkę|to read a book|책을 읽다
+książka|pożyczyć książkę|to borrow a book|책을 빌리다
+telefon|rozmawiać przez telefon|to talk on the phone|전화로 이야기하다
+telefon|odebrać telefon|to answer the phone|전화를 받다
+komputer|pracować na komputerze|to work on a computer|컴퓨터로 일하다
+komputer|włączyć komputer|to turn on the computer|컴퓨터를 켜다
+pieniądze|wydawać pieniądze|to spend money|돈을 쓰다
+pieniądze|nie mieć pieniędzy|to have no money|돈이 없다
+czas|nie mieć czasu|to have no time|시간이 없다
+czas|w wolnym czasie|in one's free time|여가 시간에
+rok|w zeszłym roku|last year|작년에
+rok|co roku|every year|매년
+tydzień|w przyszłym tygodniu|next week|다음 주에
+tydzień|raz w tygodniu|once a week|일주일에 한 번
+miesiąc|w tym miesiącu|this month|이번 달에
+miesiąc|za miesiąc|in a month|한 달 후에
+godzina|za godzinę|in an hour|한 시간 후에
+godzina|o której godzinie?|at what time?|몇 시에?
+noc|w nocy|at night|밤에
+noc|całą noc|all night|밤새
+wieczór|dobry wieczór|good evening|안녕하세요 (저녁 인사)
+wieczór|w sobotę wieczorem|on Saturday evening|토요일 저녁에
+być|być w domu|to be at home|집에 있다
+być|być zmęczonym|to be tired|피곤하다
+mieć|mieć czas|to have time|시간이 있다
+mieć|mieć rację|to be right|맞다, 옳다
+iść|iść na spacer|to go for a walk|산책하러 가다
+iść|iść pieszo|to go on foot|걸어서 가다
+pić|pić kawę|to drink coffee|커피를 마시다
+pić|coś do picia|something to drink|마실 것
+spać|iść spać|to go to sleep|자러 가다
+spać|spać do południa|to sleep until noon|정오까지 자다
+mówić|mówić po polsku|to speak Polish|폴란드어로 말하다
+mówić|mówić prawdę|to tell the truth|진실을 말하다
+robić|robić zakupy|to do the shopping|장을 보다
+robić|robić zdjęcia|to take photos|사진을 찍다
+wiedzieć|nie wiem|I don't know|모르겠어요
+wiedzieć|wiedzieć o tym|to know about it|그것에 대해 알다
+chcieć|chcieć pić|to be thirsty|목마르다
+chcieć|chcieć odpocząć|to want to rest|쉬고 싶다
+pisać|pisać list|to write a letter|편지를 쓰다
+pisać|pisać do kogoś|to write to someone|누군가에게 글을 쓰다
+pogoda|ładna pogoda|nice weather|좋은 날씨
+pogoda|prognoza pogody|weather forecast|일기예보
+deszcz|pada deszcz|it's raining|비가 온다
+deszcz|w deszczu|in the rain|빗속에서
+śnieg|pada śnieg|it's snowing|눈이 온다
+śnieg|dużo śniegu|a lot of snow|많은 눈
+lato|latem|in summer|여름에
+lato|przez całe lato|all summer|여름 내내
+zima|zimą|in winter|겨울에
+zima|mroźna zima|a frosty winter|혹독한 겨울
+wiosna|wiosną|in spring|봄에
+wiosna|na wiosnę|for spring, in spring|봄을 맞아, 봄에
+jesień|jesienią|in autumn|가을에
+jesień|złota polska jesień|golden Polish autumn|폴란드의 황금빛 가을
+pociąg|jechać pociągiem|to go by train|기차로 가다
+pociąg|spóźnić się na pociąg|to miss the train|기차를 놓치다
+lotnisko|na lotnisku|at the airport|공항에서
+lotnisko|jechać na lotnisko|to go to the airport|공항에 가다
+bilet|kupić bilet|to buy a ticket|표를 사다
+bilet|bilet w jedną stronę|a one-way ticket|편도 표
+lekarz|iść do lekarza|to go to the doctor|병원에 가다
+lekarz|u lekarza|at the doctor's|병원에서
+apteka|w aptece|at the pharmacy|약국에서
+apteka|kupić lek w aptece|to buy medicine at the pharmacy|약국에서 약을 사다
+szpital|leżeć w szpitalu|to be in hospital|병원에 입원해 있다
+szpital|trafić do szpitala|to end up in hospital|병원에 실려 가다
+kuchnia|w kuchni|in the kitchen|부엌에서
+kuchnia|kuchnia polska|Polish cuisine|폴란드 요리
+łazienka|w łazience|in the bathroom|욕실에서
+łazienka|iść do łazienki|to go to the bathroom|화장실에 가다
+sypialnia|w sypialni|in the bedroom|침실에서
+sypialnia|sypialnia dla gości|guest bedroom|손님방
+ubranie|zmienić ubranie|to change clothes|옷을 갈아입다
+ubranie|ciepłe ubranie|warm clothes|따뜻한 옷
+sukienka|założyć sukienkę|to put on a dress|원피스를 입다
+sukienka|sukienka w kwiaty|a floral dress|꽃무늬 원피스
+buty|założyć buty|to put on shoes|신발을 신다
+buty|zdjąć buty|to take off shoes|신발을 벗다
+pomagać|pomagać komuś|to help someone|누군가를 돕다
+pomagać|pomagać w domu|to help at home|집안일을 돕다
+szukać|szukać pracy|to look for a job|일자리를 찾다
+szukać|szukać kluczy|to look for keys|열쇠를 찾다
+pamiętać|pamiętać o czymś|to remember about something|무엇을 잊지 않다
+pamiętać|dobrze pamiętać|to remember well|잘 기억하다
+zapomnieć|zapomnieć o czymś|to forget about something|무엇을 잊다
+zapomnieć|zapomnieć kluczy|to forget one's keys|열쇠를 깜빡하다
+słońce|na słońcu|in the sun|햇볕에서
+słońce|zachód słońca|sunset|해넘이
+chmura|czarne chmury|dark clouds|먹구름
+chmura|za chmurami|behind the clouds|구름 뒤에
+wiatr|silny wiatr|strong wind|강한 바람
+wiatr|wieje wiatr|the wind is blowing|바람이 분다
+morze|nad morzem|at the seaside|바닷가에서
+morze|jechać nad morze|to go to the seaside|바다에 가다
+góra|w górach|in the mountains|산에서
+góra|jechać w góry|to go to the mountains|산에 가다
+rzeka|nad rzeką|by the river|강가에서
+rzeka|przez rzekę|across the river|강을 건너
+las|w lesie|in the forest|숲에서
+las|spacer po lesie|a walk in the forest|숲 산책
+jezioro|nad jeziorem|by the lake|호숫가에서
+jezioro|pływać w jeziorze|to swim in the lake|호수에서 수영하다
+plaża|na plaży|on the beach|해변에서
+plaża|leżeć na plaży|to lie on the beach|해변에 누워 있다
+wakacje|na wakacjach|on holiday|휴가 중에
+wakacje|jechać na wakacje|to go on holiday|휴가를 떠나다
+urlop|być na urlopie|to be on leave|휴가 중이다
+urlop|wziąć urlop|to take leave|휴가를 내다
+hotel|w hotelu|at the hotel|호텔에서
+hotel|zarezerwować hotel|to book a hotel|호텔을 예약하다
+walizka|spakować walizkę|to pack a suitcase|여행 가방을 싸다
+walizka|ciężka walizka|a heavy suitcase|무거운 가방
+paszport|ważny paszport|a valid passport|유효한 여권
+paszport|pokazać paszport|to show one's passport|여권을 보여주다
+mapa|na mapie|on the map|지도에서
+mapa|mapa miasta|city map|시내 지도
+dworzec|na dworcu|at the station|역에서
+dworzec|dworzec autobusowy|bus station|버스 터미널
+przystanek|na przystanku|at the stop|정류장에서
+przystanek|wysiąść na przystanku|to get off at the stop|정류장에서 내리다
+samolot|lecieć samolotem|to fly by plane|비행기로 가다
+samolot|w samolocie|on the plane|비행기 안에서
+lot|lot do Warszawy|a flight to Warsaw|바르샤바행 비행
+lot|udanego lotu!|have a good flight!|즐거운 비행 되세요!
+podróżować|podróżować po świecie|to travel the world|세계를 여행하다
+podróżować|podróżować pociągiem|to travel by train|기차로 여행하다
+zwiedzać|zwiedzać miasto|to see the city|도시를 관광하다
+zwiedzać|zwiedzać muzeum|to visit a museum|박물관을 관람하다
+zdjęcie|zrobić zdjęcie|to take a photo|사진을 찍다
+zdjęcie|na zdjęciu|in the photo|사진에서
+prezent|dać prezent|to give a present|선물을 주다
+prezent|prezent urodzinowy|a birthday present|생일 선물
+urodziny|wszystkiego najlepszego z okazji urodzin|happy birthday|생일 축하해요
+urodziny|przyjęcie urodzinowe|a birthday party|생일 파티
+przyjaciel|najlepszy przyjaciel|best friend|가장 친한 친구
+przyjaciel|spotkać się z przyjacielem|to meet up with a friend|친구를 만나다
+sąsiad|nowy sąsiad|a new neighbor|새 이웃
+sąsiad|u sąsiada|at the neighbor's|이웃집에서
+kolega|kolega z pracy|a colleague from work|직장 동료
+kolega|kolega ze szkoły|a school friend|학교 친구
+gość|mieć gości|to have guests|손님이 오다
+gość|zaprosić gości|to invite guests|손님을 초대하다
+klucz|klucz do domu|house key|집 열쇠
+klucz|zgubić klucze|to lose one's keys|열쇠를 잃어버리다
+mieszkanie|wynająć mieszkanie|to rent a flat|집을 세내다
+mieszkanie|w mieszkaniu|in the flat|집 안에서
+ogród|w ogrodzie|in the garden|정원에서
+ogród|pracować w ogrodzie|to work in the garden|정원 일을 하다
+okulary|nosić okulary|to wear glasses|안경을 쓰다
+okulary|okulary przeciwsłoneczne|sunglasses|선글라스
+kurtka|założyć kurtkę|to put on a jacket|재킷을 입다
+kurtka|kurtka zimowa|winter jacket|겨울 재킷
+koszula|biała koszula|a white shirt|흰 셔츠
+koszula|prasować koszulę|to iron a shirt|셔츠를 다리다
+spodnie|długie spodnie|long trousers|긴 바지
+spodnie|założyć spodnie|to put on trousers|바지를 입다
+płaszcz|ciepły płaszcz|a warm coat|따뜻한 코트
+płaszcz|zdjąć płaszcz|to take off one's coat|코트를 벗다
+ręka|myć ręce|to wash one's hands|손을 씻다
+ręka|trzymać za rękę|to hold by the hand|손을 잡다
+noga|boli mnie noga|my leg hurts|다리가 아파요
+noga|złamać nogę|to break a leg|다리가 부러지다
+głowa|boli mnie głowa|I have a headache|머리가 아파요
+głowa|kiwać głową|to nod|고개를 끄덕이다
+oko|niebieskie oczy|blue eyes|파란 눈
+oko|na własne oczy|with one's own eyes|자기 눈으로 직접
+ząb|myć zęby|to brush one's teeth|이를 닦다
+ząb|boli mnie ząb|I have a toothache|이가 아파요
+ból|ból głowy|headache|두통
+ból|ból brzucha|stomachache|복통
+choroba|ciężka choroba|a serious illness|중병
+choroba|z powodu choroby|because of illness|병 때문에
+gotować|gotować obiad|to cook lunch|점심을 요리하다
+gotować|gotować wodę|to boil water|물을 끓이다
+sprzątać|sprzątać mieszkanie|to clean the flat|집을 청소하다
+sprzątać|sprzątać po sobie|to clean up after oneself|자기가 어지른 걸 치우다
+płacić|płacić kartą|to pay by card|카드로 결제하다
+płacić|płacić gotówką|to pay in cash|현금으로 내다
+sprzedawać|sprzedawać samochód|to sell a car|차를 팔다
+sprzedawać|sprzedawać przez internet|to sell online|온라인으로 팔다
+wracać|wracać do domu|to return home|집에 돌아가다
+wracać|wracać z pracy|to come back from work|퇴근하다
+czekać|czekać na kogoś|to wait for someone|누군가를 기다리다
+czekać|czekać w kolejce|to wait in line|줄 서서 기다리다
+spotkać|spotkać przyjaciela|to meet a friend|친구를 만나다
+spotkać|spotkać się z kimś|to meet up with someone|누군가와 만나다
+otwierać|otwierać drzwi|to open the door|문을 열다
+otwierać|otwierać sklep|to open the shop|가게 문을 열다
+zamykać|zamykać okno|to close the window|창문을 닫다
+zamykać|zamykać na klucz|to lock|열쇠로 잠그다
+zaczynać|zaczynać pracę|to start work|일을 시작하다
+zaczynać|zaczynać od początku|to start from the beginning|처음부터 시작하다
+kończyć|kończyć pracę|to finish work|일을 끝내다
+kończyć|kończyć studia|to graduate|학업을 마치다
+myśleć|myśleć o czymś|to think about something|무엇에 대해 생각하다
+myśleć|myślę, że...|I think that...|제 생각에는…
+doświadczenie|mieć doświadczenie|to have experience|경험이 있다
+doświadczenie|z doświadczenia|from experience|경험상
+umiejętność|umiejętności językowe|language skills|언어 능력
+umiejętność|rozwijać umiejętności|to develop skills|능력을 키우다
+wybór|dokonać wyboru|to make a choice|선택하다
+wybór|nie mieć wyboru|to have no choice|선택의 여지가 없다
+decyzja|podjąć decyzję|to make a decision|결정을 내리다
+decyzja|trudna decyzja|a difficult decision|어려운 결정
+środowisko|ochrona środowiska|environmental protection|환경 보호
+środowisko|środowisko pracy|work environment|업무 환경
+zdrowie|na zdrowie!|cheers! / bless you!|건배! / (재채기한 사람에게) 몸조심하세요!
+zdrowie|dbać o zdrowie|to take care of one's health|건강을 챙기다
+społeczeństwo|członek społeczeństwa|a member of society|사회 구성원
+społeczeństwo|w społeczeństwie|in society|사회에서
+rozmowa|rozmowa kwalifikacyjna|a job interview|면접
+rozmowa|prowadzić rozmowę|to hold a conversation|대화를 나누다
+wiadomość|wysłać wiadomość|to send a message|메시지를 보내다
+wiadomość|dobra wiadomość|good news|좋은 소식
+podróż|w podróży|while travelling|여행 중에
+podróż|szczęśliwej podróży!|have a good trip!|즐거운 여행 되세요!
+wynik|w wyniku czegoś|as a result of something|무엇의 결과로
+wynik|dobry wynik|a good result|좋은 결과
+przyczyna|główna przyczyna|the main cause|주된 원인
+przyczyna|z tej przyczyny|for this reason|이런 이유로
+rozwiązanie|znaleźć rozwiązanie|to find a solution|해결책을 찾다
+rozwiązanie|rozwiązanie problemu|the solution to a problem|문제의 해결
+zmiana|zmiana klimatu|climate change|기후 변화
+zmiana|na zmianę|in turns|번갈아
+możliwość|mieć możliwość|to have the opportunity|기회가 있다
+możliwość|w miarę możliwości|as far as possible|가능한 한
+zależeć|to zależy od ciebie|it depends on you|너에게 달렸어
+zależeć|zależy mi na tym|it matters to me|나에게 중요해
+porównać|porównać ceny|to compare prices|가격을 비교하다
+porównać|porównać coś z czymś|to compare something with something|무엇을 무엇과 비교하다
+wyjaśnić|wyjaśnić sytuację|to explain the situation|상황을 설명하다
+wyjaśnić|wyjaśnić nieporozumienie|to clear up a misunderstanding|오해를 풀다
+uczestniczyć|uczestniczyć w spotkaniu|to take part in a meeting|회의에 참석하다
+uczestniczyć|uczestniczyć w kursie|to attend a course|강좌를 듣다
+oczekiwać|oczekiwać pomocy|to expect help|도움을 기대하다
+oczekiwać|oczekiwać na odpowiedź|to await an answer|답변을 기다리다
+kultura|kultura polska|Polish culture|폴란드 문화
+kultura|dom kultury|community cultural centre|문화회관
+tradycja|zgodnie z tradycją|according to tradition|전통에 따라
+tradycja|kultywować tradycję|to keep up a tradition|전통을 이어가다
+historia|historia Polski|the history of Poland|폴란드 역사
+historia|opowiedzieć historię|to tell a story|이야기를 들려주다
+nauka|nauka języka|language learning|언어 학습
+nauka|w nauce|in science|과학에서
+wiedza|wiedza ogólna|general knowledge|일반 상식
+wiedza|zdobywać wiedzę|to acquire knowledge|지식을 쌓다
+umowa|podpisać umowę|to sign a contract|계약서에 서명하다
+umowa|umowa o pracę|employment contract|근로 계약
+wypadek|wypadek samochodowy|car accident|교통사고
+wypadek|na wszelki wypadek|just in case|만약을 대비해서
+niebezpieczeństwo|w niebezpieczeństwie|in danger|위험에 처한
+niebezpieczeństwo|unikać niebezpieczeństwa|to avoid danger|위험을 피하다
+odpowiedzialność|ponosić odpowiedzialność|to bear responsibility|책임을 지다
+odpowiedzialność|poczucie odpowiedzialności|sense of responsibility|책임감
+obowiązek|mieć obowiązek|to have a duty|의무가 있다
+obowiązek|obowiązki domowe|household chores|집안일
+prawo|prawo jazdy|driving licence|운전면허
+prawo|mieć prawo do czegoś|to have the right to something|무엇에 대한 권리가 있다
+rząd|polski rząd|the Polish government|폴란드 정부
+rząd|w pierwszym rzędzie|in the first row|첫째 줄에
+wybory|wybory prezydenckie|presidential election|대통령 선거
+wybory|iść na wybory|to go to vote|투표하러 가다
+polityka|zajmować się polityką|to be involved in politics|정치에 종사하다
+polityka|polityka firmy|company policy|회사 정책
+cena|wysoka cena|a high price|높은 가격
+cena|w niskiej cenie|at a low price|싼 값에
+koszt|na koszt firmy|at the company's expense|회사 비용으로
+koszt|koszty utrzymania|living costs|생활비
+zysk|przynosić zysk|to bring profit|수익을 내다
+zysk|zysk netto|net profit|순이익
+firma|pracować w firmie|to work at a company|회사에서 일하다
+firma|założyć firmę|to start a company|회사를 세우다
+szef|mój szef|my boss|제 상사
+szef|rozmawiać z szefem|to talk to the boss|상사와 이야기하다
+pracownik|nowy pracownik|a new employee|신입 직원
+pracownik|zatrudnić pracownika|to hire an employee|직원을 채용하다
+klient|obsługa klienta|customer service|고객 서비스
+klient|stały klient|a regular customer|단골손님
+spotkanie|umówić się na spotkanie|to arrange a meeting|약속을 잡다
+spotkanie|na spotkaniu|at the meeting|회의에서
+pomysł|dobry pomysł|a good idea|좋은 생각
+pomysł|wpaść na pomysł|to come up with an idea|아이디어가 떠오르다
+cel|osiągnąć cel|to achieve a goal|목표를 달성하다
+cel|w tym celu|for this purpose|이를 위해
+plan|mieć plany|to have plans|계획이 있다
+plan|zgodnie z planem|according to plan|계획대로
+sukces|odnieść sukces|to achieve success|성공을 거두다
+sukces|klucz do sukcesu|the key to success|성공의 열쇠
+błąd|popełnić błąd|to make a mistake|실수를 하다
+błąd|przez błąd|by mistake|실수로
+porada|udzielić porady|to give advice|조언을 해주다
+porada|porada prawna|legal advice|법률 상담
+pytanie|zadać pytanie|to ask a question|질문하다
+pytanie|odpowiedzieć na pytanie|to answer a question|질문에 답하다
+odpowiedź|w odpowiedzi na|in response to|~에 대한 답으로
+odpowiedź|dostać odpowiedź|to get an answer|답을 받다
+uczucie|okazywać uczucia|to show feelings|감정을 드러내다
+uczucie|dziwne uczucie|a strange feeling|이상한 기분
+strach|ze strachu|out of fear|두려워서
+strach|strach przed czymś|fear of something|무엇에 대한 두려움
+radość|z radością|with joy, gladly|기꺼이
+radość|skakać z radości|to jump for joy|기뻐서 펄쩍 뛰다
+smutek|ze smutkiem|with sadness|슬프게
+smutek|smutek i żal|sadness and regret|슬픔과 후회
+złość|ze złości|out of anger|화가 나서
+złość|wpaść w złość|to fly into a rage|버럭 화를 내다
+nadzieja|mieć nadzieję|to hope|바라다
+nadzieja|w nadziei, że|in the hope that|~를 바라며
+miłość|miłość od pierwszego wejrzenia|love at first sight|첫눈에 반한 사랑
+miłość|z miłości|out of love|사랑해서
+przyjaźń|prawdziwa przyjaźń|true friendship|진정한 우정
+przyjaźń|z przyjaźni|out of friendship|우정으로
+związek|w związku z tym|in connection with this|이와 관련하여
+związek|być w związku|to be in a relationship|연애 중이다
+ślub|brać ślub|to get married|결혼하다
+ślub|na ślubie|at a wedding|결혼식에서
+dzieciństwo|w dzieciństwie|in childhood|어린 시절에
+dzieciństwo|od dzieciństwa|since childhood|어릴 때부터
+młodość|w młodości|in one's youth|젊었을 때
+młodość|druga młodość|second youth|제2의 청춘
+starość|na starość|in old age|늙어서
+starość|spokojna starość|a peaceful old age|편안한 노년
+pamięć|na pamięć|by heart|외워서
+pamięć|dobra pamięć|a good memory|좋은 기억력
+zachowanie|dobre zachowanie|good behavior|바른 행동
+zachowanie|zachowanie w pracy|behavior at work|직장에서의 행동
+charakter|mieć silny charakter|to have a strong character|성격이 강하다
+charakter|cecha charakteru|a character trait|성격의 특징
+przekonać|przekonać kogoś do czegoś|to win someone over to something|누구를 무엇에 대해 설득하다
+przekonać|przekonać się|to see for oneself|직접 확인하다
+odmówić|odmówić pomocy|to refuse help|도움을 거절하다
+odmówić|odmówić komuś|to turn someone down|누군가의 부탁을 거절하다
+obiecać|obiecać coś komuś|to promise someone something|누구에게 무엇을 약속하다
+obiecać|obiecuję, że...|I promise that...|~라고 약속해
+pozwolić|pozwolić komuś|to allow someone|누구에게 허락하다
+pozwolić|pozwolić sobie na coś|to afford something|무엇을 누릴 여유가 있다
+zabronić|zabronić komuś czegoś|to forbid someone something|누구에게 무엇을 금지하다
+zabronić|surowo zabronione|strictly forbidden|엄격히 금지된
+poprawić|poprawić błąd|to correct a mistake|실수를 고치다
+poprawić|poprawić komuś humor|to cheer someone up|누구의 기분을 풀어주다
+osiągnąć|osiągnąć sukces|to achieve success|성공하다
+osiągnąć|osiągnąć porozumienie|to reach an agreement|합의에 도달하다
+unikać|unikać problemów|to avoid problems|문제를 피하다
+unikać|unikać kogoś|to avoid someone|누구를 피하다
+przygotować|przygotować obiad|to prepare lunch|점심을 준비하다
+przygotować|przygotować się do egzaminu|to prepare for an exam|시험을 준비하다
+zorganizować|zorganizować imprezę|to throw a party|파티를 열다
+zorganizować|zorganizować spotkanie|to organize a meeting|회의를 준비하다
+rozwijać|rozwijać firmę|to grow a company|회사를 키우다
+rozwijać|rozwijać się|to develop, to grow|성장하다
+zmieniać|zmieniać zdanie|to change one's mind|마음을 바꾸다
+zmieniać|zmieniać pracę|to change jobs|이직하다
+wpływać|wpływać na coś|to influence something|무엇에 영향을 주다
+wpływać|wpływać na decyzję|to affect a decision|결정에 영향을 미치다
+dotyczyć|to nie dotyczy ciebie|this doesn't concern you|이건 너와 상관없어
+dotyczyć|dotyczyć wszystkich|to apply to everyone|모두에게 해당되다
+wczoraj|wczoraj wieczorem|last night|어젯밤
+wczoraj|wczoraj rano|yesterday morning|어제 아침
+często|bardzo często|very often|아주 자주
+często|jak często?|how often?|얼마나 자주?
+czasem|czasem tak, czasem nie|sometimes yes, sometimes no|그럴 때도 있고 아닐 때도 있다
+czasem|czasem się zdarza|it happens sometimes|가끔 그런 일이 있다
+szybko|jak najszybciej|as soon as possible|가능한 한 빨리
+szybko|szybko mówić|to speak fast|빨리 말하다
+zmęczony|zmęczony po pracy|tired after work|퇴근 후 피곤한
+zmęczony|być zmęczonym czymś|to be tired of something|무엇에 지치다
+głodny|być głodnym|to be hungry|배고프다
+głodny|głodny jak wilk|hungry as a wolf|몹시 배고픈
+zdrowy|zdrowe jedzenie|healthy food|건강한 음식
+zdrowy|zdrowy styl życia|a healthy lifestyle|건강한 생활 방식
+chory|chory na grypę|sick with the flu|독감에 걸린
+chory|być chorym|to be ill|아프다
+tani|tani bilet|a cheap ticket|싼 표
+tani|tanio kupić|to buy cheaply|싸게 사다
+drogi|drogi hotel|an expensive hotel|비싼 호텔
+drogi|Drogi Janie,|Dear Jan,|(편지) 친애하는 얀에게
+łatwy|łatwe pytanie|an easy question|쉬운 질문
+łatwy|łatwo powiedzieć|easy to say|말이야 쉽지
+trudny|trudne pytanie|a difficult question|어려운 질문
+trudny|trudno powiedzieć|hard to say|말하기 어렵다
+ciekawy|ciekawa książka|an interesting book|흥미로운 책
+ciekawy|jestem ciekawy|I'm curious|궁금해요
+smaczny|smacznego!|enjoy your meal!|맛있게 드세요!
+smaczny|smaczne jedzenie|tasty food|맛있는 음식
+wolny|wolny czas|free time|여가 시간
+wolny|czy to miejsce jest wolne?|is this seat free?|이 자리 비었어요?
+pusty|pusty pokój|an empty room|빈 방
+pusty|z pustymi rękami|empty-handed|빈손으로
+pełny|pełny etat|a full-time job|정규직 (전일 근무)
+pełny|pełna szklanka|a full glass|가득 찬 잔
+wcześnie|wcześnie rano|early in the morning|이른 아침에
+wcześnie|za wcześnie|too early|너무 일찍
+późno|za późno|too late|너무 늦게
+późno|późno w nocy|late at night|밤늦게
+zawsze|jak zawsze|as always|언제나처럼
+zawsze|na zawsze|forever|영원히
+nigdy|nigdy więcej|never again|다시는 절대
+nigdy|nigdy w życiu|never in my life|평생 한 번도
+razem|wszyscy razem|all together|모두 함께
+razem|mieszkać razem|to live together|함께 살다
+zjawisko|zjawisko społeczne|a social phenomenon|사회 현상
+zjawisko|zjawisko przyrodnicze|a natural phenomenon|자연 현상
+skutek|skutki uboczne|side effects|부작용
+skutek|ze skutkiem natychmiastowym|with immediate effect|즉시 효력으로
+założenie|przyjąć założenie|to make an assumption|가정하다
+założenie|z założenia|in principle, by design|원칙적으로
+wpływ|mieć wpływ na coś|to have an influence on something|무엇에 영향을 미치다
+wpływ|pod wpływem alkoholu|under the influence of alcohol|음주 상태에서
+nierówność|nierówności społeczne|social inequalities|사회적 불평등
+nierówność|nierówność płac|pay inequality|임금 불평등
+zatrudnienie|znaleźć zatrudnienie|to find employment|일자리를 구하다
+zatrudnienie|wzrost zatrudnienia|growth in employment|고용 증가
+gospodarka|gospodarka rynkowa|market economy|시장 경제
+gospodarka|polska gospodarka|the Polish economy|폴란드 경제
+badanie|badanie krwi|a blood test|혈액 검사
+badanie|przeprowadzić badanie|to conduct a study|연구(조사)를 수행하다
+dowód|dowód osobisty|identity card|신분증
+dowód|nie ma dowodów|there is no evidence|증거가 없다
+podejście|podejście do problemu|an approach to a problem|문제에 대한 접근
+podejście|zmienić podejście|to change one's approach|접근 방식을 바꾸다
+zaufanie|stracić zaufanie|to lose trust|신뢰를 잃다
+zaufanie|zdobyć czyjeś zaufanie|to win someone's trust|누구의 신뢰를 얻다
+zobowiązanie|wywiązać się ze zobowiązań|to meet one's obligations|의무를 이행하다
+zobowiązanie|bez zobowiązań|with no obligation|부담 없이
+przewaga|mieć przewagę nad kimś|to have an advantage over someone|누구보다 우위에 있다
+przewaga|przewaga konkurencyjna|competitive advantage|경쟁 우위
+wyzwanie|podjąć wyzwanie|to take up a challenge|도전을 받아들이다
+wyzwanie|stanowić wyzwanie|to pose a challenge|어려운 과제가 되다
+ograniczenie|ograniczenie prędkości|speed limit|속도 제한
+ograniczenie|bez ograniczeń|without limits|제한 없이
+uwzględnić|uwzględnić czyjeś zdanie|to take someone's opinion into account|누구의 의견을 고려하다
+uwzględnić|uwzględnić koszty|to factor in the costs|비용을 반영하다
+podkreślić|podkreślić znaczenie czegoś|to stress the importance of something|무엇의 중요성을 강조하다
+podkreślić|warto podkreślić, że...|it is worth stressing that...|~라는 점을 강조할 만하다
+zapobiegać|zapobiegać chorobom|to prevent diseases|질병을 예방하다
+zapobiegać|zapobiegać wypadkom|to prevent accidents|사고를 예방하다
+wymagać|wymagać czasu|to take time|시간이 필요하다
+wymagać|wymagać czegoś od kogoś|to demand something of someone|누구에게 무엇을 요구하다
+dostosować|dostosować się do czegoś|to adapt to something|무엇에 적응하다
+dostosować|dostosować ofertę|to tailor the offer|제안을 맞추다
+władza|być u władzy|to be in power|집권하다
+władza|władze miasta|the city authorities|시 당국
+społeczność|społeczność lokalna|the local community|지역 사회
+społeczność|społeczność internetowa|an online community|온라인 커뮤니티
+tożsamość|tożsamość narodowa|national identity|국가 정체성
+tożsamość|potwierdzić tożsamość|to confirm one's identity|신원을 확인하다
+świadomość|stracić świadomość|to lose consciousness|의식을 잃다
+świadomość|świadomość ekologiczna|environmental awareness|환경 의식
+różnorodność|różnorodność kulturowa|cultural diversity|문화적 다양성
+różnorodność|różnorodność biologiczna|biodiversity|생물 다양성
+równość|równość płci|gender equality|성평등
+równość|równość wobec prawa|equality before the law|법 앞의 평등
+sprawiedliwość|wymiar sprawiedliwości|the justice system|사법 제도
+sprawiedliwość|poczucie sprawiedliwości|a sense of justice|정의감
+wolność|wolność słowa|freedom of speech|표현의 자유
+wolność|na wolności|at liberty, free|자유의 몸으로
+bezrobocie|wysokie bezrobocie|high unemployment|높은 실업률
+bezrobocie|walka z bezrobociem|the fight against unemployment|실업과의 싸움
+dochód|miesięczny dochód|monthly income|월 소득
+dochód|dochód na osobę|income per person|1인당 소득
+podatek|podatek dochodowy|income tax|소득세
+podatek|płacić podatki|to pay taxes|세금을 내다
+inflacja|wysoka inflacja|high inflation|높은 인플레이션
+inflacja|stopa inflacji|the inflation rate|물가 상승률
+inwestycja|inwestycja w przyszłość|an investment in the future|미래에 대한 투자
+inwestycja|zwrot z inwestycji|return on investment|투자 수익
+rynek|rynek pracy|the labour market|노동 시장
+rynek|na rynku|on the market; in the market square|시장에서; 광장에서
+konkurencja|silna konkurencja|strong competition|치열한 경쟁
+konkurencja|poza konkurencją|beyond compare|비교할 수 없이 뛰어난
+rozwój|rozwój osobisty|personal development|자기 계발
+rozwój|zrównoważony rozwój|sustainable development|지속 가능한 발전
+postęp|robić postępy|to make progress|진전을 보이다
+postęp|postęp techniczny|technological progress|기술 진보
+zasoby|zasoby naturalne|natural resources|천연자원
+zasoby|zasoby ludzkie|human resources|인적 자원
+zanieczyszczenie|zanieczyszczenie powietrza|air pollution|대기 오염
+zanieczyszczenie|zanieczyszczenie środowiska|environmental pollution|환경 오염
+klimat|zmiany klimatu|climate change|기후 변화
+klimat|przyjazny klimat|a friendly atmosphere|우호적인 분위기
+ochrona|ochrona danych|data protection|데이터 보호
+ochrona|pod ochroną|protected|보호받는
+zagrożenie|stanowić zagrożenie|to pose a threat|위협이 되다
+zagrożenie|w razie zagrożenia|in case of danger|위험 시에
+kryzys|kryzys gospodarczy|an economic crisis|경제 위기
+kryzys|przezwyciężyć kryzys|to overcome a crisis|위기를 극복하다
+konflikt|rozwiązać konflikt|to resolve a conflict|갈등을 해결하다
+konflikt|konflikt interesów|a conflict of interest|이해 상충
+porozumienie|dojść do porozumienia|to come to an agreement|합의에 이르다
+porozumienie|w porozumieniu z kimś|in consultation with someone|누구와 협의하여
+negocjacje|prowadzić negocjacje|to conduct negotiations|협상을 진행하다
+negocjacje|negocjacje płacowe|wage negotiations|임금 협상
+stanowisko|zająć stanowisko|to take a stand|입장을 취하다
+stanowisko|stanowisko pracy|a job position, a workstation|직위, 근무 자리
+argument|mocny argument|a strong argument|강력한 논거
+argument|przytoczyć argument|to cite an argument|논거를 제시하다
+teza|postawić tezę|to put forward a thesis|논지를 내세우다
+teza|udowodnić tezę|to prove a thesis|논지를 증명하다
+wniosek|dojść do wniosku|to come to a conclusion|결론에 이르다
+wniosek|złożyć wniosek|to submit an application|신청서를 제출하다
+analiza|analiza danych|data analysis|데이터 분석
+analiza|dokładna analiza|a thorough analysis|정밀한 분석
+dane|dane osobowe|personal data|개인 정보
+dane|zbierać dane|to collect data|데이터를 수집하다
+źródło|źródło informacji|a source of information|정보원
+źródło|źródło energii|an energy source|에너지원
+pojęcie|nie mieć pojęcia|to have no idea|전혀 모르다
+pojęcie|pojęcie abstrakcyjne|an abstract concept|추상적 개념
+uprzedzenie|uprzedzenia rasowe|racial prejudice|인종적 편견
+uprzedzenie|mieć uprzedzenia do kogoś|to be prejudiced against someone|누구에게 편견을 갖다
+opinia|wyrazić opinię|to express an opinion|의견을 표명하다
+opinia|opinia publiczna|public opinion|여론
+przekonanie|w przekonaniu, że...|in the belief that...|~라고 믿고
+przekonanie|z przekonaniem|with conviction|확신을 가지고
+wartość|wartości rodzinne|family values|가족 가치관
+wartość|mieć wartość|to be of value|가치가 있다
+zasada|w zasadzie|in principle, basically|원칙적으로, 사실상
+zasada|zasady gry|the rules of the game|게임의 규칙
+wyjątek|z wyjątkiem|with the exception of|~을 제외하고
+wyjątek|bez wyjątku|without exception|예외 없이
+odpowiednik|polski odpowiednik|the Polish equivalent|폴란드어 대응어
+odpowiednik|nie mieć odpowiednika|to have no equivalent|대응하는 것이 없다
+korzyść|na czyjąś korzyść|in someone's favor|누구에게 유리하게
+korzyść|przynosić korzyści|to bring benefits|이익을 가져오다
+wada|wady i zalety|pros and cons|장단점
+wada|wada wymowy|a speech defect|발음 장애
+zaleta|wielka zaleta|a great advantage|큰 장점
+zaleta|mieć wiele zalet|to have many advantages|장점이 많다
+ryzyko|podjąć ryzyko|to take a risk|위험을 감수하다
+ryzyko|na własne ryzyko|at one's own risk|본인 책임으로
+skłonność|mieć skłonność do czegoś|to have a tendency to something|무엇을 하는 경향이 있다
+skłonność|skłonność do przesady|a tendency to exaggerate|과장하는 버릇
+nawyk|zły nawyk|a bad habit|나쁜 습관
+nawyk|nawyki żywieniowe|eating habits|식습관
+osiągnięcie|wielkie osiągnięcie|a great achievement|큰 업적
+osiągnięcie|osiągnięcia naukowe|scientific achievements|학문적 업적
+wysiłek|włożyć wysiłek w coś|to put effort into something|무엇에 노력을 기울이다
+wysiłek|bez wysiłku|effortlessly|힘들이지 않고
+presja|pod presją|under pressure|압박을 받으며
+presja|wywierać presję|to exert pressure|압박을 가하다
+stres|radzić sobie ze stresem|to cope with stress|스트레스에 대처하다
+stres|pod wpływem stresu|under stress|스트레스를 받아서
+ujawnić|ujawnić prawdę|to reveal the truth|진실을 밝히다
+ujawnić|ujawnić tajemnicę|to reveal a secret|비밀을 폭로하다
+oceniać|oceniać sytuację|to assess the situation|상황을 판단하다
+oceniać|oceniać kogoś po wyglądzie|to judge someone by their looks|외모로 사람을 판단하다
+twierdzić|twierdzić, że...|to claim that...|~라고 주장하다
+twierdzić|jak twierdzą eksperci|as experts claim|전문가들의 주장에 따르면
+zaprzeczać|zaprzeczać plotkom|to deny rumors|소문을 부인하다
+zaprzeczać|zaprzeczać samemu sobie|to contradict oneself|자기모순에 빠지다
+przewidywać|przewidywać przyszłość|to predict the future|미래를 예측하다
+przewidywać|zgodnie z przewidywaniami|as predicted|예상대로
+zwiększać|zwiększać sprzedaż|to increase sales|매출을 늘리다
+zwiększać|zwiększać ryzyko|to increase the risk|위험을 높이다
+zmniejszać|zmniejszać koszty|to reduce costs|비용을 줄이다
+zmniejszać|zmniejszać ryzyko|to reduce the risk|위험을 줄이다
+wspierać|wspierać rodzinę|to support one's family|가족을 부양하다
+wspierać|wspierać się nawzajem|to support each other|서로 돕다
+rozważać|rozważać możliwość|to consider the possibility|가능성을 검토하다
+rozważać|rozważać za i przeciw|to weigh the pros and cons|장단점을 따져 보다
+wprowadzać|wprowadzać zmiany|to introduce changes|변화를 도입하다
+wprowadzać|wprowadzać kogoś w błąd|to mislead someone|누구를 오도하다
+utrzymywać|utrzymywać kontakt|to keep in touch|연락을 유지하다
+utrzymywać|utrzymywać rodzinę|to support a family|가족을 먹여 살리다
+zapewniać|zapewniać bezpieczeństwo|to ensure safety|안전을 보장하다
+zapewniać|zapewniam cię, że...|I assure you that...|장담하는데…

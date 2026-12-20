@@ -1,0 +1,465 @@
+#A1
+dom|m|house, home|집
+mąż|m|husband|남편
+żona|f|wife|아내
+syn|m|son|아들
+córka|f|daughter|딸
+dziecko|n|child|아이
+rodzina|f|family|가족
+babcia|f|grandmother|할머니
+dziadek|m|grandfather|할아버지
+kot|m|cat|고양이
+ryba|f|fish|물고기, 생선
+mięso|n|meat|고기
+ser|m|cheese|치즈
+jajko|n|egg|달걀
+zupa|f|soup|수프
+sok|m|juice|주스
+piwo|n|beer|맥주
+wino|n|wine|와인
+cukier|m|sugar|설탕
+sól|f|salt|소금
+owoc|m|fruit|과일
+pomidor|m|tomato|토마토
+ziemniak|m|potato|감자
+śniadanie|n|breakfast|아침 식사
+obiad|m|lunch (main meal)|점심 (주된 식사)
+kolacja|f|supper|저녁 식사
+pokój|m|room|방
+łóżko|n|bed|침대
+drzwi|p|door|문
+krzesło|n|chair|의자
+ulica|f|street|거리
+samochód|m|car|자동차
+autobus|m|bus|버스
+rower|m|bicycle|자전거
+książka|f|book|책
+telefon|m|phone|전화
+komputer|m|computer|컴퓨터
+pieniądze|p|money|돈
+czas|m|time|시간
+rok|m|year|해, 년
+tydzień|m|week|주, 일주일
+miesiąc|m|month|달, 월
+godzina|f|hour|시간 (60분)
+noc|f|night|밤
+wieczór|m|evening|저녁
+dzisiaj|d|today|오늘
+teraz|d|now|지금
+tutaj|d|here|여기
+tam|d|there|거기
+dużo|d|a lot|많이
+mało|d|little, few|적게
+bardzo|d|very|매우
+nowy|a|new|새로운
+stary|a|old|오래된, 늙은
+ładny|a|pretty|예쁜
+zimny|a|cold|차가운
+ciepły|a|warm|따뜻한
+biały|a|white|하얀
+czarny|a|black|검은
+czerwony|a|red|빨간
+zielony|a|green|초록색의
+być|v|to be|~이다, 있다
+mieć|v|to have|가지다
+iść|v|to go (on foot)|가다 (걸어서)
+pić|v|to drink|마시다
+spać|v|to sleep|자다
+mówić|v|to speak|말하다
+robić|v|to do, to make|하다, 만들다
+wiedzieć|v|to know|알다
+chcieć|v|to want|원하다
+pisać|v|to write|쓰다
+dziękuję|x|thank you|감사합니다
+proszę|x|please|부탁합니다
+tak|x|yes|네
+nie|x|no, not|아니요, ~않다
+#A2
+słońce|n|sun|해, 태양
+chmura|f|cloud|구름
+wiatr|m|wind|바람
+morze|n|sea|바다
+góra|f|mountain|산
+rzeka|f|river|강
+las|m|forest|숲
+jezioro|n|lake|호수
+plaża|f|beach|해변
+wakacje|p|holidays|방학, 휴가
+urlop|m|leave (from work)|휴가 (직장)
+hotel|m|hotel|호텔
+walizka|f|suitcase|여행 가방
+paszport|m|passport|여권
+mapa|f|map|지도
+dworzec|m|station|역
+przystanek|m|stop (bus, tram)|정류장
+samolot|m|airplane|비행기
+lot|m|flight|비행
+podróżować|v|to travel|여행하다
+zwiedzać|v|to sightsee|관광하다
+zdjęcie|n|photo|사진
+prezent|m|gift|선물
+urodziny|p|birthday|생일
+przyjaciel|m|friend|친구
+sąsiad|m|neighbor|이웃
+kolega|m|colleague, friend|동료, 친구
+gość|m|guest|손님
+klucz|m|key|열쇠
+mieszkanie|n|apartment|아파트, 집
+ogród|m|garden|정원
+okulary|p|glasses|안경
+kurtka|f|jacket|재킷
+koszula|f|shirt|셔츠
+spodnie|p|trousers|바지
+płaszcz|m|coat|코트
+ręka|f|hand|손
+noga|f|leg|다리
+głowa|f|head|머리
+oko|n|eye|눈 (신체)
+ząb|m|tooth|이, 치아
+ból|m|pain|통증
+choroba|f|illness|병
+zdrowy|a|healthy|건강한
+chory|a|sick|아픈
+tani|a|cheap|싼
+drogi|a|expensive; dear|비싼; 소중한
+łatwy|a|easy|쉬운
+trudny|a|difficult|어려운
+ciekawy|a|interesting|흥미로운
+smaczny|a|tasty|맛있는
+wolny|a|free; slow|자유로운; 느린
+pusty|a|empty|빈
+pełny|a|full|가득 찬
+wcześnie|d|early|일찍
+późno|d|late|늦게
+zawsze|d|always|항상
+nigdy|d|never|결코 ~않다
+razem|d|together|함께
+gotować|v|to cook|요리하다
+sprzątać|v|to clean|청소하다
+płacić|v|to pay|지불하다
+sprzedawać|v|to sell|팔다
+wracać|v|to return|돌아오다
+czekać|v|to wait|기다리다
+spotkać|v|to meet|만나다
+otwierać|v|to open|열다
+zamykać|v|to close|닫다
+zaczynać|v|to begin|시작하다
+kończyć|v|to finish|끝내다
+myśleć|v|to think|생각하다
+rozumieć|v|to understand|이해하다
+uczyć|v|to teach|가르치다
+pracować|v|to work|일하다
+#B1
+społeczny|a|social|사회의
+kultura|f|culture|문화
+tradycja|f|tradition|전통
+historia|f|history; story|역사; 이야기
+nauka|f|science; learning|과학; 학습
+wiedza|f|knowledge|지식
+umowa|f|contract, agreement|계약
+wypadek|m|accident|사고
+niebezpieczeństwo|n|danger|위험
+bezpieczny|a|safe|안전한
+odpowiedzialność|f|responsibility|책임
+obowiązek|m|duty|의무
+prawo|n|law; right|법; 권리
+rząd|m|government; row|정부; 줄
+wybory|p|election|선거
+polityka|f|politics|정치
+cena|f|price|가격
+koszt|m|cost|비용
+zysk|m|profit|이익
+firma|f|company|회사
+szef|m|boss|상사
+pracownik|m|employee|직원
+klient|m|customer|고객
+spotkanie|n|meeting|회의, 만남
+pomysł|m|idea|아이디어
+cel|m|goal|목표
+plan|m|plan|계획
+sukces|m|success|성공
+błąd|m|mistake|실수
+porada|f|advice|조언
+pytanie|n|question|질문
+odpowiedź|f|answer|대답
+uczucie|n|feeling|감정
+strach|m|fear|두려움
+radość|f|joy|기쁨
+smutek|m|sadness|슬픔
+złość|f|anger|화
+nadzieja|f|hope|희망
+miłość|f|love|사랑
+przyjaźń|f|friendship|우정
+związek|m|relationship; connection|관계; 연결
+ślub|m|wedding|결혼식
+dzieciństwo|n|childhood|어린 시절
+młodość|f|youth|젊음
+starość|f|old age|노년
+pamięć|f|memory|기억
+zachowanie|n|behavior|행동
+charakter|m|character|성격
+cierpliwy|a|patient|참을성 있는
+leniwy|a|lazy|게으른
+pracowity|a|hard-working|부지런한
+ostrożny|a|careful|조심스러운
+zadowolony|a|satisfied|만족한
+rozczarowany|a|disappointed|실망한
+zaskoczony|a|surprised|놀란
+zdenerwowany|a|nervous, annoyed|긴장한, 짜증 난
+przekonać|v|to convince|설득하다
+odmówić|v|to refuse|거절하다
+obiecać|v|to promise|약속하다
+pozwolić|v|to allow|허락하다
+zabronić|v|to forbid|금지하다
+poprawić|v|to correct, to improve|고치다, 개선하다
+osiągnąć|v|to achieve|달성하다
+unikać|v|to avoid|피하다
+przygotować|v|to prepare|준비하다
+zorganizować|v|to organize|준비하다, 조직하다
+rozwijać|v|to develop|발전시키다
+zmieniać|v|to change|바꾸다
+wpływać|v|to influence|영향을 주다
+dotyczyć|v|to concern|~에 관한 것이다
+jednak|x|however|그러나
+dlatego|x|therefore|그래서
+chociaż|x|although|비록 ~지만
+nagle|d|suddenly|갑자기
+ostatnio|d|recently|최근에
+właściwie|d|actually|사실은
+#B2
+władza|f|power, authority|권력
+społeczność|f|community|공동체
+tożsamość|f|identity|정체성
+świadomość|f|awareness|의식, 인식
+różnorodność|f|diversity|다양성
+równość|f|equality|평등
+sprawiedliwość|f|justice|정의
+wolność|f|freedom|자유
+bezrobocie|n|unemployment|실업
+dochód|m|income|소득
+podatek|m|tax|세금
+inflacja|f|inflation|인플레이션
+inwestycja|f|investment|투자
+rynek|m|market|시장
+konkurencja|f|competition|경쟁
+rozwój|m|development|발전
+postęp|m|progress|진보
+zasoby|p|resources|자원
+zanieczyszczenie|n|pollution|오염
+klimat|m|climate|기후
+ochrona|f|protection|보호
+zagrożenie|n|threat|위협
+kryzys|m|crisis|위기
+konflikt|m|conflict|갈등
+porozumienie|n|agreement|합의
+negocjacje|p|negotiations|협상
+stanowisko|n|position; stance|직위; 입장
+argument|m|argument|논거
+teza|f|thesis|논지
+wniosek|m|conclusion; application|결론; 신청서
+analiza|f|analysis|분석
+dane|p|data|데이터
+źródło|n|source|출처, 원천
+pojęcie|n|concept|개념
+uprzedzenie|n|prejudice|편견
+opinia|f|opinion|의견
+przekonanie|n|belief, conviction|신념
+wartość|f|value|가치
+zasada|f|principle, rule|원칙
+wyjątek|m|exception|예외
+odpowiednik|m|equivalent|상응하는 것
+korzyść|f|benefit|이익, 혜택
+wada|f|flaw, disadvantage|결점
+zaleta|f|advantage, merit|장점
+ryzyko|n|risk|위험
+skłonność|f|tendency|경향
+nawyk|m|habit|습관
+osiągnięcie|n|achievement|성취
+wysiłek|m|effort|노력
+presja|f|pressure|압박
+stres|m|stress|스트레스
+znaczący|a|significant|상당한
+obiektywny|a|objective|객관적인
+subiektywny|a|subjective|주관적인
+powszechny|a|common, universal|널리 퍼진
+konieczny|a|necessary|필요한
+wiarygodny|a|credible|믿을 만한
+kontrowersyjny|a|controversial|논란이 많은
+zrównoważony|a|sustainable; balanced|지속 가능한; 균형 잡힌
+przeciętny|a|average|평균적인
+ujawnić|v|to reveal|드러내다
+oceniać|v|to assess|평가하다
+twierdzić|v|to claim|주장하다
+zaprzeczać|v|to deny|부인하다
+przewidywać|v|to predict|예측하다
+zwiększać|v|to increase|늘리다
+zmniejszać|v|to decrease|줄이다
+wspierać|v|to support|지지하다
+rozważać|v|to consider|숙고하다
+wprowadzać|v|to introduce|도입하다
+utrzymywać|v|to maintain|유지하다
+zapewniać|v|to ensure|보장하다
+ponadto|x|moreover|게다가
+natomiast|x|whereas|반면에
+wobec|x|towards; in view of|~에 대해; ~을 고려하여
+zatem|x|thus|따라서
+#C1
+dylemat|m|dilemma|딜레마
+paradoks|m|paradox|역설
+kompromis|m|compromise|타협
+konsensus|m|consensus|합의
+hipoteza|f|hypothesis|가설
+kontekst|m|context|맥락
+perspektywa|f|perspective|관점
+aspekt|m|aspect|측면
+czynnik|m|factor|요인
+mechanizm|m|mechanism|메커니즘
+schemat|m|pattern, scheme|도식, 틀
+tendencja|f|tendency, trend|경향
+spójność|f|coherence|일관성
+rzetelność|f|reliability, diligence|신뢰성, 성실함
+wiarygodność|f|credibility|신빙성
+nieufność|f|distrust|불신
+obojętność|f|indifference|무관심
+wrażliwość|f|sensitivity|민감성
+odporność|f|resistance; immunity|저항력; 면역
+bezradność|f|helplessness|무력감
+pokora|f|humility|겸손
+pycha|f|pride, arrogance|오만
+zazdrość|f|jealousy|질투
+wdzięczność|f|gratitude|감사
+skrucha|f|remorse|뉘우침
+zamiar|m|intention|의도
+dążenie|n|striving|추구
+przesąd|m|superstition; prejudice|미신; 편견
+stereotyp|m|stereotype|고정관념
+manipulacja|f|manipulation|조작
+propaganda|f|propaganda|선전
+cenzura|f|censorship|검열
+ustawa|f|act, statute|법률
+przepis|m|regulation; recipe|규정; 요리법
+sankcja|f|sanction|제재
+kara|f|punishment|처벌
+odszkodowanie|n|compensation|보상금
+pozew|m|lawsuit|소송
+świadek|m|witness|증인
+oskarżony|m|defendant|피고인
+nadużycie|n|abuse|남용
+korupcja|f|corruption|부패
+przejrzysty|a|transparent|투명한
+rzetelny|a|reliable, thorough|믿을 만한, 성실한
+spójny|a|coherent|일관된
+zawiły|a|intricate|복잡한
+wymowny|a|eloquent, telling|웅변적인, 의미심장한
+pobieżny|a|cursory|피상적인
+dobitny|a|emphatic|분명한, 단호한
+zasadniczy|a|fundamental|근본적인
+nieunikniony|a|inevitable|불가피한
+dwuznaczny|a|ambiguous, equivocal|이중적인 의미의
+przekonujący|a|convincing|설득력 있는
+zniechęcony|a|discouraged|낙담한
+podważać|v|to undermine|약화시키다, 의문을 제기하다
+łagodzić|v|to mitigate|완화하다
+nasilać|v|to intensify|심화시키다
+uogólniać|v|to generalize|일반화하다
+ignorować|v|to ignore|무시하다
+kwestionować|v|to question|의문을 제기하다
+dowodzić|v|to prove; to command|증명하다; 지휘하다
+zaostrzać|v|to tighten, to aggravate|강화하다, 악화시키다
+przeważać|v|to prevail|우세하다
+narzucać|v|to impose|강요하다
+ustępować|v|to give way|양보하다
+odzwierciedlać|v|to reflect|반영하다
+wyznaczać|v|to set, to designate|정하다, 지정하다
+sprostać|v|to cope with, to meet|감당하다, 부응하다
+wskutek|x|as a result of|~의 결과로
+mianowicie|x|namely|즉
+tudzież|x|and also, or|그리고 또한, 혹은
+notabene|x|by the way, notably|덧붙여 말하면
+zgoła|d|altogether, quite|아주, 전적으로
+dalece|d|far, greatly|크게, 훨씬
+niepewność|f|uncertainty|불확실성
+zaangażowanie|n|commitment, engagement|헌신, 참여
+przełom|m|breakthrough, turning point|돌파구, 전환점
+uprawnienie|n|entitlement, authorization|권한
+#C2
+efemeryczny|a|ephemeral|덧없는
+egzaltowany|a|overwrought, exalted|과장되게 감정적인
+enigmatyczny|a|enigmatic|수수께끼 같은
+apodyktyczny|a|domineering|독단적인
+bezceremonialny|a|unceremonious|거리낌 없는
+bezkarny|a|unpunished|처벌받지 않는
+dosadny|a|blunt, pithy|노골적인, 직설적인
+frasobliwy|a|worried|근심스러운
+gnuśny|a|sluggish, idle|나태한
+hardy|a|haughty, defiant|거만한, 반항적인
+ckliwy|a|mawkish, sentimental|감상적인
+dwulicowy|a|two-faced|위선적인
+małostkowy|a|petty|옹졸한
+nieprzejednany|a|implacable|타협하지 않는
+nikczemny|a|vile|비열한
+obłudny|a|hypocritical|위선적인
+porywczy|a|impetuous|성급한
+przebiegły|a|cunning|교활한
+roztropny|a|prudent|신중한
+skrupulatny|a|scrupulous|꼼꼼한
+swojski|a|homely, familiar|친숙한
+wylewny|a|effusive|감정 표현이 풍부한
+wyniosły|a|lofty, haughty|거만한
+zawzięty|a|dogged|집요한
+zgryźliwy|a|caustic, sarcastic|비꼬는
+zjadliwy|a|scathing, venomous|신랄한
+zmyślny|a|ingenious|기발한
+żarliwy|a|fervent|열렬한
+bufonada|f|swagger, buffoonery|허세
+blaga|f|humbug|허풍
+brawura|f|bravado|객기
+dywagacja|f|rambling, digression|장황한 이야기
+erudycja|f|erudition|박식함
+frazes|m|platitude|상투적인 말
+inwektywa|f|invective|욕설, 독설
+konsternacja|f|consternation|당혹
+kuriozum|n|oddity|기이한 일
+megalomania|f|megalomania|과대망상
+nostalgia|f|nostalgia|향수
+oksymoron|m|oxymoron|모순어법
+panaceum|n|panacea|만병통치약
+pruderia|f|prudery|내숭
+sofizmat|m|sophism|궤변
+truizm|m|truism|뻔한 말
+ignorancja|f|ignorance|무지
+nonszalancja|f|nonchalance|태연함
+ambiwalencja|f|ambivalence|양가감정
+eskapizm|m|escapism|현실 도피
+kunszt|m|artistry|기교, 솜씨
+lamentować|v|to lament|한탄하다
+bagatelizować|v|to downplay|하찮게 여기다
+deprecjonować|v|to belittle, to depreciate|폄하하다
+dezawuować|v|to disavow|부인하다, 신용을 떨어뜨리다
+egzemplifikować|v|to exemplify|예시하다
+fraternizować|v|to fraternize|친하게 어울리다
+insynuować|v|to insinuate|넌지시 암시하다
+mitygować|v|to restrain, to temper|자제시키다
+perorować|v|to harangue|장황하게 연설하다
+pobłażać|v|to indulge|너그럽게 봐주다
+prześcigać|v|to outdo|앞지르다
+szafować|v|to squander|남발하다
+ubolewać|v|to deplore|유감스러워하다
+wikłać|v|to entangle|얽히게 하다
+zbywać|v|to brush off|대충 넘기다
+ewentualnie|d|possibly, alternatively|경우에 따라서는
+ongiś|d|once, formerly|예전에
+iście|d|truly|참으로
+wielce|d|greatly|크게
+zaiste|x|indeed|참으로
+acz|x|albeit|비록 ~지만
+jakoby|x|allegedly|~라고들 하는
+wszakże|x|however, after all|그러나, 어쨌든
+naonczas|d|at that time|그 당시에
+gwoli|x|for the sake of|~을 위하여
+lapidarny|a|terse, concise|간결한
+kunsztowny|a|elaborate, artful|정교한
+filuterny|a|playful, coquettish|장난기 있는
+ekwiwalent|m|equivalent|등가물
+prowizorka|f|makeshift solution|임시방편
+zawierucha|f|turmoil, storm|소용돌이, 혼란
