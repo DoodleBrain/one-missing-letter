@@ -1,0 +1,11 @@
+# Self-critique (stage 1, written by the author at build time)
+
+1. **Unverified claims.** The "sounds English speakers confuse" tips come from general knowledge, not from the research step (not done yet). Treat them as hypotheses until checked.
+2. **No native review.** Korean meanings, romanization (hand-written) and level assignment (approximate TOPIK-like, not an official list) can contain mistakes. Example: 눈 has two meanings; some abstract words have one-line glosses only.
+3. **Only one pair is built.** English → Korean. Russian, Polish and French users get nothing yet; only the structure is prepared.
+4. **Code duplication.** The Korean page copies CSS/logic from the Polish page instead of sharing an engine. It works, but every fix has to be made twice until the engine is extracted.
+5. **Thinner than the Polish page.** Korean has words only: one blank per round, no phrases, no grammar tab, no study log.
+6. **Feedback channel is not live.** Without a form endpoint the button opens a pre-filled GitHub issue; most visitors have no GitHub account, so expect almost no feedback until an endpoint is configured in `voc.js`. The Web3Forms call has not been tested (the build environment cannot reach it).
+7. **Automation is unproven.** The daily scheduled task has not run yet; it may fail to reach the repository, and it only pushes branches, so nothing goes live without a manual merge.
+8. **Voice.** Korean text-to-speech depends on the visitor's device; some have no Korean voice.
+9. **No measurement.** No analytics yet, so there is no evidence anyone uses the pages.

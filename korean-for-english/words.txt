@@ -1,0 +1,187 @@
+#1
+물|mul|water
+밥|bap|cooked rice; meal
+집|jip|house; home
+학교|hakgyo|school
+친구|chingu|friend
+사람|saram|person
+나라|nara|country
+이름|ireum|name
+사과|sagwa|apple
+커피|keopi|coffee
+우유|uyu|milk
+빵|ppang|bread
+책|chaek|book
+눈|nun|eye; snow
+손|son|hand
+발|bal|foot
+하늘|haneul|sky
+바다|bada|sea
+산|san|mountain
+꽃|kkot|flower
+개|gae|dog
+고양이|goyangi|cat
+아침|achim|morning
+저녁|jeonyeok|evening
+오늘|oneul|today
+내일|naeil|tomorrow
+엄마|eomma|mom
+아빠|appa|dad
+가방|gabang|bag
+의자|uija|chair
+#2
+시간|sigan|time
+공부|gongbu|study
+음식|eumsik|food
+여행|yeohaeng|travel
+날씨|nalssi|weather
+시장|sijang|market
+병원|byeongwon|hospital
+은행|eunhaeng|bank
+우체국|ucheguk|post office
+도서관|doseogwan|library
+회사|hoesa|company
+가족|gajok|family
+동생|dongsaeng|younger sibling
+선생님|seonsaengnim|teacher
+학생|haksaeng|student
+영화|yeonghwa|movie
+음악|eumak|music
+운동|undong|exercise
+생일|saengil|birthday
+주말|jumal|weekend
+휴일|hyuil|day off; holiday
+전화|jeonhwa|phone call
+문|mun|door
+창문|changmun|window
+신발|sinbal|shoes
+옷|ot|clothes
+지갑|jigap|wallet
+가격|gagyeok|price
+길|gil|road; way
+역|yeok|station
+#3
+경험|gyeongheom|experience
+계획|gyehoek|plan
+준비|junbi|preparation
+약속|yaksok|appointment; promise
+문제|munje|problem; question
+방법|bangbeop|method; way
+이유|iyu|reason
+결과|gyeolgwa|result
+환경|hwangyeong|environment
+건강|geongang|health
+교통|gyotong|traffic; transportation
+문화|munhwa|culture
+역사|yeoksa|history
+사회|sahoe|society
+경제|gyeongje|economy
+정치|jeongchi|politics
+직업|jigeop|job; occupation
+월급|wolgeup|monthly salary
+성격|seongyeok|personality
+기억|gieok|memory
+생각|saenggak|thought
+마음|maeum|mind; heart
+걱정|geokjeong|worry
+기분|gibun|mood; feeling
+습관|seupgwan|habit
+관계|gwangye|relationship
+장점|jangjeom|strength; merit
+단점|danjeom|weakness; flaw
+취미|chwimi|hobby
+목표|mokpyo|goal
+#4
+영향|yeonghyang|influence
+관심|gwansim|interest
+의견|uigyeon|opinion
+상황|sanghwang|situation
+조건|jogeon|condition
+기회|gihoe|opportunity
+선택|seontaek|choice
+책임|chaegim|responsibility
+능력|neungnyeok|ability
+가능성|ganeungseong|possibility
+노력|noryeok|effort
+성공|seonggong|success
+실패|silpae|failure
+발전|baljeon|development
+변화|byeonhwa|change
+차이|chai|difference
+관점|gwanjeom|viewpoint
+주제|juje|topic; theme
+내용|naeyong|contents
+목적|mokjeok|purpose
+과정|gwajeong|process
+기준|gijun|standard; criterion
+수준|sujun|level; standard
+원인|wonin|cause
+효과|hyogwa|effect
+환자|hwanja|patient
+사건|sageon|incident; case
+사실|sasil|fact
+표현|pyohyeon|expression
+설명|seolmyeong|explanation
+비교|bigyo|comparison
+#5
+현상|hyeonsang|phenomenon
+구조|gujo|structure
+요소|yoso|element
+제도|jedo|system; institution
+권리|gwolli|right
+의무|uimu|duty; obligation
+갈등|galdeung|conflict
+협력|hyeomnyeok|cooperation
+경쟁|gyeongjaeng|competition
+소비|sobi|consumption
+생산|saengsan|production
+성장|seongjang|growth
+위기|wigi|crisis
+대책|daechaek|countermeasure
+의도|uido|intention
+판단|pandan|judgment
+인식|insik|perception; awareness
+가치|gachi|value
+태도|taedo|attitude
+관습|gwanseup|custom
+전통|jeontong|tradition
+현실|hyeonsil|reality
+이상|isang|ideal
+자유|jayu|freedom
+평등|pyeongdeung|equality
+정의|jeongui|justice
+윤리|yulli|ethics
+심리|simni|psychology
+감정|gamjeong|emotion
+충격|chunggyeok|shock; impact
+#6
+모순|mosun|contradiction
+은유|euyu|metaphor
+본질|bonjil|essence
+편견|pyeongyeon|prejudice
+관용|gwanyong|tolerance
+통찰|tongchal|insight
+모호|moho|ambiguity
+논리|nolli|logic
+이념|inyeom|ideology
+담론|damnon|discourse
+관례|gwallye|convention; custom
+상징|sangjing|symbol
+허무|heomu|emptiness; nihilism
+양면|yangmyeon|both sides
+배경|baegyeong|background
+맥락|maengnak|context
+한계|hangye|limit
+절충|jeolchung|compromise
+성찰|seongchal|reflection
+고찰|gochal|consideration; study
+공존|gongjon|coexistence
+균형|gyunhyeong|balance
+불안|buran|anxiety
+비판|bipan|criticism
+철학|cheolhak|philosophy
+해석|haeseok|interpretation
+모방|mobang|imitation
+창의|changui|creativity
+합의|habui|agreement
+침묵|chimmuk|silence
