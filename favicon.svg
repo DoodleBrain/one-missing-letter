@@ -3,14 +3,14 @@
     <filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
   <rect width="64" height="64" rx="14" fill="#0a0a1c"/>
-  <g filter="url(#g)" stroke="#19f0ff" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M21 17 Q15 13 14 6 M43 17 Q49 13 50 6" fill="none"/>
-    <ellipse cx="9" cy="25" rx="6.5" ry="3.6" transform="rotate(-18 9 25)" fill="none"/>
-    <ellipse cx="55" cy="25" rx="6.5" ry="3.6" transform="rotate(18 55 25)" fill="none"/>
+  <g filter="url(#g)" stroke="#19f0ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path d="M21 17 Q15 13 14 6 M43 17 Q49 13 50 6"/>
+    <path d="M12 25 Q6 24 4 29 M52 25 Q58 24 60 29"/>
     <path d="M18 15 H46 Q52 15 52 22 V38 Q52 56 32 56 Q12 56 12 38 V22 Q12 15 18 15 Z" fill="#0a0a1c"/>
-    <rect x="13" y="26" width="38" height="7" rx="2" fill="#19f0ff" stroke="none"/>
-    <ellipse cx="32" cy="44.5" rx="14" ry="8" fill="#19f0ff" stroke="none"/>
-    <ellipse cx="27" cy="44.5" rx="2.4" ry="3.4" fill="#0a0a1c" stroke="none"/>
-    <ellipse cx="37" cy="44.5" rx="2.4" ry="3.4" fill="#0a0a1c" stroke="none"/>
+    <circle cx="23" cy="27" r="1.6" fill="#19f0ff" stroke="none"/>
+    <circle cx="41" cy="27" r="1.6" fill="#19f0ff" stroke="none"/>
+    <ellipse cx="32" cy="38.5" rx="12" ry="6.5"/>
+    <ellipse cx="32" cy="49.5" rx="3.6" ry="2.4" fill="#19f0ff" stroke="none"/>
   </g>
+  <circle cx="27.5" cy="38.5" r="1.5" fill="#19f0ff"/><circle cx="36.5" cy="38.5" r="1.5" fill="#19f0ff"/>
 </svg>
