@@ -1,27 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="14" fill="#fde7ea"/>
-  <!-- ears -->
-  <path d="M13 24 L16 7 L30 15 Z" fill="#f08aa0" stroke="#7a2e42" stroke-width="2.2" stroke-linejoin="round"/>
-  <path d="M51 24 L48 7 L34 15 Z" fill="#f08aa0" stroke="#7a2e42" stroke-width="2.2" stroke-linejoin="round"/>
-  <path d="M17 20 L18 12 L25 16 Z" fill="#fbc4d1"/>
-  <path d="M47 20 L46 12 L39 16 Z" fill="#fbc4d1"/>
-  <!-- head -->
-  <ellipse cx="32" cy="36" rx="23" ry="21" fill="#f8a5b8" stroke="#7a2e42" stroke-width="2.4"/>
-  <!-- cheeks -->
-  <ellipse cx="14.5" cy="40" rx="4.2" ry="3" fill="#f27a98" opacity=".55"/>
-  <ellipse cx="49.5" cy="40" rx="4.2" ry="3" fill="#f27a98" opacity=".55"/>
-  <!-- serious brows -->
-  <path d="M16 28.2 L25.5 29.2" stroke="#3a1522" stroke-width="2.6" stroke-linecap="round"/>
-  <path d="M48 28.2 L38.5 29.2" stroke="#3a1522" stroke-width="2.6" stroke-linecap="round"/>
-  <!-- eyes -->
-  <ellipse cx="22" cy="34" rx="2.6" ry="3.2" fill="#3a1522"/>
-  <ellipse cx="42" cy="34" rx="2.6" ry="3.2" fill="#3a1522"/>
-  <circle cx="22.9" cy="32.8" r=".9" fill="#fff"/>
-  <circle cx="42.9" cy="32.8" r=".9" fill="#fff"/>
-  <!-- snout -->
-  <ellipse cx="32" cy="43.6" rx="10.5" ry="7.2" fill="#fbc4d1" stroke="#7a2e42" stroke-width="2.2"/>
-  <ellipse cx="28.2" cy="43.1" rx="1.9" ry="2.6" fill="#7a2e42"/>
-  <ellipse cx="35.8" cy="43.1" rx="1.9" ry="2.6" fill="#7a2e42"/>
-  <!-- flat mouth -->
-  <path d="M28.5 53.1 H35.5" stroke="#7a2e42" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M12 25 L15 6 L31 14 Z" fill="#f08aa0" stroke="#7a2e42" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M52 25 L49 6 L33 14 Z" fill="#f08aa0" stroke="#7a2e42" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="32" cy="35" rx="24" ry="22" fill="#f8a5b8" stroke="#7a2e42" stroke-width="3"/>
+  <path d="M14 24 L26 26" stroke="#3a1522" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M50 24 L38 26" stroke="#3a1522" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="21" cy="31" r="3.2" fill="#3a1522"/>
+  <circle cx="43" cy="31" r="3.2" fill="#3a1522"/>
+  <ellipse cx="32" cy="45" rx="16" ry="11" fill="#fbc4d1" stroke="#7a2e42" stroke-width="3"/>
+  <ellipse cx="26" cy="44.5" rx="2.8" ry="4" fill="#7a2e42"/>
+  <ellipse cx="38" cy="44.5" rx="2.8" ry="4" fill="#7a2e42"/>
 </svg>
