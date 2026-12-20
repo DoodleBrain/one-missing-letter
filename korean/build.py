@@ -127,11 +127,31 @@ T['fr'] = dict(
   f3='ㄴ / ㅇ / ㅁ en fin de syllabe : ㄴ = n, ㅁ = m, ㅇ = « ng » comme dans « parking ». Faciles à confondre.',
   f4='ㄹ final : un l léger, sans voyelle après.'))
 
+
+GUIDE = {
+ 'en': dict(title='How to read the cards', i='initial consonant', v='vowel', f='final consonant (받침)', nof='no final', blank='the missing letter',
+   l1='One syllable = one box: consonant + vowel, plus a final consonant at the bottom (if any).',
+   l2='Red dashed cell = missing letter. Pick it from the 4 buttons.',
+   l3='Same word 3 times, a different cell missing each time. Then: meaning, sound, tips.'),
+ 'ru': dict(title='Как читать карточки', i='начальная согласная', v='гласная', f='конечная согласная (받침)', nof='без конечной', blank='пропущенная буква',
+   l1='Один слог = одна рамка: согласная + гласная, внизу — конечная согласная (если есть).',
+   l2='Красная пунктирная ячейка — пропущенная буква. Выберите её из 4 кнопок.',
+   l3='Слово — 3 раза, каждый раз другая ячейка пропущена. Потом: значение, звучание, советы.'),
+ 'pl': dict(title='Jak czytać karty', i='spółgłoska początkowa', v='samogłoska', f='spółgłoska końcowa (받침)', nof='bez końcowej', blank='brakująca litera',
+   l1='Jedna sylaba = jedna ramka: spółgłoska + samogłoska, na dole spółgłoska końcowa (jeśli jest).',
+   l2='Czerwona przerywana komórka = brakująca litera. Wybierz ją z 4 przycisków.',
+   l3='To samo słowo 3 razy, za każdym razem inna komórka. Potem: znaczenie, wymowa, wskazówki.'),
+ 'fr': dict(title='Comment lire les cartes', i='consonne initiale', v='voyelle', f='consonne finale (받침)', nof='sans finale', blank='la lettre manquante',
+   l1='Une syllabe = une case : consonne + voyelle, et en bas la consonne finale (s’il y en a une).',
+   l2='Case rouge en pointillés = lettre manquante. Choisissez parmi les 4 boutons.',
+   l3='Même mot 3 fois, une case différente à chaque fois. Puis : sens, son, conseils.'),
+}
 tpl = (d / 'template.html').read_text()
 for code, L in T.items():
     W = {l: [dict(k=f[0], r=f[1], e=f[COLS[code]]) for f in ws] for l, ws in words.items()}
     keys = ['lang','level','rep','next','nextTap','learned','intro','start','round','ok','was','score','tipsHead','listen','nextWord','tips']
     js = {k: L[k] for k in keys}
+    js['guide'] = GUIDE[code]
     out = (tpl.replace('/*LANG*/', L['lang']).replace('/*TITLE*/', L['title']).replace('/*DESC*/', L['desc'])
               .replace('/*SUB*/', L['sub']).replace('/*SAVED*/', L['saved']).replace('/*NOTE*/', L['note'])
               .replace('/*LINKS*/', LINKS).replace('/*SITE*/', L['site'])
