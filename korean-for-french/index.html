@@ -27,8 +27,9 @@ button,select{font:inherit;color:inherit;border:0;cursor:pointer;border-radius:1
 .syl.blank{background:transparent;border:3px dashed var(--acc);color:var(--acc);font-size:calc(var(--fs,44px)*.8);letter-spacing:.05em}
 .syl.ok{background:var(--ok);color:var(--bg)}.syl.no{background:var(--acc);color:#fff}
 .cells{display:flex;gap:8px;justify-content:center;max-width:100%}
-.box{width:var(--s,92px);height:var(--s,92px);display:grid;gap:3px;padding:3px;border-radius:12px;background:var(--key);box-shadow:0 1px 0 #0002;border:2px solid color-mix(in srgb,var(--ink) 25%,transparent)}
-.cell{display:flex;align-items:center;justify-content:center;border-radius:7px;font:700 calc(var(--s,92px)*var(--k,.34))/1 'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;background:color-mix(in srgb,var(--ink) 7%,transparent)}
+.box{width:var(--s,92px);height:calc(var(--s,92px)*1.3);display:grid;gap:3px;padding:3px;border-radius:12px;background:var(--key);box-shadow:0 1px 0 #0002;border:2px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+.cell{min-height:0;display:flex;align-items:center;justify-content:center;border-radius:7px;font:700 calc(var(--s,92px)*var(--k,.34))/1 'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;background:color-mix(in srgb,var(--ink) 7%,transparent)}
+.cell.hv{padding-bottom:.28em}
 .cell.blank{background:transparent;border:2px dashed var(--acc);color:var(--acc)}
 .cell.ok{background:var(--ok);color:var(--bg)}.cell.no{background:var(--acc);color:#fff}
 .round{display:flex;gap:6px}.round b{width:28px;height:6px;border-radius:3px;background:var(--ink);opacity:.15}.round b.on{opacity:1;background:var(--acc)}
@@ -117,10 +118,10 @@ function boxHTML(ch,r,state){
   const cls=k=>r&&r.k===k?(state==='q'?'blank':state):'';
   const txt=k=>r&&r.k===k&&state==='q'?'?':val[k];
   let areas,cols,rows;
-  if(kind==='V'){areas=hasF?"'i v' 'f f'":"'i v'";cols='1fr 1fr';rows=hasF?'1fr 1fr':'1fr'}
-  else{areas=hasF?"'i' 'v' 'f'":"'i' 'v'";cols='1fr';rows=hasF?'1fr 1fr 1fr':'1fr 1fr'}
-  const cells=['i','v',...(hasF?['f']:[])].map(k=>`<span class="cell ${cls(k)}" style="grid-area:${k}">${txt(k)}</span>`).join('');
-  const kk=kind==='V'?(hasF?.3:.4):.24;
+  if(kind==='V'){areas=hasF?"'i v' 'f f'":"'i v'";cols='1fr 1fr';rows=hasF?'repeat(2,minmax(0,1fr))':'1fr'}
+  else{areas=hasF?"'i' 'v' 'f'":"'i' 'v'";cols='1fr';rows=hasF?'repeat(3,minmax(0,1fr))':'repeat(2,minmax(0,1fr))'}
+  const cells=['i','v',...(hasF?['f']:[])].map(k=>`<span class="cell ${cls(k)}${k==='v'&&kind==='H'&&txt(k)!=='?'?' hv':''}" style="grid-area:${k}">${txt(k)}</span>`).join('');
+  const kk=kind==='V'?(hasF?.34:.44):kind==='H'?(hasF?.34:.4):(hasF?.32:.38);
   return `<div class="box" style="grid-template-areas:${areas};grid-template-columns:${cols};grid-template-rows:${rows};--k:${kk}">${cells}</div>`;
 }
 function cellsHTML(state,r){
