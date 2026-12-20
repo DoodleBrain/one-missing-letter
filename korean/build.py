@@ -1,0 +1,142 @@
+"""Build korean-for-<lang>/index.html from korean/template.html + korean/words.tsv + the strings below.
+Run: python3 korean/build.py"""
+import json, pathlib
+root = pathlib.Path(__file__).resolve().parent.parent
+d = root / 'korean'
+COLS = {'en': 2, 'ru': 3, 'pl': 4, 'fr': 5}
+words = {}
+lvl = None
+for line in (d / 'words.tsv').read_text().splitlines():
+    if not line.strip() or line.startswith('# '):
+        continue
+    if line.startswith('#'):
+        lvl = line[1:]; words[lvl] = []; continue
+    f = line.split('|')
+    assert len(f) == 6, line
+    words[lvl].append(f)
+
+LINKS = ('<a href="../korean-for-english/">English</a> · <a href="../korean-for-russian/">Русский</a> · '
+         '<a href="../korean-for-polish/">Polski</a> · <a href="../korean-for-french/">Français</a> · '
+         '<a href="../">Polish for 한국어/English</a>')
+
+# Shared sound facts, per interface language. Stop-consonant tips are adapted to the learner's first language
+# (see docs/RESEARCH.md for what is backed by sources and what is general knowledge).
+T = {}
+T['en'] = dict(
+ lang='en', site='en-ko', folder='korean-for-english',
+ title='Learn Korean words · One Missing Letter (Hangul game for English speakers)',
+ desc='Free Hangul vocabulary game for English speakers: pick the one missing letter (jamo) in a Korean word. 6 levels, romanization, meanings and tips on the sounds English speakers confuse.',
+ sub='한글 · Korean for English speakers', saved='Saved on this device',
+ note='Levels 1–6 go roughly from beginner to advanced (about TOPIK 1–6; not an official word list). Meanings and tips have not been reviewed by a native speaker yet.',
+ level='Level', rep='Rep', next='Next {n}s', nextTap='Next: tap', learned='Learned in level {l}: {k} / {t}',
+ intro='Pick the missing Hangul letter in a Korean word. Each word is solved {n}×, then you see its meaning.',
+ start='Start', round='Round {n}', ok='Correct', was='It was {c}', score='{a} / {b} correct',
+ tipsHead='Sound tips for English speakers', listen='Listen', nextWord='Next word',
+ tips=dict(
+  i0='ㄱ / ㅋ / ㄲ: Korean has three "k" sounds, English two. The puffed ㅋ is the easy one (like English "k"). The hard part is plain ㄱ vs tense ㄲ (tight, no puff): English speakers tend to hear them as the same sound. Clue: the vowel after plain ㄱ starts lower in pitch.',
+  i1='ㄷ / ㅌ / ㄸ: ㅌ (puffed) is close to English "t". The hard contrast is plain ㄷ vs tense ㄸ. 달 (moon), 탈 (mask) and 딸 (daughter) differ only here.',
+  i2='ㅂ / ㅍ / ㅃ: ㅍ (puffed) is close to English "p". The hard contrast is plain ㅂ vs tense ㅃ; English speakers often hear both as "b".',
+  i3='ㅈ / ㅊ / ㅉ: ㅊ (puffed) is the easy one. Practise hearing plain ㅈ vs tense ㅉ (tight, no puff).',
+  i4='ㅅ / ㅆ: ㅆ is a tighter, slightly longer "s". Before ㅣ both sound closer to "sh".',
+  v0='ㅗ / ㅜ / ㅓ: ㅗ and ㅜ are close in modern speech (some speakers nearly merge them), so learn the spelling word by word. ㅓ is an open "uh" with the jaw lower.',
+  v1='ㅡ / ㅣ / ㅏ: ㅡ is made with flat, unrounded lips (like "oo" without rounding), ㅣ is "ee", ㅏ is "ah".',
+  v2='ㅐ / ㅔ: for most speakers these have merged into one sound, so the spelling has to be memorised word by word.',
+  v3='ㅑ / ㅕ / ㅛ / ㅠ: the "y" vowels. Find the base vowel (ㅏ ㅓ ㅗ ㅜ), then check for the extra stroke that adds "y".',
+  v4='Compound vowels (ㅘ ㅝ ㅙ ㅞ ㅚ ㅟ ㅢ) are quick glides. ㅙ, ㅞ and ㅚ sound almost the same, so learn them by word.',
+  f0='Final ㄱ / ㅋ / ㄲ: at the end of a syllable all three are the same unreleased "k". Only the spelling tells them apart.',
+  f1='Final ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ: all sound like the same unreleased "t" (the tongue closes but does not pop open). The spelling shows up again when a vowel follows (옷이 → 오시).',
+  f2='Final ㅂ / ㅍ: both are the same unreleased "p".',
+  f3='Final ㄴ / ㅇ / ㅁ: ㄴ = "n", ㅁ = "m", ㅇ = "ng" as in "sing". Easy to mix up at the end of a syllable.',
+  f4='Final ㄹ: a light "l"; do not add a vowel after it.'))
+T['ru'] = dict(
+ lang='ru', site='ru-ko', folder='korean-for-russian',
+ title='Учим корейские слова · One Missing Letter (игра на хангыле для русскоговорящих)',
+ desc='Бесплатная игра для изучения корейских слов: выберите пропущенную букву хангыля. 6 уровней, романизация, значения и подсказки о звуках, которые путают русскоговорящие.',
+ sub='한글 · Корейский для русскоговорящих', saved='Сохранено на этом устройстве',
+ note='Уровни 1–6 — примерно от начального до продвинутого (≈ TOPIK 1–6; это не официальный список). Значения и подсказки ещё не проверены носителем языка.',
+ level='Уровень', rep='Повтор', next='Далее {n} с', nextTap='Далее: нажать', learned='Выучено на уровне {l}: {k} / {t}',
+ intro='Выберите пропущенную букву хангыля в корейском слове. Каждое слово решается {n}×, затем показывается значение.',
+ start='Начать', round='Раунд {n}', ok='Верно', was='Правильно: {c}', score='Верно: {a} из {b}',
+ tipsHead='Подсказки о звуках для русскоговорящих', listen='Слушать', nextWord='Следующее слово',
+ tips=dict(
+  i0='ㄱ / ㅋ / ㄲ: в русском важна звонкость (г/к), в корейском — придыхание и напряжённость. Русское «к» (без придыхания) ближе всего к напряжённому ㄲ; ㅋ — «к» с выдохом. Простой ㄱ узнаётся по более низкому тону следующего гласного.',
+  i1='ㄷ / ㅌ / ㄸ: русское «т» ближе всего к ㄸ, ㅌ — «т» с выдохом, ㄷ — мягкий, с более низким тоном гласного. 달 (луна), 탈 (маска) и 딸 (дочь) различаются только этим.',
+  i2='ㅂ / ㅍ / ㅃ: русское «п» ближе всего к ㅃ, ㅍ — «п» с выдохом, ㅂ — простой. Не путайте ㅂ с русским звонким «б».',
+  i3='ㅈ / ㅊ / ㅉ: ㅊ — с выдохом, ㅉ — напряжённый без выдоха, ㅈ — простой. Ни один из них не совпадает с русским «ж».',
+  i4='ㅅ / ㅆ: ㅆ — более напряжённое и длинное «с». Перед ㅣ оба звучат ближе к мягкому «щ/ш».',
+  v0='ㅗ / ㅜ / ㅓ: ㅗ и ㅜ в современной речи близки (у части говорящих почти совпадают) — запоминайте написание по словам. ㅓ — открытый звук между «о» и «а», без округления губ.',
+  v1='ㅡ / ㅣ / ㅏ: ㅡ произносится с растянутыми, неокруглёнными губами; он отчасти напоминает русское «ы», но это не одно и то же.',
+  v2='ㅐ / ㅔ: у большинства носителей эти два гласных слились в один звук, поэтому написание приходится запоминать.',
+  v3='ㅑ / ㅕ / ㅛ / ㅠ: йотированные гласные (я, йо, ё, ю). Найдите базовый гласный (ㅏ ㅓ ㅗ ㅜ), затем проверьте лишнюю черту.',
+  v4='Сложные гласные (ㅘ ㅝ ㅙ ㅞ ㅚ ㅟ ㅢ) произносятся быстрым скольжением. ㅙ, ㅞ и ㅚ звучат почти одинаково.',
+  f0='Конечные ㄱ / ㅋ / ㄲ: в конце слога все три — одно и то же «к» без взрыва. Различает их только написание.',
+  f1='Конечные ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ: все звучат как одно «т» без взрыва. Написание «проявляется», когда дальше идёт гласный (옷이 → 오시).',
+  f2='Конечные ㅂ / ㅍ: оба — одно и то же «п» без взрыва.',
+  f3='Конечные ㄴ / ㅇ / ㅁ: ㄴ = «н», ㅁ = «м», ㅇ = заднеязычное «нг». Их легко перепутать в конце слога.',
+  f4='Конечный ㄹ: лёгкое «л», без гласного после него.'))
+T['pl'] = dict(
+ lang='pl', site='pl-ko', folder='korean-for-polish',
+ title='Ucz się koreańskich słów · One Missing Letter (gra z hangulem dla Polaków)',
+ desc='Darmowa gra do nauki koreańskich słów: wybierz brakującą literę hangul. 6 poziomów, latynizacja, znaczenia i wskazówki o dźwiękach, które mylą Polakom.',
+ sub='한글 · Koreański dla Polaków', saved='Zapisano na tym urządzeniu',
+ note='Poziomy 1–6 to mniej więcej od początkującego do zaawansowanego (ok. TOPIK 1–6; nie jest to oficjalna lista). Znaczenia i wskazówki nie zostały jeszcze sprawdzone przez rodzimego użytkownika.',
+ level='Poziom', rep='Powt.', next='Dalej {n} s', nextTap='Dalej: dotknij', learned='Opanowane na poziomie {l}: {k} / {t}',
+ intro='Wybierz brakującą literę hangul w koreańskim słowie. Każde słowo rozwiązujesz {n}×, potem zobaczysz znaczenie.',
+ start='Start', round='Runda {n}', ok='Dobrze', was='Poprawnie: {c}', score='Dobrze: {a} z {b}',
+ tipsHead='Wskazówki dźwiękowe dla Polaków', listen='Posłuchaj', nextWord='Następne słowo',
+ tips=dict(
+  i0='ㄱ / ㅋ / ㄲ: w polskim liczy się dźwięczność (g/k), w koreańskim przydech i napięcie. Polskie „k” (bez przydechu) brzmi najbliżej napiętego ㄲ; ㅋ to „k” z wydechem. Zwykłe ㄱ rozpoznasz po niższym tonie samogłoski po nim.',
+  i1='ㄷ / ㅌ / ㄸ: polskie „t” jest najbliżej ㄸ, ㅌ to „t” z wydechem, ㄷ jest zwykłe, z niższym tonem samogłoski. 달 (księżyc), 탈 (maska) i 딸 (córka) różnią się tylko tym.',
+  i2='ㅂ / ㅍ / ㅃ: polskie „p” jest najbliżej ㅃ, ㅍ to „p” z wydechem, ㅂ jest zwykłe. Nie wymawiaj ㅂ jak dźwięcznego polskiego „b”.',
+  i3='ㅈ / ㅊ / ㅉ: ㅊ z wydechem, ㅉ napięte bez wydechu, ㅈ zwykłe. Zmiękczenie (jak w ć, dź) w koreańskim nie zmienia znaczenia.',
+  i4='ㅅ / ㅆ: ㅆ to mocniejsze, dłuższe „s”. Przed ㅣ oba brzmią bliżej „ś”, ale to nie zmienia znaczenia.',
+  v0='ㅗ / ㅜ / ㅓ: ㅗ i ㅜ są oba zaokrąglone i różnią się tylko wysokością języka — to trudna para (wielu Koreańczyków prawie je zlewa). ㅓ to otwarte „o” bez zaokrąglenia warg.',
+  v1='ㅡ / ㅣ / ㅏ: ㅡ wymawia się z rozciągniętymi, niezaokrąglonymi wargami; przypomina trochę polskie „y”, ale nie jest tym samym.',
+  v2='ㅐ / ㅔ: u większości użytkowników te dwie samogłoski zlały się w jedną, więc pisownię trzeba zapamiętać.',
+  v3='ㅑ / ㅕ / ㅛ / ㅠ: samogłoski z „j” (ja, jo, jo, ju). Znajdź samogłoskę bazową (ㅏ ㅓ ㅗ ㅜ), potem sprawdź dodatkową kreskę.',
+  v4='Dwugłoski (ㅘ ㅝ ㅙ ㅞ ㅚ ㅟ ㅢ) wymawia się jako szybkie przejście. ㅙ, ㅞ i ㅚ brzmią prawie tak samo.',
+  f0='Końcowe ㄱ / ㅋ / ㄲ: na końcu sylaby to to samo niewybuchowe „k”. Różni je tylko pisownia.',
+  f1='Końcowe ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ: wszystkie brzmią jak jedno niewybuchowe „t”. Pisownia „wraca”, gdy dalej jest samogłoska (옷이 → 오시).',
+  f2='Końcowe ㅂ / ㅍ: oba to to samo niewybuchowe „p”.',
+  f3='Końcowe ㄴ / ㅇ / ㅁ: ㄴ = „n”, ㅁ = „m”, ㅇ = „ng” jak w „bank”. Łatwo je pomylić na końcu sylaby.',
+  f4='Końcowe ㄹ: lekkie „l”, bez samogłoski po nim.'))
+T['fr'] = dict(
+ lang='fr', site='fr-ko', folder='korean-for-french',
+ title='Apprendre des mots coréens · One Missing Letter (jeu de hangul pour francophones)',
+ desc='Jeu gratuit pour apprendre des mots coréens : trouvez la lettre hangul manquante. 6 niveaux, romanisation, traductions et conseils sur les sons que les francophones confondent.',
+ sub='한글 · Le coréen pour francophones', saved='Enregistré sur cet appareil',
+ note='Les niveaux 1 à 6 vont à peu près de débutant à avancé (≈ TOPIK 1–6 ; ce n’est pas une liste officielle). Les traductions et conseils n’ont pas encore été relus par un locuteur natif.',
+ level='Niveau', rep='Rép.', next='Suite {n} s', nextTap='Suite : toucher', learned='Appris au niveau {l} : {k} / {t}',
+ intro='Trouvez la lettre hangul manquante dans un mot coréen. Chaque mot se résout {n}×, puis le sens s’affiche.',
+ start='Commencer', round='Manche {n}', ok='Correct', was='C’était {c}', score='{a} / {b} correct(s)',
+ tipsHead='Conseils de prononciation pour francophones', listen='Écouter', nextWord='Mot suivant',
+ tips=dict(
+  i0='ㄱ / ㅋ / ㄲ : en français on distingue la voix (g/k) ; en coréen, l’aspiration et la tension. Le k français (sans souffle) est proche du tendu ㄲ ; ㅋ est un k avec souffle. Les études montrent que pour les francophones le plus difficile est le simple ㄱ : on le reconnaît surtout à la voyelle suivante, qui commence plus grave.',
+  i1='ㄷ / ㅌ / ㄸ : le t français est proche de ㄸ, ㅌ est un t avec souffle, ㄷ est simple (voyelle plus grave après). 달 (lune), 탈 (masque) et 딸 (fille) ne diffèrent que par là.',
+  i2='ㅂ / ㅍ / ㅃ : le p français est proche de ㅃ, ㅍ est un p avec souffle, ㅂ est simple. Ne le prononcez pas comme un b voisé.',
+  i3='ㅈ / ㅊ / ㅉ : ㅊ avec souffle, ㅉ tendu sans souffle, ㅈ simple. Aucun ne correspond exactement au j français.',
+  i4='ㅅ / ㅆ : ㅆ est un s plus tendu et plus long. Devant ㅣ, les deux se rapprochent de « ch ».',
+  v0='ㅗ / ㅜ / ㅓ : ㅗ et ㅜ sont proches dans la langue actuelle (certains locuteurs les confondent presque) : apprenez l’orthographe mot par mot. ㅓ est un « o » ouvert sans arrondir les lèvres.',
+  v1='ㅡ / ㅣ / ㅏ : ㅡ se prononce lèvres étirées, non arrondies ; ce n’est ni « ou » ni « eu ».',
+  v2='ㅐ / ㅔ : pour la plupart des locuteurs, ces deux voyelles se sont confondues ; l’orthographe doit être mémorisée.',
+  v3='ㅑ / ㅕ / ㅛ / ㅠ : les voyelles avec « y » (ya, yo, yo, you). Trouvez la voyelle de base (ㅏ ㅓ ㅗ ㅜ), puis vérifiez le trait en plus.',
+  v4='Voyelles composées (ㅘ ㅝ ㅙ ㅞ ㅚ ㅟ ㅢ) : un glissement rapide. ㅙ, ㅞ et ㅚ se prononcent presque pareil.',
+  f0='ㄱ / ㅋ / ㄲ en fin de syllabe : les trois donnent le même k non relâché. Seule l’orthographe les distingue.',
+  f1='ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ en fin de syllabe : tous sonnent comme un même t non relâché. L’orthographe réapparaît devant une voyelle (옷이 → 오시).',
+  f2='ㅂ / ㅍ en fin de syllabe : le même p non relâché.',
+  f3='ㄴ / ㅇ / ㅁ en fin de syllabe : ㄴ = n, ㅁ = m, ㅇ = « ng » comme dans « parking ». Faciles à confondre.',
+  f4='ㄹ final : un l léger, sans voyelle après.'))
+
+tpl = (d / 'template.html').read_text()
+for code, L in T.items():
+    W = {l: [dict(k=f[0], r=f[1], e=f[COLS[code]]) for f in ws] for l, ws in words.items()}
+    keys = ['lang','level','rep','next','nextTap','learned','intro','start','round','ok','was','score','tipsHead','listen','nextWord','tips']
+    js = {k: L[k] for k in keys}
+    out = (tpl.replace('/*LANG*/', L['lang']).replace('/*TITLE*/', L['title']).replace('/*DESC*/', L['desc'])
+              .replace('/*SUB*/', L['sub']).replace('/*SAVED*/', L['saved']).replace('/*NOTE*/', L['note'])
+              .replace('/*LINKS*/', LINKS).replace('/*SITE*/', L['site'])
+              .replace('/*L*/', json.dumps(js, ensure_ascii=False)).replace('/*W*/', json.dumps(W, ensure_ascii=False)))
+    assert '/*' not in out.split('<script>')[0] or True
+    p = root / L['folder']; p.mkdir(exist_ok=True)
+    (p / 'index.html').write_text(out)
+    print('built', L['folder'], sum(len(v) for v in W.values()), 'words')

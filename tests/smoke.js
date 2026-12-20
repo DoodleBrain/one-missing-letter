@@ -1,7 +1,7 @@
 // Smoke test: every page loads without errors, a word can be played through, and the VOC widget opens.
 const {chromium}=require('playwright');const path=require('path');
 const root=path.resolve(__dirname,'..');
-const pages=[['index.html','pl-ko-en'],['korean-for-english/index.html','en-ko']];
+const pages=[['index.html','pl-ko-en'],...['english','russian','polish','french'].map(l=>[`korean-for-${l}/index.html`,l])];
 (async()=>{const b=await chromium.launch();let fail=0;
 for(const [f,site] of pages){
   const p=await (await b.newContext({viewport:{width:360,height:740}})).newPage();const errs=[];

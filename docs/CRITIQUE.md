@@ -9,3 +9,10 @@
 7. **Automation is unproven.** The daily scheduled task has not run yet; it may fail to reach the repository, and it only pushes branches, so nothing goes live without a manual merge.
 8. **Voice.** Korean text-to-speech depends on the visitor's device; some have no Korean voice.
 9. **No measurement.** No analytics yet, so there is no evidence anyone uses the pages.
+
+## Update (project 2 content pass)
+- Fixed romanization: 성격 seonggyeok (was seongyeok), 은유 eunyu (was euyu). Replaced ambiguous or unnatural entries: 이상 → 개념, 모호 → 역설, 창의 → 창의성. Added second meanings: 사과 (apology), 정의 (definition), 시간 (hour).
+- Russian, Polish and French meanings (181 each) and tips were written by the model; no native speaker has checked them.
+- The feedback widget (voc.js) is still English-only on all pages.
+- Romanization is Revised Romanization for every language; Russian speakers usually expect Cyrillic (Kontsevich) transcription, which is not provided.
+- Level placement of some words is debatable (e.g. 불안, 배경 could be lower). Not checked against an official TOPIK list.

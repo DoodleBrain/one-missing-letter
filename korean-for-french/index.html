@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apprendre des mots coréens · One Missing Letter (jeu de hangul pour francophones)</title>
+<meta name="description" content="Jeu gratuit pour apprendre des mots coréens : trouvez la lettre hangul manquante. 6 niveaux, romanisation, traductions et conseils sur les sons que les francophones confondent.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Apprendre des mots coréens · One Missing Letter (jeu de hangul pour francophones)">
+<meta property="og:description" content="Jeu gratuit pour apprendre des mots coréens : trouvez la lettre hangul manquante. 6 niveaux, romanisation, traductions et conseils sur les sons que les francophones confondent.">
+<meta name="theme-color" content="#dc143c">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161314);--ink:light-dark(#1b1416,#f6efef);--soft:light-dark(#f3eded,#2a2224);--key:light-dark(#fff,#221b1d);--acc:#dc143c;--ok:light-dark(#0a7a5a,#4fd6a8)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,'Segoe UI','Noto Sans KR',sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+main{max-width:560px;margin:0 auto;padding:10px 12px 72px;display:flex;flex-direction:column;gap:8px}
+header{display:flex;flex-direction:column;gap:0}
+h1{font:600 clamp(18px,5vw,22px)/1.1 system-ui,sans-serif;margin:0}
+button,select{font:inherit;color:inherit;border:0;cursor:pointer;border-radius:12px}
+.ghost{background:transparent;border:2px solid var(--ink);min-height:36px;font-size:12px;padding:0 6px;white-space:nowrap}
+.setb{display:flex;gap:3px;align-items:center;justify-content:flex-end}
+.lvsel{font-weight:700;font-size:15px;min-height:36px;padding:0 4px;border:2px solid var(--acc);background:var(--key);margin-right:auto}
+.badge{font-size:13px;text-align:center;opacity:.75;margin:0}
+#stage{min-height:min(62vh,460px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;border-radius:20px;background:var(--soft);padding:18px 10px;border-top:5px solid var(--acc)}
+.word{display:flex;gap:6px;justify-content:center;flex-wrap:nowrap;max-width:100%}
+.syl{font:700 var(--fs,44px)/1 'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;min-width:1.25em;padding:.25em .1em;border-radius:10px;background:var(--key);box-shadow:0 1px 0 #0002;display:flex;align-items:center;justify-content:center}
+.syl.blank{background:transparent;border:3px dashed var(--acc);color:var(--acc);font-size:calc(var(--fs,44px)*.8);letter-spacing:.05em}
+.syl.ok{background:var(--ok);color:var(--bg)}.syl.no{background:var(--acc);color:#fff}
+.round{display:flex;gap:6px}.round b{width:28px;height:6px;border-radius:3px;background:var(--ink);opacity:.15}.round b.on{opacity:1;background:var(--acc)}
+.mean{font:700 24px/1.2 system-ui,sans-serif;margin:0}.rom{margin:0;font-size:18px;opacity:.8}.hint{font-size:15px;opacity:.75;margin:0}.note{font-size:13px;opacity:.65;margin:0}
+.tips{width:100%;max-width:440px;text-align:left;font-size:14px;line-height:1.5;border-top:1px solid color-mix(in srgb,var(--ink) 20%,transparent);padding-top:10px}.tips p{margin:0 0 6px}
+.row{display:flex;gap:10px;justify-content:center}
+.go{background:var(--ink);color:var(--bg);font-weight:700;min-height:48px;padding:0 22px}
+.opts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.opts[hidden]{display:none}
+.opts button{background:var(--key);border:2px solid var(--soft);font:700 30px 'Noto Sans KR','Malgun Gothic',sans-serif;min-height:64px}
+.opts button:disabled{opacity:.5}
+.foot{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.bar{height:8px;background:var(--soft);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+  <header><h1>One Missing Letter</h1><span class="note">한글 · Le coréen pour francophones</span></header>
+  <div class="setb"><select id="lvls" class="lvsel" aria-label="Level"></select><button class="ghost" id="rep"></button><button class="ghost" id="adv"></button></div>
+  <section id="stage" aria-live="polite"></section>
+  <div class="opts" id="opts" hidden></div>
+  <div class="foot"><div id="learned"></div><div id="sync" class="note">Enregistré sur cet appareil</div></div>
+  <div class="bar"><i id="prog" style="width:0"></i></div>
+  <p class="note">Les niveaux 1 à 6 vont à peu près de débutant à avancé (≈ TOPIK 1–6 ; ce n’est pas une liste officielle). Les traductions et conseils n’ont pas encore été relus par un locuteur natif.</p>
+  <p class="note"><a href="../korean-for-english/">English</a> · <a href="../korean-for-russian/">Русский</a> · <a href="../korean-for-polish/">Polski</a> · <a href="../korean-for-french/">Français</a> · <a href="../">Polish for 한국어/English</a></p>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const L={"lang": "fr", "level": "Niveau", "rep": "Rép.", "next": "Suite {n} s", "nextTap": "Suite : toucher", "learned": "Appris au niveau {l} : {k} / {t}", "intro": "Trouvez la lettre hangul manquante dans un mot coréen. Chaque mot se résout {n}×, puis le sens s’affiche.", "start": "Commencer", "round": "Manche {n}", "ok": "Correct", "was": "C’était {c}", "score": "{a} / {b} correct(s)", "tipsHead": "Conseils de prononciation pour francophones", "listen": "Écouter", "nextWord": "Mot suivant", "tips": {"i0": "ㄱ / ㅋ / ㄲ : en français on distingue la voix (g/k) ; en coréen, l’aspiration et la tension. Le k français (sans souffle) est proche du tendu ㄲ ; ㅋ est un k avec souffle. Les études montrent que pour les francophones le plus difficile est le simple ㄱ : on le reconnaît surtout à la voyelle suivante, qui commence plus grave.", "i1": "ㄷ / ㅌ / ㄸ : le t français est proche de ㄸ, ㅌ est un t avec souffle, ㄷ est simple (voyelle plus grave après). 달 (lune), 탈 (masque) et 딸 (fille) ne diffèrent que par là.", "i2": "ㅂ / ㅍ / ㅃ : le p français est proche de ㅃ, ㅍ est un p avec souffle, ㅂ est simple. Ne le prononcez pas comme un b voisé.", "i3": "ㅈ / ㅊ / ㅉ : ㅊ avec souffle, ㅉ tendu sans souffle, ㅈ simple. Aucun ne correspond exactement au j français.", "i4": "ㅅ / ㅆ : ㅆ est un s plus tendu et plus long. Devant ㅣ, les deux se rapprochent de « ch ».", "v0": "ㅗ / ㅜ / ㅓ : ㅗ et ㅜ sont proches dans la langue actuelle (certains locuteurs les confondent presque) : apprenez l’orthographe mot par mot. ㅓ est un « o » ouvert sans arrondir les lèvres.", "v1": "ㅡ / ㅣ / ㅏ : ㅡ se prononce lèvres étirées, non arrondies ; ce n’est ni « ou » ni « eu ».", "v2": "ㅐ / ㅔ : pour la plupart des locuteurs, ces deux voyelles se sont confondues ; l’orthographe doit être mémorisée.", "v3": "ㅑ / ㅕ / ㅛ / ㅠ : les voyelles avec « y » (ya, yo, yo, you). Trouvez la voyelle de base (ㅏ ㅓ ㅗ ㅜ), puis vérifiez le trait en plus.", "v4": "Voyelles composées (ㅘ ㅝ ㅙ ㅞ ㅚ ㅟ ㅢ) : un glissement rapide. ㅙ, ㅞ et ㅚ se prononcent presque pareil.", "f0": "ㄱ / ㅋ / ㄲ en fin de syllabe : les trois donnent le même k non relâché. Seule l’orthographe les distingue.", "f1": "ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ en fin de syllabe : tous sonnent comme un même t non relâché. L’orthographe réapparaît devant une voyelle (옷이 → 오시).", "f2": "ㅂ / ㅍ en fin de syllabe : le même p non relâché.", "f3": "ㄴ / ㅇ / ㅁ en fin de syllabe : ㄴ = n, ㅁ = m, ㅇ = « ng » comme dans « parking ». Faciles à confondre.", "f4": "ㄹ final : un l léger, sans voyelle après."}};
+const W={"1": [{"k": "물", "r": "mul", "e": "eau"}, {"k": "밥", "r": "bap", "e": "riz cuit ; repas"}, {"k": "집", "r": "jip", "e": "maison"}, {"k": "학교", "r": "hakgyo", "e": "école"}, {"k": "친구", "r": "chingu", "e": "ami(e)"}, {"k": "사람", "r": "saram", "e": "personne"}, {"k": "나라", "r": "nara", "e": "pays"}, {"k": "이름", "r": "ireum", "e": "nom"}, {"k": "사과", "r": "sagwa", "e": "pomme ; excuses"}, {"k": "커피", "r": "keopi", "e": "café"}, {"k": "우유", "r": "uyu", "e": "lait"}, {"k": "빵", "r": "ppang", "e": "pain"}, {"k": "책", "r": "chaek", "e": "livre"}, {"k": "눈", "r": "nun", "e": "œil ; neige"}, {"k": "손", "r": "son", "e": "main"}, {"k": "발", "r": "bal", "e": "pied"}, {"k": "하늘", "r": "haneul", "e": "ciel"}, {"k": "바다", "r": "bada", "e": "mer"}, {"k": "산", "r": "san", "e": "montagne"}, {"k": "꽃", "r": "kkot", "e": "fleur"}, {"k": "개", "r": "gae", "e": "chien"}, {"k": "고양이", "r": "goyangi", "e": "chat"}, {"k": "아침", "r": "achim", "e": "matin"}, {"k": "저녁", "r": "jeonyeok", "e": "soir"}, {"k": "오늘", "r": "oneul", "e": "aujourd'hui"}, {"k": "내일", "r": "naeil", "e": "demain"}, {"k": "엄마", "r": "eomma", "e": "maman"}, {"k": "아빠", "r": "appa", "e": "papa"}, {"k": "가방", "r": "gabang", "e": "sac"}, {"k": "의자", "r": "uija", "e": "chaise"}], "2": [{"k": "시간", "r": "sigan", "e": "temps ; heure"}, {"k": "공부", "r": "gongbu", "e": "études"}, {"k": "음식", "r": "eumsik", "e": "nourriture"}, {"k": "여행", "r": "yeohaeng", "e": "voyage"}, {"k": "날씨", "r": "nalssi", "e": "temps (météo)"}, {"k": "시장", "r": "sijang", "e": "marché"}, {"k": "병원", "r": "byeongwon", "e": "hôpital"}, {"k": "은행", "r": "eunhaeng", "e": "banque"}, {"k": "우체국", "r": "ucheguk", "e": "bureau de poste"}, {"k": "도서관", "r": "doseogwan", "e": "bibliothèque"}, {"k": "회사", "r": "hoesa", "e": "entreprise"}, {"k": "가족", "r": "gajok", "e": "famille"}, {"k": "동생", "r": "dongsaeng", "e": "petit frère / petite sœur"}, {"k": "선생님", "r": "seonsaengnim", "e": "professeur"}, {"k": "학생", "r": "haksaeng", "e": "élève, étudiant"}, {"k": "영화", "r": "yeonghwa", "e": "film"}, {"k": "음악", "r": "eumak", "e": "musique"}, {"k": "운동", "r": "undong", "e": "sport, exercice"}, {"k": "생일", "r": "saengil", "e": "anniversaire"}, {"k": "주말", "r": "jumal", "e": "week-end"}, {"k": "휴일", "r": "hyuil", "e": "jour de repos, jour férié"}, {"k": "전화", "r": "jeonhwa", "e": "appel ; téléphone"}, {"k": "문", "r": "mun", "e": "porte"}, {"k": "창문", "r": "changmun", "e": "fenêtre"}, {"k": "신발", "r": "sinbal", "e": "chaussures"}, {"k": "옷", "r": "ot", "e": "vêtements"}, {"k": "지갑", "r": "jigap", "e": "portefeuille"}, {"k": "가격", "r": "gagyeok", "e": "prix"}, {"k": "길", "r": "gil", "e": "route ; chemin"}, {"k": "역", "r": "yeok", "e": "gare, station"}], "3": [{"k": "경험", "r": "gyeongheom", "e": "expérience"}, {"k": "계획", "r": "gyehoek", "e": "projet, plan"}, {"k": "준비", "r": "junbi", "e": "préparation"}, {"k": "약속", "r": "yaksok", "e": "rendez-vous ; promesse"}, {"k": "문제", "r": "munje", "e": "problème ; question"}, {"k": "방법", "r": "bangbeop", "e": "méthode, moyen"}, {"k": "이유", "r": "iyu", "e": "raison"}, {"k": "결과", "r": "gyeolgwa", "e": "résultat"}, {"k": "환경", "r": "hwangyeong", "e": "environnement"}, {"k": "건강", "r": "geongang", "e": "santé"}, {"k": "교통", "r": "gyotong", "e": "transports ; circulation"}, {"k": "문화", "r": "munhwa", "e": "culture"}, {"k": "역사", "r": "yeoksa", "e": "histoire"}, {"k": "사회", "r": "sahoe", "e": "société"}, {"k": "경제", "r": "gyeongje", "e": "économie"}, {"k": "정치", "r": "jeongchi", "e": "politique"}, {"k": "직업", "r": "jigeop", "e": "métier, profession"}, {"k": "월급", "r": "wolgeup", "e": "salaire (mensuel)"}, {"k": "성격", "r": "seonggyeok", "e": "caractère, personnalité"}, {"k": "기억", "r": "gieok", "e": "mémoire ; souvenir"}, {"k": "생각", "r": "saenggak", "e": "pensée, idée"}, {"k": "마음", "r": "maeum", "e": "cœur, esprit"}, {"k": "걱정", "r": "geokjeong", "e": "inquiétude, souci"}, {"k": "기분", "r": "gibun", "e": "humeur"}, {"k": "습관", "r": "seupgwan", "e": "habitude"}, {"k": "관계", "r": "gwangye", "e": "relation"}, {"k": "장점", "r": "jangjeom", "e": "qualité, avantage"}, {"k": "단점", "r": "danjeom", "e": "défaut, inconvénient"}, {"k": "취미", "r": "chwimi", "e": "loisir, passe-temps"}, {"k": "목표", "r": "mokpyo", "e": "objectif, but"}], "4": [{"k": "영향", "r": "yeonghyang", "e": "influence"}, {"k": "관심", "r": "gwansim", "e": "intérêt"}, {"k": "의견", "r": "uigyeon", "e": "opinion, avis"}, {"k": "상황", "r": "sanghwang", "e": "situation"}, {"k": "조건", "r": "jogeon", "e": "condition"}, {"k": "기회", "r": "gihoe", "e": "occasion, chance"}, {"k": "선택", "r": "seontaek", "e": "choix"}, {"k": "책임", "r": "chaegim", "e": "responsabilité"}, {"k": "능력", "r": "neungnyeok", "e": "capacité, compétence"}, {"k": "가능성", "r": "ganeungseong", "e": "possibilité"}, {"k": "노력", "r": "noryeok", "e": "effort"}, {"k": "성공", "r": "seonggong", "e": "succès, réussite"}, {"k": "실패", "r": "silpae", "e": "échec"}, {"k": "발전", "r": "baljeon", "e": "développement"}, {"k": "변화", "r": "byeonhwa", "e": "changement"}, {"k": "차이", "r": "chai", "e": "différence"}, {"k": "관점", "r": "gwanjeom", "e": "point de vue"}, {"k": "주제", "r": "juje", "e": "sujet, thème"}, {"k": "내용", "r": "naeyong", "e": "contenu"}, {"k": "목적", "r": "mokjeok", "e": "but, objectif"}, {"k": "과정", "r": "gwajeong", "e": "processus ; cours"}, {"k": "기준", "r": "gijun", "e": "critère, norme"}, {"k": "수준", "r": "sujun", "e": "niveau"}, {"k": "원인", "r": "wonin", "e": "cause"}, {"k": "효과", "r": "hyogwa", "e": "effet"}, {"k": "환자", "r": "hwanja", "e": "patient"}, {"k": "사건", "r": "sageon", "e": "événement ; affaire"}, {"k": "사실", "r": "sasil", "e": "fait"}, {"k": "표현", "r": "pyohyeon", "e": "expression"}, {"k": "설명", "r": "seolmyeong", "e": "explication"}, {"k": "비교", "r": "bigyo", "e": "comparaison"}], "5": [{"k": "현상", "r": "hyeonsang", "e": "phénomène"}, {"k": "구조", "r": "gujo", "e": "structure"}, {"k": "요소", "r": "yoso", "e": "élément"}, {"k": "제도", "r": "jedo", "e": "système, institution"}, {"k": "권리", "r": "gwolli", "e": "droit"}, {"k": "의무", "r": "uimu", "e": "devoir, obligation"}, {"k": "갈등", "r": "galdeung", "e": "conflit"}, {"k": "협력", "r": "hyeomnyeok", "e": "coopération"}, {"k": "경쟁", "r": "gyeongjaeng", "e": "concurrence, compétition"}, {"k": "소비", "r": "sobi", "e": "consommation"}, {"k": "생산", "r": "saengsan", "e": "production"}, {"k": "성장", "r": "seongjang", "e": "croissance"}, {"k": "위기", "r": "wigi", "e": "crise"}, {"k": "대책", "r": "daechaek", "e": "mesures"}, {"k": "의도", "r": "uido", "e": "intention"}, {"k": "판단", "r": "pandan", "e": "jugement"}, {"k": "인식", "r": "insik", "e": "perception, prise de conscience"}, {"k": "가치", "r": "gachi", "e": "valeur"}, {"k": "태도", "r": "taedo", "e": "attitude"}, {"k": "관습", "r": "gwanseup", "e": "coutume"}, {"k": "전통", "r": "jeontong", "e": "tradition"}, {"k": "현실", "r": "hyeonsil", "e": "réalité"}, {"k": "개념", "r": "gaenyeom", "e": "concept, notion"}, {"k": "자유", "r": "jayu", "e": "liberté"}, {"k": "평등", "r": "pyeongdeung", "e": "égalité"}, {"k": "정의", "r": "jeongui", "e": "justice ; définition"}, {"k": "윤리", "r": "yulli", "e": "éthique"}, {"k": "심리", "r": "simni", "e": "psychologie, état d'esprit"}, {"k": "감정", "r": "gamjeong", "e": "émotion, sentiment"}, {"k": "충격", "r": "chunggyeok", "e": "choc"}], "6": [{"k": "모순", "r": "mosun", "e": "contradiction"}, {"k": "은유", "r": "eunyu", "e": "métaphore"}, {"k": "본질", "r": "bonjil", "e": "essence"}, {"k": "편견", "r": "pyeongyeon", "e": "préjugé"}, {"k": "관용", "r": "gwanyong", "e": "tolérance"}, {"k": "통찰", "r": "tongchal", "e": "perspicacité, intuition"}, {"k": "역설", "r": "yeokseol", "e": "paradoxe"}, {"k": "논리", "r": "nolli", "e": "logique"}, {"k": "이념", "r": "inyeom", "e": "idéologie"}, {"k": "담론", "r": "damnon", "e": "discours"}, {"k": "관례", "r": "gwallye", "e": "usage, convention"}, {"k": "상징", "r": "sangjing", "e": "symbole"}, {"k": "허무", "r": "heomu", "e": "vanité, néant"}, {"k": "양면", "r": "yangmyeon", "e": "les deux côtés"}, {"k": "배경", "r": "baegyeong", "e": "arrière-plan, contexte"}, {"k": "맥락", "r": "maengnak", "e": "contexte"}, {"k": "한계", "r": "hangye", "e": "limite"}, {"k": "절충", "r": "jeolchung", "e": "compromis"}, {"k": "성찰", "r": "seongchal", "e": "réflexion, introspection"}, {"k": "고찰", "r": "gochal", "e": "examen, étude"}, {"k": "공존", "r": "gongjon", "e": "coexistence"}, {"k": "균형", "r": "gyunhyeong", "e": "équilibre"}, {"k": "불안", "r": "buran", "e": "anxiété"}, {"k": "비판", "r": "bipan", "e": "critique"}, {"k": "철학", "r": "cheolhak", "e": "philosophie"}, {"k": "해석", "r": "haeseok", "e": "interprétation"}, {"k": "모방", "r": "mobang", "e": "imitation"}, {"k": "창의성", "r": "changuiseong", "e": "créativité"}, {"k": "합의", "r": "habui", "e": "accord, consensus"}, {"k": "침묵", "r": "chimmuk", "e": "silence"}]};
+const LVS=Object.keys(W);
+const INIT=[...'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'],MED=[...'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ'],FIN=['',...'ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ'];
+const COMPOUND=new Set([...'ㄳㄵㄶㄺㄻㄼㄽㄾㄿㅀㅄ']);
+const SIMPLEF=FIN.filter(f=>f&&!COMPOUND.has(f));
+const GI=[[...'ㄱㅋㄲ'],[...'ㄷㅌㄸ'],[...'ㅂㅍㅃ'],[...'ㅈㅊㅉ'],[...'ㅅㅆ']];
+const GV=[[...'ㅗㅜㅓ'],[...'ㅡㅣㅏ'],[...'ㅐㅔㅒㅖ'],[...'ㅑㅕㅛㅠ'],[...'ㅘㅝㅙㅞㅚㅟㅢ']];
+const GF=[[...'ㄱㅋㄲ'],[...'ㄷㅅㅆㅈㅊㅌㅎ'],[...'ㅂㅍ'],[...'ㄴㅇㅁ'],['ㄹ']];
+const GRP={i:GI,v:GV,f:GF},POOL={i:INIT,v:MED,f:SIMPLEF};
+const dec=ch=>{const c=ch.charCodeAt(0)-0xAC00;return[Math.floor(c/588),Math.floor(c/28)%21,c%28]};
+const comp=(l,v,t)=>String.fromCharCode(0xAC00+(l*21+v)*28+t);
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const groupOf=(k,c)=>GRP[k].findIndex(g=>g.includes(c));
+const tipKey=(k,c)=>{const g=groupOf(k,c);return g<0?null:k+g};
+function options(k,c){
+  const g=groupOf(k,c),mates=g<0?[]:GRP[k][g].filter(x=>x!==c);
+  const ds=shuf(mates).slice(0,3);
+  for(const x of shuf(POOL[k])){if(ds.length>=3)break;if(x!==c&&!ds.includes(x))ds.push(x)}
+  return shuf([c,...ds]);
+}
+const TIPS=L.tips;
+const KEY='omlk-'+L.lang;
+let S={lv:'1',rep:3,adv:3,log:{},cur:null,last:null};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
+if(!W[S.lv])S.lv='1';
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+let cur=S.cur,autoT=null;
+if(cur){cur.picked=null;if(cur.round>=cur.rounds.length&&!cur.fin)cur=null}
+const known=l=>W[l].filter(w=>S.log[w.k]?.done);
+function pick(){
+  clearTimeout(autoT);
+  const pool=W[S.lv],kn=known(S.lv),fresh=pool.filter(w=>!S.log[w.k]?.done&&w.k!==S.last);
+  const review=kn.length>=3&&(Math.random()<.15||!fresh.length);
+  let from=(review?kn:fresh).filter(w=>w.k!==S.last);if(!from.length)from=pool;
+  const w=from[Math.floor(Math.random()*from.length)];S.last=w.k;
+  const cands=[];[...w.k].forEach((ch,s)=>{const [l,v,t]=dec(ch);if(INIT[l]!=='ㅇ')cands.push({s,k:'i',c:INIT[l]});cands.push({s,k:'v',c:MED[v]});if(t&&!COMPOUND.has(FIN[t]))cands.push({s,k:'f',c:FIN[t]})});
+  let rounds=[],bag=[];for(let i=0;i<S.rep;i++){if(!bag.length)bag=shuf(cands);rounds.push(bag.pop())}
+  cur={w,review,rounds,round:0,ok:0,picked:null,miss:[],tips:[]};S.cur=cur;save();render();
+}
+function sylHTML(ch,state,r){
+  const [l,v,t]=dec(ch);
+  if(!r)return `<span class="syl">${ch}</span>`;
+  if(state!=='q')return `<span class="syl ${state}">${ch}</span>`;
+  const parts=[INIT[l],MED[v],FIN[t]];const ix={i:0,v:1,f:2}[r.k];parts[ix]='?';
+  return `<span class="syl blank">${parts.join('')}</span>`;
+}
+function wordHTML(state,r){
+  const n=[...cur.w.k].length,fs=Math.max(24,Math.min(56,Math.floor((Math.min(innerWidth,560)-56-(n-1)*6)/(n*1.35))));
+  return `<div class="word" style="--fs:${fs}px">`+[...cur.w.k].map((ch,i)=>sylHTML(ch,state,r&&r.s===i?r:null)).join('')+`</div>`;
+}
+const speak=t=>{try{const u=new SpeechSynthesisUtterance(t);u.lang='ko-KR';speechSynthesis.cancel();speechSynthesis.speak(u)}catch{}};
+const ADV=[0,1,1.5,2,3,5];
+function render(){
+  const op=$('opts'),st=$('stage');
+  $('lvls').innerHTML=LVS.map(l=>`<option value="${l}"${l===S.lv?' selected':''}>${L.level} ${l}</option>`).join('');
+  $('rep').textContent=L.rep+' ×'+S.rep;$('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;
+  const kn=known(S.lv).length,tot=W[S.lv].length;
+  $('learned').innerHTML=L.learned.replace('{l}',S.lv).replace('{k}',`<b>${kn}</b>`).replace('{t}',tot);$('prog').style.width=(kn/tot*100)+'%';
+  if(!cur){op.hidden=true;st.innerHTML=`<p class="hint">${L.intro.replace('{n}',S.rep)}</p><button class="go" id="b">${L.start}</button>`;$('b').onclick=pick;return}
+  const r=cur.rounds[cur.round];
+  if(cur.fin){
+    op.hidden=true;
+    const seen=[...new Set(cur.tips)];
+    st.innerHTML=`${wordHTML('done',null)}<p class="rom">${cur.w.r}</p><p class="mean">${cur.w.e}</p><p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',cur.rounds.length)}</p>${seen.length?`<div class="tips"><p><b>${L.tipsHead}</b></p>${seen.map(k=>`<p>${TIPS[k]}</p>`).join('')}</div>`:''}<div class="row"><button class="ghost" id="sp" style="min-height:48px;font-size:15px;padding:0 16px">${L.listen}</button><button class="go" id="b">${L.nextWord}</button></div>`;
+    $('sp').onclick=()=>{clearTimeout(autoT);speak(cur.w.k)};$('b').onclick=pick;return;
+  }
+  const state=cur.picked==null?'q':(cur.picked===r.c?'ok':'no');
+  st.innerHTML=`<div class="round">${cur.rounds.map((_,i)=>`<b class="${i<=cur.round?'on':''}"></b>`).join('')}</div>${wordHTML(state,r)}${cur.review?`<p class="mean" style="font-size:20px">${cur.w.e}</p>`:`<p class="hint">${state==='q'?L.round.replace('{n}',cur.round+1):state==='ok'?L.ok:L.was.replace('{c}',r.c)}</p>`}`;
+  op.hidden=false;
+  if(state==='q'){if(cur.optsFor!==cur.round){cur.opts=options(r.k,r.c);cur.optsFor=cur.round}op.innerHTML=cur.opts.map(c=>`<button data-c="${c}">${c}</button>`).join('')}
+  else op.querySelectorAll('button').forEach(b=>b.disabled=true);
+}
+function finish(){
+  const old=S.log[cur.w.k]||{};S.log[cur.w.k]={done:true,n:(old.n||0)+cur.rounds.length,ok:(old.ok||0)+cur.ok,last:Date.now()};
+  cur.fin=1;save();render();if(S.adv)autoT=setTimeout(pick,S.adv*1000);
+}
+$('opts').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b||!cur||cur.picked!=null||cur.fin)return;
+  const r=cur.rounds[cur.round];cur.picked=b.dataset.c;const right=cur.picked===r.c;
+  if(right)cur.ok++;
+  const tk=tipKey(r.k,r.c);if(tk&&(!right||!cur.tips.length))cur.tips.push(tk);
+  render();
+  setTimeout(()=>{cur.round++;cur.picked=null;if(cur.round>=cur.rounds.length)finish();else{save();render()}},right?1000:1200);
+});
+addEventListener('keydown',e=>{if(!cur||$('opts').hidden||cur.picked!=null||cur.fin)return;const bs=[...$('opts').querySelectorAll('button')];const b=bs.find(x=>x.dataset.c===e.key)||(/^[1-4]$/.test(e.key)&&bs[e.key-1]);if(b)b.click()});
+$('lvls').addEventListener('change',e=>{S.lv=e.target.value;S.last=null;S.cur=cur=null;clearTimeout(autoT);save();render()});
+$('rep').onclick=()=>{S.rep=S.rep%3+1;save();render()};
+$('adv').onclick=()=>{S.adv=ADV[(ADV.indexOf(S.adv)+1)%ADV.length];if(!S.adv)clearTimeout(autoT);save();render()};
+$('stage').addEventListener('pointerdown',()=>{if(cur&&cur.fin)clearTimeout(autoT)});
+render();
+}
+</script>
+<script src="../voc.js" data-site="fr-ko" defer></script>
+<script data-goatcounter="https://doodlebrain.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
