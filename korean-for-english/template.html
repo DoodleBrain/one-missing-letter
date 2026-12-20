@@ -60,22 +60,22 @@ const INIT=[...'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'],MED=
 const COMPOUND=new Set([...'ㄳㄵㄶㄺㄻㄼㄽㄾㄿㅀㅄ']);
 const SIMPLEF=FIN.filter(f=>f&&!COMPOUND.has(f));
 const GI=[[...'ㄱㅋㄲ'],[...'ㄷㅌㄸ'],[...'ㅂㅍㅃ'],[...'ㅈㅊㅉ'],[...'ㅅㅆ']];
-const GV=[[...'ㅓㅗㅏ'],[...'ㅡㅜㅣ'],[...'ㅐㅔㅒㅖ'],[...'ㅑㅕㅛㅠ'],[...'ㅘㅝㅙㅞㅚㅟㅢ']];
+const GV=[[...'ㅗㅜㅓ'],[...'ㅡㅣㅏ'],[...'ㅐㅔㅒㅖ'],[...'ㅑㅕㅛㅠ'],[...'ㅘㅝㅙㅞㅚㅟㅢ']];
 const GF=[[...'ㄱㅋㄲ'],[...'ㄷㅅㅆㅈㅊㅌㅎ'],[...'ㅂㅍ'],[...'ㄴㅇㅁ'],['ㄹ']];
 const GRP={i:GI,v:GV,f:GF},POOL={i:INIT,v:MED,f:SIMPLEF};
 const TIPS={
- i0:'ㄱ / ㅋ / ㄲ: English only separates "k" from "g". Korean has three: plain ㄱ (soft), aspirated ㅋ (a puff of air) and tense ㄲ (tight, no puff). Hold a tissue in front of your mouth: it moves for ㅋ, hardly for ㄱ or ㄲ.',
- i1:'ㄷ / ㅌ / ㄸ: plain ㄷ is soft, ㅌ has a strong puff of air, ㄸ is tight with no puff. English "t" vs "d" does not map neatly onto these three.',
- i2:'ㅂ / ㅍ / ㅃ: plain ㅂ is soft, ㅍ has a puff of air, ㅃ is tight with no puff. A syllable-initial ㅂ often sounds between English "b" and "p".',
- i3:'ㅈ / ㅊ / ㅉ: plain ㅈ is soft, ㅊ has a puff of air, ㅉ is tight with no puff.',
+ i0:'ㄱ / ㅋ / ㄲ: Korean has three "k" sounds, English only two. The puffed ㅋ is the easy one (like English "k"). The hard part is telling plain ㄱ (soft) from tense ㄲ (tight, no puff): English speakers tend to hear both as the same sound.',
+ i1:'ㄷ / ㅌ / ㄸ: ㅌ (puffed) is close to English "t". The hard contrast is plain ㄷ (soft) vs tense ㄸ (tight, no puff). 달 (moon), 탈 (mask) and 딸 (daughter) differ only here.',
+ i2:'ㅂ / ㅍ / ㅃ: ㅍ (puffed) is close to English "p". The hard contrast is plain ㅂ (soft) vs tense ㅃ (tight, no puff); English speakers often hear both as "b".',
+ i3:'ㅈ / ㅊ / ㅉ: ㅊ (puffed) is the easy one. Practise hearing plain ㅈ (soft) vs tense ㅉ (tight, no puff).',
  i4:'ㅅ / ㅆ: ㅆ is a tighter, slightly longer "s". Before ㅣ both sound closer to "sh".',
- v0:'ㅓ / ㅗ / ㅏ: ㅓ is an open "uh" (like the u in "cut", jaw lower), ㅗ is a rounded "oh", ㅏ is "ah". English speakers often swap ㅓ and ㅗ.',
- v1:'ㅡ / ㅜ / ㅣ: ㅡ is made with flat, unrounded lips ("uh" with a smile), ㅜ is a rounded "oo", ㅣ is "ee".',
- v2:'ㅐ / ㅔ: today these sound almost the same, so the spelling has to be memorised word by word.',
+ v0:'ㅗ / ㅜ / ㅓ: ㅗ and ㅜ are close in modern speech (some speakers nearly merge them), so learn the spelling word by word. ㅓ is an open "uh" with the jaw lower.',
+ v1:'ㅡ / ㅣ / ㅏ: ㅡ is made with flat, unrounded lips (like "oo" without rounding), ㅣ is "ee", ㅏ is "ah".',
+ v2:'ㅐ / ㅔ: for most speakers these two have merged into one sound, so the spelling has to be memorised word by word.',
  v3:'ㅑ / ㅕ / ㅛ / ㅠ: the "y" vowels. First find the base vowel (ㅏ, ㅓ, ㅗ, ㅜ), then check it has the extra stroke for "y".',
  v4:'Compound vowels (ㅘ ㅝ ㅙ ㅞ ㅚ ㅟ ㅢ): say them as a quick glide. ㅙ, ㅞ and ㅚ sound almost the same, so learn them by word.',
  f0:'Final ㄱ / ㅋ / ㄲ: at the end of a syllable all three are an unreleased "k". Only the spelling tells them apart.',
- f1:'Final ㄷ / ㅅ / ㅆ / ㅈ / ㅊ / ㅌ / ㅎ: all seven sound like an unreleased "t" at the end of a word. You have to remember the spelling; the sound changes when a vowel follows (옷이 → 오시).',
+ f1:'Final ㄷ / ㅅ / ㅆ / ㅈ / ㅊ / ㅌ / ㅎ: all seven sound like the same unreleased "t" at the end of a word (your tongue closes but does not pop open). Remember the spelling; the sound changes when a vowel follows (옷이 → 오시).',
  f2:'Final ㅂ / ㅍ: both are an unreleased "p" at the end of a syllable.',
  f3:'Final ㄴ / ㅇ / ㅁ: three nasals. ㄴ = "n", ㅁ = "m", ㅇ = "ng" as in "sing". They are easy to mix up at the end of a syllable.',
  f4:'Final ㄹ: a light flap, like the "l" in a quick "ladder"; do not drag it into an English "l".'

@@ -1,6 +1,6 @@
 # Self-critique (stage 1, written by the author at build time)
 
-1. **Unverified claims.** The "sounds English speakers confuse" tips come from general knowledge, not from the research step (not done yet). Treat them as hypotheses until checked.
+1. **Partly verified claims.** First research pass done (see docs/RESEARCH.md): plain-vs-tense stops, unreleased final consonants and the ㅐ/ㅔ merger are supported by the sources found; ㅓ/ㅡ difficulty for English speakers was NOT found in them and the tips for those vowels remain general knowledge. Sources are mostly learner blogs plus a few academic abstracts.
 2. **No native review.** Korean meanings, romanization (hand-written) and level assignment (approximate TOPIK-like, not an official list) can contain mistakes. Example: 눈 has two meanings; some abstract words have one-line glosses only.
 3. **Only one pair is built.** English → Korean. Russian, Polish and French users get nothing yet; only the structure is prepared.
 4. **Code duplication.** The Korean page copies CSS/logic from the Polish page instead of sharing an engine. It works, but every fix has to be made twice until the engine is extracted.
