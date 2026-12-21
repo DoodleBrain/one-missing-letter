@@ -1,15 +1,22 @@
 # Builds hanja/index.html from template.html + data/*.  Run: python3 hanja/build.py
-import json, pathlib
+import json, pathlib, sys
 
 d = pathlib.Path(__file__).parent
+sys.path.insert(0, str(d / 'data'))
+from textbook_extra import RADNAME, SHAPE, ALT, PICTO, INDIC, COMPOUND, NOT_PHONO
 chars = json.loads((d / 'data/chars.json').read_text())
 comps = json.loads((d / 'data/comps.json').read_text())
-hun = {}
-for tok in (d / 'data/hun.txt').read_text().split():
-    hun[tok[0]] = tok[1:]
+radnum = json.loads((d / 'data/radicals.json').read_text())
+TB = {}
+for line in (d / 'data/textbook.tsv').read_text().splitlines():
+    if line.startswith('#') or not line.strip():
+        continue
+    u, shown, school, h, r = line.split('\t')
+    TB[u] = {'shown': shown, 'school': school, 'h': h, 'r': r}
+hun = {u: t['h'] for u, t in TB.items()}
 
 # 𮕩 (Korean education form of 衰) is missing from most fonts: show 衰.
-SHOW = {'𮕩': '衰'}
+SHOW = {u: t['shown'] for u, t in TB.items() if t['shown'] != u}
 
 # Names of radical shapes that are not themselves among the 1,800 characters.
 RAD = {
@@ -40,11 +47,44 @@ def cname(x):
     r = comps.get(x, {}).get('r')
     return r or ''
 
-order = sorted(chars, key=lambda o: (o['s'] or 99, o['r'], o['c']))
+JA = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'
+def rhyme(x):
+    c = ord(x) - 0xAC00
+    return c % 588 if 0 <= c < 11172 else None
+def reading(x):
+    if x in TB: return TB[x]['r']
+    return (comps.get(x, {}).get('r') or '')[:1]
+def is_rad(x, n):
+    if x in SHAPE: return n in SHAPE[x]
+    return radnum.get(x) == n and x in RAD_CHARS
+
+RAD_CHARS = json.loads((d / 'data/radicals.json').read_text())['_chars']
+def classify(o):
+    c = o['c']
+    if c in PICTO: return '상형', '', ''
+    if c in INDIC: return '지사', '', ''
+    if c in COMPOUND: return '회의', '', ''
+    if len(o['p']) != 2 or c in NOT_PHONO: return '', '', ''
+    n = radnum[c]
+    for k in (0, 1):
+        se, ph = o['p'][k], o['p'][1 - k]
+        if is_rad(se, n):
+            a, b = reading(ph), TB[c]['r']
+            if a and (a == b or rhyme(a) == rhyme(b)):
+                return '형성', ph, se
+    return '', '', ''
+
+order = sorted(chars, key=lambda o: (TB[o['c']]['school'] != '중', o['s'] or 99, o['r'], o['c']))
 H = []
 for o in order:
-    H.append([SHOW.get(o['c'], o['c']), o['r'], hun[o['c']], o['s'], o['op'], o['p'], o['ph'], o['se'], o['t']])
-used = {x for o in order for x in o['p'] + [o['ph'], o['se']] if x}
+    t, ph, se = classify(o)
+    n = radnum[o['c']]
+    alt = ALT.get(o['c'], '')
+    if alt and all(a.split()[-1] == TB[o['c']]['r'] for a in alt.split(' · ')):
+        alt = ''
+    H.append([SHOW.get(o['c'], o['c']), TB[o['c']]['r'], hun[o['c']], o['s'], o['op'], o['p'], ph, se, t,
+              f"{RAD_CHARS[n-1]}({RADNAME.get(n, '')})", TB[o['c']]['school'], alt])
+used = {x for o in order for x in o['p'] if x}
 CM = {x: [cname(x), comps.get(x, {}).get('s') or COMP_STROKES.get(x, 5), 0 if x in RADICAL_OK else comps.get(x, {}).get('z', 0)] for x in used}
 
 tpl = (d / 'template.html').read_text()
@@ -53,5 +93,7 @@ out = tpl.replace('/*DATA*/', js)
 (d / 'index.html').write_text(out)
 two = sum(1 for o in order if o['p'])
 print(f'built hanja/index.html: {len(H)} characters, {two} with two parts, {len(CM)} parts')
+from collections import Counter
+print('types:', Counter(h[8] for h in H))
 noname = [x for x in used if not CM[x][0]]
 print('parts without a name or reading:', ''.join(noname) or '-')

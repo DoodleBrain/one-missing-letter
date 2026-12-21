@@ -81,18 +81,18 @@ a{color:inherit}
   <section id="stage" aria-live="polite"></section>
   <div class="foot"><div id="learned"></div><div class="note">이 기기에 저장돼요</div></div>
   <div class="bar"><i id="prog" style="width:0"></i></div>
-  <p class="note">단계는 획수 순서로 나눈 것이에요(1단계가 획수가 가장 적어요). 훈(뜻)은 아직 사전 검수 전이고, 글자 분해와 상형·형성 표시, 뜻·소리 부분은 중국어 자료(Make Me a Hanzi)를 바탕으로 해서 한국 교재와 다를 수 있어요. 회의자 표시는 자료가 부정확해서 넣지 않았어요.</p>
-  <p class="note"><a href="../">← 모든 언어</a> · 데이터: Unicode Unihan, Make Me a Hanzi (LGPL) · <a href="https://github.com/doodlebrain/one-missing-letter/blob/main/hanja/NOTICE.md">출처</a></p>
+  <p class="note">1~3단계는 중학교용 900자, 4~6단계는 고등학교용 900자예요(각각 획수 순서). 중·고 구분과 훈음은 교육부 목록을 정리한 위키낱말사전을 따랐고, 부수는 강희자전 214부수예요. 상형·지사·회의는 교과서에 자주 나오는 예만, 형성은 부수가 뜻 부분이고 다른 부품의 음이 글자 음과 같거나 운이 같을 때만 표시해요. 그래서 표시가 없는 형성자도 있어요. 글자 모양 나누기는 중국어 자료(Make Me a Hanzi)를 바탕으로 했어요.</p>
+  <p class="note"><a href="../">← 모든 언어</a> · 데이터: 위키낱말사전(CC BY-SA), Unicode Unihan, Make Me a Hanzi (LGPL) · <a href="https://github.com/doodlebrain/one-missing-letter/blob/main/hanja/NOTICE.md">출처</a></p>
   <section class="about">
     <h2>교육용 한자 1800자, 부품으로 쉽게 외우기</h2>
     <p>한자는 대부분 두 부품으로 나뉘어요. 休(쉴 휴)는 亻(사람)과 木(나무)으로, 淸(맑을 청)은 뜻을 나타내는 氵(물)와 소리를 나타내는 靑(청)으로 이루어져요. 이 게임은 훈음을 보고 빠진 부품을 골라 한자를 완성하면서, 글자가 만들어진 방식을 자연스럽게 익히게 해요.</p>
-    <p>교육부 교육용 기초 한자 1,800자를 획수 순서로 6단계에 나눴어요. 제한 시간 없이 짧게, 스트레스 없이 할 수 있어요. 1단계는 획수가 적은 쉬운 글자라서 어린이도 해볼 수 있고, 뒤 단계는 성인 학습자에게도 충분히 어려워요. 무료이고 가입이 필요 없으며, 진행 상황은 이 기기에만 저장돼요.</p>
+    <p>교육부 교육용 기초 한자 1,800자를 중학교 900자(1~3단계), 고등학교 900자(4~6단계)로 나누고, 각각 획수 순서로 배치했어요. 제한 시간 없이 짧게, 스트레스 없이 할 수 있어요. 1단계는 획수가 적은 쉬운 글자라서 어린이도 해볼 수 있고, 뒤 단계는 성인 학습자에게도 충분히 어려워요. 무료이고 가입이 필요 없으며, 진행 상황은 이 기기에만 저장돼요.</p>
   </section>
 </main>
 <script>
 {
 const DATA=/*DATA*/;
-const H=DATA.H.map(([c,r,h,s,op,p,ph,se,t])=>({c,r,h,s,op,p,ph,se,t}));
+const H=DATA.H.map(([c,r,h,s,op,p,ph,se,t,rad,sc,alt])=>({c,r,h,s,op,p,ph,se,t,rad,sc,alt}));
 const CM=DATA.CM;
 const BY=Object.fromEntries(H.map(o=>[o.c,o]));
 const LV=[0,1,2,3,4,5].map(i=>H.slice(i*300,i*300+300));
@@ -177,13 +177,13 @@ function addOpt(html,right,fill){
 function reveal(){
   const o=cur.o,st=$('stage');
   const L=S.log[o.c]||{n:0,w:0};L.n++;L.w=Math.max(0,(L.w||0)+(cur.wrong?1:-1));L.t=Date.now();S.log[o.c]=L;save();
-  const type=o.t==='pictographic'?'상형':(o.t==='pictophonetic'&&o.ph&&o.se?'형성':'');
+  const type=o.t;
   let parts='';
   if(o.p.length===2)parts=`<p><b>부품</b> ${pname(o.p[0])} + ${pname(o.p[1])}</p>`;
   let role='';
-  if(o.t==='pictophonetic'&&o.se&&o.ph)role=`<p><b>뜻 부분</b> ${pname(o.se)} · <b>소리 부분</b> ${pname(o.ph)}${BY[o.ph]?` → ${o.c}(${o.r})`:''}</p>`;
-  st.innerHTML=`<span class="big hz">${o.c}</span><p class="cue">${hun(o)}${type?`<span class="tag">${type}</span>`:''}<small>${o.s}획${cur.wrong?' · 틀린 문제가 있어서 다시 나올 수 있어요':''}</small></p>
-    <div class="rev">${parts}${role}</div><button class="go" id="next">다음 한자</button>`;
+  if(o.t==='형성')role=`<p><b>뜻 부분</b> ${pname(o.se)} · <b>소리 부분</b> ${pname(o.ph)}${BY[o.ph]?` → ${o.c}(${o.r})`:''}</p>`;
+  st.innerHTML=`<span class="big hz">${o.c}</span><p class="cue">${hun(o)}${type?`<span class="tag">${type}</span>`:''}<small>${o.sc==='중'?'중학교':'고등학교'} · ${o.s}획${cur.wrong?' · 틀린 문제가 있어서 다시 나올 수 있어요':''}</small></p>
+    <div class="rev"><p><b>부수</b> ${o.rad}</p>${parts}${role}${o.alt?`<p><b>다른 음</b> ${o.alt}</p>`:''}</div><button class="go" id="next">다음 한자</button>`;
   $('next').onclick=()=>start(nextChar());
   const a=ADV[S.adv];if(a)autoT=setTimeout(()=>start(nextChar()),a*1000+1500);
   foot();
@@ -194,7 +194,7 @@ function foot(){
   $('prog').style.width=(n/lv.length*100)+'%';
   $('adv').textContent=ADV[S.adv]?`다음 ${ADV[S.adv]}초`:'다음: 누르기';
 }
-$('lv').innerHTML=LV.map((l,i)=>`<option value="${i}">${i+1}단계 (${l[0].s}–${l[l.length-1].s}획)</option>`).join('');
+$('lv').innerHTML=LV.map((l,i)=>`<option value="${i}">${i+1}단계 · ${i<3?'중학':'고등'} (${l[0].s}–${l[l.length-1].s}획)</option>`).join('');
 $('lv').value=S.lv;
 $('lv').onchange=e=>{S.lv=+e.target.value;save();cur=null;render()};
 $('adv').onclick=()=>{S.adv=(S.adv+1)%ADV.length;save();foot()};
