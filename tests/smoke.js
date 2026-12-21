@@ -1,7 +1,7 @@
 // Smoke test: every page loads without errors, a word can be played through, and the VOC widget opens.
 const {chromium}=require('playwright');const path=require('path');
 const root=path.resolve(__dirname,'..');
-const pages=[['index.html','pl-ko-en'],...['english','russian','polish','french'].map(l=>[`korean-for-${l}/index.html`,l])];
+const pages=[['polish/index.html','pl-ko-en'],...['english','russian','polish','french'].map(l=>[`korean-for-${l}/index.html`,l])];
 (async()=>{const b=await chromium.launch();let fail=0;
 for(const [f,site] of pages){
   const p=await (await b.newContext({viewport:{width:360,height:740}})).newPage();const errs=[];
@@ -16,4 +16,16 @@ for(const [f,site] of pages){
     console.log(ok?'PASS':'FAIL',f,'finished:',fin,'voc:',vocOpen,errs.join(' | '));
   }catch(e){fail++;console.log('FAIL',f,e.message,errs.join(' | '))}
 }
+// landing page: picker renders, switching native language updates the links
+{const p=await (await b.newContext({viewport:{width:360,height:740},locale:'en-US'})).newPage();const errs=[];
+ p.on('pageerror',e=>errs.push(e.message));
+ await p.route('https://gc.zgo.at/**',r=>r.abort());
+ try{await p.goto('file://'+path.join(root,'index.html'));await p.waitForTimeout(300);
+  const t1=await p.$$eval('#target a',a=>a.map(x=>x.getAttribute('href')));
+  await p.click('#native button:nth-child(2)');const t2=await p.$$eval('#target a',a=>a.map(x=>x.getAttribute('href')));
+  await p.click('#native button:nth-child(3)');const t3=await p.$$eval('#target a',a=>a.map(x=>x.getAttribute('href')));
+  await p.click('#lsw');const lang=await p.evaluate(()=>document.documentElement.lang);
+  const ok=t1.includes('korean-for-english/')&&t1.includes('polish/?ui=en')&&t2.join()==='polish/?ui=ko'&&t3.join()==='korean-for-russian/'&&lang==='ko'&&!errs.length;
+  console.log(ok?'PASS':'FAIL','index.html (landing)',ok?'':JSON.stringify({t1,t2,t3,lang,errs}));if(!ok)fail++}
+ catch(e){fail++;console.log('FAIL landing',e.message)}}
 await b.close();process.exit(fail?1:0)})();
