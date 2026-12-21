@@ -5,7 +5,7 @@ Scope: Korean pages for English/Russian/Polish/French speakers, landing page, ha
 ## Plan (one item per cycle)
 1. (19:50) QC Korean word data + daily goal (10 words), day streak, combo — **done**
 2. (21:23) Korean: review words you missed first; a "level complete" screen — **done**
-3. (23:23) Hanja (preview): daily goal, day streak, combo; refresh phone preview
+3. (23:23) Hanja (preview): daily goal, day streak, combo; refresh phone preview — **done**
 4. (01:23) Korean: meaning spot-check for levels 1–3 in 4 languages; fix what is clearly wrong
 5. (03:23) Landing: "continue where you left off" with today's count per game
 6. (05:23) All pages: 360px layout, dark mode, keyboard check; fix issues
@@ -20,3 +20,7 @@ Scope: Korean pages for English/Russian/Polish/French speakers, landing page, ha
 ### Cycle 2 (22:23 Warsaw)
 - Korean pages: words answered wrong now come back more often (about 30% of picks, with a short label), until answered cleanly. When the last word of a level is done, a "Level n complete" line and a "Go to level n+1" button appear, and auto-advance waits.
 - Verified: smoke tests 6/6; Playwright reached the level-complete screen and moved to level 2 in all 4 languages; the missed-word label appeared in runs for Russian and Polish (it is random). Not verified: real phones; translations of the new lines were not reviewed by a native speaker.
+
+### Cycle 3 (00:23 Warsaw)
+- Hanja game (preview branch and private phone preview only): "오늘 n / 10" line, day streak from day 2, a goal line on the 10th character, and a "n번 연속 정답" line after 5+ correct answers.
+- Verified: smoke tests 7/7 on the preview branch; Playwright played 10 characters, goal and combo lines appeared, no page errors. Not verified: layout by eye, streak across real days, real phones.
