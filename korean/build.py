@@ -31,7 +31,7 @@ T['en'] = dict(
  level='Level', rep='Rep', next='Next {n}s', nextTap='Next: tap', learned='Learned in level {l}: {k} / {t}', today='Today {n} / {g}', streak='{n} days in a row', goal='Daily goal reached: {g} words today.', combo='{n} in a row',
  intro='Pick the missing Hangul letter in a Korean word. Each word is solved {n}×, then you see its meaning.',
  start='Start', round='Round {n}', ok='Correct', was='It was {c}', score='{a} / {b} correct',
- tipsHead='Sound tips for English speakers', listen='Listen', nextWord='Next word',
+ tipsHead='Sound tips for English speakers', listen='Listen', nextWord='Next word', again='A word you missed earlier', lvdone='Level {l} complete: all {t} words done.', nextLv='Go to level {l}',
  tips=dict(
   i0='ㄱ / ㅋ / ㄲ: Korean has three "k" sounds, English two. The puffed ㅋ is the easy one (like English "k"). The hard part is plain ㄱ vs tense ㄲ (tight, no puff): English speakers tend to hear them as the same sound. Clue: the vowel after plain ㄱ starts lower in pitch.',
   i1='ㄷ / ㅌ / ㄸ: ㅌ (puffed) is close to English "t". The hard contrast is plain ㄷ vs tense ㄸ. 달 (moon), 탈 (mask) and 딸 (daughter) differ only here.',
@@ -57,7 +57,7 @@ T['ru'] = dict(
  level='Уровень', rep='Повтор', next='Далее {n} с', nextTap='Далее: нажать', learned='Выучено на уровне {l}: {k} / {t}', today='Сегодня {n} / {g}', streak='{n} дн. подряд', goal='Цель дня выполнена: {g} слов сегодня.', combo='{n} подряд',
  intro='Выберите пропущенную букву хангыля в корейском слове. Каждое слово решается {n}×, затем показывается значение.',
  start='Начать', round='Раунд {n}', ok='Верно', was='Правильно: {c}', score='Верно: {a} из {b}',
- tipsHead='Подсказки о звуках для русскоговорящих', listen='Слушать', nextWord='Следующее слово',
+ tipsHead='Подсказки о звуках для русскоговорящих', listen='Слушать', nextWord='Следующее слово', again='Слово, в котором была ошибка', lvdone='Уровень {l} пройден: все {t} слов.', nextLv='Перейти на уровень {l}',
  tips=dict(
   i0='ㄱ / ㅋ / ㄲ: в русском важна звонкость (г/к), в корейском — придыхание и напряжённость. Русское «к» (без придыхания) ближе всего к напряжённому ㄲ; ㅋ — «к» с выдохом. Простой ㄱ узнаётся по более низкому тону следующего гласного.',
   i1='ㄷ / ㅌ / ㄸ: русское «т» ближе всего к ㄸ, ㅌ — «т» с выдохом, ㄷ — мягкий, с более низким тоном гласного. 달 (луна), 탈 (маска) и 딸 (дочь) различаются только этим.',
@@ -83,7 +83,7 @@ T['pl'] = dict(
  level='Poziom', rep='Powt.', next='Dalej {n} s', nextTap='Dalej: dotknij', learned='Opanowane na poziomie {l}: {k} / {t}', today='Dziś {n} / {g}', streak='{n} dni z rzędu', goal='Cel dnia osiągnięty: {g} słów dzisiaj.', combo='{n} z rzędu',
  intro='Wybierz brakującą literę hangul w koreańskim słowie. Każde słowo rozwiązujesz {n}×, potem zobaczysz znaczenie.',
  start='Start', round='Runda {n}', ok='Dobrze', was='Poprawnie: {c}', score='Dobrze: {a} z {b}',
- tipsHead='Wskazówki dźwiękowe dla Polaków', listen='Posłuchaj', nextWord='Następne słowo',
+ tipsHead='Wskazówki dźwiękowe dla Polaków', listen='Posłuchaj', nextWord='Następne słowo', again='Słowo, w którym był błąd', lvdone='Poziom {l} ukończony: wszystkie {t} słów.', nextLv='Przejdź na poziom {l}',
  tips=dict(
   i0='ㄱ / ㅋ / ㄲ: w polskim liczy się dźwięczność (g/k), w koreańskim przydech i napięcie. Polskie „k” (bez przydechu) brzmi najbliżej napiętego ㄲ; ㅋ to „k” z wydechem. Zwykłe ㄱ rozpoznasz po niższym tonie samogłoski po nim.',
   i1='ㄷ / ㅌ / ㄸ: polskie „t” jest najbliżej ㄸ, ㅌ to „t” z wydechem, ㄷ jest zwykłe, z niższym tonem samogłoski. 달 (księżyc), 탈 (maska) i 딸 (córka) różnią się tylko tym.',
@@ -109,7 +109,7 @@ T['fr'] = dict(
  level='Niveau', rep='Rép.', next='Suite {n} s', nextTap='Suite : toucher', learned='Appris au niveau {l} : {k} / {t}', today='Aujourd’hui {n} / {g}', streak='{n} jours d’affilée', goal='Objectif du jour atteint : {g} mots aujourd’hui.', combo='{n} d’affilée',
  intro='Trouvez la lettre hangul manquante dans un mot coréen. Chaque mot se résout {n}×, puis le sens s’affiche.',
  start='Commencer', round='Manche {n}', ok='Correct', was='C’était {c}', score='{a} / {b} correct(s)',
- tipsHead='Conseils de prononciation pour francophones', listen='Écouter', nextWord='Mot suivant',
+ tipsHead='Conseils de prononciation pour francophones', listen='Écouter', nextWord='Mot suivant', again='Un mot raté auparavant', lvdone='Niveau {l} terminé : les {t} mots.', nextLv='Passer au niveau {l}',
  tips=dict(
   i0='ㄱ / ㅋ / ㄲ : en français on distingue la voix (g/k) ; en coréen, l’aspiration et la tension. Le k français (sans souffle) est proche du tendu ㄲ ; ㅋ est un k avec souffle. Les études montrent que pour les francophones le plus difficile est le simple ㄱ : on le reconnaît surtout à la voyelle suivante, qui commence plus grave.',
   i1='ㄷ / ㅌ / ㄸ : le t français est proche de ㄸ, ㅌ est un t avec souffle, ㄷ est simple (voyelle plus grave après). 달 (lune), 탈 (masque) et 딸 (fille) ne diffèrent que par là.',
@@ -191,7 +191,7 @@ def seo(code, L):
 tpl = (d / 'template.html').read_text()
 for code, L in T.items():
     W = {l: [dict(k=f[0], r=f[1], e=f[COLS[code]]) for f in ws] for l, ws in words.items()}
-    keys = ['lang','level','rep','next','nextTap','learned','intro','start','round','ok','was','score','tipsHead','listen','nextWord','tips','today','streak','goal','combo']
+    keys = ['lang','level','rep','next','nextTap','learned','intro','start','round','ok','was','score','tipsHead','listen','nextWord','tips','today','streak','goal','combo','again','lvdone','nextLv']
     js = {k: L[k] for k in keys}
     js['guide'] = GUIDE[code]
     out = (tpl.replace('/*LANG*/', L['lang']).replace('/*TITLE*/', L['title']).replace('/*DESC*/', L['desc'])
