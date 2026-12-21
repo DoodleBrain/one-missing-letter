@@ -146,6 +146,48 @@ GUIDE = {
    l2='Case rouge en pointillés = lettre manquante. Choisissez parmi les 4 boutons.',
    l3='Même mot 3 fois, une case différente à chaque fois. Puis : sens, son, conseils.'),
 }
+
+BASE = 'https://doodlebrain.github.io/one-missing-letter/'
+LOCALE = {'en': 'en_US', 'ru': 'ru_RU', 'pl': 'pl_PL', 'fr': 'fr_FR'}
+ABOUT = {
+ 'en': ('Learn Korean for beginners: Hangul and basic vocabulary',
+  ['A free browser game for English speakers learning Hangul. Each Korean word appears with one letter (jamo) missing from its syllable box; you pick the right one, three times per word, then see the meaning, the romanization and a note on sounds that English speakers often confuse.',
+   'It has 181 words in 6 levels, works on a phone, needs no sign-up and keeps your progress on your own device.']),
+ 'ru': ('Корейский язык для начинающих: хангыль и базовые слова',
+  ['Бесплатная браузерная игра для русскоговорящих, которые учат хангыль. Корейское слово показывается с одной пропущенной буквой (чамо) в слоговой рамке: выберите нужную — по три раза на слово, затем вы увидите значение, романизацию и подсказку о звуках, которые русскоговорящие часто путают.',
+   '181 слово в 6 уровнях, игра работает на телефоне, регистрация не нужна, прогресс хранится на вашем устройстве.']),
+ 'pl': ('Nauka koreańskiego dla początkujących: hangul i podstawowe słownictwo',
+  ['Darmowa gra w przeglądarce dla Polaków uczących się hangulu. Koreańskie słowo pojawia się z jedną brakującą literą (jamo) w ramce sylaby; wybierasz właściwą, trzy razy dla każdego słowa, a potem widzisz znaczenie, latynizację i wskazówkę o dźwiękach, które Polacy często mylą.',
+   '181 słów na 6 poziomach, działa na telefonie, bez rejestracji, a postęp zapisuje się na Twoim urządzeniu.']),
+ 'fr': ('Apprendre le coréen pour débutants : hangul et vocabulaire de base',
+  ['Un jeu gratuit dans le navigateur pour les francophones qui apprennent le hangul. Un mot coréen s’affiche avec une lettre (jamo) manquante dans sa case de syllabe ; vous choisissez la bonne, trois fois par mot, puis vous voyez le sens, la romanisation et une remarque sur les sons que les francophones confondent souvent.',
+   '181 mots répartis sur 6 niveaux, utilisable sur téléphone, sans inscription ; votre progression reste sur votre appareil.']),
+}
+
+KW = {
+ 'en': 'learn Korean, Korean vocabulary, Hangul, language learning, stress-free learning, Korean for beginners, Korean for kids, Korean for adults, memory game, word game, free language game',
+ 'ru': 'учить корейский, корейские слова, хангыль, изучение языков, без стресса, корейский для начинающих, корейский для детей, корейский для взрослых, игра на запоминание слов',
+ 'pl': 'nauka koreańskiego, koreańskie słowa, hangul, nauka języków, bez stresu, koreański dla początkujących, koreański dla dzieci, koreański dla dorosłych, gra słowna',
+ 'fr': 'apprendre le coréen, vocabulaire coréen, hangul, apprentissage des langues, sans stress, coréen pour débutants, coréen pour enfants, coréen pour adultes, jeu de mots',
+}
+CALM = {
+ 'en': 'A calm, stress-free way to learn a language in short sessions. Level 1 uses simple everyday words that children can try; later levels add vocabulary for adult learners.',
+ 'ru': 'Спокойный способ учить язык короткими сессиями, без стресса. На 1-м уровне простые повседневные слова, которые могут попробовать и дети; следующие уровни добавляют лексику для взрослых.',
+ 'pl': 'Spokojny sposób na naukę języka w krótkich sesjach, bez stresu. Poziom 1 to proste, codzienne słowa, które mogą wypróbować także dzieci; kolejne poziomy dodają słownictwo dla dorosłych.',
+ 'fr': 'Une façon calme et sans stress d’apprendre une langue par courtes séances. Le niveau 1 utilise des mots simples du quotidien que les enfants peuvent essayer ; les niveaux suivants ajoutent du vocabulaire pour les adultes.',
+}
+PAGES = [('en', 'korean-for-english'), ('ru', 'korean-for-russian'), ('pl', 'korean-for-polish'), ('fr', 'korean-for-french')]
+
+def seo(code, L):
+    url = BASE + L['folder'] + '/'
+    alt = '\n'.join(f'<link rel="alternate" hreflang="{c}" href="{BASE}{f}/">' for c, f in PAGES)
+    ld = json.dumps({'@context': 'https://schema.org', '@type': 'WebApplication', 'name': 'One Missing Letter',
+        'url': url, 'description': L['desc'], 'inLanguage': code, 'applicationCategory': 'EducationalApplication',
+        'operatingSystem': 'Any', 'browserRequirements': 'Requires JavaScript',
+        'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}}, ensure_ascii=False)
+    h, ps = ABOUT[code]
+    about = f'<h2>{h}</h2>' + ''.join(f'<p>{x}</p>' for x in ps + [CALM[code]])
+    return url, alt, ld.replace('</', '<\\/'), about
 tpl = (d / 'template.html').read_text()
 for code, L in T.items():
     W = {l: [dict(k=f[0], r=f[1], e=f[COLS[code]]) for f in ws] for l, ws in words.items()}
@@ -155,6 +197,8 @@ for code, L in T.items():
     out = (tpl.replace('/*LANG*/', L['lang']).replace('/*TITLE*/', L['title']).replace('/*DESC*/', L['desc'])
               .replace('/*SUB*/', L['sub']).replace('/*SAVED*/', L['saved']).replace('/*NOTE*/', L['note'])
               .replace('/*LINKS*/', LINKS).replace('/*SITE*/', L['site'])
+              .replace('/*URL*/', seo(code, L)[0]).replace('/*ALT*/', seo(code, L)[1]).replace('/*LD*/', seo(code, L)[2])
+              .replace('/*ABOUT*/', seo(code, L)[3]).replace('/*LOCALE*/', LOCALE[code]).replace('/*KW*/', KW[code])
               .replace('/*L*/', json.dumps(js, ensure_ascii=False)).replace('/*W*/', json.dumps(W, ensure_ascii=False)))
     assert '/*' not in out.split('<script>')[0] or True
     p = root / L['folder']; p.mkdir(exist_ok=True)
