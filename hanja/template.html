@@ -53,6 +53,8 @@ button,select{font:inherit;color:inherit;border:0;cursor:pointer;border-radius:1
 .opts.t{grid-template-columns:repeat(2,minmax(0,1fr))}
 .opts button{background:var(--key);min-height:68px;font-size:38px;box-shadow:0 1px 0 #0002;border:2px solid transparent}
 .opts.t button{font-size:18px;min-height:54px}
+.qmain{width:156px;height:156px;border-radius:14px;background:var(--soft)}
+.opts button canvas{width:58px;height:58px;display:block;margin:auto}
 .opts button.ok{background:var(--ok);color:var(--bg)}.opts button.no{background:var(--acc);color:#fff}
 .opts button:focus-visible{border-color:var(--acc);outline:0}
 .rev{width:100%;max-width:440px;text-align:left;font-size:15px;line-height:1.6}
@@ -76,17 +78,17 @@ a{color:inherit}
       <li><b>1번째</b>: 한자와 훈음을 보고, 빈 칸(빨간 점선)에 들어갈 부품을 골라요.</li>
       <li><b>2번째</b>: 이번엔 한자 없이 훈음만 보고 나머지 부품을 골라요.</li>
       <li><b>3번째</b>: 훈음만 보고 비슷한 한자 4개 중에서 맞는 글자를 골라요.</li>
-      <li>끝나면 부품의 뜻과 소리, 글자가 만들어진 방식을 보여줘요. 나눌 수 없는 글자는 훈음 고르기와 글자 고르기로 세 번 풀어요.</li>
+      <li>끝나면 부품의 뜻과 소리, 글자가 만들어진 방식을 보여줘요. 나눌 수 없는 통글자는 네 칸으로 잘라 빈 조각을 두 번 맞추고, 마지막에 훈음을 골라요.</li>
     </ol></details>
   <section id="stage" aria-live="polite"></section>
   <div class="foot"><div id="learned"></div><div class="note">이 기기에 저장돼요</div></div>
   <div class="bar"><i id="prog" style="width:0"></i></div>
-  <p class="note">1~3단계는 중학교용 900자, 4~6단계는 고등학교용 900자예요(각각 획수 순서). 중·고 구분과 훈음은 교육부 목록을 정리한 위키낱말사전을 따랐고, 부수는 강희자전 214부수예요. 상형·지사·회의는 교과서에 자주 나오는 예만, 형성은 부수가 뜻 부분이고 다른 부품의 음이 글자 음과 같거나 운이 같을 때만 표시해요. 그래서 표시가 없는 형성자도 있어요. 글자 모양 나누기는 중국어 자료(Make Me a Hanzi)를 바탕으로 했어요.</p>
+  <p class="note">기초 단계는 두 부품으로 나눌 수 없는 통글자(日, 山 같은)를 네 칸으로 잘라 조각을 맞춰요. 1~3단계는 중학교용, 4~6단계는 고등학교용 두 부품 글자예요(중학교용 먼저, 각각 획수 순서). 중·고 구분과 훈음은 교육부 목록을 정리한 위키낱말사전을 따랐고, 부수는 강희자전 214부수예요. 상형·지사·회의는 교과서에 자주 나오는 예만, 형성은 부수가 뜻 부분이고 다른 부품의 음이 글자 음과 같거나 운이 같을 때만 표시해요. 그래서 표시가 없는 형성자도 있어요. 글자 모양 나누기는 중국어 자료(Make Me a Hanzi)를 바탕으로 했어요.</p>
   <p class="note"><a href="../">← 모든 언어</a> · 데이터: 위키낱말사전(CC BY-SA), Unicode Unihan, Make Me a Hanzi (LGPL) · <a href="https://github.com/doodlebrain/one-missing-letter/blob/main/hanja/NOTICE.md">출처</a></p>
   <section class="about">
     <h2>교육용 한자 1800자, 부품으로 쉽게 외우기</h2>
     <p>한자는 대부분 두 부품으로 나뉘어요. 休(쉴 휴)는 亻(사람)과 木(나무)으로, 淸(맑을 청)은 뜻을 나타내는 氵(물)와 소리를 나타내는 靑(청)으로 이루어져요. 이 게임은 훈음을 보고 빠진 부품을 골라 한자를 완성하면서, 글자가 만들어진 방식을 자연스럽게 익히게 해요.</p>
-    <p>교육부 교육용 기초 한자 1,800자를 중학교 900자(1~3단계), 고등학교 900자(4~6단계)로 나누고, 각각 획수 순서로 배치했어요. 제한 시간 없이 짧게, 스트레스 없이 할 수 있어요. 1단계는 획수가 적은 쉬운 글자라서 어린이도 해볼 수 있고, 뒤 단계는 성인 학습자에게도 충분히 어려워요. 무료이고 가입이 필요 없으며, 진행 상황은 이 기기에만 저장돼요.</p>
+    <p>교육부 교육용 기초 한자 1,800자를 다뤄요. 나눌 수 없는 통글자는 기초 단계에서 네 칸 조각 맞추기로 먼저 익히고, 나머지는 중학교용(1~3단계)과 고등학교용(4~6단계)으로 나눠 획수 순서로 배치했어요. 제한 시간 없이 짧게, 스트레스 없이 할 수 있어요. 1단계는 획수가 적은 쉬운 글자라서 어린이도 해볼 수 있고, 뒤 단계는 성인 학습자에게도 충분히 어려워요. 무료이고 가입이 필요 없으며, 진행 상황은 이 기기에만 저장돼요.</p>
   </section>
 </main>
 <script>
@@ -95,8 +97,11 @@ const DATA=/*DATA*/;
 const H=DATA.H.map(([c,r,h,s,op,p,ph,se,t,rad,sc,alt])=>({c,r,h,s,op,p,ph,se,t,rad,sc,alt}));
 const CM=DATA.CM;
 const BY=Object.fromEntries(H.map(o=>[o.c,o]));
-const LV=[0,1,2,3,4,5].map(i=>H.slice(i*300,i*300+300));
-const KEY='omlh-1800';
+const BASIC=H.filter(o=>o.p.length!==2);
+const thirds=a=>[0,1,2].map(i=>a.slice(Math.round(i*a.length/3),Math.round((i+1)*a.length/3)));
+const LV=[BASIC,...thirds(H.filter(o=>o.p.length===2&&o.sc==='중')),...thirds(H.filter(o=>o.p.length===2&&o.sc==='고'))];
+const LVNAME=i=>i===0?'기초 · 통글자':`${i}단계 · ${i<4?'중학':'고등'}`;
+const KEY='omlh-1800b';
 const $=id=>document.getElementById(id);
 const rnd=a=>a[Math.floor(Math.random()*a.length)];
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -136,15 +141,59 @@ function nextChar(){
   if(weak.length&&Math.random()<.15)return rnd(weak);
   return lv.find(o=>!S.log[o.c])||rnd(lv);
 }
-function start(o){
+// ---- quadrant puzzle for characters that cannot be split ----
+const GS=160,FONT=`700 ${Math.round(GS*.84)}px 'Noto Serif KR','Nanum Myeongjo','AppleMyungjo','Batang',serif`,GC={};
+async function fontReady(t){try{await document.fonts.load(FONT,t)}catch(e){}}
+function glyph(ch){
+  if(GC[ch])return GC[ch];
+  const cv=document.createElement('canvas');cv.width=cv.height=GS;const x=cv.getContext('2d',{willReadFrequently:true});
+  x.font=FONT;x.textAlign='center';x.textBaseline='middle';x.fillStyle='#000';x.fillText(ch,GS/2,GS/2);
+  const d=x.getImageData(0,0,GS,GS).data;let x0=GS,y0=GS,x1=-1,y1=-1;
+  for(let i=0;i<GS*GS;i++)if(d[i*4+3]>110){const px=i%GS,py=(i/GS)|0;if(px<x0)x0=px;if(px>x1)x1=px;if(py<y0)y0=py;if(py>y1)y1=py}
+  if(x1<0)return GC[ch]={cv,box:[0,0,GS],q:[0,1,2,3].map(()=>({ink:0,m:new Uint8Array(256)}))};
+  const side=Math.max(x1-x0,y1-y0)*1.08+2,bx=(x0+x1)/2-side/2,by=(y0+y1)/2-side/2,h=side/2,N=16;
+  const q=[0,1,2,3].map(k=>{const qx=bx+(k%2)*h,qy=by+(k>>1)*h;let ink=0;const m=new Uint8Array(N*N);
+    for(let j=0;j<N*N;j++){const px=Math.floor(qx+((j%N)+.5)*h/N),py=Math.floor(qy+(((j/N)|0)+.5)*h/N);
+      if(px>=0&&py>=0&&px<GS&&py<GS&&d[(py*GS+px)*4+3]>110){m[j]=1;ink++}}
+    return {ink:ink/(N*N),m}});
+  return GC[ch]={cv,box:[bx,by,side],q};
+}
+function qdiff(a,b){let n=0,t=0;for(let j=0;j<a.length;j++){if(a[j]!==b[j])n++;if(a[j]||b[j])t++}return t?n/t:0}
+function ink(ctx){return getComputedStyle(document.body).color}
+function paint(cv,ch,k,crop,mark){ // crop: draw only quadrant k; else draw whole with quadrant k hidden (k<0: whole)
+  const g=glyph(ch),[bx,by,side]=g.box,h=side/2,dpr=window.devicePixelRatio||1,W=cv.clientWidth||60;
+  cv.width=cv.height=Math.round(W*dpr);const x=cv.getContext('2d');x.scale(dpr,dpr);
+  const tint=document.createElement('canvas');tint.width=tint.height=GS;const t=tint.getContext('2d');
+  t.drawImage(g.cv,0,0);t.globalCompositeOperation='source-in';t.fillStyle=mark==='no'?'#dc143c':ink();t.fillRect(0,0,GS,GS);
+  if(crop){x.drawImage(tint,bx+(k%2)*h,by+(k>>1)*h,h,h,0,0,W,W);return}
+  x.drawImage(tint,bx,by,side,side,0,0,W,W);
+  x.strokeStyle='#8884';x.setLineDash([4,4]);x.beginPath();x.moveTo(W/2,4);x.lineTo(W/2,W-4);x.moveTo(4,W/2);x.lineTo(W-4,W/2);x.stroke();
+  if(k>=0){const qx=(k%2)*W/2,qy=(k>>1)*W/2;x.clearRect(qx,qy,W/2,W/2);x.setLineDash([5,4]);x.strokeStyle='#dc143c';x.lineWidth=2;
+    x.strokeRect(qx+3,qy+3,W/2-6,W/2-6);x.fillStyle='#dc143c';x.font=`700 ${W/5}px sans-serif`;x.textAlign='center';x.textBaseline='middle';x.fillText('?',qx+W/4,qy+W/4)}
+}
+async function qOpts(o,k){
+  const a=glyph(o.c).q[k];
+  const pool=shuffle(BASIC.filter(x=>x!==o)).sort((p,q)=>Math.abs((p.s||0)-(o.s||0))-Math.abs((q.s||0)-(o.s||0))).slice(0,60);
+  await fontReady(pool.map(x=>x.c).join(''));
+  const pick=[];
+  for(const x of pool){const b=glyph(x.c).q[k];if(b.ink<.06||qdiff(a.m,b.m)<.6)continue;
+    if(pick.some(y=>qdiff(glyph(y).q[k].m,b.m)<.5))continue;pick.push(x.c);if(pick.length>=3)break}
+  return pick.length===3?shuffle([o.c,...pick]):null;
+}
+async function start(o){
   const two=o.p.length===2;
-  cur={o,i:0,steps:two?['p1','p0','c']:['h','c','c'],wrong:0};
+  cur={o,i:0,steps:two?['p1','p0','c']:['h','c','c'],wrong:0,qs:[],qo:{}};
+  if(!two){
+    await fontReady(o.c);const g=glyph(o.c);
+    for(const k of shuffle([0,1,2,3]).filter(k=>g.q[k].ink>=.06)){if(cur.qs.length>=2)break;const op=await qOpts(o,k);if(op){cur.qs.push(k);cur.qo[k]=op}}
+    cur.steps=cur.qs.length>=2?['q','q','h']:cur.qs.length===1?['q','h','c']:['h','c','c'];
+  }
   render();
 }
 function render(){
   clearTimeout(autoT);lock=false;
   const st=$('stage'),o=cur&&cur.o;
-  if(!cur){st.innerHTML=`<p class="cue">${LV[S.lv].length}자 · ${S.lv+1}단계<small>훈음을 보고 빠진 부품이나 글자를 골라요</small></p><button class="go" id="go">시작</button>`;$('go').onclick=()=>start(nextChar());return foot()}
+  if(!cur){st.innerHTML=`<p class="cue">${LV[S.lv].length}자 · ${LVNAME(S.lv)}<small>${S.lv?'훈음을 보고 빠진 부품이나 글자를 골라요':'한자를 네 칸으로 나눴어요. 빈 칸의 조각을 골라요'}</small></p><button class="go" id="go">시작</button>`;$('go').onclick=()=>start(nextChar());return foot()}
   const step=cur.steps[cur.i];
   const dots=`<div class="pass">${cur.steps.map((_,i)=>`<i class="${i<=cur.i?'on':''}"></i>`).join('')}</div>`;
   if(step==='done'){return reveal()}
@@ -155,6 +204,11 @@ function render(){
       <div class="row">${showChar?`<span class="big hz">${o.c}</span>`:''}<span class="pbox ${o.op==='⿰'?'h':'v'}">${cells}</span></div>
       <div class="opts" id="opts"></div>`;
     for(const x of partOpts(o,slot))addOpt(`<span class="hz">${x}</span>`,x===o.p[slot],b=>{const h=$('hole');h.textContent=o.p[slot];h.className='pc hz '+(b?'ok':'no')});
+  }else if(step==='q'){
+    const k=cur.qs[cur.steps.slice(0,cur.i).filter(x=>x==='q').length];
+    st.innerHTML=`${dots}<p class="cue">${hun(o)}<small>빈 칸에 들어갈 조각은?</small></p><div class="row"><canvas class="qmain" id="qm"></canvas></div><div class="opts" id="opts"></div>`;
+    paint($('qm'),o.c,k);
+    for(const x of cur.qo[k]){const b=addOpt('',x===o.c,r=>paint($('qm'),o.c,-1,false,r?'':'no'));b.setAttribute('aria-label','조각');const c=document.createElement('canvas');b.appendChild(c);paint(c,x,k,true)}
   }else if(step==='h'){
     st.innerHTML=`${dots}<p class="cue"><span class="big hz">${o.c}</span><small>이 한자의 훈음은?</small></p><div class="opts t" id="opts"></div>`;
     for(const x of hunOpts(o))addOpt(hun(x),x===o,null);
@@ -172,7 +226,7 @@ function addOpt(html,right,fill){
     if(fill)fill(right);
     setTimeout(()=>{cur.i++;if(cur.i>=cur.steps.length)cur.steps.push('done');render()},right?1000:1500);
   };
-  $('opts').appendChild(b);
+  $('opts').appendChild(b);return b;
 }
 function reveal(){
   const o=cur.o,st=$('stage');
@@ -190,11 +244,11 @@ function reveal(){
 }
 function foot(){
   const lv=LV[S.lv],n=lv.filter(o=>S.log[o.c]).length;
-  $('learned').textContent=`${S.lv+1}단계 학습: ${n} / ${lv.length}`;
+  $('learned').textContent=`${LVNAME(S.lv)} 학습: ${n} / ${lv.length}`;
   $('prog').style.width=(n/lv.length*100)+'%';
   $('adv').textContent=ADV[S.adv]?`다음 ${ADV[S.adv]}초`:'다음: 누르기';
 }
-$('lv').innerHTML=LV.map((l,i)=>`<option value="${i}">${i+1}단계 · ${i<3?'중학':'고등'} (${l[0].s}–${l[l.length-1].s}획)</option>`).join('');
+$('lv').innerHTML=LV.map((l,i)=>`<option value="${i}">${LVNAME(i)} (${l.length}자)</option>`).join('');
 $('lv').value=S.lv;
 $('lv').onchange=e=>{S.lv=+e.target.value;save();cur=null;render()};
 $('adv').onclick=()=>{S.adv=(S.adv+1)%ADV.length;save();foot()};
