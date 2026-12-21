@@ -17,7 +17,7 @@ for line in (d / 'words.tsv').read_text().splitlines():
 
 LINKS = ('<a href="../korean-for-english/">English</a> · <a href="../korean-for-russian/">Русский</a> · '
          '<a href="../korean-for-polish/">Polski</a> · <a href="../korean-for-french/">Français</a> · '
-         '<a href="../">Polish for 한국어/English</a>')
+         '<a href="../">← All languages</a> · <a href="../polish/">Polish for 한국어/English</a>')
 
 # Shared sound facts, per interface language. Stop-consonant tips are adapted to the learner's first language
 # (see docs/RESEARCH.md for what is backed by sources and what is general knowledge).
