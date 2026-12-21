@@ -1,0 +1,18 @@
+# Overnight QC and fun upgrades (2026-12-21 → 22, until 08:00 Warsaw)
+
+Scope: Korean pages for English/Russian/Polish/French speakers, landing page, hanja game (preview branch only). The Polish app is not touched.
+
+## Plan (one item per cycle)
+1. (19:50) QC Korean word data + daily goal (10 words), day streak, combo — **done**
+2. (21:23) Korean: review words you missed first; a "level complete" screen
+3. (23:23) Hanja (preview): daily goal, day streak, combo; refresh phone preview
+4. (01:23) Korean: meaning spot-check for levels 1–3 in 4 languages; fix what is clearly wrong
+5. (03:23) Landing: "continue where you left off" with today's count per game
+6. (05:23) All pages: 360px layout, dark mode, keyboard check; fix issues
+7. (07:23) Final check, summary for the user, stop the schedule
+
+## Log
+### Cycle 1
+- Checked `korean/words.tsv`: 181 words, 6 levels, no empty fields, no duplicates. Romanization compared with a simple Revised Romanization rule: 13 differences, all correct sound-change spellings (직업 jigeop, 능력 neungnyeok, …). Meanings in 4 languages were not re-checked this cycle.
+- Added to all 4 Korean pages: "Today n / 10" under the progress bar, "n days in a row" from day 2, a green "Daily goal reached" line on the 10th word, and "n in a row" after 3+ correct answers in a row. Saved on the device only.
+- Verified: smoke tests 7/7; Playwright played 10 words in each of the 4 languages, the goal line appeared on the 10th, no page errors. Not verified: the streak across real days (logic only), real phones.

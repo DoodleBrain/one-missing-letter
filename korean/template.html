@@ -56,6 +56,7 @@ button,select{font:inherit;color:inherit;border:0;cursor:pointer;border-radius:1
 .opts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.opts[hidden]{display:none}
 .opts button{background:var(--key);border:2px solid var(--soft);font:700 30px 'Noto Sans KR','Malgun Gothic',sans-serif;min-height:64px}
 .opts button:disabled{opacity:.5}
+.goal{font-weight:700;color:var(--ok,#0a7a5a);margin:4px 0}
 .foot{display:flex;justify-content:space-between;gap:10px;font-size:14px}
 .bar{height:8px;background:var(--soft);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
 a{color:inherit}
@@ -73,6 +74,7 @@ a{color:inherit}
   <div class="opts" id="opts" hidden></div>
   <div class="foot"><div id="learned"></div><div id="sync" class="note">/*SAVED*/</div></div>
   <div class="bar"><i id="prog" style="width:0"></i></div>
+  <div id="today" class="note" style="margin-top:6px"></div>
   <p class="note">/*NOTE*/</p>
   <p class="note">/*LINKS*/</p>
   <section class="about">/*ABOUT*/</section>
@@ -109,6 +111,15 @@ if(!W[S.lv])S.lv='1';
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 let cur=S.cur,autoT=null;
 if(cur){cur.picked=null;if(cur.round>=cur.rounds.length&&!cur.fin)cur=null}
+const GOAL=10;
+const dkey=(t=new Date())=>`${t.getFullYear()}-${t.getMonth()+1}-${t.getDate()}`;
+function todayN(){return S.day&&S.day.d===dkey()?S.day.n:0}
+function countDay(){
+  const d=dkey(),y=new Date();y.setDate(y.getDate()-1);
+  if(!S.day||S.day.d!==d){S.streak=(S.day&&S.day.d===dkey(y))?(S.streak||1)+1:1;S.day={d,n:0}}
+  S.day.n++;return S.day.n===GOAL;
+}
+let combo=0;
 const known=l=>W[l].filter(w=>S.log[w.k]?.done);
 function pick(){
   clearTimeout(autoT);
@@ -167,28 +178,29 @@ function render(){
   $('rep').textContent=L.rep+' ×'+S.rep;$('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;
   const kn=known(S.lv).length,tot=W[S.lv].length;
   $('learned').innerHTML=L.learned.replace('{l}',S.lv).replace('{k}',`<b>${kn}</b>`).replace('{t}',tot);$('prog').style.width=(kn/tot*100)+'%';
+  {const n=todayN(),st2=n?(S.streak||1):0;$('today').textContent=L.today.replace('{n}',n).replace('{g}',GOAL)+(st2>1?' · '+L.streak.replace('{n}',st2):'')}
   if(!cur){op.hidden=true;st.innerHTML=`<p class="hint">${L.intro.replace('{n}',S.rep)}</p><button class="go" id="b">${L.start}</button>`;$('b').onclick=pick;return}
   const r=cur.rounds[cur.round];
   if(cur.fin){
     op.hidden=true;
     const seen=[...new Set(cur.tips)];
-    st.innerHTML=`${wordHTML('done',null)}<p class="rom">${cur.w.r}</p><p class="mean">${cur.w.e}</p><p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',cur.rounds.length)}</p>${seen.length?`<div class="tips"><p><b>${L.tipsHead}</b></p>${seen.map(k=>`<p>${TIPS[k]}</p>`).join('')}</div>`:''}<div class="row"><button class="ghost" id="sp" style="min-height:48px;font-size:15px;padding:0 16px">${L.listen}</button><button class="go" id="b">${L.nextWord}</button></div>`;
+    st.innerHTML=`${wordHTML('done',null)}<p class="rom">${cur.w.r}</p><p class="mean">${cur.w.e}</p><p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',cur.rounds.length)}</p>${cur.goal?`<p class="goal">${L.goal.replace('{g}',GOAL)}</p>`:''}${seen.length?`<div class="tips"><p><b>${L.tipsHead}</b></p>${seen.map(k=>`<p>${TIPS[k]}</p>`).join('')}</div>`:''}<div class="row"><button class="ghost" id="sp" style="min-height:48px;font-size:15px;padding:0 16px">${L.listen}</button><button class="go" id="b">${L.nextWord}</button></div>`;
     $('sp').onclick=()=>{clearTimeout(autoT);speak(cur.w.k)};$('b').onclick=pick;return;
   }
   const state=cur.picked==null?'q':(cur.picked===r.c?'ok':'no');
-  st.innerHTML=`<div class="round">${cur.rounds.map((_,i)=>`<b class="${i<=cur.round?'on':''}"></b>`).join('')}</div>${cellsHTML(state,r)}${cur.review?`<p class="mean" style="font-size:20px">${cur.w.e}</p>`:`<p class="hint">${state==='q'?L.round.replace('{n}',cur.round+1):state==='ok'?L.ok:L.was.replace('{c}',r.c)}</p>`}`;
+  st.innerHTML=`<div class="round">${cur.rounds.map((_,i)=>`<b class="${i<=cur.round?'on':''}"></b>`).join('')}</div>${cellsHTML(state,r)}${cur.review?`<p class="mean" style="font-size:20px">${cur.w.e}</p>`:`<p class="hint">${state==='q'?L.round.replace('{n}',cur.round+1):state==='ok'?(combo>=3?L.ok+' · '+L.combo.replace('{n}',combo):L.ok):L.was.replace('{c}',r.c)}</p>`}`;
   op.hidden=false;
   if(state==='q'){if(cur.optsFor!==cur.round){cur.opts=options(r.k,r.c);cur.optsFor=cur.round}op.innerHTML=cur.opts.map(c=>`<button data-c="${c}">${c}</button>`).join('')}
   else op.querySelectorAll('button').forEach(b=>b.disabled=true);
 }
 function finish(){
   const old=S.log[cur.w.k]||{};S.log[cur.w.k]={done:true,n:(old.n||0)+cur.rounds.length,ok:(old.ok||0)+cur.ok,last:Date.now()};
-  cur.fin=1;save();render();if(S.adv)autoT=setTimeout(pick,S.adv*1000);
+  cur.goal=countDay();cur.fin=1;save();render();if(S.adv)autoT=setTimeout(pick,S.adv*1000);
 }
 $('opts').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||!cur||cur.picked!=null||cur.fin)return;
   const r=cur.rounds[cur.round];cur.picked=b.dataset.c;const right=cur.picked===r.c;
-  if(right)cur.ok++;
+  if(right){cur.ok++;combo++}else combo=0;
   const tk=tipKey(r.k,r.c);if(tk&&(!right||!cur.tips.length))cur.tips.push(tk);
   render();
   setTimeout(()=>{cur.round++;cur.picked=null;if(cur.round>=cur.rounds.length)finish();else{save();render()}},right?1000:1200);

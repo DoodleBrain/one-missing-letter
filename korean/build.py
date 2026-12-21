@@ -28,7 +28,7 @@ T['en'] = dict(
  desc='Free Hangul vocabulary game for English speakers: pick the one missing letter (jamo) in a Korean word. 6 levels, romanization, meanings and tips on the sounds English speakers confuse.',
  sub='한글 · Korean for English speakers', saved='Saved on this device',
  note='Levels 1–6 go roughly from beginner to advanced (about TOPIK 1–6; not an official word list). Meanings and tips have not been reviewed by a native speaker yet.',
- level='Level', rep='Rep', next='Next {n}s', nextTap='Next: tap', learned='Learned in level {l}: {k} / {t}',
+ level='Level', rep='Rep', next='Next {n}s', nextTap='Next: tap', learned='Learned in level {l}: {k} / {t}', today='Today {n} / {g}', streak='{n} days in a row', goal='Daily goal reached: {g} words today.', combo='{n} in a row',
  intro='Pick the missing Hangul letter in a Korean word. Each word is solved {n}×, then you see its meaning.',
  start='Start', round='Round {n}', ok='Correct', was='It was {c}', score='{a} / {b} correct',
  tipsHead='Sound tips for English speakers', listen='Listen', nextWord='Next word',
@@ -54,7 +54,7 @@ T['ru'] = dict(
  desc='Бесплатная игра для изучения корейских слов: выберите пропущенную букву хангыля. 6 уровней, романизация, значения и подсказки о звуках, которые путают русскоговорящие.',
  sub='한글 · Корейский для русскоговорящих', saved='Сохранено на этом устройстве',
  note='Уровни 1–6 — примерно от начального до продвинутого (≈ TOPIK 1–6; это не официальный список). Значения и подсказки ещё не проверены носителем языка.',
- level='Уровень', rep='Повтор', next='Далее {n} с', nextTap='Далее: нажать', learned='Выучено на уровне {l}: {k} / {t}',
+ level='Уровень', rep='Повтор', next='Далее {n} с', nextTap='Далее: нажать', learned='Выучено на уровне {l}: {k} / {t}', today='Сегодня {n} / {g}', streak='{n} дн. подряд', goal='Цель дня выполнена: {g} слов сегодня.', combo='{n} подряд',
  intro='Выберите пропущенную букву хангыля в корейском слове. Каждое слово решается {n}×, затем показывается значение.',
  start='Начать', round='Раунд {n}', ok='Верно', was='Правильно: {c}', score='Верно: {a} из {b}',
  tipsHead='Подсказки о звуках для русскоговорящих', listen='Слушать', nextWord='Следующее слово',
@@ -80,7 +80,7 @@ T['pl'] = dict(
  desc='Darmowa gra do nauki koreańskich słów: wybierz brakującą literę hangul. 6 poziomów, latynizacja, znaczenia i wskazówki o dźwiękach, które mylą Polakom.',
  sub='한글 · Koreański dla Polaków', saved='Zapisano na tym urządzeniu',
  note='Poziomy 1–6 to mniej więcej od początkującego do zaawansowanego (ok. TOPIK 1–6; nie jest to oficjalna lista). Znaczenia i wskazówki nie zostały jeszcze sprawdzone przez rodzimego użytkownika.',
- level='Poziom', rep='Powt.', next='Dalej {n} s', nextTap='Dalej: dotknij', learned='Opanowane na poziomie {l}: {k} / {t}',
+ level='Poziom', rep='Powt.', next='Dalej {n} s', nextTap='Dalej: dotknij', learned='Opanowane na poziomie {l}: {k} / {t}', today='Dziś {n} / {g}', streak='{n} dni z rzędu', goal='Cel dnia osiągnięty: {g} słów dzisiaj.', combo='{n} z rzędu',
  intro='Wybierz brakującą literę hangul w koreańskim słowie. Każde słowo rozwiązujesz {n}×, potem zobaczysz znaczenie.',
  start='Start', round='Runda {n}', ok='Dobrze', was='Poprawnie: {c}', score='Dobrze: {a} z {b}',
  tipsHead='Wskazówki dźwiękowe dla Polaków', listen='Posłuchaj', nextWord='Następne słowo',
@@ -106,7 +106,7 @@ T['fr'] = dict(
  desc='Jeu gratuit pour apprendre des mots coréens : trouvez la lettre hangul manquante. 6 niveaux, romanisation, traductions et conseils sur les sons que les francophones confondent.',
  sub='한글 · Le coréen pour francophones', saved='Enregistré sur cet appareil',
  note='Les niveaux 1 à 6 vont à peu près de débutant à avancé (≈ TOPIK 1–6 ; ce n’est pas une liste officielle). Les traductions et conseils n’ont pas encore été relus par un locuteur natif.',
- level='Niveau', rep='Rép.', next='Suite {n} s', nextTap='Suite : toucher', learned='Appris au niveau {l} : {k} / {t}',
+ level='Niveau', rep='Rép.', next='Suite {n} s', nextTap='Suite : toucher', learned='Appris au niveau {l} : {k} / {t}', today='Aujourd’hui {n} / {g}', streak='{n} jours d’affilée', goal='Objectif du jour atteint : {g} mots aujourd’hui.', combo='{n} d’affilée',
  intro='Trouvez la lettre hangul manquante dans un mot coréen. Chaque mot se résout {n}×, puis le sens s’affiche.',
  start='Commencer', round='Manche {n}', ok='Correct', was='C’était {c}', score='{a} / {b} correct(s)',
  tipsHead='Conseils de prononciation pour francophones', listen='Écouter', nextWord='Mot suivant',
@@ -191,7 +191,7 @@ def seo(code, L):
 tpl = (d / 'template.html').read_text()
 for code, L in T.items():
     W = {l: [dict(k=f[0], r=f[1], e=f[COLS[code]]) for f in ws] for l, ws in words.items()}
-    keys = ['lang','level','rep','next','nextTap','learned','intro','start','round','ok','was','score','tipsHead','listen','nextWord','tips']
+    keys = ['lang','level','rep','next','nextTap','learned','intro','start','round','ok','was','score','tipsHead','listen','nextWord','tips','today','streak','goal','combo']
     js = {k: L[k] for k in keys}
     js['guide'] = GUIDE[code]
     out = (tpl.replace('/*LANG*/', L['lang']).replace('/*TITLE*/', L['title']).replace('/*DESC*/', L['desc'])
