@@ -25,7 +25,16 @@ for(const [f,site] of pages){
   await p.click('#native button:nth-child(2)');const t2=await p.$$eval('#target a',a=>a.map(x=>x.getAttribute('href')));
   await p.click('#native button:nth-child(3)');const t3=await p.$$eval('#target a',a=>a.map(x=>x.getAttribute('href')));
   await p.click('#lsw');const lang=await p.evaluate(()=>document.documentElement.lang);
-  const ok=t1.includes('korean-for-english/')&&t1.includes('polish/?ui=en')&&t2.join()==='polish/?ui=ko'&&t3.join()==='korean-for-russian/'&&lang==='ko'&&!errs.length;
+  const ok=t1.includes('korean-for-english/')&&t1.includes('polish/?ui=en')&&t2.join()==='hanja/,polish/?ui=ko'&&t3.join()==='korean-for-russian/'&&lang==='ko'&&!errs.length;
   console.log(ok?'PASS':'FAIL','index.html (landing)',ok?'':JSON.stringify({t1,t2,t3,lang,errs}));if(!ok)fail++}
  catch(e){fail++;console.log('FAIL landing',e.message)}}
+// hanja page: play one character through its three steps and reach the reveal
+{const p=await (await b.newContext({viewport:{width:360,height:740}})).newPage();const errs=[];
+ p.on('pageerror',e=>errs.push(e.message));await p.route('https://gc.zgo.at/**',r=>r.abort());
+ try{await p.goto('file://'+path.join(root,'hanja/index.html'));await p.waitForTimeout(300);
+  for(const lv of ['0','3']){await p.selectOption('#lv',lv);await p.click('#go');
+   for(let k=0;k<3;k++){await p.click('#opts button[data-r="1"]');await p.waitForTimeout(1200)}
+   if(!(await p.$('#next')))throw new Error('no reveal at level '+lv)}
+  const ok=!errs.length;console.log(ok?'PASS':'FAIL','hanja/index.html',ok?'':errs.join(' | '));if(!ok)fail++}
+ catch(e){fail++;console.log('FAIL hanja',e.message,errs.join(' | '))}}
 await b.close();process.exit(fail?1:0)})();
