@@ -53,6 +53,7 @@ button,select{font:inherit;color:inherit;border:0;cursor:pointer;border-radius:1
 .opts.t{grid-template-columns:repeat(2,minmax(0,1fr))}
 .opts button{background:var(--key);min-height:68px;font-size:38px;box-shadow:0 1px 0 #0002;border:2px solid transparent}
 .opts.t button{font-size:18px;min-height:54px}
+.goal{font-weight:700;color:var(--ok);margin:4px 0}
 .opts button.ok{background:var(--ok);color:var(--bg)}.opts button.no{background:var(--acc);color:#fff}
 .opts button:focus-visible{border-color:var(--acc);outline:0}
 .rev{width:100%;max-width:440px;text-align:left;font-size:15px;line-height:1.6}
@@ -81,6 +82,7 @@ a{color:inherit}
   <section id="stage" aria-live="polite"></section>
   <div class="foot"><div id="learned"></div><div class="note">이 기기에 저장돼요</div></div>
   <div class="bar"><i id="prog" style="width:0"></i></div>
+  <div id="today" class="note" style="margin-top:6px"></div>
   <p class="note">기초 단계는 두 부품으로 나눌 수 없는 통글자(日, 山 같은)를 훈음 고르기와 글자 고르기로 반복해요. 1~3단계는 중학교용, 4~6단계는 고등학교용 두 부품 글자예요(중학교용 먼저, 각각 획수 순서). 중·고 구분과 훈음은 교육부 목록을 정리한 위키낱말사전을 따랐고, 부수는 강희자전 214부수예요. 상형·지사·회의는 교과서에 자주 나오는 예만, 형성은 부수가 뜻 부분이고 다른 부품의 음이 글자 음과 같거나 운이 같을 때만 표시해요. 그래서 표시가 없는 형성자도 있어요. 글자 모양 나누기는 중국어 자료(Make Me a Hanzi)를 바탕으로 했어요.</p>
   <p class="note"><a href="../">← 모든 언어</a> · 데이터: 위키낱말사전(CC BY-SA), Unicode Unihan, Make Me a Hanzi (LGPL) · <a href="https://github.com/doodlebrain/one-missing-letter/blob/main/hanja/NOTICE.md">출처</a></p>
   <section class="about">
@@ -107,6 +109,15 @@ const ADV=[0,2,3,5];
 let S={lv:0,log:{},adv:2};
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.log)S={...S,...s}}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const GOAL=10;
+const dkey=(t=new Date())=>`${t.getFullYear()}-${t.getMonth()+1}-${t.getDate()}`;
+const todayN=()=>S.day&&S.day.d===dkey()?S.day.n:0;
+function countDay(){
+  const d=dkey(),y=new Date();y.setDate(y.getDate()-1);
+  if(!S.day||S.day.d!==d){S.streak=(S.day&&S.day.d===dkey(y))?(S.streak||1)+1:1;S.day={d,n:0}}
+  S.day.n++;return S.day.n===GOAL;
+}
+let combo=0;
 let cur=null,lock=false,autoT=0;
 
 function hun(o){return `${o.h} ${o.r}`}
@@ -182,6 +193,7 @@ function addOpt(html,right,fill){
   const b=document.createElement('button');b.innerHTML=html;b.dataset.r=right?1:0;
   b.onclick=()=>{if(lock)return;lock=true;
     const all=[...$('opts').children];
+    combo=right?combo+1:0;
     if(right)b.classList.add('ok');else{b.classList.add('no');all.find(x=>x.dataset.r==='1').classList.add('ok');cur.wrong++}
     if(fill)fill(right);
     setTimeout(()=>{cur.i++;if(cur.i>=cur.steps.length)cur.steps.push('done');render()},right?1000:1500);
@@ -190,7 +202,7 @@ function addOpt(html,right,fill){
 }
 function reveal(){
   const o=cur.o,st=$('stage');
-  const L=S.log[o.c]||{n:0,w:0};L.n++;L.w=Math.max(0,(L.w||0)+(cur.wrong?1:-1));L.t=Date.now();S.log[o.c]=L;save();
+  const L=S.log[o.c]||{n:0,w:0};L.n++;L.w=Math.max(0,(L.w||0)+(cur.wrong?1:-1));L.t=Date.now();S.log[o.c]=L;const goal=countDay();save();
   const type=o.t;
   let parts='';
   if(S.lv===0&&!LV[0].includes(o))parts+=`<p><b>1단계 미리보기</b> 배운 기초 글자 ${o.p.filter(learnedBasic).map(p=>base(p)).join(', ')}이(가) 들어 있어요</p>`;
@@ -199,12 +211,14 @@ function reveal(){
   let role='';
   if(o.t==='형성')role=`<p><b>뜻 부분</b> ${pname(o.se)} · <b>소리 부분</b> ${pname(o.ph)}${BY[o.ph]?` → ${o.c}(${o.r})`:''}</p>`;
   st.innerHTML=`<span class="big hz">${o.c}</span><p class="cue">${hun(o)}${type?`<span class="tag">${type}</span>`:''}<small>${o.sc==='중'?'중학교':'고등학교'} · ${o.s}획${cur.wrong?' · 틀린 문제가 있어서 다시 나올 수 있어요':''}</small></p>
+    ${goal?`<p class="goal">오늘 목표 달성: 한자 ${GOAL}개</p>`:''}${combo>=5?`<p class="goal">${combo}번 연속 정답</p>`:''}
     <div class="rev"><p><b>부수</b> ${o.rad}</p>${parts}${role}${o.alt?`<p><b>다른 음</b> ${o.alt}</p>`:''}</div><button class="go" id="next">다음 한자</button>`;
   $('next').onclick=()=>start(nextChar());
   const a=ADV[S.adv];if(a)autoT=setTimeout(()=>start(nextChar()),a*1000+1500);
   foot();
 }
 function foot(){
+  {const n=todayN(),k=n?(S.streak||1):0;$('today').textContent=`오늘 ${n} / ${GOAL}`+(k>1?` · ${k}일 연속`:'')}
   const lv=LV[S.lv],n=lv.filter(o=>S.log[o.c]).length;
   $('learned').textContent=`${LVNAME(S.lv)} 학습: ${n} / ${lv.length}`;
   $('prog').style.width=(n/lv.length*100)+'%';
