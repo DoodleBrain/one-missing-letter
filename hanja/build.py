@@ -74,6 +74,10 @@ def classify(o):
                 return '형성', ph, se
     return '', '', ''
 
+# 상형·지사 characters are taught as whole characters in Korean textbooks: do not split them.
+for o in chars:
+    if o['c'] in PICTO or o['c'] in INDIC:
+        o['op'], o['p'] = '', []
 order = sorted(chars, key=lambda o: (TB[o['c']]['school'] != '중', o['s'] or 99, o['r'], o['c']))
 H = []
 for o in order:

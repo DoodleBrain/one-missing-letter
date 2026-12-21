@@ -132,7 +132,19 @@ function hunOpts(o){
   return shuffle([o,...near]);
 }
 
+// 기초 level: after every 4 basic characters, one level-1 character built from basic characters already learned
+const BASIC_SET=new Set(LV[0].map(o=>o.c));
+const VAR={'亻':'人','氵':'水','扌':'手','忄':'心','⺗':'心','灬':'火','刂':'刀','礻':'示','衤':'衣','犭':'犬','糹':'糸','釒':'金','飠':'食','艹':'艸','王':'玉','⺮':'竹','罒':'网','耂':'老','攵':'攴','爫':'爪','⺼':'肉'};
+const base=x=>VAR[x]||x;
+const learnedBasic=x=>BASIC_SET.has(base(x))&&S.log[base(x)];
+function pickL1(){
+  const some=LV[1].filter(x=>!S.log[x.c]&&x.p.some(learnedBasic));
+  const all=some.filter(x=>x.p.every(learnedBasic));
+  return all.length?rnd(all):some.length?rnd(some):null;
+}
+function usesOf(o){return LV[1].filter(x=>x.p.some(p=>base(p)===o.c)).slice(0,4)}
 function nextChar(){
+  if(S.lv===0){if((S.mix||0)>=4){const x=pickL1();if(x){S.mix=0;save();return x}}S.mix=(S.mix||0)+1;save()}
   const lv=LV[S.lv];
   const seen=lv.filter(o=>S.log[o.c]);
   const weak=seen.filter(o=>S.log[o.c].w>0);
@@ -181,7 +193,9 @@ function reveal(){
   const L=S.log[o.c]||{n:0,w:0};L.n++;L.w=Math.max(0,(L.w||0)+(cur.wrong?1:-1));L.t=Date.now();S.log[o.c]=L;save();
   const type=o.t;
   let parts='';
-  if(o.p.length===2)parts=`<p><b>부품</b> ${pname(o.p[0])} + ${pname(o.p[1])}</p>`;
+  if(S.lv===0&&!LV[0].includes(o))parts+=`<p><b>1단계 미리보기</b> 배운 기초 글자 ${o.p.filter(learnedBasic).map(p=>base(p)).join(', ')}이(가) 들어 있어요</p>`;
+  if(LV[0].includes(o)){const u=usesOf(o);if(u.length)parts+=`<p><b>이 글자가 들어간 1단계 한자</b> ${u.map(x=>`${x.c}(${x.h} ${x.r})`).join(' · ')}</p>`}
+  if(o.p.length===2)parts+=`<p><b>부품</b> ${pname(o.p[0])} + ${pname(o.p[1])}</p>`;
   let role='';
   if(o.t==='형성')role=`<p><b>뜻 부분</b> ${pname(o.se)} · <b>소리 부분</b> ${pname(o.ph)}${BY[o.ph]?` → ${o.c}(${o.r})`:''}</p>`;
   st.innerHTML=`<span class="big hz">${o.c}</span><p class="cue">${hun(o)}${type?`<span class="tag">${type}</span>`:''}<small>${o.sc==='중'?'중학교':'고등학교'} · ${o.s}획${cur.wrong?' · 틀린 문제가 있어서 다시 나올 수 있어요':''}</small></p>
