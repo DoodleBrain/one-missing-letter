@@ -21,6 +21,7 @@ for(const [f,site] of pages){
  p.on('pageerror',e=>errs.push(e.message));
  await p.route('https://gc.zgo.at/**',r=>r.abort());
  try{await p.goto('file://'+path.join(root,'index.html'));await p.waitForTimeout(300);
+  const has=async()=>p.$$eval('#target button',a=>a.map(x=>x.textContent));
   const href=()=>p.$eval('#start',x=>x.getAttribute('href'));const nth=(box,i)=>p.click(`#${box} button:nth-child(${i})`);
   const t1=await href();await nth('target',3);const t2=await href();
   await nth('native',2);const t3=await href();const lang=await p.evaluate(()=>document.documentElement.lang);
@@ -28,4 +29,13 @@ for(const [f,site] of pages){
   const ok=t1==='korean-for-english/'&&t2==='italian-for-english/'&&t3==='italian-for-korean/'&&t4==='korean-for-russian/'&&lang==='ko'&&!errs.length;
   console.log(ok?'PASS':'FAIL','index.html (landing)',ok?'':JSON.stringify({t1,t2,t3,t4,lang,errs}));if(!ok)fail++}
  catch(e){fail++;console.log('FAIL landing',e.message)}}
+// hanja page: play one character through its three steps and reach the reveal
+{const p=await (await b.newContext({viewport:{width:360,height:740}})).newPage();const errs=[];
+ p.on('pageerror',e=>errs.push(e.message));await p.route('https://gc.zgo.at/**',r=>r.abort());
+ try{await p.goto('file://'+path.join(root,'hanja/index.html'));await p.waitForTimeout(300);
+  for(const lv of ['0','3']){await p.selectOption('#lv',lv);await p.click('#go');
+   for(let k=0;k<3;k++){await p.click('#opts button[data-r="1"]');await p.waitForTimeout(1200)}
+   if(!(await p.$('#next')))throw new Error('no reveal at level '+lv)}
+  const ok=!errs.length;console.log(ok?'PASS':'FAIL','hanja/index.html',ok?'':errs.join(' | '));if(!ok)fail++}
+ catch(e){fail++;console.log('FAIL hanja',e.message,errs.join(' | '))}}
 await b.close();process.exit(fail?1:0)})();
