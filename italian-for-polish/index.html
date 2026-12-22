@@ -17,7 +17,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#fff,#161314);--ink:light-dark(#1b1416,#f6efef);--soft:light-dark(#f3eded,#2a2224);--key:light-dark(#fff,#221b1d);--acc:#dc143c;--ok:light-dark(#0a7a5a,#4fd6a8)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,'Segoe UI','Noto Sans KR',sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
-main{max-width:560px;margin:0 auto;padding:10px 12px 72px;display:flex;flex-direction:column;gap:8px}
+main{max-width:560px;margin:0 auto;padding:8px 12px 72px;display:flex;flex-direction:column;gap:8px}
 header{display:flex;flex-direction:column;gap:0}
 h1{font:600 clamp(18px,5vw,22px)/1.1 system-ui,sans-serif;margin:0}
 button,select{font:inherit;color:inherit;border:0;cursor:pointer;border-radius:12px}
@@ -54,6 +54,12 @@ button,select{font:inherit;color:inherit;border:0;cursor:pointer;border-radius:1
 .foot{display:flex;justify-content:space-between;gap:10px;font-size:14px}
 .bar{height:8px;background:var(--soft);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
 a{color:inherit}
+/* one screen: the play area fills the phone screen, notes sit below it */
+.play{min-height:calc(100vh - 16px);min-height:calc(100svh - 16px);display:flex;flex-direction:column;gap:6px}
+.play #stage{flex:1;min-height:0;gap:8px;padding:10px}
+.play .tips{font-size:13px;line-height:1.4;padding-top:6px}.play .tips p{margin:0 0 3px}
+.play .foot{font-size:13px}
+.play header{position:relative}#today{position:absolute;right:0;top:0;text-align:right;max-width:45%;line-height:1.3}h1{padding-right:40%}
 .it{display:flex;justify-content:center;max-width:100%;font-weight:700;gap:2px;line-height:1.3}
 .it b{min-width:.62em;text-align:center}.it b.blank{border-bottom:4px solid var(--acc);min-width:.8em;margin:0 2px}
 .it b.ok{background:var(--ok);color:var(--bg);border-radius:6px;padding:0 3px}.it b.no{background:var(--acc);color:#fff;border-radius:6px;padding:0 3px}
@@ -63,13 +69,15 @@ a{color:inherit}
 </head>
 <body>
 <main>
-  <header><h1>One Missing Letter</h1><span class="note">Włoski · dla mówiących po polsku</span></header>
+  <div class="play">
+  <header><h1>One Missing Letter</h1><span class="note">Włoski · dla mówiących po polsku</span><div id="today" class="note"></div></header>
   <div class="setb"><select id="lvls" class="lvsel" aria-label="Level"></select><button class="ghost" id="rep"></button><button class="ghost" id="adv"></button></div>
   <section id="stage" aria-live="polite"></section>
   <div class="opts" id="opts" hidden></div>
-  <div class="foot"><div id="learned"></div><div class="note">Zapisane na tym urządzeniu</div></div>
+  <div class="foot"><div id="learned"></div></div>
   <div class="bar"><i id="prog" style="width:0"></i></div>
-  <div id="today" class="note" style="margin-top:6px"></div>
+  </div>
+  <p class="note">Zapisane na tym urządzeniu</p>
   <p class="note">Słowa, tłumaczenia i wskazówki napisała AI; nie sprawdził ich native speaker. Poziomy są orientacyjne.</p>
   <p class="note"><a href="../italian-for-korean/">한국어</a> · <a href="../italian-for-polish/">Polski</a> · <a href="../italian-for-english/">English</a> · <a href="../">← Wszystkie języki</a></p>
 </main>

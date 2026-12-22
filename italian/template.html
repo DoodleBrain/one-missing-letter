@@ -17,13 +17,15 @@
 </head>
 <body>
 <main>
-  <header><h1>One Missing Letter</h1><span class="note">/*SUB*/</span></header>
+  <div class="play">
+  <header><h1>One Missing Letter</h1><span class="note">/*SUB*/</span><div id="today" class="note"></div></header>
   <div class="setb"><select id="lvls" class="lvsel" aria-label="Level"></select><button class="ghost" id="rep"></button><button class="ghost" id="adv"></button></div>
   <section id="stage" aria-live="polite"></section>
   <div class="opts" id="opts" hidden></div>
-  <div class="foot"><div id="learned"></div><div class="note">/*SAVED*/</div></div>
+  <div class="foot"><div id="learned"></div></div>
   <div class="bar"><i id="prog" style="width:0"></i></div>
-  <div id="today" class="note" style="margin-top:6px"></div>
+  </div>
+  <p class="note">/*SAVED*/</p>
   <p class="note">/*NOTE*/</p>
   <p class="note">/*LINKS*/</p>
 </main>
