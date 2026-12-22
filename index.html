@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>One Missing Letter · Calm language learning game: Korean &amp; Polish</title>
-<meta name="description" content="Free, stress-free language learning game for children and adults: one letter is missing from each word and you pick it. Learn Korean (Hangul) or Polish. 언어 학습 게임, 스트레스 없이.">
-<meta name="keywords" content="language learning, learn Korean, learn Polish, stress-free learning, for children, for adults, word game, memory game, Hangul, 언어 학습, 한국어, 폴란드어, 스트레스 없는 공부">
+<title>One Missing Letter · Calm language learning game: Korean, Polish &amp; Italian</title>
+<meta name="description" content="Free, stress-free language learning game for children and adults: one letter is missing from each word and you pick it. Learn Korean (Hangul), Polish or Italian. 언어 학습 게임, 스트레스 없이.">
+<meta name="keywords" content="language learning, learn Korean, learn Polish, learn Italian, stress-free learning, for children, for adults, word game, memory game, Hangul, 언어 학습, 한국어, 폴란드어, 스트레스 없는 공부">
 <meta name="theme-color" content="#dc143c">
 <link rel="canonical" href="https://doodlebrain.github.io/one-missing-letter/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="One Missing Letter · Calm language learning game">
-<meta property="og:description" content="Pick the one missing letter. Learn Korean or Polish in short, stress-free sessions. Free, no sign-up.">
+<meta property="og:description" content="Pick the one missing letter. Learn Korean, Polish or Italian in short, stress-free sessions. Free, no sign-up.">
 <meta property="og:url" content="https://doodlebrain.github.io/one-missing-letter/">
 <meta property="og:site_name" content="One Missing Letter">
 <meta property="og:image" content="https://doodlebrain.github.io/one-missing-letter/icon-512.png">
@@ -18,7 +18,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"One Missing Letter","url":"https://doodlebrain.github.io/one-missing-letter/","description":"A free, calm language learning game: pick the one missing letter of a word. Learn Korean or Polish.","inLanguage":["en","ko"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"One Missing Letter","url":"https://doodlebrain.github.io/one-missing-letter/","description":"A free, calm language learning game: pick the one missing letter of a word. Learn Korean, Polish or Italian.","inLanguage":["en","ko"]}</script>
 <script data-goatcounter="https://doodlebrain.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#161314);--ink:light-dark(#1b1416,#f6efef);--soft:light-dark(#f3eded,#2a2224);--key:light-dark(#fff,#221b1d);--acc:#dc143c}
@@ -30,7 +30,6 @@ header{display:flex;align-items:center;gap:12px}
 header img{width:44px;height:44px;border-radius:10px;flex:none}
 h1{font-size:clamp(22px,6vw,28px);line-height:1.15;margin:0}
 .tag{margin:2px 0 0;opacity:.75;font-size:14px}
-.lsw{margin-left:auto;flex:none;font:inherit;font-size:13px;min-height:36px;padding:0 12px;border-radius:12px;border:2px solid var(--ink);background:transparent;color:inherit;cursor:pointer}
 h2{font-size:18px;margin:0 0 6px;line-height:1.3}
 .card{background:var(--soft);border-radius:18px;padding:16px}
 .pick{border-top:5px solid var(--acc)}
@@ -42,7 +41,12 @@ h2{font-size:18px;margin:0 0 6px;line-height:1.3}
 .go a{display:block;text-decoration:none;color:inherit;background:var(--key);border-radius:14px;padding:12px 14px;border:2px solid transparent}
 .go a:hover,.go a:focus-visible{border-color:var(--acc);outline:0}
 .go b{display:block;font-size:17px}.go span{font-size:13px;opacity:.75}
-.soon{font-size:13px;opacity:.75;margin:10px 0 0}
+summary{cursor:pointer;font-weight:700;font-size:17px;min-height:32px}
+details[open] summary{margin-bottom:8px}
+.lab2{font-size:15px;margin:0}
+.desc{font-size:13px;opacity:.75;margin:0 0 10px;min-height:1.6em}
+.start{display:flex;align-items:center;justify-content:center;min-height:58px;border-radius:16px;background:var(--acc);color:#fff;font-weight:700;font-size:20px;text-decoration:none}
+.start:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .steps{display:grid;gap:10px;margin:8px 0 0;padding:0;list-style:none;counter-reset:s}
 .steps li{display:flex;gap:12px;align-items:flex-start;counter-increment:s}
 .steps li:before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#fff;font-weight:700;display:grid;place-items:center;font-size:14px;margin-top:2px}
@@ -61,9 +65,8 @@ a{color:inherit}
     <img src="favicon.svg" alt="" width="44" height="44">
     <div>
       <h1>One Missing Letter</h1>
-      <p class="tag"><span class="en">Learn a language one missing letter at a time.</span><span class="ko">빠진 글자 하나씩, 언어를 배워요.</span></p>
+      <p class="tag" id="tag"></p>
     </div>
-    <button class="lsw" id="lsw" aria-label="Switch page language">한국어 / EN</button>
   </header>
 
   <section class="card" id="cont" hidden>
@@ -72,59 +75,68 @@ a{color:inherit}
   </section>
 
   <section class="card pick" aria-labelledby="pk">
-    <h2 id="pk"><span class="en">Pick your languages</span><span class="ko">언어를 골라 주세요</span></h2>
-    <p class="lab"><span class="en">1. I speak…</span><span class="ko">1. 내 모국어</span></p>
-    <div class="row" id="native" role="group" aria-label="Native language"></div>
-    <p class="lab"><span class="en">2. I want to learn… (tap to start)</span><span class="ko">2. 배우고 싶은 언어 (눌러서 시작)</span></p>
-    <div class="go" id="target"></div>
-    <p class="soon"><span class="en"><b>Planned, no dates:</b> German→Korean, Spanish→Korean, Italian→Korean, Korean→English, Korean→German, Korean→French, Korean→Spanish, Korean→Italian, Russian→Polish, Ukrainian→Polish.</span><span class="ko"><b>계획 중(날짜 없음):</b> 독일어→한국어, 스페인어→한국어, 이탈리아어→한국어, 한국어→영어, 한국어→독일어, 한국어→프랑스어, 한국어→스페인어, 한국어→이탈리아어, 러시아어→폴란드어, 우크라이나어→폴란드어.</span></p>
+    <h2 id="pk" class="lab2"></h2>
+    <div class="row" id="native" role="group" aria-labelledby="pk"></div>
+    <h2 id="lt" class="lab2"></h2>
+    <div class="row" id="target" role="group" aria-labelledby="lt"></div>
+    <p class="desc" id="desc"></p>
+    <a class="start" id="start" href="#"></a>
   </section>
 
-  <section class="card" aria-labelledby="how">
-    <h2 id="how"><span class="en">How it works</span><span class="ko">이렇게 해요</span></h2>
+  <details class="card"><summary><span class="en">How it works</span><span class="ko">이렇게 해요</span></summary>
     <ol class="steps">
       <li><div><span class="en">A word appears with one letter missing, like <span class="demo"><i>k</i><i class="b">?</i><i>t</i></span></span><span class="ko">글자 하나가 빠진 단어가 나와요. 예: <span class="demo"><i>k</i><i class="b">?</i><i>t</i></span></span></div></li>
       <li><div><span class="en">Pick the missing letter. The same word comes <b>three times</b> in a row, each time with a letter missing.</span><span class="ko">빠진 글자를 골라요. 같은 단어가 <b>세 번 연속</b>으로 나오고, 매번 글자 하나가 비어 있어요.</span></div></li>
       <li><div><span class="en">After the third time you see the meaning, pronunciation help and notes about the word.</span><span class="ko">세 번째가 끝나면 뜻, 발음 안내, 단어에 대한 설명을 보여줘요.</span></div></li>
     </ol>
     <p class="fine" style="margin-top:10px"><span class="en">No countdown timer. Short sessions fit the little gaps in a day. Levels go from easy everyday words up to harder vocabulary, so children can try the first levels and adults can keep climbing.</span><span class="ko">제한 시간 카운트다운이 없어요. 하루의 짧은 틈에 맞는 짧은 판이에요. 쉬운 일상 단어부터 어려운 단어까지 단계가 있어서, 어린이는 앞 단계를, 성인은 뒤 단계까지 해볼 수 있어요.</span></p>
-  </section>
+  </details>
 
-  <section class="card" aria-labelledby="why">
-    <h2 id="why"><span class="en">Why I made this</span><span class="ko">왜 만들었나요</span></h2>
+  <details class="card"><summary><span class="en">Why I made this</span><span class="ko">왜 만들었나요</span></summary>
     <p class="en">I am learning Polish and wanted something to do in the small gaps of a day (waiting, commuting) that is calm and repetitive, not another news feed. My hunch is that holding short strings in memory, the way you hold a one-time code until you type it, is good mental exercise. This is only a hunch, not a proven method. So I turned it into a word game with no countdown timer and no ads. When it worked for Polish, I built the same game for learning Korean.</p>
     <p class="ko">저는 폴란드어를 공부하고 있고, 하루 중 기다리는 짧은 틈에 뉴스 대신 조용히 반복할 거리가 필요했어요. 일회용 인증번호를 입력할 때까지 외우듯 짧은 글자를 기억해 두는 일이 좋은 두뇌 운동이라는 게 제 생각이에요. 검증된 방법은 아니고 그냥 제 감이에요. 그래서 카운트다운과 광고 없는 단어 게임으로 만들었고, 폴란드어에서 해볼 만해서 같은 방식의 한국어 학습 게임도 만들었어요.</p>
-  </section>
+  </details>
 
-  <section class="card" aria-labelledby="gt">
-    <h2 id="gt"><span class="en">Good to know</span><span class="ko">알아 두세요</span></h2>
+  <details class="card"><summary><span class="en">Good to know</span><span class="ko">알아 두세요</span></summary>
+    <p class="fine"><span class="en"><b>Planned, no dates:</b> German→Korean, Spanish→Korean, Italian→Korean, Korean→English, Korean→German, Korean→French, Korean→Spanish, Russian→Polish, Ukrainian→Polish.</span><span class="ko"><b>계획 중(날짜 없음):</b> 독일어→한국어, 스페인어→한국어, 이탈리아어→한국어, 한국어→영어, 한국어→독일어, 한국어→프랑스어, 한국어→스페인어, 러시아어→폴란드어, 우크라이나어→폴란드어.</span></p>
     <ul class="fine">
       <li><span class="en">Free, no sign-up, no ads. Your progress is saved on your own device, so clearing the browser's data resets it.</span><span class="ko">무료이고, 가입도 광고도 없어요. 진행 상황은 내 기기에만 저장돼서 브라우저 데이터를 지우면 초기화돼요.</span></li>
       <li><span class="en">The word lists, meanings, pronunciation guides and tips have not been reviewed by native speakers yet. Levels are rough estimates, not an official exam list.</span><span class="ko">단어 목록, 뜻, 발음 안내, 팁은 아직 원어민이 검수하지 않았어요. 레벨은 대략적인 추정이고 공식 시험 기준이 아니에요.</span></li>
       <li><span class="en">Found a mistake or have an idea? Use the Feedback button at the bottom right. It opens a pre-filled GitHub issue.</span><span class="ko">틀린 곳이나 아이디어가 있으면 오른쪽 아래 Feedback 버튼을 눌러 주세요. GitHub 이슈가 미리 채워져 열려요.</span></li>
       <li><span class="en">Visits are counted anonymously with GoatCounter, without cookies.</span><span class="ko">방문 수는 GoatCounter로 쿠키 없이 익명으로 세요.</span></li>
     </ul>
-  </section>
+  </details>
 
   <footer>One Missing Letter · <a href="https://github.com/doodlebrain/one-missing-letter">GitHub</a></footer>
 </main>
 <script>
 const NAT=[['en','English'],['ko','한국어'],['ru','Русский'],['pl','Polski'],['fr','Français']];
+// native language -> [target id, label, short description, link]
 const T={
- en:[['Korean','한국어','Hangul vocabulary · 181 words · 6 levels','korean-for-english/'],['Polish','폴란드어','A1–C2 · phrases, sentences, grammar','polish/?ui=en']],
- ko:[['Polish (폴란드어)','','A1–C2 · 구문 · 문장 · 문법 탭 (UI: 한국어)','polish/?ui=ko']],
- ru:[['Корейский','한국어','Хангыль · 181 слово · 6 уровней','korean-for-russian/']],
- pl:[['Koreański','한국어','Hangul · 181 słów · 6 poziomów','korean-for-polish/']],
- fr:[['Coréen','한국어','Hangul · 181 mots · 6 niveaux','korean-for-french/']]
+ en:[['ko','Korean','Hangul · 181 words · 6 levels','korean-for-english/'],['pl','Polish','A1–C2 · words, phrases, sentences, grammar','polish/?ui=en'],['it','Italian','180 words · 6 levels · sound tips','italian-for-english/']],
+ ko:[['pl','폴란드어','A1–C2 · 단어 · 구문 · 문장 · 문법','polish/?ui=ko'],['it','이탈리아어','단어 180개 · 6단계 · 한글 발음','italian-for-korean/']],
+ ru:[['ko','Корейский','Хангыль · 181 слово · 6 уровней','korean-for-russian/']],
+ pl:[['ko','Koreański','Hangul · 181 słów · 6 poziomów','korean-for-polish/'],['it','Włoski','180 słów · 6 poziomów · wskazówki wymowy','italian-for-polish/']],
+ fr:[['ko','Coréen','Hangul · 181 mots · 6 niveaux','korean-for-french/']]
+};
+const UI={
+ en:['1. I speak','2. I want to learn','Start','Learn a language one missing letter at a time.'],
+ ko:['1. 사용 언어','2. 배울 언어','시작','빠진 글자 하나씩, 언어를 배워요.'],
+ ru:['1. Мой язык','2. Хочу учить','Начать','Учите язык по одной пропущенной букве.'],
+ pl:['1. Mój język','2. Chcę się uczyć','Start','Ucz się języka, uzupełniając po jednej literze.'],
+ fr:['1. Ma langue','2. Je veux apprendre','Commencer','Apprenez une langue, une lettre à la fois.']
 };
 const $=id=>document.getElementById(id);
-let nat='en';
-function setPage(l){document.documentElement.dataset.l=l;document.documentElement.lang=l;try{localStorage.setItem('oml-home-l',l)}catch(e){}}
+let nat='en',tgt='ko';
+const keep=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+function chip(box,label,on,fn){const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-pressed',on);b.onclick=fn;$(box).appendChild(b)}
 function draw(){
-  $('native').innerHTML='';
-  for(const [k,n] of NAT){const b=document.createElement('button');b.textContent=n;b.setAttribute('aria-pressed',k===nat);b.onclick=()=>{nat=k;try{localStorage.setItem('oml-home-n',k)}catch(e){}draw()};$('native').appendChild(b)}
-  $('target').innerHTML='';
-  for(const [n,k,d,u] of T[nat]){const a=document.createElement('a');a.href=u;a.innerHTML='<b></b><span></span>';a.firstChild.textContent=n+(k?' · '+k:'');a.lastChild.textContent=d;$('target').appendChild(a)}
+  const list=T[nat];if(!list.some(x=>x[0]===tgt))tgt=list[0][0];
+  const l=nat==='ko'?'ko':'en';document.documentElement.dataset.l=l;document.documentElement.lang=nat;
+  const [a,b,go,tag]=UI[nat];$('pk').textContent=a;$('lt').textContent=b;$('tag').textContent=tag;
+  $('native').innerHTML='';for(const [k,n] of NAT)chip('native',n,k===nat,()=>{nat=k;keep('oml-home-n',k);draw();$('native').querySelector('[aria-pressed=true]').focus()});
+  $('target').innerHTML='';for(const [k,n] of list)chip('target',n,k===tgt,()=>{tgt=k;keep('oml-home-t',k);draw();$('target').querySelector('[aria-pressed=true]').focus()});
+  const cur=list.find(x=>x[0]===tgt);$('desc').textContent=cur[2];$('start').href=cur[3];$('start').textContent=go+' →';
 }
 // "Continue" card: reads each game's saved progress from this device only
 function drawCont(){
@@ -138,16 +150,19 @@ function drawCont(){
     const alive=s.day&&(s.day.d===today||s.day.d===`${y.getFullYear()}-${y.getMonth()+1}-${y.getDate()}`);
     add(`korean-for-${dir}/`,name,`Level ${s.lv} · Today ${n} / 10`+(k&&alive?` · ${k} days in a row`:''),`${s.lv}단계 · 오늘 ${n} / 10`+(k&&alive?` · ${k}일 연속`:''));
   }
+  for(const [code,dir,name] of [['ko','korean','이탈리아어'],['pl','polish','Włoski · Polski'],['en','english','Italian · English']]){
+    const s=read('omli-'+code);if(!s||!s.log||!Object.keys(s.log).length&&!s.cur)continue;
+    const n=s.day&&s.day.d===today?s.day.n:0;
+    add(`italian-for-${dir}/`,name,`Level ${s.lv} · Today ${n} / 10`,`${s.lv}단계 · 오늘 ${n} / 10`);
+  }
   if(read('wordgap-pl-en'))add('polish/','Polish · 폴란드어','Pick up where you stopped','하던 곳에서 이어서');
   $('cont').hidden=!list.children.length;
 }
 (function init(){
   drawCont();addEventListener('pageshow',drawCont);
-  let l=null,n=null;try{l=localStorage.getItem('oml-home-l');n=localStorage.getItem('oml-home-n')}catch(e){}
+  let n=null,t=null;try{n=localStorage.getItem('oml-home-n');t=localStorage.getItem('oml-home-t')}catch(e){}
   const bl=(navigator.language||'en').slice(0,2);
-  setPage(l||(bl==='ko'?'ko':'en'));
-  nat=T[n]?n:(T[bl]?bl:'en');
-  $('lsw').onclick=()=>setPage(document.documentElement.dataset.l==='ko'?'en':'ko');
+  nat=T[n]?n:(T[bl]?bl:'en');if(t)tgt=t;
   draw();
 })();
 </script>
