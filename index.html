@@ -66,6 +66,11 @@ a{color:inherit}
     <button class="lsw" id="lsw" aria-label="Switch page language">한국어 / EN</button>
   </header>
 
+  <section class="card" id="cont" hidden>
+    <h2><span class="en">Continue</span><span class="ko">이어하기</span></h2>
+    <div class="go" id="contlist"></div>
+  </section>
+
   <section class="card pick" aria-labelledby="pk">
     <h2 id="pk"><span class="en">Pick your languages</span><span class="ko">언어를 골라 주세요</span></h2>
     <p class="lab"><span class="en">1. I speak…</span><span class="ko">1. 내 모국어</span></p>
@@ -121,7 +126,23 @@ function draw(){
   $('target').innerHTML='';
   for(const [n,k,d,u] of T[nat]){const a=document.createElement('a');a.href=u;a.innerHTML='<b></b><span></span>';a.firstChild.textContent=n+(k?' · '+k:'');a.lastChild.textContent=d;$('target').appendChild(a)}
 }
+// "Continue" card: reads each game's saved progress from this device only
+function drawCont(){
+  const t=new Date(),today=`${t.getFullYear()}-${t.getMonth()+1}-${t.getDate()}`;
+  const list=$('contlist');list.innerHTML='';
+  const add=(u,title,en,ko)=>{const a=document.createElement('a');a.href=u;a.innerHTML='<b></b><span><span class="en"></span><span class="ko"></span></span>';a.firstChild.textContent=title;a.querySelector('.en').textContent=en;a.querySelector('.ko').textContent=ko;list.appendChild(a)};
+  const read=k=>{try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}};
+  for(const [code,dir,name] of [['en','english','Korean · English'],['ru','russian','Корейский · Русский'],['pl','polish','Koreański · Polski'],['fr','french','Coréen · Français']]){
+    const s=read('omlk-'+code);if(!s||!s.log||!Object.keys(s.log).length&&!s.cur)continue;
+    const n=s.day&&s.day.d===today?s.day.n:0,k=s.streak>1&&s.day?s.streak:0,y=new Date();y.setDate(y.getDate()-1);
+    const alive=s.day&&(s.day.d===today||s.day.d===`${y.getFullYear()}-${y.getMonth()+1}-${y.getDate()}`);
+    add(`korean-for-${dir}/`,name,`Level ${s.lv} · Today ${n} / 10`+(k&&alive?` · ${k} days in a row`:''),`${s.lv}단계 · 오늘 ${n} / 10`+(k&&alive?` · ${k}일 연속`:''));
+  }
+  if(read('wordgap-pl-en'))add('polish/','Polish · 폴란드어','Pick up where you stopped','하던 곳에서 이어서');
+  $('cont').hidden=!list.children.length;
+}
 (function init(){
+  drawCont();addEventListener('pageshow',drawCont);
   let l=null,n=null;try{l=localStorage.getItem('oml-home-l');n=localStorage.getItem('oml-home-n')}catch(e){}
   const bl=(navigator.language||'en').slice(0,2);
   setPage(l||(bl==='ko'?'ko':'en'));

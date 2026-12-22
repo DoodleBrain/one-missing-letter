@@ -7,7 +7,7 @@ Scope: Korean pages for English/Russian/Polish/French speakers, landing page, ha
 2. (21:23) Korean: review words you missed first; a "level complete" screen — **done**
 3. (23:23) Hanja (preview): daily goal, day streak, combo; refresh phone preview — **done**
 4. (01:23) Korean: meaning spot-check for levels 1–3 in 4 languages; fix what is clearly wrong — **done** (all 6 levels)
-5. (03:23) Landing: "continue where you left off" with today's count per game
+5. (03:23) Landing: "continue where you left off" with today's count per game — **done**
 6. (05:23) All pages: 360px layout, dark mode, keyboard check; fix issues
 7. (07:23) Final check, summary for the user, stop the schedule
 
@@ -28,3 +28,7 @@ Scope: Korean pages for English/Russian/Polish/French speakers, landing page, ha
 ### Cycle 4 (02:23 Warsaw)
 - Read all 181 words with their English, Russian, Polish and French meanings (levels 1–6, more than planned). Found no clearly wrong meaning, so no data was changed.
 - This was a check by the same AI that wrote the list, not by a native speaker or a dictionary, so it cannot count as independent verification.
+
+### Cycle 5 (04:23 Warsaw)
+- Landing page: a "Continue / 이어하기" card appears for visitors who have saved progress, with level, today's count and streak for each Korean game, and a link back to the Polish app (no counts there; the Polish app was not changed). Hidden for first-time visitors.
+- Verified: smoke tests 6/6; Playwright showed the card hidden when empty, and after playing one word it showed "Level 1 · Today 1 / 10" in English and Korean, with no sideways scroll at 360px. Not verified: real phones; the Polish entry was not exercised in a test.
