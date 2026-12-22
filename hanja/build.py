@@ -88,11 +88,30 @@ for o in order:
         alt = ''
     H.append([SHOW.get(o['c'], o['c']), TB[o['c']]['r'], hun[o['c']], o['s'], o['op'], o['p'], ph, se, t,
               f"{RAD_CHARS[n-1]}({RADNAME.get(n, '')})", TB[o['c']]['school'], alt])
+# Common words and four-character idioms (data/words.txt, checked against the readings).
+sys.path.insert(0, str(d / 'tools')); sys.dont_write_bytecode = True
+from check_words import check
+words, bad, _, _ = check()
+NORM = {u: t['shown'] for u, t in TB.items()}
+shown_set = set(NORM.values())
+W, EX = [], {}
+for w, rd, mean in words:
+    w = ''.join(NORM.get(c, c) for c in w)
+    if any(x[0] == w for x in W) or not all(c in shown_set for c in w):
+        continue
+    W.append([w, rd, mean])
+for c in shown_set:
+    own = [i for i, x in enumerate(W) if c in x[0]]
+    four = [i for i in own if len(W[i][0]) >= 4][:1]
+    two = [i for i in own if len(W[i][0]) < 4][:2]
+    if two or four:
+        EX[c] = two + four
+print(f'words: {len(W)} shown, {len(bad)} left out; characters with examples: {len(EX)}')
 used = {x for o in order for x in o['p'] if x}
 CM = {x: [cname(x), comps.get(x, {}).get('s') or COMP_STROKES.get(x, 5), 0 if x in RADICAL_OK else comps.get(x, {}).get('z', 0)] for x in used}
 
 tpl = (d / 'template.html').read_text()
-js = json.dumps({'H': H, 'CM': CM}, ensure_ascii=False, separators=(',', ':'))
+js = json.dumps({'H': H, 'CM': CM, 'W': W, 'EX': EX}, ensure_ascii=False, separators=(',', ':'))
 out = tpl.replace('/*DATA*/', js)
 (d / 'index.html').write_text(out)
 two = sum(1 for o in order if o['p'])

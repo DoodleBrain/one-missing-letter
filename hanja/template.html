@@ -53,6 +53,7 @@ button,select{font:inherit;color:inherit;border:0;cursor:pointer;border-radius:1
 .opts.t{grid-template-columns:repeat(2,minmax(0,1fr))}
 .opts button{background:var(--key);min-height:68px;font-size:38px;box-shadow:0 1px 0 #0002;border:2px solid transparent}
 .opts.t button{font-size:18px;min-height:54px}
+.exs{width:100%;text-align:left;border-top:1px solid #8884;margin-top:6px;padding-top:4px}.exs p{margin:4px 0}.ex{margin:10px 0;line-height:1.45}.ex .hz{font-size:24px}.ex small{display:block;opacity:.75}.ex em{font-style:normal;font-weight:700;color:var(--acc)}
 .goal{font-weight:700;color:var(--ok);margin:4px 0}
 .opts button.ok{background:var(--ok);color:var(--bg)}.opts button.no{background:var(--acc);color:#fff}
 .opts button:focus-visible{border-color:var(--acc);outline:0}
@@ -83,7 +84,7 @@ a{color:inherit}
   <div class="foot"><div id="learned"></div><div class="note">이 기기에 저장돼요</div></div>
   <div class="bar"><i id="prog" style="width:0"></i></div>
   <div id="today" class="note" style="margin-top:6px"></div>
-  <p class="note">기초 단계는 두 부품으로 나눌 수 없는 통글자(日, 山 같은)를 훈음 고르기와 글자 고르기로 반복해요. 1~3단계는 중학교용, 4~6단계는 고등학교용 두 부품 글자예요(중학교용 먼저, 각각 획수 순서). 중·고 구분과 훈음은 교육부 목록을 정리한 위키낱말사전을 따랐고, 부수는 강희자전 214부수예요. 상형·지사·회의는 교과서에 자주 나오는 예만, 형성은 부수가 뜻 부분이고 다른 부품의 음이 글자 음과 같거나 운이 같을 때만 표시해요. 그래서 표시가 없는 형성자도 있어요. 글자 모양 나누기는 중국어 자료(Make Me a Hanzi)를 바탕으로 했어요.</p>
+  <p class="note">기초 단계는 두 부품으로 나눌 수 없는 통글자(日, 山 같은)를 훈음 고르기와 글자 고르기로 반복해요. 1~3단계는 중학교용, 4~6단계는 고등학교용 두 부품 글자예요(중학교용 먼저, 각각 획수 순서). 중·고 구분과 훈음은 교육부 목록을 정리한 위키낱말사전을 따랐고, 부수는 강희자전 214부수예요. 상형·지사·회의는 교과서에 자주 나오는 예만, 형성은 부수가 뜻 부분이고 다른 부품의 음이 글자 음과 같거나 운이 같을 때만 표시해요. 그래서 표시가 없는 형성자도 있어요. 답 화면의 단어·사자성어와 뜻풀이는 AI가 쓴 것으로 사전 검수를 받지 않았어요. 지금은 중학교용 900자에 모두 있고, 고등학교용은 일부만 있어요. 글자 모양 나누기는 중국어 자료(Make Me a Hanzi)를 바탕으로 했어요.</p>
   <p class="note"><a href="../">← 모든 언어</a> · 데이터: 위키낱말사전(CC BY-SA), Unicode Unihan, Make Me a Hanzi (LGPL) · <a href="https://github.com/doodlebrain/one-missing-letter/blob/main/hanja/NOTICE.md">출처</a></p>
   <section class="about">
     <h2>교육용 한자 1800자, 부품으로 쉽게 외우기</h2>
@@ -200,6 +201,12 @@ function addOpt(html,right,fill){
   };
   $('opts').appendChild(b);return b;
 }
+function examples(o){
+  const ids=DATA.EX[o.c]||[];if(!ids.length)return '';
+  return `<div class="exs"><p><b>단어로 익히기</b></p>`+ids.map(i=>{const [w,r,m]=DATA.W[i];
+    const parts=[...w].map(c=>BY[c]?`${c===o.c?'<em>':''}${BY[c].h} ${BY[c].r}${c===o.c?'</em>':''}`:'').join(' + ');
+    return `<div class="ex"><span class="hz">${w}</span> <b>${r}</b>${w.length>3?'<span class="tag">사자성어</span>':''}<div>${m}</div><small>${parts}</small></div>`}).join('')+'</div>';
+}
 function reveal(){
   const o=cur.o,st=$('stage');
   const L=S.log[o.c]||{n:0,w:0};L.n++;L.w=Math.max(0,(L.w||0)+(cur.wrong?1:-1));L.t=Date.now();S.log[o.c]=L;const goal=countDay();save();
@@ -212,9 +219,9 @@ function reveal(){
   if(o.t==='형성')role=`<p><b>뜻 부분</b> ${pname(o.se)} · <b>소리 부분</b> ${pname(o.ph)}${BY[o.ph]?` → ${o.c}(${o.r})`:''}</p>`;
   st.innerHTML=`<span class="big hz">${o.c}</span><p class="cue">${hun(o)}${type?`<span class="tag">${type}</span>`:''}<small>${o.sc==='중'?'중학교':'고등학교'} · ${o.s}획${cur.wrong?' · 틀린 문제가 있어서 다시 나올 수 있어요':''}</small></p>
     ${goal?`<p class="goal">오늘 목표 달성: 한자 ${GOAL}개</p>`:''}${combo>=5?`<p class="goal">${combo}번 연속 정답</p>`:''}
-    <div class="rev"><p><b>부수</b> ${o.rad}</p>${parts}${role}${o.alt?`<p><b>다른 음</b> ${o.alt}</p>`:''}</div><button class="go" id="next">다음 한자</button>`;
+    <div class="rev"><p><b>부수</b> ${o.rad}</p>${parts}${role}${o.alt?`<p><b>다른 음</b> ${o.alt}</p>`:''}</div>${examples(o)}<button class="go" id="next">다음 한자</button>`;
   $('next').onclick=()=>start(nextChar());
-  const a=ADV[S.adv];if(a)autoT=setTimeout(()=>start(nextChar()),a*1000+1500);
+  const a=ADV[S.adv];if(a)autoT=setTimeout(()=>start(nextChar()),a*1000+1500+(DATA.EX[o.c]||[]).length*2500);
   foot();
 }
 function foot(){
