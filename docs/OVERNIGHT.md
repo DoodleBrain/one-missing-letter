@@ -9,7 +9,7 @@ Scope: Korean pages for English/Russian/Polish/French speakers, landing page, ha
 4. (01:23) Korean: meaning spot-check for levels 1–3 in 4 languages; fix what is clearly wrong — **done** (all 6 levels)
 5. (03:23) Landing: "continue where you left off" with today's count per game — **done**
 6. (05:23) All pages: 360px layout, dark mode, keyboard check; fix issues — **done** (checked at 320px)
-7. (07:23) Final check, summary for the user, stop the schedule
+7. (07:23) Final check, summary for the user, stop the schedule — **done**
 
 ## Log
 ### Cycle 1
@@ -38,3 +38,7 @@ Scope: Korean pages for English/Russian/Polish/French speakers, landing page, ha
 - Fixed: the "how to read the cards" toggle was 28px tall on the Korean pages and hanja; now 40px.
 - Left as is: in dark mode the large red "?" blank has contrast about 3.1–3.4, which is acceptable for large text only.
 - Verified: smoke tests 6/6 (main) and 7/7 (hanja preview). Not verified: real phones, screen readers, real fonts (web fonts were blocked in this check).
+
+### Cycle 7 (07:23 Warsaw) — last run
+- Re-ran the smoke tests on main: 6/6 pass. The live site itself cannot be opened from this environment, so it is not verified.
+- Stopped the 2-hour schedule.
