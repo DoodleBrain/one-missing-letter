@@ -1466,3 +1466,57 @@ skutki prokrastynacji~prokrastynacji:prokrastynacja:G:n:skutki
 walka z obskurantyzmem~obskurantyzmem:obskurantyzm:I:p:z
 średniowieczny obskurantyzm~średniowieczny:średniowieczny:N:a:obskurantyzm
 naczelne pryncypium~naczelne:naczelny:N:a:pryncypium
+# proverbs and quotes
+Czas to pieniądz.~Czas:czas:N:s:-;pieniądz:pieniądz:N:s:-
+Śmiech to zdrowie.~Śmiech:śmiech:N:s:-;zdrowie:zdrowie:N:s:-
+Kto pyta, nie błądzi.~Kto:kto:N:s:-
+Co kraj, to obyczaj.~kraj:kraj:N:s:-;obyczaj:obyczaj:N:s:-
+Wszędzie dobrze, ale w domu najlepiej.~domu:dom:L:p:w
+Gość w dom, Bóg w dom.~Gość:gość:N:s:-;dom:dom:A:p:w;Bóg:Bóg:N:s:-
+Nie ma róży bez kolców.~róży:róża:G:x:ma;kolców:kolec:Gp:p:bez
+Strach ma wielkie oczy.~Strach:strach:N:s:-;wielkie:wielki:Ap:a:oczy;oczy:oko:Ap:v:ma
+Kości zostały rzucone.~Kości:kość:Np:s:-
+Nie od razu Kraków zbudowano.~razu:raz:G:p:od;Kraków:Kraków:A:v:zbudowano
+Bez pracy nie ma kołaczy.~pracy:praca:G:p:bez;kołaczy:kołacz:Gp:x:ma
+Prawda w oczy kole.~Prawda:prawda:N:s:-;oczy:oko:Ap:p:w
+Kłamstwo ma krótkie nogi.~Kłamstwo:kłamstwo:N:s:-;krótkie:krótki:Ap:a:nogi;nogi:noga:Ap:v:ma
+Kto rano wstaje, temu Pan Bóg daje.~temu:ten:D:v:daje;Pan:pan:N:s:-;Bóg:Bóg:N:s:-
+Co z oczu, to z serca.~oczu:oko:Gp:p:z;serca:serce:G:p:z
+Jaka praca, taka płaca.~praca:praca:N:s:-;płaca:płaca:N:s:-
+Apetyt rośnie w miarę jedzenia.~Apetyt:apetyt:N:s:-;miarę:miara:A:p:w;jedzenia:jedzenie:G:n:miarę
+Gdzie kucharek sześć, tam nie ma co jeść.~kucharek:kucharka:Gp:q:sześć
+Nie wszystko złoto, co się świeci.~wszystko:wszystko:N:s:-;złoto:złoto:N:s:-
+Nie chwal dnia przed zachodem słońca.~dnia:dzień:G:x:chwal;zachodem:zachód:I:p:przed;słońca:słońce:G:n:zachodem
+Przyjaciół poznaje się w biedzie.~Przyjaciół:przyjaciel:Ap:v:poznaje;biedzie:bieda:L:p:w
+Im dalej w las, tym więcej drzew.~las:las:A:p:w;drzew:drzewo:Gp:q:więcej
+Czego Jaś się nie nauczy, tego Jan nie będzie umiał.~Czego:co:G:v:nauczy;Jaś:Jaś:N:s:-;tego:to:G:x:umiał;Jan:Jan:N:s:-
+O wilku mowa, a wilk tu.~wilku:wilk:L:p:o;mowa:mowa:N:s:-;wilk:wilk:N:s:-
+Ćwiczenie czyni mistrza.~Ćwiczenie:ćwiczenie:N:s:-;mistrza:mistrz:A:v:czyni
+Szewc bez butów chodzi.~Szewc:szewc:N:s:-;butów:but:Gp:p:bez
+Wiedza to potęga.~Wiedza:wiedza:N:s:-;potęga:potęga:N:s:-
+Lepszy wróbel w garści niż gołąb na dachu.~Lepszy:lepszy:N:a:wróbel;wróbel:wróbel:N:s:-;garści:garść:L:p:w;gołąb:gołąb:N:s:-;dachu:dach:L:p:na
+Darowanemu koniowi w zęby się nie zagląda.~Darowanemu:darowany:D:a:koniowi;koniowi:koń:D:v:zagląda;zęby:ząb:Ap:p:w
+Jak sobie pościelesz, tak się wyśpisz.~sobie:siebie:D:v:pościelesz
+Gdzie dwóch się bije, tam trzeci korzysta.~trzeci:trzeci:N:s:-
+Niedaleko pada jabłko od jabłoni.~jabłko:jabłko:N:s:-;jabłoni:jabłoń:G:p:od
+Nadzieja umiera ostatnia.~Nadzieja:nadzieja:N:s:-;ostatnia:ostatni:N:a:Nadzieja
+Pośpiech jest złym doradcą.~Pośpiech:pośpiech:N:s:-;złym:zły:I:a:doradcą;doradcą:doradca:I:v:jest
+Wyobraźnia jest ważniejsza niż wiedza.~Wyobraźnia:wyobraźnia:N:s:-;ważniejsza:ważniejszy:N:a:Wyobraźnia;wiedza:wiedza:N:s:-
+Być albo nie być, oto jest pytanie.~pytanie:pytanie:N:s:-
+Kto pod kim dołki kopie, ten sam w nie wpada.~kim:kto:I:p:pod;dołki:dołek:Ap:v:kopie;nie:one:Ap:p:w
+Mądry Polak po szkodzie.~Mądry:mądry:N:a:Polak;Polak:Polak:N:s:-;szkodzie:szkoda:L:p:po
+Kropla drąży skałę.~Kropla:kropla:N:s:-;skałę:skała:A:v:drąży
+Cicha woda brzegi rwie.~Cicha:cichy:N:a:woda;woda:woda:N:s:-;brzegi:brzeg:Ap:v:rwie
+Nie wywołuj wilka z lasu.~wilka:wilk:G:x:wywołuj;lasu:las:G:p:z
+Nie ma dzieci, są ludzie.~dzieci:dziecko:Gp:x:ma;ludzie:człowiek:Np:s:-
+Nic dwa razy się nie zdarza.~Nic:nic:N:s:-;razy:raz:Ap:t:zdarza
+Miej serce i patrzaj w serce!~serce:serce:A:v:Miej
+Nosił wilk razy kilka, ponieśli i wilka.~wilk:wilk:N:s:-;razy:raz:Ap:t:Nosił;wilka:wilk:A:v:ponieśli
+Gdyby kózka nie skakała, to by nóżki nie złamała.~kózka:kózka:N:s:-;nóżki:nóżka:G:x:złamała
+Dla chcącego nic trudnego.~chcącego:chcący:G:p:dla;trudnego:trudny:G:q:nic
+Nie taki diabeł straszny, jak go malują.~taki:taki:N:a:diabeł;diabeł:diabeł:N:s:-;straszny:straszny:N:a:diabeł;go:on:A:v:malują
+Łaska pańska na pstrym koniu jeździ.~Łaska:łaska:N:s:-;pańska:pański:N:a:Łaska;pstrym:pstry:L:a:koniu;koniu:koń:L:p:na
+Z pustego i Salomon nie naleje.~pustego:pusty:G:p:z;Salomon:Salomon:N:s:-
+Polacy nie gęsi, iż swój język mają.~Polacy:Polak:Np:s:-;gęsi:gęś:Np:s:-;swój:swój:A:a:język;język:język:A:v:mają
+Szlachetne zdrowie, nikt się nie dowie, jako smakujesz, aż się zepsujesz.~Szlachetne:szlachetny:V:a:zdrowie;zdrowie:zdrowie:V:f:-
+Czytanie książek to najpiękniejsza zabawa, jaką sobie ludzkość wymyśliła.~Czytanie:czytanie:N:s:-;książek:książka:Gp:n:Czytanie;najpiękniejsza:najpiękniejszy:N:a:zabawa;zabawa:zabawa:N:s:-;jaką:jaki:A:v:wymyśliła;ludzkość:ludzkość:N:s:-
