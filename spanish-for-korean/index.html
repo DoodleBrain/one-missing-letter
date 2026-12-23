@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>스페인어 단어 게임 (빠진 글자 하나) · 한국어 사용자용</title>
+<meta name="description" content="스페인어 단어·구문·문장에서 빠진 글자를 고르는 무료 게임. 뜻, 한글 발음, 문법. 가입 없이.">
+<link rel="canonical" href="https://doodlebrain.github.io/one-missing-letter/spanish-for-korean/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="스페인어 단어 게임 (빠진 글자 하나) · 한국어 사용자용">
+<meta property="og:description" content="스페인어 단어·구문·문장에서 빠진 글자를 고르는 무료 게임. 뜻, 한글 발음, 문법. 가입 없이.">
+<meta property="og:url" content="https://doodlebrain.github.io/one-missing-letter/spanish-for-korean/">
+<meta property="og:image" content="https://doodlebrain.github.io/one-missing-letter/icon-512.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161314);--ink:light-dark(#1b1416,#f6efef);--soft:light-dark(#f3eded,#2a2224);--key:light-dark(#fff,#221b1d);--acc:#dc143c;--ok:light-dark(#0a7a5a,#4fd6a8)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,'Segoe UI','Noto Sans KR',sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+main{max-width:560px;margin:0 auto;padding:8px 12px 72px;display:flex;flex-direction:column;gap:8px}
+header{display:flex;flex-direction:column;gap:0}
+h1{font:600 clamp(18px,5vw,22px)/1.1 system-ui,sans-serif;margin:0}
+button,select{font:inherit;color:inherit;border:0;cursor:pointer;border-radius:12px}
+.ghost{background:transparent;border:2px solid var(--ink);min-height:36px;font-size:12px;padding:0 6px;white-space:nowrap}
+.setb{display:flex;gap:3px;align-items:center;justify-content:flex-end}
+.lvsel{font-weight:700;font-size:15px;min-height:36px;padding:0 4px;border:2px solid var(--acc);background:var(--key);margin-right:auto}
+.badge{font-size:13px;text-align:center;opacity:.75;margin:0}
+#stage{min-height:min(62vh,460px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;border-radius:20px;background:var(--soft);padding:18px 10px;border-top:5px solid var(--acc)}
+.word{display:flex;gap:6px;justify-content:center;flex-wrap:nowrap;max-width:100%}
+.syl{font:700 var(--fs,44px)/1 'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;min-width:1.25em;padding:.25em .1em;border-radius:10px;background:var(--key);box-shadow:0 1px 0 #0002;display:flex;align-items:center;justify-content:center}
+.syl.blank{background:transparent;border:3px dashed var(--acc);color:var(--acc);font-size:calc(var(--fs,44px)*.8);letter-spacing:.05em}
+.syl.ok{background:var(--ok);color:var(--bg)}.syl.no{background:var(--acc);color:#fff}
+.cells{display:flex;gap:8px;justify-content:center;max-width:100%}
+.box{width:var(--s,92px);height:calc(var(--s,92px)*1.3);display:grid;gap:3px;padding:3px;border-radius:12px;background:var(--key);box-shadow:0 1px 0 #0002;border:2px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+.cell{min-height:0;display:flex;align-items:center;justify-content:center;border-radius:7px;font:700 calc(var(--s,92px)*var(--k,.34))/1 'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;background:color-mix(in srgb,var(--ink) 7%,transparent)}
+.cell.hv{padding-bottom:.28em}
+.cell.blank{background:transparent;border:2px dashed var(--acc);color:var(--acc)}
+.cell.ok{background:var(--ok);color:var(--bg)}.cell.no{background:var(--acc);color:#fff}
+.guide{background:var(--soft);border-radius:14px;padding:8px 12px;font-size:14px}.guide summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}
+.gx{display:flex;gap:6px;justify-content:center;flex-wrap:nowrap;margin:6px 0 4px}.gx figure{margin:0;text-align:center;font-size:11px;flex:1 1 0;min-width:0}.gx figcaption{margin-top:3px;line-height:1.25}
+.gx .box{--s:52px;margin:0 auto}.legend{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:6px 0}.legend span{padding:1px 7px;border-radius:999px;font-size:11px}
+.guide ul{margin:4px 0 0;padding-left:16px;font-size:13px}.guide li{margin:1px 0;line-height:1.35}
+.ri{background:color-mix(in srgb,#3b82f6 24%,transparent)!important}.rv{background:color-mix(in srgb,#10b981 24%,transparent)!important}.rf{background:color-mix(in srgb,#f59e0b 30%,transparent)!important}
+.about{font-size:13px;line-height:1.55;opacity:.85;border-top:1px solid color-mix(in srgb,var(--ink) 20%,transparent);padding-top:10px;margin-top:6px}.about h2{font-size:15px;margin:0 0 4px}.about p{margin:0 0 6px}.about ul{margin:0;padding-left:18px}
+.round{display:flex;gap:6px}.round b{width:28px;height:6px;border-radius:3px;background:var(--ink);opacity:.15}.round b.on{opacity:1;background:var(--acc)}
+.mean{font:700 24px/1.2 system-ui,sans-serif;margin:0}.rom{margin:0;font-size:18px;opacity:.8}.hint{font-size:15px;opacity:.75;margin:0}.note{font-size:13px;opacity:.65;margin:0}
+.tips{width:100%;max-width:440px;text-align:left;font-size:14px;line-height:1.5;border-top:1px solid color-mix(in srgb,var(--ink) 20%,transparent);padding-top:10px}.tips p{margin:0 0 6px}
+.row{display:flex;gap:10px;justify-content:center}
+.go{background:var(--ink);color:var(--bg);font-weight:700;min-height:48px;padding:0 22px}
+.opts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.opts[hidden]{display:none}
+.opts button{background:var(--key);border:2px solid var(--soft);font:700 30px 'Noto Sans KR','Malgun Gothic',sans-serif;min-height:64px}
+.opts button:disabled{opacity:.5}
+.goal{font-weight:700;color:var(--ok,#0a7a5a);margin:4px 0}
+.foot{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.bar{height:8px;background:var(--soft);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+a{color:inherit}
+/* one screen: the play area fills the phone screen, notes sit below it */
+.play{min-height:calc(100vh - 16px);min-height:calc(100svh - 16px);display:flex;flex-direction:column;gap:6px}
+.play #stage{flex:1;min-height:0;gap:8px;padding:10px}
+.play .tips{font-size:13px;line-height:1.4;padding-top:6px}.play .tips p{margin:0 0 3px}
+.play .foot{font-size:13px}
+.play header{position:relative}#today{position:absolute;right:0;top:0;text-align:right;max-width:45%;line-height:1.3}h1{padding-right:40%}
+.it{display:flex;justify-content:center;max-width:100%;font-weight:700;gap:2px;line-height:1.3}
+.it b{min-width:.62em;text-align:center}.it b.blank{border-bottom:4px solid var(--acc);min-width:.8em;margin:0 2px}
+.it b.ok{background:var(--ok);color:var(--bg);border-radius:6px;padding:0 3px}.it b.no{background:var(--acc);color:#fff;border-radius:6px;padding:0 3px}
+.it.big{display:block;font-size:clamp(28px,9vw,44px);text-align:center;overflow-wrap:anywhere}
+.opts button{font-size:28px}
+</style>
+<style>.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:4px 0}.tabs button{min-height:36px;border:0;border-radius:10px;background:var(--soft);color:inherit;font:600 14px system-ui,sans-serif}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.it.sent{flex-wrap:wrap;gap:.2em .4em;display:flex;justify-content:center}.it .wd{display:inline-flex}.it.sent{font-weight:600}.it.sent b{min-width:0}.it.sent .wd{gap:0}.it.sent b.blank,.it.sent b.later{min-width:.6em}.it b.later{border-bottom:3px dashed currentColor;opacity:.35;min-width:.6em;margin:0 1px}
+#gram{text-align:left;font-size:15px}#gram h2{font-size:18px;margin:14px 0 6px}#gram table{width:100%;border-collapse:collapse;font-size:14px}#gram td,#gram th{padding:4px 3px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);text-align:left}#gram[hidden],.tabs[hidden],#setb[hidden],#stage[hidden],#foot[hidden],#bar[hidden]{display:none}</style>
+</head>
+<body>
+<main>
+  <div class="play">
+  <header><h1>One Missing Letter</h1><span class="note">스페인어 · 한국어 사용자용</span><div id="today" class="note"></div></header>
+  <nav class="tabs" id="modes"></nav>
+  <div class="setb" id="setb"><select id="lvls" class="lvsel" aria-label="Level"></select><button class="ghost" id="rep"></button><button class="ghost" id="adv"></button></div>
+  <section id="stage" aria-live="polite"></section>
+  <div class="opts" id="opts" hidden></div>
+  <div class="foot" id="foot"><div id="learned"></div></div>
+  <div class="bar" id="bar"><i id="prog" style="width:0"></i></div>
+  <section id="gram" hidden><h2>명사의 성과 관사</h2><table><tr><th></th><th>남성</th><th>여성</th></tr><tr><td>정관사</td><td>el libro · los libros</td><td>la casa · las casas</td></tr><tr><td>부정관사</td><td>un libro</td><td>una casa</td></tr></table><p>-o는 대체로 남성, -a·-ción은 대체로 여성. 예외: el día, la mano.</p><h2>규칙동사 현재형</h2><table><tr><th></th><th>hablar</th><th>comer</th><th>vivir</th></tr><tr><td>yo</td><td>hablo</td><td>como</td><td>vivo</td></tr><tr><td>tú</td><td>hablas</td><td>comes</td><td>vives</td></tr><tr><td>él / ella</td><td>habla</td><td>come</td><td>vive</td></tr><tr><td>nosotros</td><td>hablamos</td><td>comemos</td><td>vivimos</td></tr><tr><td>vosotros</td><td>habláis</td><td>coméis</td><td>vivís</td></tr><tr><td>ellos</td><td>hablan</td><td>comen</td><td>viven</td></tr></table><h2>ser · estar</h2><p>ser: 정체·성질 / estar: 위치·상태</p><table><tr><th></th><th>ser</th><th>estar</th><th>tener</th><th>ir</th></tr><tr><td>yo</td><td>soy</td><td>estoy</td><td>tengo</td><td>voy</td></tr><tr><td>tú</td><td>eres</td><td>estás</td><td>tienes</td><td>vas</td></tr><tr><td>él / ella</td><td>es</td><td>está</td><td>tiene</td><td>va</td></tr><tr><td>nosotros</td><td>somos</td><td>estamos</td><td>tenemos</td><td>vamos</td></tr><tr><td>vosotros</td><td>sois</td><td>estáis</td><td>tenéis</td><td>vais</td></tr><tr><td>ellos</td><td>son</td><td>están</td><td>tienen</td><td>van</td></tr></table><h2>전치사</h2><table><tr><th></th><th>뜻</th><th>예</th></tr><tr><td>a</td><td>~로, ~에게</td><td>voy a casa</td></tr><tr><td>de</td><td>~의, ~에서</td><td>soy de Corea</td></tr><tr><td>en</td><td>~에, ~로(교통)</td><td>en la mesa</td></tr><tr><td>con</td><td>~와 함께</td><td>café con leche</td></tr><tr><td>por</td><td>~때문에, ~동안, ~을 통해</td><td>por la noche</td></tr><tr><td>para</td><td>~를 위해, ~용</td><td>para ti</td></tr></table><h2>발음 메모</h2><p>h는 소리가 없어요. j, ge, gi는 ㅎ, ll은 야·예 계열, ñ은 냐 계열, rr은 굴리는 소리예요. c(e,i)·z는 중남미식 ㅅ으로 적었어요(스페인에서는 영어 th에 가까워요).</p></section>
+  </div>
+  <p class="note">이 기기에 저장돼요</p>
+  <p class="note">단어·뜻·문법 설명은 AI가 썼고 원어민 검수를 받지 않았어요. 한글 발음은 규칙으로 자동 생성한 근사치예요.</p>
+  <p class="note"><a href="../spanish-for-english/">Spanish · for English speakers</a> · <a href="../greek-for-korean/">그리스어 · 한국어 사용자용</a> · <a href="../">← 모든 언어</a></p>
+</main>
+<script>
+{
+const L={"site": "es-ko", "tabs": {"w": "단어", "p": "구문", "s": "문장", "g": "문법"}, "rep": "반복", "next": "다음 {n}초", "nextTap": "넘김 수동", "learned": "{l} 학습: {k} / {t}", "intro": "빠진 글자를 골라요. 다 풀면 뜻과 발음이 나와요.", "start": "시작", "ok": "정답", "was": "정답은 {c}", "score": "{a} / {b} 정답", "listen": "듣기", "nextWord": "다음", "tts": "es-ES", "pools": ["aeiou", "áéíóú", "bcdfghjlmnprstvz"], "groups": ["bv", "cszqk", "gjh", "lyr", "nñm", "dtpb", "eiaou", "éíáóú"]};
+const D={"w":{"A1":[{"k":"agua","a":"el","h":"아구아","m":"물"},{"k":"pan","a":"el","h":"빤","m":"빵"},{"k":"leche","a":"la","h":"레체","m":"우유"},{"k":"café","a":"el","h":"까페","m":"커피"},{"k":"té","a":"el","h":"떼","m":"차"},{"k":"vino","a":"el","h":"비노","m":"포도주"},{"k":"carne","a":"la","h":"깔네","m":"고기"},{"k":"pescado","a":"el","h":"뻬스까도","m":"생선"},{"k":"arroz","a":"el","h":"아로스","m":"쌀, 밥"},{"k":"huevo","a":"el","h":"우에보","m":"달걀"},{"k":"fruta","a":"la","h":"프루따","m":"과일"},{"k":"manzana","a":"la","h":"만사나","m":"사과"},{"k":"naranja","a":"la","h":"나랑하","m":"오렌지"},{"k":"verdura","a":"la","h":"벨두라","m":"채소"},{"k":"queso","a":"el","h":"께소","m":"치즈"},{"k":"azúcar","a":"el","h":"아수깔","m":"설탕"},{"k":"sal","a":"la","h":"살","m":"소금"},{"k":"casa","a":"la","h":"까사","m":"집"},{"k":"puerta","a":"la","h":"뿌엘따","m":"문"},{"k":"ventana","a":"la","h":"벤따나","m":"창문"},{"k":"mesa","a":"la","h":"메사","m":"식탁, 탁자"},{"k":"silla","a":"la","h":"시야","m":"의자"},{"k":"cama","a":"la","h":"까마","m":"침대"},{"k":"cocina","a":"la","h":"꼬시나","m":"부엌"},{"k":"baño","a":"el","h":"바뇨","m":"화장실, 욕실"},{"k":"calle","a":"la","h":"까예","m":"거리"},{"k":"ciudad","a":"la","h":"시우다드","m":"도시"},{"k":"país","a":"el","h":"빠이스","m":"나라"},{"k":"escuela","a":"la","h":"에스꾸엘라","m":"학교"},{"k":"trabajo","a":"el","h":"뜨라바호","m":"일, 직장"},{"k":"tienda","a":"la","h":"띠엔다","m":"가게"},{"k":"banco","a":"el","h":"방꼬","m":"은행"},{"k":"hospital","a":"el","h":"오스삐딸","m":"병원"},{"k":"farmacia","a":"la","h":"팔마시아","m":"약국"},{"k":"estación","a":"la","h":"에스따시온","m":"역"},{"k":"aeropuerto","a":"el","h":"아에로뿌엘또","m":"공항"},{"k":"tren","a":"el","h":"뜨렌","m":"기차"},{"k":"coche","a":"el","h":"꼬체","m":"자동차"},{"k":"autobús","a":"el","h":"아우또부스","m":"버스"},{"k":"avión","a":"el","h":"아비온","m":"비행기"},{"k":"libro","a":"el","h":"리브로","m":"책"},{"k":"papel","a":"el","h":"빠뻴","m":"종이"},{"k":"teléfono","a":"el","h":"뗄레포노","m":"전화"},{"k":"dinero","a":"el","h":"디네로","m":"돈"},{"k":"llave","a":"la","h":"야베","m":"열쇠"},{"k":"ropa","a":"la","h":"로빠","m":"옷"},{"k":"zapato","a":"el","h":"사빠또","m":"신발"},{"k":"familia","a":"la","h":"파밀리아","m":"가족"},{"k":"padre","a":"el","h":"빠드레","m":"아버지"},{"k":"madre","a":"la","h":"마드레","m":"어머니"},{"k":"hijo","a":"el","h":"이호","m":"아들"},{"k":"hija","a":"la","h":"이하","m":"딸"},{"k":"hermano","a":"el","h":"엘마노","m":"형제"},{"k":"hermana","a":"la","h":"엘마나","m":"자매"},{"k":"amigo","a":"el","h":"아미고","m":"친구"},{"k":"niño","a":"el","h":"니뇨","m":"아이"},{"k":"hombre","a":"el","h":"옴브레","m":"남자"},{"k":"mujer","a":"la","h":"무헬","m":"여자"},{"k":"nombre","a":"el","h":"놈브레","m":"이름"},{"k":"día","a":"el","h":"디아","m":"날, 낮"},{"k":"noche","a":"la","h":"노체","m":"밤"},{"k":"mañana","a":"la","h":"마냐나","m":"아침; 내일"},{"k":"tarde","a":"la","h":"딸데","m":"오후"},{"k":"semana","a":"la","h":"세마나","m":"주"},{"k":"mes","a":"el","h":"메스","m":"달"},{"k":"año","a":"el","h":"아뇨","m":"해, 년"},{"k":"hora","a":"la","h":"오라","m":"시간, 시"},{"k":"tiempo","a":"el","h":"띠엠뽀","m":"시간; 날씨"},{"k":"sol","a":"el","h":"솔","m":"해"},{"k":"lluvia","a":"la","h":"유비아","m":"비"},{"k":"mar","a":"el","h":"말","m":"바다"},{"k":"montaña","a":"la","h":"몬따냐","m":"산"},{"k":"perro","a":"el","h":"뻬로","m":"개"},{"k":"gato","a":"el","h":"가또","m":"고양이"},{"k":"cabeza","a":"la","h":"까베사","m":"머리"},{"k":"mano","a":"la","h":"마노","m":"손"},{"k":"ojo","a":"el","h":"오호","m":"눈"},{"k":"boca","a":"la","h":"보까","m":"입"},{"k":"corazón","a":"el","h":"꼬라손","m":"심장, 마음"},{"k":"ser","a":"","h":"셀","m":"~이다"},{"k":"estar","a":"","h":"에스딸","m":"있다, ~한 상태다"},{"k":"tener","a":"","h":"떼넬","m":"가지다"},{"k":"ir","a":"","h":"일","m":"가다"},{"k":"venir","a":"","h":"베닐","m":"오다"},{"k":"comer","a":"","h":"꼬멜","m":"먹다"},{"k":"beber","a":"","h":"베벨","m":"마시다"},{"k":"dormir","a":"","h":"돌밀","m":"자다"},{"k":"hablar","a":"","h":"아블랄","m":"말하다"},{"k":"ver","a":"","h":"벨","m":"보다"},{"k":"hacer","a":"","h":"아셀","m":"하다, 만들다"},{"k":"querer","a":"","h":"께렐","m":"원하다, 사랑하다"},{"k":"vivir","a":"","h":"비빌","m":"살다"},{"k":"grande","a":"","h":"그란데","m":"큰"},{"k":"pequeño","a":"","h":"뻬께뇨","m":"작은"},{"k":"nuevo","a":"","h":"누에보","m":"새로운"},{"k":"viejo","a":"","h":"비에호","m":"낡은, 늙은"},{"k":"bueno","a":"","h":"부에노","m":"좋은"},{"k":"malo","a":"","h":"말로","m":"나쁜"}]},"p":{"A1":[{"k":"un vaso de agua","a":"","h":"운 바소 데 아구아","m":"물 한 잔"},{"k":"una taza de café","a":"","h":"우나 따사 데 까페","m":"커피 한 잔"},{"k":"pan con queso","a":"","h":"빤 꼰 께소","m":"치즈를 곁들인 빵"},{"k":"en casa","a":"","h":"엔 까사","m":"집에서"},{"k":"ir a la escuela","a":"","h":"일 아 라 에스꾸엘라","m":"학교에 가다"},{"k":"ir al trabajo","a":"","h":"일 알 뜨라바호","m":"출근하다"},{"k":"en la mesa","a":"","h":"엔 라 메사","m":"탁자 위에"},{"k":"tener hambre","a":"","h":"떼넬 암브레","m":"배고프다"},{"k":"tener sed","a":"","h":"떼넬 세드","m":"목마르다"},{"k":"tener sueño","a":"","h":"떼넬 수에뇨","m":"졸리다"},{"k":"hacer la cama","a":"","h":"아셀 라 까마","m":"침대를 정리하다"},{"k":"ver la televisión","a":"","h":"벨 라 뗄레비시온","m":"텔레비전을 보다"},{"k":"hablar por teléfono","a":"","h":"아블랄 뽈 뗄레포노","m":"전화 통화를 하다"},{"k":"por la mañana","a":"","h":"뽈 라 마냐나","m":"아침에"},{"k":"por la noche","a":"","h":"뽈 라 노체","m":"밤에"},{"k":"el fin de semana","a":"","h":"엘 핀 데 세마나","m":"주말"},{"k":"en tren","a":"","h":"엔 뜨렌","m":"기차로"},{"k":"a pie","a":"","h":"아 삐에","m":"걸어서"},{"k":"buenos días","a":"","h":"부에노스 디아스","m":"좋은 아침이에요"},{"k":"hasta mañana","a":"","h":"아스따 마냐나","m":"내일 봐요"}]},"s":{"A1":[{"k":"Me llamo Ana.","a":"","h":"메 야모 아나","m":"제 이름은 아나예요."},{"k":"¿Cómo estás?","a":"","h":"꼬모 에스따스","m":"어떻게 지내?"},{"k":"Estoy muy bien.","a":"","h":"에스또이 무이 비엔","m":"아주 잘 지내요."},{"k":"Tengo un perro pequeño.","a":"","h":"뗑고 운 뻬로 뻬께뇨","m":"작은 개를 키워요."},{"k":"Vivo en una ciudad grande.","a":"","h":"비보 엔 우나 시우다드 그란데","m":"큰 도시에 살아요."},{"k":"Quiero un café, por favor.","a":"","h":"끼에로 운 까페 뽈 파볼","m":"커피 한 잔 주세요."},{"k":"¿Dónde está el baño?","a":"","h":"돈데 에스따 엘 바뇨","m":"화장실이 어디예요?"},{"k":"La casa es nueva.","a":"","h":"라 까사 에스 누에바","m":"그 집은 새 집이에요."},{"k":"Hoy hace sol.","a":"","h":"오이 아세 솔","m":"오늘은 날씨가 맑아요."},{"k":"Mi madre está en casa.","a":"","h":"미 마드레 에스따 엔 까사","m":"어머니는 집에 계세요."},{"k":"¿Cuánto cuesta esto?","a":"","h":"꾸안또 꾸에스따 에스또","m":"이거 얼마예요?"},{"k":"No hablo español.","a":"","h":"노 아블로 에스빠뇰","m":"저는 스페인어를 못해요."},{"k":"El tren llega a las ocho.","a":"","h":"엘 뜨렌 예가 아 라스 오초","m":"기차는 8시에 도착해요."},{"k":"Como pan por la mañana.","a":"","h":"꼬모 빤 뽈 라 마냐나","m":"아침에 빵을 먹어요."},{"k":"Gracias por tu ayuda.","a":"","h":"그라시아스 뽈 뚜 아유다","m":"도와줘서 고마워."}]}};
+const KEY='oml-'+L.site,ADV=[0,1,1.5,2,3,5];
+const $=id=>document.getElementById(id);
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let S={mode:'w',lv:'A1',rep:3,adv:0,log:{},cur:null,last:null};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
+const LVS=Object.keys(D.w);if(!D.w[S.lv])S.lv=LVS[0];
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+let cur=S.cur,autoT=null;
+if(cur){cur.picked=null;if(cur.round>=cur.holes.length&&!cur.fin)cur=null}
+const pool=()=>D[S.mode][S.lv]||[];
+const full=w=>w.a?w.a+' '+w.k:w.k;
+function options(c){
+  const cls=L.pools.find(p=>p.includes(c))||L.pools[2];
+  const near=shuf([...new Set(L.groups.filter(g=>g.includes(c)).join(''))].filter(x=>x!==c)).slice(0,3);
+  const rest=shuf([...cls].filter(x=>x!==c&&!near.includes(x)));
+  return shuf([c,...near,...rest].slice(0,1).concat([...near,...rest].slice(0,3)));
+}
+const isL=c=>/\p{Ll}/u.test(c);
+function holesFor(k){
+  const ch=[...k];
+  if(S.mode==='w'){let out=[],bag=[];for(let i=0;i<S.rep;i++){if(!bag.length)bag=shuf(ch.map((c,j)=>j).filter(j=>isL(ch[j])));out.push(bag.pop())}return out}
+  const words=[];let w=[];ch.forEach((c,i)=>{if(isL(c))w.push(i);else if(!/\p{L}/u.test(c)){if(w.length)words.push(w);w=[]}});if(w.length)words.push(w);
+  return words.map(x=>x[Math.floor(Math.random()*x.length)]);
+}
+function pick(){
+  clearTimeout(autoT);
+  const all=pool();if(!all.length){cur=S.cur=null;render();return}
+  let from=all.filter(w=>!S.log[w.k]&&w.k!==S.last);if(!from.length)from=all.filter(w=>w.k!==S.last);if(!from.length)from=all;
+  const w=from[Math.floor(Math.random()*from.length)];S.last=w.k;
+  cur={w,mode:S.mode,holes:holesFor(w.k),round:0,ok:0,picked:null};S.cur=cur;save();render();
+}
+function textHTML(hole,state){
+  const many=cur.mode!=='w',solved=new Set(many?cur.holes.slice(0,cur.round):[]);
+  let i=0;
+  const words=cur.w.k.split(' ').map(word=>{const h=[...word].map(c=>{const n=i++;
+      if(n===hole&&!cur.fin)return state==='q'?'<b class="blank">&nbsp;</b>':`<b class="${state}">${c}</b>`;
+      if(many&&!cur.fin&&cur.holes.includes(n)&&!solved.has(n))return '<b class="later">&nbsp;</b>';
+      return `<b>${c}</b>`}).join('');i++;return `<span class="wd">${h}</span>`});
+  const n=[...cur.w.k].length,fs=many?26:Math.max(18,Math.min(44,Math.floor((Math.min(innerWidth,560)-44-n*4)/n/.74)));
+  return `<div class="it${many?' sent':''}" style="font-size:${fs}px">${words.join('')}</div>`;
+}
+const speak=t=>{try{const u=new SpeechSynthesisUtterance(t);u.lang=L.tts;u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch{}};
+function render(){
+  const op=$('opts'),st=$('stage'),gm=S.mode==='g';
+  $('modes').innerHTML=['w','p','s','g'].map(m=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${L.tabs[m]}</button>`).join('');
+  $('gram').hidden=!gm;for(const id of ['setb','stage','foot','bar'])$(id).hidden=gm;
+  if(gm){op.hidden=true;return}
+  $('lvls').innerHTML=LVS.map(l=>`<option value="${l}"${l===S.lv?' selected':''}>${l}</option>`).join('');
+  $('rep').textContent=L.rep+' ×'+S.rep;$('rep').hidden=S.mode!=='w';$('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;
+  const all=pool(),kn=all.filter(w=>S.log[w.k]).length;
+  $('learned').innerHTML=L.learned.replace('{l}',S.lv).replace('{k}',`<b>${kn}</b>`).replace('{t}',all.length);$('prog').style.width=(all.length?kn/all.length*100:0)+'%';
+  if(!cur||cur.mode!==S.mode){op.hidden=true;st.innerHTML=`<p class="hint">${L.intro}</p><button class="go" id="b">${L.start}</button>`;$('b').onclick=pick;return}
+  const w=cur.w;
+  if(cur.fin){
+    op.hidden=true;
+    st.innerHTML=`${cur.mode==='w'?`<div class="it big">${full(w)}</div>`:textHTML(-1)}<p class="rom">${w.h}</p><p class="mean">${w.m}</p><p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',cur.holes.length)}</p><div class="row"><button class="ghost" id="sp">${L.listen}</button><button class="go" id="b">${L.nextWord}</button></div>`;
+    $('sp').onclick=()=>{clearTimeout(autoT);speak(full(w))};$('b').onclick=pick;return;
+  }
+  const hole=cur.holes[cur.round],c=[...w.k][hole],state=cur.picked==null?'q':(cur.picked===c?'ok':'no');
+  st.innerHTML=`${textHTML(hole,state)}${cur.mode==='w'?'':`<p class="mean" style="font-size:18px">${w.m}</p>`}<p class="hint">${state==='q'?`${cur.round+1} / ${cur.holes.length}`:state==='ok'?L.ok:L.was.replace('{c}',c)}</p>`;
+  op.hidden=false;
+  if(state==='q'){if(cur.optsFor!==cur.round){cur.opts=options(c);cur.optsFor=cur.round}op.innerHTML=cur.opts.map(x=>`<button data-c="${x}">${x}</button>`).join('')}
+  else op.querySelectorAll('button').forEach(b=>b.disabled=true);
+}
+$('opts').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b||!cur||cur.picked!=null||cur.fin)return;
+  cur.picked=b.dataset.c;const right=cur.picked===[...cur.w.k][cur.holes[cur.round]],me=cur;
+  if(right)cur.ok++;
+  render();
+  const last=cur.round+1>=cur.holes.length;
+  setTimeout(()=>{if(cur!==me)return;cur.round++;cur.picked=null;if(cur.round>=cur.holes.length){cur.fin=1;S.log[cur.w.k]=1;if(S.adv)autoT=setTimeout(pick,S.adv*1000)}save();render()},last?1000:right?500:1000);
+});
+$('modes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;clearTimeout(autoT);S.mode=b.dataset.m;S.cur=cur=null;save();render()});
+$('lvls').addEventListener('change',e=>{S.lv=e.target.value;S.cur=cur=null;clearTimeout(autoT);save();render()});
+$('rep').onclick=()=>{S.rep=S.rep%3+1;save();render()};
+$('adv').onclick=()=>{S.adv=ADV[(ADV.indexOf(S.adv)+1)%ADV.length];if(!S.adv)clearTimeout(autoT);save();render()};
+$('stage').addEventListener('pointerdown',()=>{if(cur&&cur.fin)clearTimeout(autoT)});
+render();
+}
+</script>
+<script src="../voc.js" data-site="es-ko" defer></script>
+<script data-goatcounter="https://doodlebrain.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

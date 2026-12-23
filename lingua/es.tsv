@@ -1,0 +1,137 @@
+# word|article|ko|en   sections: #W words, #P phrases, #S sentences, then level
+#W A1
+agua|el|물|water
+pan|el|빵|bread
+leche|la|우유|milk
+café|el|커피|coffee
+té|el|차|tea
+vino|el|포도주|wine
+carne|la|고기|meat
+pescado|el|생선|fish
+arroz|el|쌀, 밥|rice
+huevo|el|달걀|egg
+fruta|la|과일|fruit
+manzana|la|사과|apple
+naranja|la|오렌지|orange
+verdura|la|채소|vegetable
+queso|el|치즈|cheese
+azúcar|el|설탕|sugar
+sal|la|소금|salt
+casa|la|집|house
+puerta|la|문|door
+ventana|la|창문|window
+mesa|la|식탁, 탁자|table
+silla|la|의자|chair
+cama|la|침대|bed
+cocina|la|부엌|kitchen
+baño|el|화장실, 욕실|bathroom
+calle|la|거리|street
+ciudad|la|도시|city
+país|el|나라|country
+escuela|la|학교|school
+trabajo|el|일, 직장|work
+tienda|la|가게|shop
+banco|el|은행|bank
+hospital|el|병원|hospital
+farmacia|la|약국|pharmacy
+estación|la|역|station
+aeropuerto|el|공항|airport
+tren|el|기차|train
+coche|el|자동차|car
+autobús|el|버스|bus
+avión|el|비행기|plane
+libro|el|책|book
+papel|el|종이|paper
+teléfono|el|전화|telephone
+dinero|el|돈|money
+llave|la|열쇠|key
+ropa|la|옷|clothes
+zapato|el|신발|shoe
+familia|la|가족|family
+padre|el|아버지|father
+madre|la|어머니|mother
+hijo|el|아들|son
+hija|la|딸|daughter
+hermano|el|형제|brother
+hermana|la|자매|sister
+amigo|el|친구|friend
+niño|el|아이|child
+hombre|el|남자|man
+mujer|la|여자|woman
+nombre|el|이름|name
+día|el|날, 낮|day
+noche|la|밤|night
+mañana|la|아침; 내일|morning; tomorrow
+tarde|la|오후|afternoon
+semana|la|주|week
+mes|el|달|month
+año|el|해, 년|year
+hora|la|시간, 시|hour
+tiempo|el|시간; 날씨|time; weather
+sol|el|해|sun
+lluvia|la|비|rain
+mar|el|바다|sea
+montaña|la|산|mountain
+perro|el|개|dog
+gato|el|고양이|cat
+cabeza|la|머리|head
+mano|la|손|hand
+ojo|el|눈|eye
+boca|la|입|mouth
+corazón|el|심장, 마음|heart
+ser||~이다|to be (identity)
+estar||있다, ~한 상태다|to be (state, place)
+tener||가지다|to have
+ir||가다|to go
+venir||오다|to come
+comer||먹다|to eat
+beber||마시다|to drink
+dormir||자다|to sleep
+hablar||말하다|to speak
+ver||보다|to see
+hacer||하다, 만들다|to do, make
+querer||원하다, 사랑하다|to want, love
+vivir||살다|to live
+grande||큰|big
+pequeño||작은|small
+nuevo||새로운|new
+viejo||낡은, 늙은|old
+bueno||좋은|good
+malo||나쁜|bad
+#P A1
+un vaso de agua||물 한 잔|a glass of water
+una taza de café||커피 한 잔|a cup of coffee
+pan con queso||치즈를 곁들인 빵|bread with cheese
+en casa||집에서|at home
+ir a la escuela||학교에 가다|to go to school
+ir al trabajo||출근하다|to go to work
+en la mesa||탁자 위에|on the table
+tener hambre||배고프다|to be hungry
+tener sed||목마르다|to be thirsty
+tener sueño||졸리다|to be sleepy
+hacer la cama||침대를 정리하다|to make the bed
+ver la televisión||텔레비전을 보다|to watch television
+hablar por teléfono||전화 통화를 하다|to talk on the phone
+por la mañana||아침에|in the morning
+por la noche||밤에|at night
+el fin de semana||주말|the weekend
+en tren||기차로|by train
+a pie||걸어서|on foot
+buenos días||좋은 아침이에요|good morning
+hasta mañana||내일 봐요|see you tomorrow
+#S A1
+Me llamo Ana.||제 이름은 아나예요.|My name is Ana.
+¿Cómo estás?||어떻게 지내?|How are you?
+Estoy muy bien.||아주 잘 지내요.|I am very well.
+Tengo un perro pequeño.||작은 개를 키워요.|I have a small dog.
+Vivo en una ciudad grande.||큰 도시에 살아요.|I live in a big city.
+Quiero un café, por favor.||커피 한 잔 주세요.|I would like a coffee, please.
+¿Dónde está el baño?||화장실이 어디예요?|Where is the bathroom?
+La casa es nueva.||그 집은 새 집이에요.|The house is new.
+Hoy hace sol.||오늘은 날씨가 맑아요.|It is sunny today.
+Mi madre está en casa.||어머니는 집에 계세요.|My mother is at home.
+¿Cuánto cuesta esto?||이거 얼마예요?|How much is this?
+No hablo español.||저는 스페인어를 못해요.|I don't speak Spanish.
+El tren llega a las ocho.||기차는 8시에 도착해요.|The train arrives at eight.
+Como pan por la mañana.||아침에 빵을 먹어요.|I eat bread in the morning.
+Gracias por tu ayuda.||도와줘서 고마워.|Thank you for your help.
