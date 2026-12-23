@@ -14,9 +14,9 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 /*STYLE*/
-<style>.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:4px 0}.tabs button{min-height:36px;border:0;border-radius:10px;background:var(--soft);color:inherit;font:600 14px system-ui,sans-serif}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+<style>.tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;margin:4px 0}.tabs button{min-height:36px;border:0;border-radius:10px;background:var(--soft);color:inherit;font:600 14px system-ui,sans-serif}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .it.sent{flex-wrap:wrap;gap:.2em .4em;display:flex;justify-content:center}.it .wd{display:inline-flex}.it.sent{font-weight:600}.it.sent b{min-width:0}.it.sent .wd{gap:0}.it.sent b.blank,.it.sent b.later{min-width:.6em}.it b.later{border-bottom:3px dashed currentColor;opacity:.35;min-width:.6em;margin:0 1px}
-#gram{text-align:left;font-size:15px}#gram h2{font-size:18px;margin:14px 0 6px}#gram table{width:100%;border-collapse:collapse;font-size:14px}#gram td,#gram th{padding:4px 3px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);text-align:left}#gram[hidden],.tabs[hidden],#setb[hidden],#stage[hidden],#foot[hidden],#bar[hidden]{display:none}</style>
+#gram,#pron{text-align:left;font-size:15px}#gram h2,#pron h2{font-size:18px;margin:14px 0 6px}#gram table,#pron table{width:100%;border-collapse:collapse;font-size:14px}#gram td,#gram th,#pron td,#pron th{padding:4px 3px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);text-align:left}#gram[hidden],#pron[hidden],.tabs[hidden],#setb[hidden],#stage[hidden],#foot[hidden],#bar[hidden]{display:none}</style>
 </head>
 <body>
 <main>
@@ -29,6 +29,7 @@
   <div class="foot" id="foot"><div id="learned"></div></div>
   <div class="bar" id="bar"><i id="prog" style="width:0"></i></div>
   <section id="gram" hidden>/*GRAM*/</section>
+  <section id="pron" hidden>/*PRON*/</section>
   </div>
   <p class="note">/*SAVED*/</p>
   <p class="note">/*NOTE*/</p>
@@ -81,9 +82,9 @@ function textHTML(hole,state){
 }
 const speak=t=>{try{const u=new SpeechSynthesisUtterance(t);u.lang=L.tts;u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch{}};
 function render(){
-  const op=$('opts'),st=$('stage'),gm=S.mode==='g';
-  $('modes').innerHTML=['w','p','s','g'].map(m=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${L.tabs[m]}</button>`).join('');
-  $('gram').hidden=!gm;for(const id of ['setb','stage','foot','bar'])$(id).hidden=gm;
+  const op=$('opts'),st=$('stage'),pr=!!$('pron').innerHTML.trim(),rm=pr&&S.mode==='r',gm=S.mode==='g'||rm;
+  $('modes').innerHTML=(pr?['w','p','s','g','r']:['w','p','s','g']).map(m=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${L.tabs[m]}</button>`).join('');
+  $('gram').hidden=S.mode!=='g';$('pron').hidden=!rm;for(const id of ['setb','stage','foot','bar'])$(id).hidden=gm;
   if(gm){op.hidden=true;return}
   $('lvls').innerHTML=LVS.map(l=>`<option value="${l}"${l===S.lv?' selected':''}>${l}</option>`).join('');
   $('rep').textContent=L.rep+' ×'+S.rep;$('rep').hidden=S.mode!=='w';$('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;

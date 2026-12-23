@@ -66,9 +66,9 @@ a{color:inherit}
 .it.big{display:block;font-size:clamp(28px,9vw,44px);text-align:center;overflow-wrap:anywhere}
 .opts button{font-size:28px}
 </style>
-<style>.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:4px 0}.tabs button{min-height:36px;border:0;border-radius:10px;background:var(--soft);color:inherit;font:600 14px system-ui,sans-serif}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+<style>.tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;margin:4px 0}.tabs button{min-height:36px;border:0;border-radius:10px;background:var(--soft);color:inherit;font:600 14px system-ui,sans-serif}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .it.sent{flex-wrap:wrap;gap:.2em .4em;display:flex;justify-content:center}.it .wd{display:inline-flex}.it.sent{font-weight:600}.it.sent b{min-width:0}.it.sent .wd{gap:0}.it.sent b.blank,.it.sent b.later{min-width:.6em}.it b.later{border-bottom:3px dashed currentColor;opacity:.35;min-width:.6em;margin:0 1px}
-#gram{text-align:left;font-size:15px}#gram h2{font-size:18px;margin:14px 0 6px}#gram table{width:100%;border-collapse:collapse;font-size:14px}#gram td,#gram th{padding:4px 3px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);text-align:left}#gram[hidden],.tabs[hidden],#setb[hidden],#stage[hidden],#foot[hidden],#bar[hidden]{display:none}</style>
+#gram,#pron{text-align:left;font-size:15px}#gram h2,#pron h2{font-size:18px;margin:14px 0 6px}#gram table,#pron table{width:100%;border-collapse:collapse;font-size:14px}#gram td,#gram th,#pron td,#pron th{padding:4px 3px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);text-align:left}#gram[hidden],#pron[hidden],.tabs[hidden],#setb[hidden],#stage[hidden],#foot[hidden],#bar[hidden]{display:none}</style>
 </head>
 <body>
 <main>
@@ -81,6 +81,7 @@ a{color:inherit}
   <div class="foot" id="foot"><div id="learned"></div></div>
   <div class="bar" id="bar"><i id="prog" style="width:0"></i></div>
   <section id="gram" hidden><h2>Gender and articles</h2><table><tr><th></th><th>masc.</th><th>fem.</th></tr><tr><td>the</td><td>el libro · los libros</td><td>la casa · las casas</td></tr><tr><td>a</td><td>un libro</td><td>una casa</td></tr></table><p>-o is usually masculine, -a and -ción feminine. Exceptions: el día, la mano.</p><h2>Regular present tense</h2><table><tr><th></th><th>hablar</th><th>comer</th><th>vivir</th></tr><tr><td>yo</td><td>hablo</td><td>como</td><td>vivo</td></tr><tr><td>tú</td><td>hablas</td><td>comes</td><td>vives</td></tr><tr><td>él / ella</td><td>habla</td><td>come</td><td>vive</td></tr><tr><td>nosotros</td><td>hablamos</td><td>comemos</td><td>vivimos</td></tr><tr><td>vosotros</td><td>habláis</td><td>coméis</td><td>vivís</td></tr><tr><td>ellos</td><td>hablan</td><td>comen</td><td>viven</td></tr></table><h2>ser · estar</h2><p>ser: identity and qualities / estar: place and state</p><table><tr><th></th><th>ser</th><th>estar</th><th>tener</th><th>ir</th></tr><tr><td>yo</td><td>soy</td><td>estoy</td><td>tengo</td><td>voy</td></tr><tr><td>tú</td><td>eres</td><td>estás</td><td>tienes</td><td>vas</td></tr><tr><td>él / ella</td><td>es</td><td>está</td><td>tiene</td><td>va</td></tr><tr><td>nosotros</td><td>somos</td><td>estamos</td><td>tenemos</td><td>vamos</td></tr><tr><td>vosotros</td><td>sois</td><td>estáis</td><td>tenéis</td><td>vais</td></tr><tr><td>ellos</td><td>son</td><td>están</td><td>tienen</td><td>van</td></tr></table><h2>Prepositions</h2><table><tr><th></th><th>meaning</th><th>example</th></tr><tr><td>a</td><td>to</td><td>voy a casa</td></tr><tr><td>de</td><td>of, from</td><td>soy de Corea</td></tr><tr><td>en</td><td>in, on, by</td><td>en la mesa</td></tr><tr><td>con</td><td>with</td><td>café con leche</td></tr><tr><td>por</td><td>because of, through</td><td>por la noche</td></tr><tr><td>para</td><td>for</td><td>para ti</td></tr></table><h2>Sound notes</h2><p>h is silent; j and ge/gi sound like h; ll like y; ñ like ny; rr is rolled. c(e,i) and z are shown Latin American style (in Spain, like th).</p></section>
+  <section id="pron" hidden></section>
   </div>
   <p class="note">Saved on this device</p>
   <p class="note">Words, meanings and grammar notes were written by AI and have not been reviewed by a native speaker.</p>
@@ -133,9 +134,9 @@ function textHTML(hole,state){
 }
 const speak=t=>{try{const u=new SpeechSynthesisUtterance(t);u.lang=L.tts;u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch{}};
 function render(){
-  const op=$('opts'),st=$('stage'),gm=S.mode==='g';
-  $('modes').innerHTML=['w','p','s','g'].map(m=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${L.tabs[m]}</button>`).join('');
-  $('gram').hidden=!gm;for(const id of ['setb','stage','foot','bar'])$(id).hidden=gm;
+  const op=$('opts'),st=$('stage'),pr=!!$('pron').innerHTML.trim(),rm=pr&&S.mode==='r',gm=S.mode==='g'||rm;
+  $('modes').innerHTML=(pr?['w','p','s','g','r']:['w','p','s','g']).map(m=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${L.tabs[m]}</button>`).join('');
+  $('gram').hidden=S.mode!=='g';$('pron').hidden=!rm;for(const id of ['setb','stage','foot','bar'])$(id).hidden=gm;
   if(gm){op.hidden=true;return}
   $('lvls').innerHTML=LVS.map(l=>`<option value="${l}"${l===S.lv?' selected':''}>${l}</option>`).join('');
   $('rep').textContent=L.rep+' ×'+S.rep;$('rep').hidden=S.mode!=='w';$('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;

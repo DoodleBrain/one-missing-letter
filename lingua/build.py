@@ -5,6 +5,7 @@ d = pathlib.Path(__file__).parent
 sys.path.insert(0, str(d))
 from hangul import hangul
 import grammar
+from pron import pron
 root = d.parent
 BASE = 'https://doodlebrain.github.io/one-missing-letter/'
 STYLE = re.search(r'<style>.*?</style>', (root / 'korean/template.html').read_text(), re.S).group(0)
@@ -18,7 +19,7 @@ LANG = {
     'es': dict(tts='es-ES', pools=['aeiou', 'áéíóú', 'bcdfghjlmnprstvz'], groups=['bv', 'cszqk', 'gjh', 'lyr', 'nñm', 'dtpb', 'eiaou', 'éíáóú']),
     'el': dict(tts='el-GR', pools=['αεηιουω', 'άέήίόύώ', 'βγδζθκλμνπρστφχ'], groups=['ηιυε', 'οω', 'αε', 'ήίύέ', 'όώ', 'άέ', 'δθτ', 'βφπ', 'γχκ', 'λρ', 'μν', 'σςζξψ']),
 }
-KO = dict(tabs=dict(w='단어', p='구문', s='문장', g='문법'), rep='반복', next='다음 {n}초', nextTap='넘김 수동', learned='{l} 학습: {k} / {t}',
+KO = dict(tabs=dict(w='단어', p='구문', s='문장', g='문법', r='발음'), rep='반복', next='다음 {n}초', nextTap='넘김 수동', learned='{l} 학습: {k} / {t}',
           intro='빠진 글자를 골라요. 다 풀면 뜻과 발음이 나와요.', start='시작', ok='정답', was='정답은 {c}', score='{a} / {b} 정답', listen='듣기', nextWord='다음')
 EN = dict(tabs=dict(w='Words', p='Phrases', s='Sentences', g='Grammar'), rep='Rep', next='Next {n}s', nextTap='Next: tap', learned='Learned in {l}: {k} / {t}',
           intro='Pick the missing letter. Meaning and reading appear at the end.', start='Start', ok='Correct', was='It was {c}', score='{a} / {b} correct', listen='Listen', nextWord='Next')
@@ -55,7 +56,7 @@ for P in PAGES:
     rep = {'LANG': ui, 'TITLE': P['title'], 'DESC': P['desc'], 'URL': BASE + P['dir'] + '/', 'SUB': P['sub'],
            'SAVED': '이 기기에 저장돼요' if ui == 'ko' else 'Saved on this device',
            'NOTE': NOTE_KO if ui == 'ko' else 'Words, meanings and grammar notes were written by AI and have not been reviewed by a native speaker.',
-           'LINKS': links, 'SITE': P['site'], 'GRAM': getattr(grammar, lang)(ui == 'ko'),
+           'LINKS': links, 'SITE': P['site'], 'GRAM': getattr(grammar, lang)(ui == 'ko'), 'PRON': pron() if lang == 'el' else '',
            'L': json.dumps(dict(site=P['site'], **(KO if ui == 'ko' else EN), **LANG[lang]), ensure_ascii=False),
            'DATA': json.dumps(data, ensure_ascii=False, separators=(',', ':'))}
     out = tpl.replace('/*STYLE*/', STYLE)
