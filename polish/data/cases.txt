@@ -1,0 +1,403 @@
+# phrase~word:base:CASE[p=plural]:why:governor[:derived-from=ko=en];...
+# CASE N G D A I L V, or - (does not decline).  why: p preposition, v verb, n noun, a agreement, j adjective made from a word,
+# s subject/basic, q quantity, x negation, t time, i infinitive, f fixed form
+szklanka wody~wody:woda:G:q:szklanka
+pić wodę~wodę:woda:A:v:pić
+kromka chleba~chleba:chleb:G:q:kromka
+chleb z masłem~masłem:masło:I:p:z
+kawa z mlekiem~mlekiem:mleko:I:p:z
+butelka mleka~mleka:mleko:G:q:butelka
+filiżanka kawy~kawy:kawa:G:q:filiżanka
+iść na kawę~kawę:kawa:A:p:na
+herbata z cytryną~cytryną:cytryna:I:p:z
+zrobić herbatę~herbatę:herbata:A:v:zrobić
+zjeść jabłko~jabłko:jabłko:A:v:zjeść
+kilo jabłek~jabłek:jabłko:Gp:q:kilo
+Dzień Matki~Matki:matka:G:n:Dzień
+dzwonić do matki~matki:matka:G:p:do
+ojciec i syn~ojciec:ojciec:N:s:-;syn:syn:N:s:-
+pomagać ojcu~ojcu:ojciec:D:v:pomagać
+starszy brat~starszy:starszy:N:a:brat
+młodszy brat~młodszy:młodszy:N:a:brat
+starsza siostra~starsza:starszy:N:a:siostra
+młodsza siostra~młodsza:młodszy:N:a:siostra
+wyjść z psem~psem:pies:I:p:z
+pies sąsiada~sąsiada:sąsiad:G:n:pies
+iść do szkoły~szkoły:szkoła:G:p:do
+w szkole~szkole:szkoła:L:p:w
+iść do pracy~pracy:praca:G:p:do
+szukać pracy~pracy:praca:G:v:szukać
+dzień dobry~dobry:dobry:N:a:dzień
+cały dzień~cały:cały:A:a:dzień;dzień:dzień:A:t:-
+jeść śniadanie~śniadanie:śniadanie:A:v:jeść
+jeść obiad w domu~obiad:obiad:A:v:jeść;domu:dom:L:p:w
+mieszkać w Polsce~Polsce:Polska:L:p:w
+mieszkać z rodzicami~rodzicami:rodzice:Ip:p:z
+lubić kawę~kawę:kawa:A:v:lubić
+lubić czytać~czytać:czytać:-:i:lubić
+kupić bilet~bilet:bilet:A:v:kupić
+kupić coś w sklepie~coś:coś:A:v:kupić;sklepie:sklep:L:p:w
+czytać książkę~książkę:książka:A:v:czytać
+czytać na głos~głos:głos:A:p:na
+otworzyć okno~okno:okno:A:v:otworzyć
+przy oknie~oknie:okno:L:p:przy
+na stole~stole:stół:L:p:na
+siedzieć przy stole~stole:stół:L:p:przy
+w centrum miasta~centrum:centrum:L:p:w;miasta:miasto:G:n:centrum
+mieszkać w mieście~mieście:miasto:L:p:w
+iść do sklepu~sklepu:sklep:G:p:do
+sklep spożywczy~spożywczy:spożywczy:N:j:sklep:spożycie=섭취=consumption
+w domu~domu:dom:L:p:w
+wracać do domu~domu:dom:G:p:do
+mój mąż~mój:mój:N:a:mąż
+wyjść za mąż~mąż:mąż:A:f:za
+moja żona~moja:mój:N:a:żona
+mąż i żona~mąż:mąż:N:s:-;żona:żona:N:s:-
+najstarszy syn~najstarszy:stary:N:a:syn
+mieć syna~syna:syn:A:v:mieć
+mieć córkę~córkę:córka:A:v:mieć
+córka sąsiadów~sąsiadów:sąsiad:Gp:n:córka
+mieć dziecko~dziecko:dziecko:A:v:mieć
+opiekować się dzieckiem~dzieckiem:dziecko:I:v:opiekować się
+cała rodzina~cała:cały:N:a:rodzina
+z rodziną~rodziną:rodzina:I:p:z
+u babci~babci:babcia:G:p:u
+odwiedzić babcię~babcię:babcia:A:v:odwiedzić
+dziadek i babcia~dziadek:dziadek:N:s:-;babcia:babcia:N:s:-
+pomagać dziadkowi~dziadkowi:dziadek:D:v:pomagać
+karmić kota~kota:kot:A:v:karmić
+mieć kota~kota:kot:A:v:mieć
+łowić ryby~ryby:ryba:Ap:v:łowić
+ryba z frytkami~frytkami:frytki:Ip:p:z
+jeść mięso~mięso:mięso:A:v:jeść
+bez mięsa~mięsa:mięso:G:p:bez
+kanapka z serem~serem:ser:I:p:z
+kawałek sera~sera:ser:G:q:kawałek
+jajko na twardo~twardo:twardy:-:f:na
+jajko sadzone~sadzone:sadzony:N:j:jajko:sadzić=앉히다·심다=to set, to plant
+talerz zupy~zupy:zupa:G:q:talerz
+zupa pomidorowa~pomidorowa:pomidorowy:N:j:zupa:pomidor=토마토=tomato
+sok pomarańczowy~pomarańczowy:pomarańczowy:N:j:sok:pomarańcza=오렌지=orange
+szklanka soku~soku:sok:G:q:szklanka
+iść na piwo~piwo:piwo:A:p:na
+zimne piwo~zimne:zimny:N:a:piwo
+kieliszek wina~wina:wino:G:q:kieliszek
+czerwone wino~czerwone:czerwony:N:a:wino
+kawa bez cukru~cukru:cukier:G:p:bez
+łyżeczka cukru~cukru:cukier:G:q:łyżeczka
+szczypta soli~soli:sól:G:q:szczypta
+podać sól~sól:sól:A:v:podać
+świeże owoce~świeże:świeży:Np:a:owoce;owoce:owoc:Np:s:-
+jeść owoce~owoce:owoc:Ap:v:jeść
+sałatka z pomidorów~pomidorów:pomidor:Gp:p:z
+kilo pomidorów~pomidorów:pomidor:Gp:q:kilo
+obierać ziemniaki~ziemniaki:ziemniak:Ap:v:obierać
+ziemniaki z masłem~masłem:masło:I:p:z
+na śniadanie~śniadanie:śniadanie:A:p:na
+jeść obiad~obiad:obiad:A:v:jeść
+na obiad~obiad:obiad:A:p:na
+zaprosić na kolację~kolację:kolacja:A:p:na
+po kolacji~kolacji:kolacja:L:p:po
+pokój dzienny~dzienny:dzienny:N:j:pokój:dzień=낮·날=day
+wejść do pokoju~pokoju:pokój:G:p:do
+iść do łóżka~łóżka:łóżko:G:p:do
+leżeć w łóżku~łóżku:łóżko:L:p:w
+zamknąć drzwi~drzwi:drzwi:Ap:v:zamknąć
+pukać do drzwi~drzwi:drzwi:Gp:p:do
+usiąść na krześle~krześle:krzesło:L:p:na
+wolne krzesło~wolne:wolny:N:a:krzesło
+na ulicy~ulicy:ulica:L:p:na
+przejść przez ulicę~ulicę:ulica:A:p:przez
+jechać samochodem~samochodem:samochód:I:v:jechać
+prowadzić samochód~samochód:samochód:A:v:prowadzić
+jechać autobusem~autobusem:autobus:I:v:jechać
+czekać na autobus~autobus:autobus:A:p:na
+jeździć na rowerze~rowerze:rower:L:p:na
+jechać rowerem do pracy~rowerem:rower:I:v:jechać;pracy:praca:G:p:do
+pożyczyć książkę~książkę:książka:A:v:pożyczyć
+rozmawiać przez telefon~telefon:telefon:A:p:przez
+odebrać telefon~telefon:telefon:A:v:odebrać
+pracować na komputerze~komputerze:komputer:L:p:na
+włączyć komputer~komputer:komputer:A:v:włączyć
+wydawać pieniądze~pieniądze:pieniądze:Ap:v:wydawać
+nie mieć pieniędzy~pieniędzy:pieniądze:Gp:x:mieć
+nie mieć czasu~czasu:czas:G:x:mieć
+w wolnym czasie~wolnym:wolny:L:a:czasie;czasie:czas:L:p:w
+w zeszłym roku~zeszłym:zeszły:L:a:roku;roku:rok:L:p:w
+co roku~roku:rok:G:f:co
+w przyszłym tygodniu~przyszłym:przyszły:L:a:tygodniu;tygodniu:tydzień:L:p:w
+raz w tygodniu~tygodniu:tydzień:L:p:w
+w tym miesiącu~tym:ten:L:a:miesiącu;miesiącu:miesiąc:L:p:w
+za miesiąc~miesiąc:miesiąc:A:p:za
+za godzinę~godzinę:godzina:A:p:za
+o której godzinie?~której:który:L:a:godzinie;godzinie:godzina:L:p:o
+w nocy~nocy:noc:L:p:w
+całą noc~całą:cały:A:a:noc;noc:noc:A:t:-
+dobry wieczór~dobry:dobry:N:a:wieczór
+w sobotę wieczorem~sobotę:sobota:A:p:w;wieczorem:wieczór:I:t:-
+być w domu~domu:dom:L:p:w
+być zmęczonym~zmęczonym:zmęczony:I:v:być
+mieć czas~czas:czas:A:v:mieć
+mieć rację~rację:racja:A:v:mieć
+iść na spacer~spacer:spacer:A:p:na
+iść pieszo~pieszo:pieszo:-:f:iść
+pić kawę~kawę:kawa:A:v:pić
+coś do picia~picia:picie:G:p:do
+iść spać~spać:spać:-:i:iść
+spać do południa~południa:południe:G:p:do
+mówić po polsku~polsku:polski:-:f:po
+mówić prawdę~prawdę:prawda:A:v:mówić
+robić zakupy~zakupy:zakupy:Ap:v:robić
+robić zdjęcia~zdjęcia:zdjęcie:Ap:v:robić
+nie wiem~wiem:wiedzieć:-:f:nie
+wiedzieć o tym~tym:to:L:p:o
+chcieć pić~pić:pić:-:i:chcieć
+chcieć odpocząć~odpocząć:odpocząć:-:i:chcieć
+pisać list~list:list:A:v:pisać
+pisać do kogoś~kogoś:ktoś:G:p:do
+ładna pogoda~ładna:ładny:N:a:pogoda
+prognoza pogody~pogody:pogoda:G:n:prognoza
+pada deszcz~deszcz:deszcz:N:s:pada
+w deszczu~deszczu:deszcz:L:p:w
+pada śnieg~śnieg:śnieg:N:s:pada
+dużo śniegu~śniegu:śnieg:G:q:dużo
+latem~latem:lato:I:t:-
+przez całe lato~całe:cały:A:a:lato;lato:lato:A:p:przez
+zimą~zimą:zima:I:t:-
+mroźna zima~mroźna:mroźny:N:j:zima:mróz=혹한=frost
+wiosną~wiosną:wiosna:I:t:-
+na wiosnę~wiosnę:wiosna:A:p:na
+jesienią~jesienią:jesień:I:t:-
+złota polska jesień~złota:złoty:N:j:jesień:złoto=금=gold;polska:polski:N:j:jesień:Polska=폴란드=Poland
+jechać pociągiem~pociągiem:pociąg:I:v:jechać
+spóźnić się na pociąg~pociąg:pociąg:A:p:na
+na lotnisku~lotnisku:lotnisko:L:p:na
+jechać na lotnisko~lotnisko:lotnisko:A:p:na
+bilet w jedną stronę~jedną:jeden:A:a:stronę;stronę:strona:A:p:w
+iść do lekarza~lekarza:lekarz:G:p:do
+u lekarza~lekarza:lekarz:G:p:u
+w aptece~aptece:apteka:L:p:w
+kupić lek w aptece~lek:lek:A:v:kupić;aptece:apteka:L:p:w
+leżeć w szpitalu~szpitalu:szpital:L:p:w
+trafić do szpitala~szpitala:szpital:G:p:do
+w kuchni~kuchni:kuchnia:L:p:w
+kuchnia polska~polska:polski:N:j:kuchnia:Polska=폴란드=Poland
+w łazience~łazience:łazienka:L:p:w
+iść do łazienki~łazienki:łazienka:G:p:do
+w sypialni~sypialni:sypialnia:L:p:w
+sypialnia dla gości~gości:gość:Gp:p:dla
+zmienić ubranie~ubranie:ubranie:A:v:zmienić
+ciepłe ubranie~ciepłe:ciepły:N:a:ubranie
+założyć sukienkę~sukienkę:sukienka:A:v:założyć
+sukienka w kwiaty~kwiaty:kwiat:Ap:p:w
+założyć buty~buty:but:Ap:v:założyć
+zdjąć buty~buty:but:Ap:v:zdjąć
+wczoraj wieczorem~wieczorem:wieczór:I:t:-
+wczoraj rano~rano:rano:-:f:wczoraj
+bardzo często~często:częsty:-:f:bardzo
+jak często?~często:częsty:-:f:jak
+czasem tak, czasem nie~czasem:czas:I:t:-
+czasem się zdarza~czasem:czas:I:t:-
+jak najszybciej~najszybciej:szybko:-:f:jak
+szybko mówić~szybko:szybki:-:f:mówić
+zmęczony po pracy~pracy:praca:L:p:po
+być zmęczonym czymś~zmęczonym:zmęczony:I:v:być;czymś:coś:I:v:zmęczonym
+być głodnym~głodnym:głodny:I:v:być
+głodny jak wilk~wilk:wilk:N:f:jak
+pomagać komuś~komuś:ktoś:D:v:pomagać
+pomagać w domu~domu:dom:L:p:w
+szukać kluczy~kluczy:klucz:Gp:v:szukać
+pamiętać o czymś~czymś:coś:L:p:o
+dobrze pamiętać~dobrze:dobry:-:f:pamiętać
+zapomnieć o czymś~czymś:coś:L:p:o
+zapomnieć kluczy~kluczy:klucz:Gp:v:zapomnieć
+na słońcu~słońcu:słońce:L:p:na
+zachód słońca~słońca:słońce:G:n:zachód
+czarne chmury~czarne:czarny:Np:a:chmury;chmury:chmura:Np:s:-
+za chmurami~chmurami:chmura:Ip:p:za
+silny wiatr~silny:silny:N:j:wiatr:siła=힘=strength
+wieje wiatr~wiatr:wiatr:N:s:wieje
+nad morzem~morzem:morze:I:p:nad
+jechać nad morze~morze:morze:A:p:nad
+w górach~górach:góry:Lp:p:w
+jechać w góry~góry:góry:Ap:p:w
+nad rzeką~rzeką:rzeka:I:p:nad
+przez rzekę~rzekę:rzeka:A:p:przez
+w lesie~lesie:las:L:p:w
+spacer po lesie~lesie:las:L:p:po
+nad jeziorem~jeziorem:jezioro:I:p:nad
+pływać w jeziorze~jeziorze:jezioro:L:p:w
+na plaży~plaży:plaża:L:p:na
+leżeć na plaży~plaży:plaża:L:p:na
+na wakacjach~wakacjach:wakacje:Lp:p:na
+jechać na wakacje~wakacje:wakacje:Ap:p:na
+być na urlopie~urlopie:urlop:L:p:na
+wziąć urlop~urlop:urlop:A:v:wziąć
+w hotelu~hotelu:hotel:L:p:w
+zarezerwować hotel~hotel:hotel:A:v:zarezerwować
+spakować walizkę~walizkę:walizka:A:v:spakować
+ciężka walizka~ciężka:ciężki:N:a:walizka
+ważny paszport~ważny:ważny:N:a:paszport
+pokazać paszport~paszport:paszport:A:v:pokazać
+na mapie~mapie:mapa:L:p:na
+mapa miasta~miasta:miasto:G:n:mapa
+na dworcu~dworcu:dworzec:L:p:na
+dworzec autobusowy~autobusowy:autobusowy:N:j:dworzec:autobus=버스=bus
+na przystanku~przystanku:przystanek:L:p:na
+wysiąść na przystanku~przystanku:przystanek:L:p:na
+lecieć samolotem~samolotem:samolot:I:v:lecieć
+w samolocie~samolocie:samolot:L:p:w
+lot do Warszawy~Warszawy:Warszawa:G:p:do
+udanego lotu!~udanego:udany:G:a:lotu;lotu:lot:G:f:życzę
+podróżować po świecie~świecie:świat:L:p:po
+podróżować pociągiem~pociągiem:pociąg:I:v:podróżować
+zwiedzać miasto~miasto:miasto:A:v:zwiedzać
+zwiedzać muzeum~muzeum:muzeum:A:v:zwiedzać
+zrobić zdjęcie~zdjęcie:zdjęcie:A:v:zrobić
+na zdjęciu~zdjęciu:zdjęcie:L:p:na
+dać prezent~prezent:prezent:A:v:dać
+prezent urodzinowy~urodzinowy:urodzinowy:N:j:prezent:urodziny=생일=birthday
+wszystkiego najlepszego z okazji urodzin~wszystkiego:wszystko:G:f:życzę;najlepszego:najlepszy:G:a:wszystkiego;okazji:okazja:G:p:z;urodzin:urodziny:Gp:n:okazji
+przyjęcie urodzinowe~urodzinowe:urodzinowy:N:j:przyjęcie:urodziny=생일=birthday
+najlepszy przyjaciel~najlepszy:dobry:N:a:przyjaciel
+spotkać się z przyjacielem~przyjacielem:przyjaciel:I:p:z
+nowy sąsiad~nowy:nowy:N:a:sąsiad
+u sąsiada~sąsiada:sąsiad:G:p:u
+kolega z pracy~pracy:praca:G:p:z
+kolega ze szkoły~szkoły:szkoła:G:p:ze
+mieć gości~gości:gość:Ap:v:mieć
+zaprosić gości~gości:gość:Ap:v:zaprosić
+klucz do domu~domu:dom:G:p:do
+zgubić klucze~klucze:klucz:Ap:v:zgubić
+wynająć mieszkanie~mieszkanie:mieszkanie:A:v:wynająć
+w mieszkaniu~mieszkaniu:mieszkanie:L:p:w
+w ogrodzie~ogrodzie:ogród:L:p:w
+pracować w ogrodzie~ogrodzie:ogród:L:p:w
+nosić okulary~okulary:okulary:Ap:v:nosić
+okulary przeciwsłoneczne~przeciwsłoneczne:przeciwsłoneczny:Np:j:okulary:słońce=해=sun
+założyć kurtkę~kurtkę:kurtka:A:v:założyć
+kurtka zimowa~zimowa:zimowy:N:j:kurtka:zima=겨울=winter
+biała koszula~biała:biały:N:a:koszula
+prasować koszulę~koszulę:koszula:A:v:prasować
+długie spodnie~długie:długi:Np:a:spodnie
+założyć spodnie~spodnie:spodnie:Ap:v:założyć
+ciepły płaszcz~ciepły:ciepły:N:a:płaszcz
+zdjąć płaszcz~płaszcz:płaszcz:A:v:zdjąć
+myć ręce~ręce:ręka:Ap:v:myć
+trzymać za rękę~rękę:ręka:A:p:za
+boli mnie noga~mnie:ja:A:v:boli;noga:noga:N:s:boli
+złamać nogę~nogę:noga:A:v:złamać
+boli mnie głowa~mnie:ja:A:v:boli;głowa:głowa:N:s:boli
+kiwać głową~głową:głowa:I:v:kiwać
+niebieskie oczy~niebieskie:niebieski:Np:a:oczy;oczy:oko:Np:s:-
+na własne oczy~własne:własny:Ap:a:oczy;oczy:oko:Ap:p:na
+myć zęby~zęby:ząb:Ap:v:myć
+boli mnie ząb~mnie:ja:A:v:boli;ząb:ząb:N:s:boli
+ból głowy~głowy:głowa:G:n:ból
+ból brzucha~brzucha:brzuch:G:n:ból
+ciężka choroba~ciężka:ciężki:N:a:choroba
+z powodu choroby~powodu:powód:G:p:z;choroby:choroba:G:n:powodu
+zdrowe jedzenie~zdrowe:zdrowy:N:a:jedzenie
+zdrowy styl życia~zdrowy:zdrowy:N:a:styl;życia:życie:G:n:styl
+chory na grypę~grypę:grypa:A:p:na
+być chorym~chorym:chory:I:v:być
+tani bilet~tani:tani:N:a:bilet
+tanio kupić~tanio:tani:-:f:kupić
+drogi hotel~drogi:drogi:N:a:hotel
+Drogi Janie,~Drogi:drogi:V:a:Janie;Janie:Jan:V:f:-
+łatwe pytanie~łatwe:łatwy:N:a:pytanie
+łatwo powiedzieć~łatwo:łatwy:-:f:powiedzieć
+trudne pytanie~trudne:trudny:N:a:pytanie
+trudno powiedzieć~trudno:trudny:-:f:powiedzieć
+ciekawa książka~ciekawa:ciekawy:N:a:książka
+jestem ciekawy~ciekawy:ciekawy:N:v:jestem
+smacznego!~smacznego:smaczny:G:f:życzę
+smaczne jedzenie~smaczne:smaczny:N:j:jedzenie:smak=맛=taste
+wolny czas~wolny:wolny:N:a:czas
+czy to miejsce jest wolne?~miejsce:miejsce:N:s:jest;wolne:wolny:N:a:miejsce
+pusty pokój~pusty:pusty:N:a:pokój
+z pustymi rękami~pustymi:pusty:Ip:a:rękami;rękami:ręka:Ip:p:z
+pełny etat~pełny:pełny:N:a:etat
+pełna szklanka~pełna:pełny:N:a:szklanka
+wcześnie rano~wcześnie:wczesny:-:f:rano
+za wcześnie~wcześnie:wczesny:-:f:za
+za późno~późno:późny:-:f:za
+późno w nocy~nocy:noc:L:p:w
+jak zawsze~zawsze:zawsze:-:f:jak
+na zawsze~zawsze:zawsze:-:f:na
+nigdy więcej~więcej:dużo:-:f:nigdy
+nigdy w życiu~życiu:życie:L:p:w
+wszyscy razem~wszyscy:wszyscy:Np:s:-
+mieszkać razem~razem:razem:-:f:mieszkać
+gotować obiad~obiad:obiad:A:v:gotować
+gotować wodę~wodę:woda:A:v:gotować
+sprzątać mieszkanie~mieszkanie:mieszkanie:A:v:sprzątać
+sprzątać po sobie~sobie:się:L:p:po
+płacić kartą~kartą:karta:I:v:płacić
+płacić gotówką~gotówką:gotówka:I:v:płacić
+sprzedawać samochód~samochód:samochód:A:v:sprzedawać
+sprzedawać przez internet~internet:internet:A:p:przez
+wracać z pracy~pracy:praca:G:p:z
+czekać na kogoś~kogoś:ktoś:A:p:na
+czekać w kolejce~kolejce:kolejka:L:p:w
+spotkać przyjaciela~przyjaciela:przyjaciel:A:v:spotkać
+spotkać się z kimś~kimś:ktoś:I:p:z
+otwierać drzwi~drzwi:drzwi:Ap:v:otwierać
+otwierać sklep~sklep:sklep:A:v:otwierać
+zamykać okno~okno:okno:A:v:zamykać
+zamykać na klucz~klucz:klucz:A:p:na
+zaczynać pracę~pracę:praca:A:v:zaczynać
+zaczynać od początku~początku:początek:G:p:od
+kończyć pracę~pracę:praca:A:v:kończyć
+kończyć studia~studia:studia:Ap:v:kończyć
+myśleć o czymś~czymś:coś:L:p:o
+myślę, że...~myślę:myśleć:-:f:że
+# sentences
+Mam psa.~psa:pies:A:v:mam
+To jest mój dom.~mój:mój:N:a:dom;dom:dom:N:s:jest
+Piję kawę rano.~kawę:kawa:A:v:piję;rano:rano:-:f:piję
+Jak masz na imię?~imię:imię:A:p:na
+Lubię czytać książki.~czytać:czytać:-:i:lubię;książki:książka:Ap:v:czytać
+Moja siostra mieszka w Krakowie.~Moja:mój:N:a:siostra;siostra:siostra:N:s:mieszka;Krakowie:Kraków:L:p:w
+Dzisiaj jest zimno.~zimno:zimny:-:f:jest
+Gdzie jest sklep?~sklep:sklep:N:s:jest
+Wczoraj byłem u lekarza.~lekarza:lekarz:G:p:u
+Muszę kupić bilet na pociąg.~bilet:bilet:A:v:kupić;pociąg:pociąg:A:p:na
+Często chodzimy na spacer.~spacer:spacer:A:p:na
+Nie pamiętam jego numeru.~jego:on:G:n:numeru;numeru:numer:G:x:pamiętam
+Jestem bardzo zmęczony.~zmęczony:zmęczony:N:v:jestem
+Czy możesz mi pomóc?~mi:ja:D:v:pomóc
+Jutro będzie padać.~padać:padać:-:i:będzie
+Zapomniałem kluczy.~kluczy:klucz:Gp:v:zapomniałem
+To zależy od pogody.~pogody:pogoda:G:p:od
+Podjąłem trudną decyzję.~trudną:trudny:A:a:decyzję;decyzję:decyzja:A:v:podjąłem
+Chciałbym porównać te dwie oferty.~te:ten:Ap:a:oferty;dwie:dwa:Ap:a:oferty;oferty:oferta:Ap:v:porównać
+Ta podróż była niezapomniana.~Ta:ten:N:a:podróż;podróż:podróż:N:s:była;niezapomniana:niezapomniany:N:a:podróż
+Zdrowie jest najważniejsze.~Zdrowie:zdrowie:N:s:jest;najważniejsze:ważny:N:a:Zdrowie
+Możesz mi to wyjaśnić?~mi:ja:D:v:wyjaśnić;to:to:A:v:wyjaśnić
+Prawdopodobnie wrócę późno.~Prawdopodobnie:prawdopodobny:-:f:wrócę
+Mam duże doświadczenie w tej pracy.~duże:duży:A:a:doświadczenie;doświadczenie:doświadczenie:A:v:mam;tej:ten:L:a:pracy;pracy:praca:L:p:w
+Musimy wziąć to pod uwagę.~to:to:A:v:wziąć;uwagę:uwaga:A:p:pod
+Skutki tej decyzji były poważne.~Skutki:skutek:Np:s:były;tej:ten:G:a:decyzji;decyzji:decyzja:G:n:Skutki;poważne:poważny:Np:a:Skutki
+Gospodarka rozwija się stopniowo.~Gospodarka:gospodarka:N:s:rozwija;stopniowo:stopniowy:-:f:rozwija
+To badanie wymaga dużo czasu.~badanie:badanie:N:s:wymaga;czasu:czas:G:q:dużo
+Zaufanie trzeba budować latami.~Zaufanie:zaufanie:A:v:budować;latami:lata:Ip:t:-
+Nie ma na to żadnego dowodu.~to:to:A:p:na;żadnego:żaden:G:a:dowodu;dowodu:dowód:G:x:ma
+Chciałbym podkreślić jedną rzecz.~jedną:jeden:A:a:rzecz;rzecz:rzecz:A:v:podkreślić
+Niemniej jednak spróbujemy.~spróbujemy:spróbować:-:f:jednak
+Jego argumenty były niejednoznaczne.~argumenty:argument:Np:s:były;niejednoznaczne:niejednoznaczny:Np:a:argumenty
+Nie należy lekceważyć tego problemu.~tego:ten:G:a:problemu;problemu:problem:G:x:lekceważyć
+Media często wyolbrzymiają takie zjawiska.~takie:taki:Ap:a:zjawiska;zjawiska:zjawisko:Ap:v:wyolbrzymiają
+Sędzia musi być bezstronny.~Sędzia:sędzia:N:s:musi;bezstronny:bezstronny:N:v:być
+W jego wypowiedzi była wyraźna sprzeczność.~wypowiedzi:wypowiedź:L:p:w;wyraźna:wyraźny:N:a:sprzeczność;sprzeczność:sprzeczność:N:s:była
+Dobra komunikacja sprzyja współpracy.~Dobra:dobry:N:a:komunikacja;współpracy:współpraca:D:v:sprzyja
+Poniekąd masz rację.~rację:racja:A:v:masz
+Przejrzystość jest tu nieodzowna.~Przejrzystość:przejrzystość:N:s:jest;nieodzowna:nieodzowny:N:v:jest
+Znamienne jest, że nikt nie zaprotestował.~Znamienne:znamienny:N:v:jest;nikt:nikt:N:s:zaprotestował
+Jego styl jest niezwykle wyrafinowany.~styl:styl:N:s:jest;wyrafinowany:wyrafinowany:N:v:jest
+Bynajmniej nie jestem zaskoczony.~zaskoczony:zaskoczony:N:v:jestem
+Ta praca była nader mozolna.~Ta:ten:N:a:praca;praca:praca:N:s:była;mozolna:mozolny:N:j:praca:mozół=고생=toil
+Skwapliwie skorzystał z okazji.~okazji:okazja:G:p:z
+Patrzył na nich ze wzgardą.~nich:oni:A:p:na;wzgardą:wzgarda:I:p:ze
+Długo trwała we mnie rozterka.~mnie:ja:L:p:we;rozterka:rozterka:N:s:trwała
+To tylko piękna ułuda.~piękna:piękny:N:a:ułuda;ułuda:ułuda:N:s:To
