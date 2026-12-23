@@ -112,8 +112,9 @@ const $=id=>document.getElementById(id);
 const rnd=a=>a[Math.floor(Math.random()*a.length)];
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const ADV=[0,2,3,5];
-let S={lv:0,log:{},adv:2};
+let S={lv:0,log:{},adv:0};
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.log)S={...S,...s}}catch(e){}
+if(!S.mv){S.adv=0;S.mv=1}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const GOAL=10;
 const dkey=(t=new Date())=>`${t.getFullYear()}-${t.getMonth()+1}-${t.getDate()}`;

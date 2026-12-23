@@ -88,8 +88,9 @@ const W={"1":[{"k":"acqua","a":"l'","m":"woda"},{"k":"pane","a":"il","m":"chleb"
 const LVS=Object.keys(W),KEY='omli-'+L.lang,GOAL=10,ADV=[0,1,1.5,2,3,5];
 const $=id=>document.getElementById(id);
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-let S={lv:'1',rep:3,adv:3,log:{},cur:null,last:null};
+let S={lv:'1',rep:3,adv:0,log:{},cur:null,last:null};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
+if(!S.mv){S.adv=0;S.mv=1}
 if(!W[S.lv])S.lv='1';
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 let cur=S.cur,autoT=null,combo=0;

@@ -129,7 +129,7 @@ const hid=w=>{let h=7;for(const c of w)h=(h*31+c.codePointAt(0))|0;return 'pl'+(
 const fmt=t=>t?new Date(t).toLocaleDateString(S.ui,{month:'short',day:'numeric'}):'';
 
 // log: { 단어: {w,m,l,done,n,ok,first,last} }
-let S={lv:'A1',log:{},last:null,mode:'w',rep:3,rv:1,adv:2,auto:true,streak:0,wrong:0,pw:0,slog:{},ui:/^ko/i.test(navigator.language||'')?'ko':'en'};
+let S={lv:'A1',log:{},last:null,mode:'w',rep:3,rv:1,adv:0,auto:true,streak:0,wrong:0,pw:0,slog:{},ui:/^ko/i.test(navigator.language||'')?'ko':'en'};
 const T={"en": {"lang": "Polish", "sw": "한국어", "learned": "Learned in {l}: <b>{k}</b> / {t}", "dev": "Saved on this device", "acct": "Saved to your account", "fail": "Account save failed; saved on this device", "log": "Study log", "q": "Search word or meaning", "all": "All levels", "last": "Most recent", "miss": "Most mistakes", "abc": "A to Z", "th": ["Word", "Meaning", "Level", "Correct", "Last"], "note": "Levels are an estimate based on CEFR, and each word shows its most common meaning only. Pronunciation needs a Polish voice on your device.", "none": "No matching words", "empty": "Nothing yet. Solve a word three times and it will appear here.", "intro": "Pick the missing letter in a {l} Polish word.<br>Solve the same word three times to see its meaning.", "start": "Start", "corr": "{a}/{b} correct", "listen": "Listen", "next": "Next word", "round": "Round {n}", "ok": "Correct", "ans": "Answer: {c}"}, "ko": {"lang": "폴란드어", "sw": "English", "learned": "{l}에서 익힌 단어 <b>{k}</b> / {t}", "dev": "이 기기에 저장 중", "acct": "계정에 저장됨", "fail": "계정 저장 실패, 이 기기에는 저장됨", "log": "공부 기록", "q": "단어나 뜻으로 찾기", "all": "모든 레벨", "last": "최근 공부한 순", "miss": "많이 틀린 순", "abc": "알파벳 순", "th": ["단어", "뜻", "레벨", "정답", "마지막"], "note": "레벨 구분은 CEFR을 참고한 추정이고, 뜻은 대표적인 것 하나만 적었어요. 발음은 기기에 폴란드어 음성이 있어야 나오고, 한글 발음은 철자를 자동 변환한 대략적인 소리예요.", "none": "찾는 단어가 없어요", "empty": "아직 기록이 없어요. 한 단어를 세 번 풀면 여기에 쌓여요.", "intro": "{l} 폴란드어 단어에서 빈 글자 하나를 고르세요.<br>같은 단어를 세 번 풀면 뜻을 알려드려요.", "start": "시작", "corr": "{a}/{b} 맞힘", "listen": "발음 듣기", "next": "다음 단어", "round": "{n}번째", "ok": "맞았어요", "ans": "정답은 {c}"}};
 Object.assign(T.en,{auto:'Auto: on',autoff:'Auto: off',streak:'In a row: {n}/3',probe:'Challenge · {l} (one level up)',nok:'Challenge passed ({l} {n}/2)',nno:'{l} is still tough. Back to {m}.',nup:'Two challenges passed. Level up to {l}!',ndown:'Three misses in a row. Back to {l}.'});Object.assign(T.ko,{auto:'자동 켬',autoff:'자동 끔',streak:'연속 정답 {n}/3',probe:'도전 · {l} (한 단계 위)',nok:'도전 성공 ({l} {n}/2)',nno:'{l}은 아직 어려워요. {m}로 돌아가요.',nup:'도전 2번 통과! {l}로 올라가요.',ndown:'연속으로 틀려서 {l}로 내려가요.'});
 Object.assign(T.en,{mg:'Grammar',mp:'Phrases',plearned:'Phrases done in {l}: <b>{k}</b> / {t}',pintro:'Fill the missing letters in a {l} Polish phrase.<br>Phrases are chunks to memorize whole.',pnone:'No phrases for {l} yet. Phrases exist for A1, A2, B1 and B2 for now.'});Object.assign(T.ko,{mg:'문법',mp:'구문',plearned:'{l}에서 푼 구문 <b>{k}</b> / {t}',pintro:'{l} 폴란드어 구문의 빈 글자를 채워보세요.<br>구문은 덩어리째 외우는 게 좋아요.',pnone:'{l}에는 아직 구문이 없어요. 지금은 A1, A2, B1, B2에만 있어요.'});
@@ -148,7 +148,7 @@ function load(d){
   {const q=new URLSearchParams(location.search).get('ui');if(q==='ko'||q==='en')S.ui=q}
   if(!LV[S.lv])S.lv='A1';
   restore();
-  S.slog=S.slog||{};if(!S.rv){S.rep=3;S.rv=1}S.rep=S.rep||3;if(S.adv==null)S.adv=2;S.mode=S.mode||'w';
+  S.slog=S.slog||{};if(!S.rv){S.rep=3;S.rv=1}S.rep=S.rep||3;if(!S.mv){S.adv=0;S.mv=1}if(S.adv==null)S.adv=0;S.mode=S.mode||'w';
 }
 let stT=0;
 function saveLocal(){
