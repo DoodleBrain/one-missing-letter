@@ -100,6 +100,56 @@
 καλός||좋은|good
 κακός||나쁜|bad
 ζεστός||따뜻한|warm
+κουτάλι|το|숟가락|spoon
+πιρούνι|το|포크|fork
+μαχαίρι|το|칼|knife
+πιάτο|το|접시|plate
+ποτήρι|το|유리잔|glass
+φλιτζάνι|το|찻잔|cup
+μπουκάλι|το|병|bottle
+σούπα|η|수프|soup
+σαλάτα|η|샐러드|salad
+κοτόπουλο|το|닭고기|chicken
+πατάτα|η|감자|potato
+ντομάτα|η|토마토|tomato
+κρεμμύδι|το|양파|onion
+μπανάνα|η|바나나|banana
+σταφύλι|το|포도|grape
+φράουλα|η|딸기|strawberry
+λεμόνι|το|레몬|lemon
+βούτυρο|το|버터|butter
+λάδι|το|기름|oil
+χυμός|ο|주스|juice
+δωμάτιο|το|방|room
+κήπος|ο|정원|garden
+καναπές|ο|소파|sofa
+καθρέφτης|ο|거울|mirror
+λάμπα|η|전등|lamp
+ρολόι|το|시계|clock, watch
+τσάντα|η|가방|bag
+πουκάμισο|το|셔츠|shirt
+παντελόνι|το|바지|trousers
+φόρεμα|το|원피스|dress
+παλτό|το|외투|coat
+καπέλο|το|모자|hat
+παππούς|ο|할아버지|grandfather
+γιαγιά|η|할머니|grandmother
+γιατρός|ο|의사|doctor
+δάσκαλος|ο|선생님|teacher
+μαθητής|ο|학생|pupil
+πάρκο|το|공원|park
+μουσείο|το|박물관|museum
+εκκλησία|η|교회|church
+ξενοδοχείο|το|호텔|hotel
+εστιατόριο|το|식당|restaurant
+παραλία|η|해변|beach
+ποτάμι|το|강|river
+δέντρο|το|나무|tree
+λουλούδι|το|꽃|flower
+ουρανός|ο|하늘|sky
+χιόνι|το|눈 (내리는)|snow
+άνεμος|ο|바람|wind
+πουλί|το|새|bird
 #P A1
 ένα ποτήρι νερό||물 한 잔|a glass of water
 ένας καφές με γάλα||우유 넣은 커피 한 잔|a coffee with milk
@@ -121,6 +171,11 @@
 με λένε Άννα||제 이름은 안나예요|my name is Anna
 πολύ ωραία||아주 좋아|very nice
 δεν πειράζει||괜찮아|it doesn't matter
+ένα μπουκάλι λάδι||기름 한 병|a bottle of oil
+σούπα με κοτόπουλο||닭고기 수프|chicken soup
+χυμός λεμόνι||레몬 주스|lemon juice
+στον κήπο||정원에서|in the garden
+στην παραλία||해변에서|on the beach
 #S A1
 Πώς σε λένε;||이름이 뭐야?|What is your name?
 Τι κάνεις;||어떻게 지내?|How are you?
@@ -137,3 +192,6 @@
 Το τρένο φτάνει στις οκτώ.||기차는 8시에 도착해요.|The train arrives at eight.
 Τρώω ψωμί το πρωί.||아침에 빵을 먹어요.|I eat bread in the morning.
 Ευχαριστώ για τη βοήθεια.||도와줘서 고마워요.|Thank you for the help.
+Η γιαγιά μου κάνει σούπα με κοτόπουλο.||할머니가 닭고기 수프를 만드세요.|My grandmother makes chicken soup.
+Υπάρχει ένα πουλί στο δέντρο.||나무에 새 한 마리가 있어요.|There is a bird in the tree.
+Το δωμάτιο του ξενοδοχείου είναι μικρό.||호텔 방은 작아요.|The hotel room is small.

@@ -102,6 +102,9 @@ def el_word(w):
             p.append(stop); i += 2; continue
         if cl == 'τσ': p.append('ㅊ'); i += 2; continue
         if cl == 'τζ': p.append('ㅈ'); i += 2; continue
+        if c == 'γ':  # για, γιο, γεια: unaccented i-sound before a vowel is only a glide
+            n = 2 if pair(i + 1) == 'ει' else 1 if s[i + 1:i + 2] == 'ι' and not L[i + 1][1] else 0
+            if n and s[i + 1 + n:i + 2 + n] in tuple('αεηιουω'): p.append('Y'); i += 1 + n; continue
         if c == 'γ' and front(i + 1): p.append('Y')
         elif c == 'ξ': p += ['ㄱ', 'ㅅ']
         elif c == 'ψ': p += ['ㅍ', 'ㅅ']

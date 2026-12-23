@@ -98,6 +98,56 @@ nuevo||새로운|new
 viejo||낡은, 늙은|old
 bueno||좋은|good
 malo||나쁜|bad
+cuchara|la|숟가락|spoon
+tenedor|el|포크|fork
+cuchillo|el|칼|knife
+plato|el|접시|plate
+vaso|el|유리잔|glass
+taza|la|찻잔, 컵|cup
+botella|la|병|bottle
+sopa|la|수프|soup
+ensalada|la|샐러드|salad
+pollo|el|닭고기|chicken
+patata|la|감자|potato
+tomate|el|토마토|tomato
+cebolla|la|양파|onion
+plátano|el|바나나|banana
+uva|la|포도|grape
+fresa|la|딸기|strawberry
+limón|el|레몬|lemon
+mantequilla|la|버터|butter
+aceite|el|기름|oil
+zumo|el|주스|juice
+habitación|la|방|room
+jardín|el|정원|garden
+sofá|el|소파|sofa
+espejo|el|거울|mirror
+lámpara|la|전등|lamp
+reloj|el|시계|clock, watch
+bolso|el|핸드백|handbag
+camisa|la|셔츠|shirt
+pantalón|el|바지|trousers
+vestido|el|원피스|dress
+abrigo|el|외투|coat
+sombrero|el|모자|hat
+abuelo|el|할아버지|grandfather
+abuela|la|할머니|grandmother
+médico|el|의사|doctor
+profesor|el|선생님|teacher
+estudiante|el|학생|student
+parque|el|공원|park
+museo|el|박물관|museum
+iglesia|la|교회, 성당|church
+hotel|el|호텔|hotel
+restaurante|el|식당|restaurant
+playa|la|해변|beach
+río|el|강|river
+árbol|el|나무|tree
+flor|la|꽃|flower
+cielo|el|하늘|sky
+nieve|la|눈 (내리는)|snow
+viento|el|바람|wind
+pájaro|el|새|bird
 #P A1
 un vaso de agua||물 한 잔|a glass of water
 una taza de café||커피 한 잔|a cup of coffee
@@ -119,6 +169,11 @@ en tren||기차로|by train
 a pie||걸어서|on foot
 buenos días||좋은 아침이에요|good morning
 hasta mañana||내일 봐요|see you tomorrow
+una botella de aceite||기름 한 병|a bottle of oil
+sopa de pollo||닭고기 수프|chicken soup
+zumo de limón||레몬 주스|lemon juice
+en el jardín||정원에서|in the garden
+en la playa||해변에서|on the beach
 #S A1
 Me llamo Ana.||제 이름은 아나예요.|My name is Ana.
 ¿Cómo estás?||어떻게 지내?|How are you?
@@ -135,3 +190,6 @@ No hablo español.||저는 스페인어를 못해요.|I don't speak Spanish.
 El tren llega a las ocho.||기차는 8시에 도착해요.|The train arrives at eight.
 Como pan por la mañana.||아침에 빵을 먹어요.|I eat bread in the morning.
 Gracias por tu ayuda.||도와줘서 고마워.|Thank you for your help.
+Mi abuela hace sopa de pollo.||할머니가 닭고기 수프를 만드세요.|My grandmother makes chicken soup.
+Hay un pájaro en el árbol.||나무에 새 한 마리가 있어요.|There is a bird in the tree.
+La habitación del hotel es pequeña.||호텔 방은 작아요.|The hotel room is small.
