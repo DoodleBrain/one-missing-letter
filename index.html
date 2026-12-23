@@ -169,8 +169,8 @@ function drawCont(){
 (function init(){
   drawCont();addEventListener('pageshow',drawCont);
   let n=null,t=null;try{n=localStorage.getItem('oml-home-n');t=localStorage.getItem('oml-home-t')}catch(e){}
-  const bl=(navigator.language||'en').slice(0,2);
-  nat=T[n]?n:(T[bl]?bl:'en');if(t)tgt=t;
+  // English by default; a choice the visitor made earlier is kept
+  nat=T[n]?n:'en';if(t)tgt=t;
   let u=null;try{u=localStorage.getItem('oml-home-ui')}catch(e){}
   ui=u==='ko'||u==='en'?u:(nat==='ko'?'ko':'en');
   draw();
