@@ -401,3 +401,205 @@ Skwapliwie skorzystał z okazji.~okazji:okazja:G:p:z
 Patrzył na nich ze wzgardą.~nich:oni:A:p:na;wzgardą:wzgarda:I:p:ze
 Długo trwała we mnie rozterka.~mnie:ja:L:p:we;rozterka:rozterka:N:s:trwała
 To tylko piękna ułuda.~piękna:piękny:N:a:ułuda;ułuda:ułuda:N:s:To
+# new A2 and B1 words
+dzikie zwierzę~dzikie:dziki:N:a:zwierzę
+karmić zwierzę~zwierzę:zwierzę:A:v:karmić
+śpiew ptaka~ptaka:ptak:G:n:śpiew
+karmić ptaki~ptaki:ptak:Ap:v:karmić
+jeździć na koniu~koniu:koń:L:p:na
+czarny koń~czarny:czarny:N:a:koń
+mleko od krowy~krowy:krowa:G:p:od
+doić krowę~krowę:krowa:A:v:doić
+pod drzewem~drzewem:drzewo:I:p:pod
+stare drzewo~stare:stary:N:a:drzewo
+bukiet kwiatów~kwiatów:kwiat:Gp:q:bukiet
+podlewać kwiaty~kwiaty:kwiat:Ap:v:podlewać
+błękitne niebo~błękitne:błękitny:N:a:niebo
+patrzeć w niebo~niebo:niebo:A:p:w
+leżeć na ziemi~ziemi:ziemia:L:p:na
+spaść na ziemię~ziemię:ziemia:A:p:na
+świeże powietrze~świeże:świeży:N:a:powietrze
+na świeżym powietrzu~świeżym:świeży:L:a:powietrzu;powietrzu:powietrze:L:p:na
+wolne miejsce~wolne:wolny:N:a:miejsce
+zająć miejsce~miejsce:miejsce:A:v:zająć
+przejść przez most~most:most:A:p:przez
+stać na moście~moście:most:L:p:na
+na parkingu~parkingu:parking:L:p:na
+szukać parkingu~parkingu:parking:G:v:szukać
+kierowca autobusu~autobusu:autobus:G:n:kierowca
+zapytać kierowcę~kierowcę:kierowca:A:v:zapytać
+jechać na wycieczkę~wycieczkę:wycieczka:A:p:na
+wycieczka w góry~góry:góry:Ap:p:w
+rozbić namiot~namiot:namiot:A:v:rozbić
+spać w namiocie~namiocie:namiot:L:p:w
+w lodówce~lodówce:lodówka:L:p:w
+otworzyć lodówkę~lodówkę:lodówka:A:v:otworzyć
+włączyć pralkę~pralkę:pralka:A:v:włączyć
+włożyć do pralki~pralki:pralka:G:p:do
+czysty ręcznik~czysty:czysty:N:a:ręcznik
+wytrzeć ręcznikiem~ręcznikiem:ręcznik:I:v:wytrzeć
+kostka mydła~mydła:mydło:G:q:kostka
+myć ręce mydłem~ręce:ręka:Ap:v:myć;mydłem:mydło:I:v:myć
+nosić czapkę~czapkę:czapka:A:v:nosić
+ciepła czapka~ciepła:ciepły:N:a:czapka
+para rękawiczek~rękawiczek:rękawiczki:Gp:q:para
+założyć rękawiczki~rękawiczki:rękawiczki:Ap:v:założyć
+para skarpetek~skarpetek:skarpetki:Gp:q:para
+zdjąć skarpetki~skarpetki:skarpetki:Ap:v:zdjąć
+wełniany sweter~wełniany:wełniany:N:j:sweter:wełna=양모=wool
+włożyć sweter~sweter:sweter:A:v:włożyć
+boli mnie ucho~mnie:ja:A:v:boli;ucho:ucho:N:s:boli
+szeptać do ucha~ucha:ucho:G:p:do
+mam zatkany nos~zatkany:zatkany:A:a:nos;nos:nos:A:v:mam
+wytrzeć nos~nos:nos:A:v:wytrzeć
+otworzyć usta~usta:usta:Ap:v:otworzyć
+całować w usta~usta:usta:Ap:p:w
+myć włosy~włosy:włosy:Ap:v:myć
+długie włosy~długie:długi:Np:a:włosy
+boli mnie brzuch~mnie:ja:A:v:boli;brzuch:brzuch:N:s:boli
+leżeć na brzuchu~brzuchu:brzuch:L:p:na
+ból pleców~pleców:plecy:Gp:n:ból
+leżeć na plecach~plecach:plecy:Lp:p:na
+mieć gorączkę~gorączkę:gorączka:A:v:mieć
+wysoka gorączka~wysoka:wysoki:N:a:gorączka
+suchy kaszel~suchy:suchy:N:a:kaszel
+syrop na kaszel~kaszel:kaszel:A:p:na
+lek na receptę~receptę:recepta:A:p:na
+wypisać receptę~receptę:recepta:A:v:wypisać
+poprosić o rachunek~rachunek:rachunek:A:p:o
+zapłacić rachunek~rachunek:rachunek:A:v:zapłacić
+wydać resztę~resztę:reszta:A:v:wydać
+reszty nie trzeba~reszty:reszta:G:x:trzeba
+mały rozmiar~mały:mały:N:a:rozmiar
+jaki rozmiar?~jaki:jaki:N:a:rozmiar;rozmiar:rozmiar:N:s:-
+potrzebować pomocy~pomocy:pomoc:G:v:potrzebować
+potrzebować czasu~czasu:czas:G:v:potrzebować
+pytać o drogę~drogę:droga:A:p:o
+pytać nauczyciela~nauczyciela:nauczyciel:A:v:pytać
+odpowiadać na pytanie~pytanie:pytanie:A:p:na
+odpowiadać za coś~coś:coś:A:p:za
+opowiadać bajkę~bajkę:bajka:A:v:opowiadać
+opowiadać o sobie~sobie:się:L:p:o
+płakać ze szczęścia~szczęścia:szczęście:G:p:ze
+płakać po nocach~nocach:noc:Lp:p:po
+biegać po parku~parku:park:L:p:po
+biegać co rano~rano:rano:-:f:co
+pływać w morzu~morzu:morze:L:p:w
+pływać łódką~łódką:łódka:I:v:pływać
+dawać prezenty~prezenty:prezent:Ap:v:dawać
+dawać komuś radę~komuś:ktoś:D:v:dawać;radę:rada:A:v:dawać
+brać prysznic~prysznic:prysznic:A:v:brać
+brać udział w czymś~udział:udział:A:v:brać;czymś:coś:L:p:w
+dostać pracę~pracę:praca:A:v:dostać
+dostać list od mamy~list:list:A:v:dostać;mamy:mama:G:p:od
+przynieść wody~wody:woda:G:q:przynieść
+przynieść szczęście~szczęście:szczęście:A:v:przynieść
+zgubić portfel~portfel:portfel:A:v:zgubić
+zgubić drogę~drogę:droga:A:v:zgubić
+znaleźć pracę~pracę:praca:A:v:znaleźć
+znaleźć czas na coś~czas:czas:A:v:znaleźć;coś:coś:A:p:na
+ciężki plecak~ciężki:ciężki:N:a:plecak
+ciężka praca~ciężka:ciężki:N:a:praca
+lekka torba~lekka:lekki:N:a:torba
+lekka kolacja~lekka:lekki:N:a:kolacja
+wyższe wykształcenie~wyższe:wysoki:N:a:wykształcenie
+zdobyć wykształcenie~wykształcenie:wykształcenie:A:v:zdobyć
+wykonywać zawód~zawód:zawód:A:v:wykonywać
+z zawodu jestem lekarzem~zawodu:zawód:G:p:z;lekarzem:lekarz:I:v:jestem
+miesięczna pensja~miesięczna:miesięczny:N:j:pensja:miesiąc=달=month
+dostać pensję~pensję:pensja:A:v:dostać
+prosić o podwyżkę~podwyżkę:podwyżka:A:p:o
+podwyżka cen~cen:cena:Gp:n:podwyżka
+iść do urzędu~urzędu:urząd:G:p:do
+urząd pracy~pracy:praca:G:n:urząd
+wypełnić formularz~formularz:formularz:A:v:wypełnić
+formularz zgłoszeniowy~zgłoszeniowy:zgłoszeniowy:N:j:formularz:zgłoszenie=신청·신고=application
+złożyć podpis~podpis:podpis:A:v:złożyć
+czytelny podpis~czytelny:czytelny:N:a:podpis
+pokazać dokumenty~dokumenty:dokument:Ap:v:pokazać
+ważny dokument~ważny:ważny:N:a:dokument
+ubezpieczenie zdrowotne~zdrowotne:zdrowotny:N:j:ubezpieczenie:zdrowie=건강=health
+wykupić ubezpieczenie~ubezpieczenie:ubezpieczenie:A:v:wykupić
+wziąć pożyczkę~pożyczkę:pożyczka:A:v:wziąć
+spłacać pożyczkę~pożyczkę:pożyczka:A:v:spłacać
+opłata za wstęp~wstęp:wstęp:A:p:za
+bez opłat~opłat:opłata:Gp:p:bez
+obywatel Polski~Polski:Polska:G:n:obywatel
+prawa obywatela~obywatela:obywatel:G:n:prawa
+karta dla cudzoziemca~cudzoziemca:cudzoziemiec:G:p:dla
+jestem cudzoziemcem~cudzoziemcem:cudzoziemiec:I:v:jestem
+przekroczyć granicę~granicę:granica:A:v:przekroczyć
+za granicą~granicą:granica:I:p:za
+święto narodowe~narodowe:narodowy:N:j:święto:naród=민족·국민=nation
+obchodzić święto~święto:święto:A:v:obchodzić
+stary zwyczaj~stary:stary:N:a:zwyczaj
+mieć w zwyczaju~zwyczaju:zwyczaj:L:p:w
+ważne wydarzenie~ważne:ważny:N:a:wydarzenie
+brać udział w wydarzeniu~udział:udział:A:v:brać;wydarzeniu:wydarzenie:L:p:w
+iść na wystawę~wystawę:wystawa:A:p:na
+wystawa obrazów~obrazów:obraz:Gp:n:wystawa
+dzieło sztuki~sztuki:sztuka:G:n:dzieło
+sztuka współczesna~współczesna:współczesny:N:a:sztuka
+czytać powieść~powieść:powieść:A:v:czytać
+autor powieści~powieści:powieść:G:n:autor
+udzielić wywiadu~wywiadu:wywiad:G:v:udzielić
+przeprowadzić wywiad~wywiad:wywiad:A:v:przeprowadzić
+reklama w telewizji~telewizji:telewizja:L:p:w
+oglądać reklamy~reklamy:reklama:Ap:v:oglądać
+wpisać hasło~hasło:hasło:A:v:wpisać
+zapomnieć hasła~hasła:hasło:G:v:zapomnieć
+pierwsze wrażenie~pierwsze:pierwszy:N:a:wrażenie
+robić wrażenie na kimś~wrażenie:wrażenie:A:v:robić;kimś:ktoś:L:p:na
+budzić zainteresowanie~zainteresowanie:zainteresowanie:A:v:budzić
+z zainteresowaniem~zainteresowaniem:zainteresowanie:I:p:z
+spełnić marzenie~marzenie:marzenie:A:v:spełnić
+mieć marzenia~marzenia:marzenie:Ap:v:mieć
+miłe wspomnienie~miłe:miły:N:a:wspomnienie
+wspomnienia z dzieciństwa~dzieciństwa:dzieciństwo:G:p:z
+kłótnia o pieniądze~pieniądze:pieniądze:Ap:p:o
+po kłótni~kłótni:kłótnia:L:p:po
+prosić o pomoc~pomoc:pomoc:A:p:o
+pierwsza pomoc~pierwsza:pierwszy:N:a:pomoc
+dostać zaproszenie~zaproszenie:zaproszenie:A:v:dostać
+zaproszenie na ślub~ślub:ślub:A:p:na
+narzekać na pogodę~pogodę:pogoda:A:p:na
+narzekać na ból~ból:ból:A:p:na
+przepraszać za spóźnienie~spóźnienie:spóźnienie:A:p:za
+przepraszać szefa~szefa:szef:A:v:przepraszać
+dziękować za pomoc~pomoc:pomoc:A:p:za
+dziękować rodzicom~rodzicom:rodzice:Dp:v:dziękować
+wybaczyć komuś~komuś:ktoś:D:v:wybaczyć
+wybaczyć błąd~błąd:błąd:A:v:wybaczyć
+zdecydować o czymś~czymś:coś:L:p:o
+zdecydować się na zakup~zakup:zakup:A:p:na
+spróbować zupy~zupy:zupa:G:v:spróbować
+spróbować jeszcze raz~raz:raz:A:t:-
+planować wakacje~wakacje:wakacje:Ap:v:planować
+planować przyszłość~przyszłość:przyszłość:A:v:planować
+oszczędzać pieniądze~pieniądze:pieniądze:Ap:v:oszczędzać
+oszczędzać na mieszkanie~mieszkanie:mieszkanie:A:p:na
+zarabiać na życie~życie:życie:A:p:na
+dużo zarabiać~dużo:dużo:-:f:zarabiać
+zatrudnić na etat~etat:etat:A:p:na
+wynająć pokój~pokój:pokój:A:v:wynająć
+wynająć od właściciela~właściciela:właściciel:G:p:od
+naprawić samochód~samochód:samochód:A:v:naprawić
+naprawić błąd~błąd:błąd:A:v:naprawić
+przetłumaczyć tekst~tekst:tekst:A:v:przetłumaczyć
+przetłumaczyć na polski~polski:polski:A:p:na
+szczera rozmowa~szczera:szczery:N:a:rozmowa
+być szczerym~szczerym:szczery:I:v:być
+uczciwy człowiek~uczciwy:uczciwy:N:a:człowiek
+uczciwa cena~uczciwa:uczciwy:N:a:cena
+nieśmiały chłopak~nieśmiały:nieśmiały:N:a:chłopak
+nieśmiały uśmiech~nieśmiały:nieśmiały:N:a:uśmiech
+odważna decyzja~odważna:odważny:N:a:decyzja
+odważny krok~odważny:odważny:N:a:krok
+samotny wieczór~samotny:samotny:N:a:wieczór
+czuć się samotnym~samotnym:samotny:I:v:czuć się
+dumny z syna~syna:syn:G:p:z
+być dumnym~dumnym:dumny:I:v:być
+wreszcie w domu~domu:dom:L:p:w
+no wreszcie!~wreszcie:wreszcie:-:f:no
+# new A2 and B1 words
+zatrudnić nową osobę~nową:nowy:A:a:osobę;osobę:osoba:A:v:zatrudnić
