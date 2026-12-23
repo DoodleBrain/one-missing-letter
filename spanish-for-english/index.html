@@ -87,6 +87,7 @@ a{color:inherit}
   <p class="note">Words, meanings and grammar notes were written by AI and have not been reviewed by a native speaker.</p>
   <p class="note"><a href="../spanish-for-korean/">스페인어 · 한국어 사용자용</a> · <a href="../greek-for-korean/">그리스어 · 한국어 사용자용</a> · <a href="../">← All languages</a></p>
 </main>
+<script src="../srs.js"></script>
 <script>
 {
 const L={"site": "es-en", "tabs": {"w": "Words", "p": "Phrases", "s": "Sentences", "g": "Grammar"}, "rep": "Rep", "next": "Next {n}s", "nextTap": "Next: tap", "learned": "Learned in {l}: {k} / {t}", "intro": "Pick the missing letter. Meaning and reading appear at the end.", "start": "Start", "ok": "Correct", "was": "It was {c}", "score": "{a} / {b} correct", "listen": "Listen", "nextWord": "Next", "tts": "es-ES", "pools": ["aeiou", "áéíóú", "bcdfghjlmnprstvz"], "groups": ["bv", "cszqk", "gjh", "lyr", "nñm", "dtpb", "eiaou", "éíáóú"]};
@@ -119,7 +120,8 @@ function pick(){
   clearTimeout(autoT);
   const all=pool();if(!all.length){cur=S.cur=null;render();return}
   let from=all.filter(w=>!S.log[w.k]&&w.k!==S.last);if(!from.length)from=all.filter(w=>w.k!==S.last);if(!from.length)from=all;
-  const w=from[Math.floor(Math.random()*from.length)];S.last=w.k;
+  const old=SRS.choose(Object.values(D[S.mode]).flat().filter(w=>w.k!==S.last),w=>S.log[w.k]);
+  const w=old&&(all.every(w=>S.log[w.k])||Math.random()<.5)?old:from[Math.floor(Math.random()*from.length)];S.last=w.k;
   cur={w,mode:S.mode,holes:holesFor(w.k),round:0,ok:0,picked:null};S.cur=cur;save();render();
 }
 function textHTML(hole,state){
@@ -146,11 +148,11 @@ function render(){
   const w=cur.w;
   if(cur.fin){
     op.hidden=true;
-    st.innerHTML=`${cur.mode==='w'?`<div class="it big">${full(w)}</div>`:textHTML(-1)}<p class="rom">${w.h}</p><p class="mean">${w.m}</p><p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',cur.holes.length)}</p><div class="row"><button class="ghost" id="sp">${L.listen}</button><button class="go" id="b">${L.nextWord}</button></div>`;
+    st.innerHTML=`${cur.mode==='w'?`<div class="it big">${full(w)}</div>`:textHTML(-1)}<p class="rom">${w.h}</p><p class="mean">${w.m}</p><p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',cur.holes.length)} · ${SRS.when(S.log[w.k])}</p><div class="row"><button class="ghost" id="sp">${L.listen}</button><button class="go" id="b">${L.nextWord}</button></div>`;
     $('sp').onclick=()=>{clearTimeout(autoT);speak(full(w))};$('b').onclick=pick;return;
   }
   const hole=cur.holes[cur.round],c=[...w.k][hole],state=cur.picked==null?'q':(cur.picked===c?'ok':'no');
-  st.innerHTML=`${textHTML(hole,state)}${cur.mode==='w'?'':`<p class="mean" style="font-size:18px">${w.m}</p>`}<p class="hint">${state==='q'?`${cur.round+1} / ${cur.holes.length}`:state==='ok'?L.ok:L.was.replace('{c}',c)}</p>`;
+  st.innerHTML=`${textHTML(hole,state)}${cur.mode==='w'?'':`<p class="mean" style="font-size:18px">${w.m}</p>`}<p class="hint">${SRS.isDue(S.log[w.k])?SRS.tag()+' · ':''}${state==='q'?`${cur.round+1} / ${cur.holes.length}`:state==='ok'?L.ok:L.was.replace('{c}',c)}</p>`;
   op.hidden=false;
   if(state==='q'){if(cur.optsFor!==cur.round){cur.opts=options(c);cur.optsFor=cur.round}op.innerHTML=cur.opts.map(x=>`<button data-c="${x}">${x}</button>`).join('')}
   else op.querySelectorAll('button').forEach(b=>b.disabled=true);
@@ -161,7 +163,7 @@ $('opts').addEventListener('click',e=>{
   if(right)cur.ok++;
   render();
   const last=cur.round+1>=cur.holes.length;
-  setTimeout(()=>{if(cur!==me)return;cur.round++;cur.picked=null;if(cur.round>=cur.holes.length){cur.fin=1;S.log[cur.w.k]=1;if(S.adv)autoT=setTimeout(pick,S.adv*1000)}save();render()},last?1000:right?500:1000);
+  setTimeout(()=>{if(cur!==me)return;cur.round++;cur.picked=null;if(cur.round>=cur.holes.length){cur.fin=1;S.log[cur.w.k]={last:Date.now(),...SRS.next(S.log[cur.w.k],cur.ok===cur.holes.length)};if(S.adv)autoT=setTimeout(pick,S.adv*1000)}save();render()},last?1000:right?500:1000);
 });
 $('modes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;clearTimeout(autoT);S.mode=b.dataset.m;S.cur=cur=null;save();render()});
 $('lvls').addEventListener('change',e=>{S.lv=e.target.value;S.cur=cur=null;clearTimeout(autoT);save();render()});

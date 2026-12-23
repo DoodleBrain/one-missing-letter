@@ -113,6 +113,7 @@ td.miss{color:var(--acc);font-weight:600}
 <p lang="ko">폴란드어 단어 학습 게임 — 단어마다 빠진 글자 하나를 맞히고, 세 번 반복한 뒤 뜻과 발음, 단어 구성을 확인해요. A1–C2 레벨, 구문·문장·문법 탭이 있어요. 짧게 스트레스 없이, 회원가입 없이, 어린이도 쉬운 단계에서 시도할 수 있고 성인 학습자를 위한 높은 단계도 있어요.</p>
 </section>
 </main>
+<script src="../srs.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -173,6 +174,7 @@ const nextLv=()=>LVS[LVS.indexOf(S.lv)+1];
 const pickNext=()=>{const n=nextLv();pickLvl=S.auto&&(S.streak||0)>=3&&n&&(S.mode!=='p'||PHRL[n].length)?n:S.lv;SL()?pickSent():pickWord()};
 function judge(){
   if(!S.auto)return;
+  if(cur.kind==='w'&&!cur.probe&&cur.lv&&cur.lv!==S.lv)return; // a review from another level does not move the level
   const tot=cur.kind==='s'?cur.tot:cur.holes.length,good=cur.ok===tot,bad=cur.ok*2<tot,i=LVS.indexOf(S.lv);
   if(cur.probe){S.streak=0;
     if(good){S.pw=(S.pw||0)+1;if(S.pw>=2){S.lv=cur.lv;S.pw=0;S.wrong=0;cur.note=['nup',{l:cur.lv}]}else cur.note=['nok',{l:cur.lv,n:S.pw}]}
@@ -189,12 +191,16 @@ function pickWord(){
   const pool=LV[lv],kn=pool.filter(([w])=>S.log[w]?.done),fresh=pool.filter(([w])=>!S.log[w]?.done&&w!==S.last);
   const review=!probe&&kn.length>=3&&(Math.random()<.15||!fresh.length);
   let from=(review?kn:fresh).filter(([w])=>w!==S.last);if(!from.length)from=pool;
-  const [w]=from[Math.floor(Math.random()*from.length)];
+  // words whose review date has come (any level) get about half of the turns
+  const old=probe?null:SRS.choose(LVS.flatMap(l=>LV[l].map(x=>[x[0],l])).filter(([w])=>w!==S.last),([w])=>S.log[w]?.done?S.log[w]:null);
+  const due=old&&(!fresh.length||Math.random()<.5);
+  const [w]=due?old:from[Math.floor(Math.random()*from.length)];
+  const wl=due?old[1]:lv;
   S.last=w;
   const n=[...w].length;
   const gs=Math.max(1,Math.min(S.bl||1,n-2));let bag=[];const holes=[];
   for(let g=0;g<S.rep;g++){if(bag.length<gs)bag=shuf([...Array(n).keys()]);holes.push(...bag.splice(0,gs).sort((a,b)=>a-b))}
-  cur={kind:'w',lv,probe,w,review,holes,gs,res:[],round:0,picked:null,ok:0};
+  cur={kind:'w',lv:wl,probe,w,review,holes,gs,res:[],round:0,picked:null,ok:0};
   saveLocal();render();
 }
 function pickSent(){
@@ -544,12 +550,12 @@ function render(){
   if(cur.round>=n){
     op.hidden=true;
     if(sen){st.innerHTML=`${wise(cur.w)}<p class="sent">${colored(cur.w)}</p>${pron(cur.w)}<p class="mean" style="font-size:20px">${esc((cur.ph?PMEAN:SMEAN)[cur.w]?.[S.ui]||'')}</p>${cur.ph&&PMEAN[cur.w]?`<p class="hint">${S.ui==='ko'?'단어':'Word'}: <b>${esc(PMEAN[cur.w].w)}</b> · ${esc(M(PMEAN[cur.w].w))}</p>`:''}<p class="hint">${t('corr',{a:cur.ok,b:cur.tot})}</p><div class="row"><button class="ghost" id="sp">${t('listen')}</button><button class="go" id="b">${t('next')}</button></div>${caseHTML(cur.w)}`;$('sp').onclick=()=>{clearTimeout(autoT);speak(cur.w)};$('b').onclick=pickNext;$('b').focus({preventScroll:true});return}
-    st.innerHTML=`${wordHTML(L,-1)}${pron(cur.w)}<p class="mean">${esc(M(cur.w))}</p><p class="hint">${t('corr',{a:cur.ok,b:n})}</p>${phrHTML(cur.w)}<div class="ling">${explain(cur.w)}</div><div class="row"><button class="ghost" id="sp">${t('listen')}</button><button class="go" id="b">${t('next')}</button></div>`;
+    st.innerHTML=`${wordHTML(L,-1)}${pron(cur.w)}<p class="mean">${esc(M(cur.w))}</p><p class="hint">${t('corr',{a:cur.ok,b:n})} · ${SRS.when(S.log[cur.w],S.ui)}</p>${phrHTML(cur.w)}<div class="ling">${explain(cur.w)}</div><div class="row"><button class="ghost" id="sp">${t('listen')}</button><button class="go" id="b">${t('next')}</button></div>`;
     $('sp').onclick=()=>{clearTimeout(autoT);speak(cur.w)};$('b').onclick=pickNext;$('b').focus({preventScroll:true});
     return;
   }
   const hole=cur.holes[cur.round],state=cur.picked==null?'q':(cur.picked===L[hole]?'ok':'no');
-  st.innerHTML=`${sen?wise(cur.w):''}${sen?`<div class="round">${Array.from({length:S.rep},(_,i)=>`<b class="${i<=cur.pass?'on':''}"></b>`).join('')}</div>`:n>1?`<div class="round">${Array.from({length:Math.ceil(n/(cur.gs||1))},(_,i)=>`<b class="${i<=Math.floor(cur.round/(cur.gs||1))?'on':''}"></b>`).join('')}</div>`:''}
+  st.innerHTML=`${!sen&&SRS.isDue(S.log[cur.w])?`<p class="hint" style="margin:0">${SRS.tag(S.ui)}</p>`:''}${sen?wise(cur.w):''}${sen?`<div class="round">${Array.from({length:S.rep},(_,i)=>`<b class="${i<=cur.pass?'on':''}"></b>`).join('')}</div>`:n>1?`<div class="round">${Array.from({length:Math.ceil(n/(cur.gs||1))},(_,i)=>`<b class="${i<=Math.floor(cur.round/(cur.gs||1))?'on':''}"></b>`).join('')}</div>`:''}
     ${sen?sentHTML(L,state):wordHTML(L,cur.round,state)}
     ${cur.review?`<p class="mean" style="font-size:20px">${esc(M(cur.w))}</p>`:`<p class="hint">${state==='q'?t('round',{n:Math.floor(cur.round/(sen?1:(cur.gs||1)))+1}):state==='ok'?t('ok'):t('ans',{c:L[hole]})}</p>`}`;
   op.hidden=false;
@@ -560,7 +566,7 @@ function render(){
 }
 function finishWord(){
   const now=Date.now(),old=S.log[cur.w];
-  const e={w:cur.w,m:MEAN[cur.w].en,l:cur.lv||S.lv,done:true,n:(old?.n||0)+cur.holes.length,ok:(old?.ok||0)+cur.ok,first:old?.first||now,last:now};
+  const e={w:cur.w,m:MEAN[cur.w].en,l:cur.lv||S.lv,done:true,n:(old?.n||0)+cur.holes.length,ok:(old?.ok||0)+cur.ok,first:old?.first||now,last:now,...SRS.next(old?.done?old:null,cur.ok===cur.holes.length,now)};
   S.log[cur.w]=e;judge();saveWord(e);
 }
 function finishSent(){

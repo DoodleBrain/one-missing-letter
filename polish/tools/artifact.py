@@ -11,6 +11,9 @@ s = re.sub(r'<p class="note" style="text-align:center"><a href="\.\./".*?</p>\n'
 s = re.sub(r'<section class="about">.*?</section>\n', '', s, flags=re.S)
 s = re.sub(r'<script src="\.\./voc\.js"[^>]*></script>\n', '', s)
 s = re.sub(r'<script data-goatcounter[^>]*></script>\n', '', s)
+srs = pathlib.Path(__file__).resolve().parents[2] / 'srs.js'
+assert '<script src="../srs.js"></script>' in s
+s = s.replace('<script src="../srs.js"></script>', '<script>\n' + srs.read_text() + '</script>')
 left = [x for x in ('../', 'goatcounter', 'voc.js') if x in s]
 if left:
     raise SystemExit(f'site-only parts left: {left}')

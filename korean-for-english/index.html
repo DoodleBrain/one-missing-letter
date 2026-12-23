@@ -90,6 +90,7 @@ a{color:inherit}
   <p class="note"><a href="../korean-for-english/">English</a> · <a href="../korean-for-russian/">Русский</a> · <a href="../korean-for-polish/">Polski</a> · <a href="../korean-for-french/">Français</a> · <a href="../">← All languages</a> · <a href="../polish/">Polish for 한국어/English</a></p>
   <section class="about"><h2>Learn Korean for beginners: Hangul and basic vocabulary</h2><p>A free browser game for English speakers learning Hangul. Each Korean word appears with one letter (jamo) missing from its syllable box; you pick the right one, three times per word, then see the meaning, the romanization and a note on sounds that English speakers often confuse.</p><p>It has 181 words in 6 levels, works on a phone, needs no sign-up and keeps your progress on your own device.</p><p>A calm, stress-free way to learn a language in short sessions. Level 1 uses simple everyday words that children can try; later levels add vocabulary for adult learners.</p></section>
 </main>
+<script src="../srs.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -139,7 +140,8 @@ function pick(){
   const weak=kn.filter(w=>S.log[w.k].m>0&&w.k!==S.last),again=weak.length>0&&(Math.random()<.3||!fresh.length);
   const review=again||(kn.length>=3&&(Math.random()<.15||!fresh.length));
   let from=(again?weak:review?kn:fresh).filter(w=>w.k!==S.last);if(!from.length)from=pool;
-  const w=from[Math.floor(Math.random()*from.length)];S.last=w.k;
+  const old=SRS.choose(Object.values(W).flat().filter(w=>w.k!==S.last),w=>S.log[w.k]?.done?S.log[w.k]:null);
+  const w=old&&(!fresh.length||Math.random()<.5)?old:from[Math.floor(Math.random()*from.length)];S.last=w.k;
   const cands=[];[...w.k].forEach((ch,s)=>{const [l,v,t]=dec(ch);if(INIT[l]!=='ㅇ')cands.push({s,k:'i',c:INIT[l]});cands.push({s,k:'v',c:MED[v]});if(t&&!COMPOUND.has(FIN[t]))cands.push({s,k:'f',c:FIN[t]})});
   let rounds=[],bag=[];for(let i=0;i<S.rep;i++){if(!bag.length)bag=shuf(cands);rounds.push(bag.pop())}
   cur={w,review,again,rounds,round:0,ok:0,picked:null,miss:[],tips:[]};S.cur=cur;save();render();
@@ -197,18 +199,18 @@ function render(){
   if(cur.fin){
     op.hidden=true;
     const seen=[...new Set(cur.tips)];
-    st.innerHTML=`${wordHTML('done',null)}<p class="rom">${cur.w.r}</p><p class="mean">${cur.w.e}</p><p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',cur.rounds.length)}</p>${cur.lvdone?`<p class="goal">${L.lvdone.replace('{l}',S.lv).replace('{t}',W[S.lv].length)}</p>${W[+S.lv+1]?`<button class="go" id="nl">${L.nextLv.replace('{l}',+S.lv+1)}</button>`:''}`:''}${cur.goal?`<p class="goal">${L.goal.replace('{g}',GOAL)}</p>`:''}<div class="row"><button class="ghost" id="sp" style="min-height:48px;font-size:15px;padding:0 16px">${L.listen}</button><button class="go" id="b">${L.nextWord}</button></div>${seen.length?`<div class="tips"><p><b>${L.tipsHead}</b></p>${seen.map(k=>`<p>${TIPS[k]}</p>`).join('')}</div>`:''}`;
+    st.innerHTML=`${wordHTML('done',null)}<p class="rom">${cur.w.r}</p><p class="mean">${cur.w.e}</p><p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',cur.rounds.length)} · ${SRS.when(S.log[cur.w.k])}</p>${cur.lvdone?`<p class="goal">${L.lvdone.replace('{l}',S.lv).replace('{t}',W[S.lv].length)}</p>${W[+S.lv+1]?`<button class="go" id="nl">${L.nextLv.replace('{l}',+S.lv+1)}</button>`:''}`:''}${cur.goal?`<p class="goal">${L.goal.replace('{g}',GOAL)}</p>`:''}<div class="row"><button class="ghost" id="sp" style="min-height:48px;font-size:15px;padding:0 16px">${L.listen}</button><button class="go" id="b">${L.nextWord}</button></div>${seen.length?`<div class="tips"><p><b>${L.tipsHead}</b></p>${seen.map(k=>`<p>${TIPS[k]}</p>`).join('')}</div>`:''}`;
     if($('nl'))$('nl').onclick=()=>{S.lv=String(+S.lv+1);S.last=null;pick()};
     $('sp').onclick=()=>{clearTimeout(autoT);speak(cur.w.k)};$('b').onclick=pick;return;
   }
   const state=cur.picked==null?'q':(cur.picked===r.c?'ok':'no');
-  st.innerHTML=`<div class="round">${cur.rounds.map((_,i)=>`<b class="${i<=cur.round?'on':''}"></b>`).join('')}</div>${cellsHTML(state,r)}${cur.again?`<p class="hint">${L.again}</p>`:''}${cur.review?`<p class="mean" style="font-size:20px">${cur.w.e}</p>`:`<p class="hint">${state==='q'?L.round.replace('{n}',cur.round+1):state==='ok'?(combo>=3?L.ok+' · '+L.combo.replace('{n}',combo):L.ok):L.was.replace('{c}',r.c)}</p>`}`;
+  st.innerHTML=`<div class="round">${cur.rounds.map((_,i)=>`<b class="${i<=cur.round?'on':''}"></b>`).join('')}</div>${cellsHTML(state,r)}${SRS.isDue(S.log[cur.w.k])?`<p class="hint">${SRS.tag()}</p>`:cur.again?`<p class="hint">${L.again}</p>`:''}${cur.review?`<p class="mean" style="font-size:20px">${cur.w.e}</p>`:`<p class="hint">${state==='q'?L.round.replace('{n}',cur.round+1):state==='ok'?(combo>=3?L.ok+' · '+L.combo.replace('{n}',combo):L.ok):L.was.replace('{c}',r.c)}</p>`}`;
   op.hidden=false;
   if(state==='q'){if(cur.optsFor!==cur.round){cur.opts=options(r.k,r.c);cur.optsFor=cur.round}op.innerHTML=cur.opts.map(c=>`<button data-c="${c}">${c}</button>`).join('')}
   else op.querySelectorAll('button').forEach(b=>b.disabled=true);
 }
 function finish(){
-  const old=S.log[cur.w.k]||{},before=known(S.lv).length;S.log[cur.w.k]={m:cur.ok<cur.rounds.length?Math.min(3,(old.m||0)+1):Math.max(0,(old.m||0)-1),done:true,n:(old.n||0)+cur.rounds.length,ok:(old.ok||0)+cur.ok,last:Date.now()};
+  const old=S.log[cur.w.k]||{},before=known(S.lv).length;S.log[cur.w.k]={m:cur.ok<cur.rounds.length?Math.min(3,(old.m||0)+1):Math.max(0,(old.m||0)-1),done:true,...SRS.next(old.done?old:null,cur.ok>=cur.rounds.length),n:(old.n||0)+cur.rounds.length,ok:(old.ok||0)+cur.ok,last:Date.now()};
   cur.lvdone=before<W[S.lv].length&&known(S.lv).length===W[S.lv].length;cur.goal=countDay();cur.fin=1;save();render();if(S.adv&&!cur.lvdone)autoT=setTimeout(pick,S.adv*1000);
 }
 $('opts').addEventListener('click',e=>{
