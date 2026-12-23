@@ -6,6 +6,7 @@ sys.path.insert(0, str(d))
 from hangul import hangul
 import grammar
 from pron import pron
+from extra import extras
 root = d.parent
 BASE = 'https://doodlebrain.github.io/one-missing-letter/'
 STYLE = re.search(r'<style>.*?</style>', (root / 'korean/template.html').read_text(), re.S).group(0)
@@ -19,9 +20,9 @@ LANG = {
     'es': dict(tts='es-ES', pools=['aeiou', 'áéíóú', 'bcdfghjlmnprstvz'], groups=['bv', 'cszqk', 'gjh', 'lyr', 'nñm', 'dtpb', 'eiaou', 'éíáóú']),
     'el': dict(tts='el-GR', pools=['αεηιουω', 'άέήίόύώ', 'βγδζθκλμνπρστφχ'], groups=['ηιυε', 'οω', 'αε', 'ήίύέ', 'όώ', 'άέ', 'δθτ', 'βφπ', 'γχκ', 'λρ', 'μν', 'σςζξψ']),
 }
-KO = dict(tabs=dict(w='단어', p='구문', s='문장', g='문법', r='발음'), rep='반복', next='다음 {n}초', nextTap='넘김 수동', learned='{l} 학습: {k} / {t}',
+KO = dict(tabs=dict(w='단어', p='구문', s='문장', g='문법', r='발음'), rep='반복', due='오늘 복습 {n}개', again='{n}일 뒤에 다시 나와요', more='이어서 배우기',  next='다음 {n}초', nextTap='넘김 수동', learned='{l} 학습: {k} / {t}',
           intro='빠진 글자를 골라요. 다 풀면 뜻과 발음이 나와요.', start='시작', ok='정답', was='정답은 {c}', score='{a} / {b} 정답', listen='듣기', nextWord='다음')
-EN = dict(tabs=dict(w='Words', p='Phrases', s='Sentences', g='Grammar'), rep='Rep', next='Next {n}s', nextTap='Next: tap', learned='Learned in {l}: {k} / {t}',
+EN = dict(tabs=dict(w='Words', p='Phrases', s='Sentences', g='Grammar'), rep='Rep', due='{n} to review today', again='Comes back in {n} day(s)', more='Learn it with',  next='Next {n}s', nextTap='Next: tap', learned='Learned in {l}: {k} / {t}',
           intro='Pick the missing letter. Meaning and reading appear at the end.', start='Start', ok='Correct', was='It was {c}', score='{a} / {b} correct', listen='Listen', nextWord='Next')
 NOTE_KO = '단어·뜻·문법 설명은 AI가 썼고 원어민 검수를 받지 않았어요. 한글 발음은 규칙으로 자동 생성한 근사치예요.'
 PAGES = [
@@ -51,7 +52,9 @@ def read(lang):
 tpl = (d / 'template.html').read_text()
 for P in PAGES:
     ui, lang = P['ui'], P['lang']
-    data = {sec: {lv: [dict(k=r[0], a=r[1], h=hangul(lang, r[0]) if ui == 'ko' else '', m=r[2] if ui == 'ko' else r[3]) for r in rows] for lv, rows in lv_.items()} for sec, lv_ in read(lang).items()}
+    raw = read(lang)
+    X = extras(lang, ui, raw)
+    data = {sec: {lv: [dict(k=r[0], a=r[1], h=hangul(lang, r[0]) if ui == 'ko' else '', m=r[2] if ui == 'ko' else r[3], x=X[sec, r[0]]) for r in rows] for lv, rows in lv_.items()} for sec, lv_ in raw.items()}
     links = ' · '.join([f'<a href="../{q["dir"]}/">{q["sub"]}</a>' for q in PAGES if q is not P] + [f'<a href="../">{"← 모든 언어" if ui == "ko" else "← All languages"}</a>'])
     rep = {'LANG': ui, 'TITLE': P['title'], 'DESC': P['desc'], 'URL': BASE + P['dir'] + '/', 'SUB': P['sub'],
            'SAVED': '이 기기에 저장돼요' if ui == 'ko' else 'Saved on this device',
