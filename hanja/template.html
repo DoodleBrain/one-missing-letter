@@ -97,6 +97,7 @@ a{color:inherit}
     <p>교육부 교육용 기초 한자 1,800자를 다뤄요. 나눌 수 없는 통글자는 기초 단계에서 반복해서 먼저 익히고, 나머지는 중학교용(1~3단계)과 고등학교용(4~6단계)으로 나눠 획수 순서로 배치했어요. 제한 시간 없이 짧게, 스트레스 없이 할 수 있어요. 1단계는 획수가 적은 쉬운 글자라서 어린이도 해볼 수 있고, 뒤 단계는 성인 학습자에게도 충분히 어려워요. 무료이고 가입이 필요 없으며, 진행 상황은 이 기기에만 저장돼요.</p>
   </section>
 </main>
+<script src="../srs.js"></script>
 <script>
 {
 const DATA=/*DATA*/;
@@ -162,6 +163,9 @@ function pickL1(){
 }
 function usesOf(o){return LV[1].filter(x=>x.p.some(p=>base(p)===o.c)).slice(0,4)}
 function nextChar(){
+  // characters whose review date has come get about 40% of the turns
+  const old=SRS.choose(Object.values(LV).flat().filter(o=>o!==cur?.o),o=>S.log[o.c]);
+  if(old&&Math.random()<.4)return old;
   if(S.lv===0){if((S.mix||0)>=4){const x=pickL1();if(x){S.mix=0;save();return x}}S.mix=(S.mix||0)+1;save()}
   const lv=LV[S.lv];
   const seen=lv.filter(o=>S.log[o.c]);
@@ -178,7 +182,7 @@ function render(){
   const st=$('stage'),o=cur&&cur.o;
   if(!cur){st.innerHTML=`<p class="cue">${LV[S.lv].length}자 · ${LVNAME(S.lv)}<small>${S.lv?'훈음을 보고 빠진 부품이나 글자를 골라요':'기본 글자를 훈음과 글자로 반복해서 익혀요'}</small></p><button class="go" id="go">시작</button>`;$('go').onclick=()=>start(nextChar());return foot()}
   const step=cur.steps[cur.i];
-  const dots=`<div class="pass">${cur.steps.map((_,i)=>`<i class="${i<=cur.i?'on':''}"></i>`).join('')}</div>`;
+  const dots=`<div class="pass">${cur.steps.map((_,i)=>`<i class="${i<=cur.i?'on':''}"></i>`).join('')}</div>${SRS.isDue(S.log[o.c])?`<p class="cue"><small>${SRS.tag()}</small></p>`:''}`;
   if(step==='done'){return reveal()}
   if(step==='p1'||step==='p0'){
     const slot=step==='p1'?1:0,showChar=step==='p1';
@@ -215,7 +219,7 @@ function examples(o){
 }
 function reveal(){
   const o=cur.o,st=$('stage');
-  const L=S.log[o.c]||{n:0,w:0};L.n++;L.w=Math.max(0,(L.w||0)+(cur.wrong?1:-1));L.t=Date.now();S.log[o.c]=L;const goal=countDay();save();
+  const sch=SRS.next(S.log[o.c],!cur.wrong),L=S.log[o.c]||{n:0,w:0};Object.assign(L,sch);L.n++;L.w=Math.max(0,(L.w||0)+(cur.wrong?1:-1));L.t=Date.now();S.log[o.c]=L;const goal=countDay();save();
   const type=o.t;
   let parts='';
   if(S.lv===0&&!LV[0].includes(o))parts+=`<p><b>1단계 미리보기</b> 배운 기초 글자 ${o.p.filter(learnedBasic).map(p=>base(p)).join(', ')}이(가) 들어 있어요</p>`;
@@ -223,7 +227,7 @@ function reveal(){
   if(o.p.length===2)parts+=`<p><b>부품</b> ${pname(o.p[0])} + ${pname(o.p[1])}</p>`;
   let role='';
   if(o.t==='형성')role=`<p><b>뜻 부분</b> ${pname(o.se)} · <b>소리 부분</b> ${pname(o.ph)}${BY[o.ph]?` → ${o.c}(${o.r})`:''}</p>`;
-  st.innerHTML=`<span class="big hz">${o.c}</span><p class="cue">${hun(o)}${type?`<span class="tag">${type}</span>`:''}<small>${o.sc==='중'?'중학교':'고등학교'} · ${o.s}획${cur.wrong?' · 틀린 문제가 있어서 다시 나올 수 있어요':''}</small></p>
+  st.innerHTML=`<span class="big hz">${o.c}</span><p class="cue">${hun(o)}${type?`<span class="tag">${type}</span>`:''}<small>${o.sc==='중'?'중학교':'고등학교'} · ${o.s}획 · ${SRS.when(L)}</small></p>
     ${goal?`<p class="goal">오늘 목표 달성: 한자 ${GOAL}개</p>`:''}${combo>=5?`<p class="goal">${combo}번 연속 정답</p>`:''}
     <button class="go" id="next">다음 한자</button><div class="rev"><p><b>부수</b> ${o.rad}</p>${parts}${role}${o.alt?`<p><b>다른 음</b> ${o.alt}</p>`:''}</div>${examples(o)}`;
   $('next').onclick=()=>start(nextChar());
