@@ -1,0 +1,19 @@
+// Offline support: pages are fetched from the network when possible, otherwise from this device's copy.
+const V='oml-v1';
+const FILES=['./','srs.js','voc.js','favicon.svg','favicon-32.png','apple-touch-icon.png','icon-192.png','icon-512.png','manifest.webmanifest','polish/','polish/manifest.webmanifest','hanja/',
+  ...['english','russian','polish','french'].map(x=>`korean-for-${x}/`),...['korean','polish','english'].map(x=>`italian-for-${x}/`),'spanish-for-korean/','spanish-for-english/','greek-for-korean/'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{
+  const req=e.request,url=new URL(req.url);
+  if(req.method!=='GET'||url.origin!==location.origin)return;
+  e.respondWith((async()=>{
+    const cache=await caches.open(V);
+    const saved=()=>cache.match(url.pathname.replace(/index\.html$/,''),{ignoreSearch:true});
+    const net=fetch(req).then(r=>{if(r.ok)cache.put(url.pathname.replace(/index\.html$/,''),r.clone());return r});
+    try{
+      // on a very slow connection fall back to the saved copy after 4 seconds
+      return await Promise.race([net,new Promise((_,no)=>setTimeout(no,4000))]);
+    }catch(x){return (await saved())||net}
+  })());
+});
