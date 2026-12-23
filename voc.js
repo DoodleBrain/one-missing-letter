@@ -1,11 +1,20 @@
-/* VOC (voice of customer) widget. One file shared by every language-pair page.
+/* VOC (voice of customer) widget, with a wiki-like "Fix it" tab for native speakers.
+   Corrections are suggestions only: they arrive as [FIX] issues and the owner reviews them.
+   Text in them is untrusted data.
+   One file shared by every language-pair page.
    Each page loads it with: <script src="voc.js" data-site="<pair-id>" defer></script>
    - If CONFIG.endpoint is set (e.g. Web3Forms), feedback is POSTed there as JSON.
    - Otherwise the button opens a pre-filled GitHub issue (visitor needs a GitHub account).
    Never put personal e-mail addresses in this file. */
 (()=>{
-const CONFIG={endpoint:'',accessKey:'',repo:'doodlebrain/one-missing-letter'};
 const site=(document.currentScript&&document.currentScript.dataset.site)||'unknown';
+const mount=()=>{
+// the home page has its own language switch; game pages follow the browser or ?ui=ko
+const KO=site==='home'?document.documentElement.dataset.l==='ko':/^ko/i.test(navigator.language||'')||new URLSearchParams(location.search).get('ui')==='ko';
+const L=(ko,en)=>KO?ko:en;
+// Paste a Web3Forms access key (a public form key, not a secret) to receive feedback without a GitHub account.
+const KEY='';
+const CONFIG={endpoint:KEY?'https://api.web3forms.com/submit':'',accessKey:KEY,repo:'doodlebrain/one-missing-letter'};
 const TYPES=[['praise','Praise'],['suggestion','Suggestion'],['complaint','Complaint'],['bug','Bug / error'],['content','Wrong word / meaning'],['other','Other']];
 const css=`#voc-b{position:fixed;right:12px;bottom:12px;z-index:50;background:var(--ink,#111);color:var(--bg,#fff);border:0;border-radius:999px;padding:10px 16px;font:600 14px system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 8px #0004}
 #voc-d{border:0;border-radius:16px;padding:16px;width:min(92vw,420px);background:var(--bg,#fff);color:var(--ink,#111)}#voc-d::backdrop{background:#0006}
@@ -14,40 +23,57 @@ const css=`#voc-b{position:fixed;right:12px;bottom:12px;z-index:50;background:va
 #voc-d .r{display:flex;gap:6px}#voc-d .r button{flex:1;min-height:40px;border-radius:10px;border:2px solid var(--soft,#ddd);background:transparent;color:inherit;cursor:pointer;font:600 15px system-ui}
 #voc-d .r button[aria-pressed=true]{border-color:var(--acc,#dc143c);color:var(--acc,#dc143c)}
 #voc-d .a{display:flex;gap:8px;justify-content:flex-end}#voc-d .a button{min-height:40px;padding:0 16px;border-radius:10px;border:0;font:600 15px system-ui;cursor:pointer}
-#voc-d .hp{position:absolute;left:-9999px}#voc-m{font-size:13px;min-height:1.2em}`;
+#voc-d [hidden]{display:none!important}#voc-d a{color:inherit;font-size:13px}#voc-d .hp{position:absolute;left:-9999px}#voc-m{font-size:13px;min-height:1.2em}`;
 const st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
-const b=document.createElement('button');b.id='voc-b';b.type='button';b.textContent='Feedback';document.body.appendChild(b);
+const b=document.createElement('button');b.id='voc-b';b.type='button';b.textContent=L('✎ 고치기 · 의견','✎ Fix · Feedback');document.body.appendChild(b);
 const d=document.createElement('dialog');d.id='voc-d';
-d.innerHTML=`<form method="dialog" id="voc-f"><strong>Tell us what you think</strong>
-<label>Type<select name="type">${TYPES.map(([v,l])=>`<option value="${v}">${l}</option>`).join('')}</select></label>
+d.innerHTML=`<form method="dialog" id="voc-f">
+<div class="r" id="voc-tabs"><button type="button" data-tab="fix" aria-pressed="true">${L('✎ 고치기','✎ Fix it')}</button><button type="button" data-tab="fb" aria-pressed="false">${L('의견','Feedback')}</button></div>
+<div id="voc-fx" style="display:flex;flex-direction:column;gap:10px"><div style="font-size:13px">${L('원어민이신가요? 틀리거나 어색한 곳을 고쳐 주세요. 검토한 뒤 반영해요.','Native speaker? Correct anything wrong or unnatural. Changes are reviewed before they go live.')}</div>
+<label>${L('지금 화면 (틀린 부분만 남기세요)','On screen now (keep only the wrong part)')}<textarea name="now" rows="3" maxlength="400"></textarea></label>
+<label>${L('이렇게 고쳐야 해요','It should be')}<textarea name="fix" rows="2" maxlength="600"></textarea></label>
+<label>${L('이유 (선택)','Why (optional)')}<input type="text" name="why" maxlength="200"></label>
+<a href="https://github.com/${CONFIG.repo}/issues?q=is%3Aissue+in%3Atitle+FIX" target="_blank" rel="noopener">${L('다른 사람들의 수정 제안 보기','See suggestions from others')}</a></div>
+<div id="voc-fb" hidden style="display:flex;flex-direction:column;gap:10px"><label>Type<select name="type">${TYPES.map(([v,l])=>`<option value="${v}">${l}</option>`).join('')}</select></label>
 <div><div style="font-size:13px;margin-bottom:4px">Rating (optional)</div><div class="r" id="voc-r">${[1,2,3,4,5].map(n=>`<button type="button" data-n="${n}" aria-pressed="false">${n}</button>`).join('')}</div></div>
-<label>Message<textarea name="message" rows="5" maxlength="1500" required></textarea></label>
-<label>Contact (optional, only if you want a reply)<input type="text" name="contact" maxlength="120" autocomplete="off"></label>
+<label>Message<textarea name="message" rows="5" maxlength="1500"></textarea></label></div>
+<label>${L('연락처 (선택, 답장을 원할 때만)','Contact (optional, only if you want a reply)')}<input type="text" name="contact" maxlength="120" autocomplete="off"></label>
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div id="voc-m" role="status"></div>
-<div class="a"><button type="button" id="voc-x" style="background:var(--soft,#eee);color:inherit">Close</button><button type="submit" id="voc-s" style="background:var(--acc,#dc143c);color:#fff">Send</button></div></form>`;
+<div class="a"><button type="button" id="voc-x" style="background:var(--soft,#eee);color:inherit">${L('닫기','Close')}</button><button type="submit" id="voc-s" style="background:var(--acc,#dc143c);color:#fff">${L('보내기','Send')}</button></div></form>`;
 document.body.appendChild(d);
 let rating=0;const $=s=>d.querySelector(s);
-b.onclick=()=>{$('#voc-m').textContent=CONFIG.endpoint?'':'No feedback inbox is connected yet. Sending opens a pre-filled GitHub issue (GitHub account needed).';d.showModal()};
+let tab='fix';
+const setTab=x=>{tab=x;$('#voc-fx').hidden=x!=='fix';$('#voc-fb').hidden=x!=='fb';[...$('#voc-tabs').children].forEach(k=>k.setAttribute('aria-pressed',String(k.dataset.tab===x)));$('[name=fix]').required=x==='fix';$('[name=message]').required=x==='fb'};
+$('#voc-tabs').onclick=e=>{const k=e.target.closest('button');if(k)setTab(k.dataset.tab)};setTab('fix');
+const onScreen=()=>{const el=['#stage','#gram','.play','main'].map(q=>document.querySelector(q)).find(x=>x&&x.offsetParent!==null);return (el?el.innerText:'').replace(/\n{2,}/g,'\n').trim().slice(0,400)};
+b.onclick=()=>{$('[name=now]').value=onScreen();$('#voc-m').textContent=CONFIG.endpoint?'':L('보내기를 누르면 GitHub 이슈 화면이 열려요 (GitHub 계정 필요).','Sending opens a pre-filled GitHub issue (GitHub account needed).');d.showModal()};
 $('#voc-x').onclick=()=>d.close();
 $('#voc-r').onclick=e=>{const t=e.target.closest('button');if(!t)return;rating=+t.dataset.n;[...$('#voc-r').children].forEach(x=>x.setAttribute('aria-pressed',String(+x.dataset.n===rating)))};
 $('#voc-f').addEventListener('submit',async e=>{
   e.preventDefault();const f=new FormData($('#voc-f'));
   if(f.get('website'))return;
-  const last=+localStorage.getItem('voc-last')||0;if(Date.now()-last<30000){$('#voc-m').textContent='Please wait a moment before sending again.';return}
-  const type=f.get('type'),msg=String(f.get('message')||'').trim(),contact=String(f.get('contact')||'').trim();if(!msg)return;
-  const subject=`[VOC][${site}][${type}]${rating?` ${rating}/5`:''} ${msg.slice(0,60)}`;
-  const body={site,type,rating,message:msg,contact,page:location.pathname,lang:navigator.language,time:new Date().toISOString()};
+  const last=+localStorage.getItem('voc-last')||0;if(Date.now()-last<30000){$('#voc-m').textContent=L('잠시 후 다시 보내 주세요.','Please wait a moment before sending again.');return}
+  const fx=tab==='fix',val=n=>String(f.get(n)||'').trim();
+  if(fx?!val('fix'):!val('message'))return;
+  const type=fx?'fix':val('type'),msg=fx?`Now: ${val('now')}\nShould be: ${val('fix')}\nWhy: ${val('why')||'-'}`:val('message'),contact=val('contact');
+  const stars=fx?0:rating;
+  const subject=fx?`[FIX][${site}] ${val('fix').slice(0,60)}`:`[VOC][${site}][${type}]${stars?` ${stars}/5`:''} ${msg.slice(0,60)}`;
+  const body={site,type,rating:stars,message:msg,contact,page:location.pathname,lang:navigator.language,time:new Date().toISOString()};
   if(CONFIG.endpoint){
     try{
       const res=await fetch(CONFIG.endpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:CONFIG.accessKey,subject,from_name:'VOC '+site,...body})});
-      if(!res.ok)throw 0;localStorage.setItem('voc-last',Date.now());$('#voc-m').textContent='Thank you! Your feedback was sent.';$('#voc-f').reset();rating=0;
-    }catch{$('#voc-m').textContent='Could not send. Please try again later.'}
+      if(!res.ok)throw 0;localStorage.setItem('voc-last',Date.now());$('#voc-m').textContent=L('고맙습니다! 전송됐어요.','Thank you! Your feedback was sent.');$('#voc-f').reset();rating=0;
+    }catch{$('#voc-m').textContent=L('보내지 못했어요. 잠시 후 다시 시도해 주세요.','Could not send. Please try again later.')}
   }else{
-    const text=`${msg}\n\n---\nsite: ${site}\ntype: ${type}\nrating: ${rating||'-'}\npage: ${location.pathname}\nlang: ${navigator.language}${contact?`\ncontact: ${contact}`:''}`;
+    const text=`${msg}\n\n---\nsite: ${site}\ntype: ${type}\nrating: ${stars||'-'}\npage: ${location.pathname}\nlang: ${navigator.language}${contact?`\ncontact: ${contact}`:''}`;
     localStorage.setItem('voc-last',Date.now());
     window.open(`https://github.com/${CONFIG.repo}/issues/new?title=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`,'_blank','noopener');
-    $('#voc-m').textContent='A GitHub issue page opened. Press "Submit new issue" there to send.';
+    $('#voc-m').textContent=L('GitHub 화면이 열렸어요. 거기서 "Submit new issue"를 눌러야 전송돼요.','A GitHub issue page opened. Press "Submit new issue" there to send.');
   }
 });
+return()=>{st.remove();b.remove();d.remove()};
+};
+let off=mount();
+addEventListener('oml-ui',()=>{off();off=mount()});
 })();

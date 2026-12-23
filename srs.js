@@ -1,0 +1,27 @@
+/* Spaced review shared by all games: a studied word comes back after 2, 3, 7, 14, 30, then 60 days.
+   A mistake sends it back to 2 days. Practising before the date does not move the schedule.
+   The dates are stored in each game's own study log. */
+const SRS=(()=>{
+  const DAYS=[2,3,7,14,30,60];
+  const day=(t,add=0)=>{const x=new Date(t);return new Date(x.getFullYear(),x.getMonth(),x.getDate()+add).getTime()};
+  // entries saved before this feature have no date: count 2 days from the last study
+  const dueAt=e=>e.due??day(e.last??e.t??0,DAYS[0]);
+  const isDue=(e,now=Date.now())=>!!e&&dueAt(e)<=now;
+  // schedule after a word was studied; old is its entry before, ok means no mistake
+  const next=(old,ok,now=Date.now())=>{
+    if(!old||!ok)return {box:0,due:day(now,DAYS[0])};
+    if(!isDue(old,now))return {box:old.box||0,due:dueAt(old)};
+    const box=Math.min((old.box||0)+1,DAYS.length-1);return {box,due:day(now,DAYS[box])};
+  };
+  // one of the five most overdue items, or null; entryOf(item) is its log entry
+  const choose=(items,entryOf,now=Date.now())=>{
+    const due=[];for(const x of items){const e=entryOf(x);if(isDue(e,now))due.push([dueAt(e),x])}
+    if(!due.length)return null;due.sort((a,b)=>a[0]-b[0]);
+    return due[Math.floor(Math.random()*Math.min(5,due.length))][1];
+  };
+  const TXT={ko:['🔁 복습','다음 복습: {n}일 뒤'],en:['🔁 Review','Next review in {n} days'],ru:['🔁 Повторение','Следующее повторение через {n} дн.'],pl:['🔁 Powtórka','Następna powtórka za {n} dni'],fr:['🔁 Révision','Prochaine révision dans {n} jours']};
+  const txt=l=>TXT[(l||document.documentElement.lang||'en').slice(0,2)]||TXT.en;
+  const tag=l=>txt(l)[0];
+  const when=(e,l)=>e&&e.due?txt(l)[1].replace('{n}',Math.max(1,Math.round((e.due-day(Date.now()))/864e5))):'';
+  return {DAYS,dueAt,isDue,next,choose,tag,when};
+})();
