@@ -200,6 +200,56 @@
 πέντε||다섯|five
 έξι||여섯|six
 δέκα||열|ten
+διαβάζω||읽다|to read
+γράφω||쓰다|to write
+αγοράζω||사다|to buy
+ανοίγω||열다|to open
+κλείνω||닫다|to close
+δουλεύω||일하다|to work
+σπουδάζω||공부하다|to study
+περπατάω||걷다|to walk
+τρέχω||달리다|to run
+μαγειρεύω||요리하다|to cook
+ακούω||듣다|to listen
+κοιτάζω||보다, 바라보다|to look at
+παίζω||놀다, (경기를) 하다|to play
+μπορώ||~할 수 있다|can
+καταλαβαίνω||이해하다|to understand
+ψηλός||높은, 키 큰|tall, high
+κοντός||짧은, 키 작은|short
+μακρύς||긴|long
+κρύος||차가운|cold
+εύκολος||쉬운|easy
+δύσκολος||어려운|difficult
+όμορφος||예쁜, 잘생긴|beautiful
+άσχημος||못생긴, 흉한|ugly
+χαρούμενος||기쁜|happy
+λυπημένος||슬픈|sad
+ακριβός||비싼|expensive
+φτηνός||싼|cheap
+καθαρός||깨끗한|clean
+βρόμικος||더러운|dirty
+γρήγορος||빠른|fast
+αργός||느린|slow
+θείος|ο|삼촌|uncle
+θεία|η|이모, 고모|aunt
+ξάδελφος|ο|사촌|cousin
+γείτονας|ο|이웃|neighbour
+μάθημα|το|수업|lesson
+μολύβι|το|연필|pencil
+σακίδιο|το|배낭|backpack
+υπολογιστής|ο|컴퓨터|computer
+ταινία|η|영화|film
+μουσική|η|음악|music
+γιορτή|η|축제, 기념일|celebration
+δώρο|το|선물|present
+γράμμα|το|편지|letter
+φωτογραφία|η|사진|photo
+γενέθλια|τα|생일|birthday
+ταξίδι|το|여행|trip
+βαλίτσα|η|여행 가방|suitcase
+χάρτης|ο|지도|map
+εισιτήριο|το|표|ticket
 #P A1
 ένα ποτήρι νερό||물 한 잔|a glass of water
 ένας καφές με γάλα||우유 넣은 커피 한 잔|a coffee with milk
@@ -231,6 +281,11 @@
 τη Δευτέρα το πρωί||월요일 아침에|on Monday morning
 το καλοκαίρι||여름에|in summer
 πάω σινεμά||영화 보러 가요|I go to the cinema
+διαβάζω ένα βιβλίο||책을 읽어요|I read a book
+ακούω μουσική||음악을 들어요|I listen to music
+ένα εισιτήριο για το τρένο||기차표 한 장|a train ticket
+πάρτι γενεθλίων||생일 파티|a birthday party
+καλό ταξίδι||좋은 여행 되세요|have a good trip
 #S A1
 Πώς σε λένε;||이름이 뭐야?|What is your name?
 Τι κάνεις;||어떻게 지내?|How are you?
@@ -253,3 +308,6 @@
 Με πονάει το στομάχι.||배가 아파요.|My stomach hurts.
 Το Σάββατο πάω στην αγορά.||토요일에 시장에 가요.|On Saturday I go to the market.
 Το φθινόπωρο φυσάει.||가을에는 바람이 불어요.|It is windy in autumn.
+Ο ξάδελφός μου σπουδάζει στη βιβλιοθήκη.||사촌은 도서관에서 공부해요.|My cousin studies in the library.
+Θέλω να αγοράσω ένα δώρο.||선물을 사고 싶어요.|I want to buy a present.
+Δεν καταλαβαίνω.||이해가 안 돼요.|I don't understand.

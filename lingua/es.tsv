@@ -198,6 +198,56 @@ tres||셋|three
 cuatro||넷|four
 cinco||다섯|five
 diez||열|ten
+leer||읽다|to read
+escribir||쓰다|to write
+comprar||사다|to buy
+abrir||열다|to open
+cerrar||닫다|to close
+trabajar||일하다|to work
+estudiar||공부하다|to study
+caminar||걷다|to walk
+correr||달리다|to run
+cocinar||요리하다|to cook
+escuchar||듣다|to listen
+mirar||보다, 바라보다|to look at
+jugar||놀다, (경기를) 하다|to play
+saber||알다|to know
+poder||~할 수 있다|can
+largo||긴|long
+corto||짧은|short
+alto||높은, 키 큰|tall, high
+bajo||낮은, 키 작은|low, short
+caliente||뜨거운|hot
+frío||차가운|cold
+fácil||쉬운|easy
+difícil||어려운|difficult
+bonito||예쁜|pretty
+feo||못생긴, 흉한|ugly
+feliz||행복한|happy
+triste||슬픈|sad
+caro||비싼|expensive
+barato||싼|cheap
+limpio||깨끗한|clean
+sucio||더러운|dirty
+tío|el|삼촌|uncle
+tía|la|이모, 고모|aunt
+primo|el|사촌|cousin
+vecino|el|이웃|neighbour
+clase|la|수업, 교실|class
+lápiz|el|연필|pencil
+mochila|la|배낭|backpack
+ordenador|el|컴퓨터|computer
+película|la|영화|film
+música|la|음악|music
+fiesta|la|파티, 축제|party
+regalo|el|선물|present
+carta|la|편지|letter
+foto|la|사진|photo
+cumpleaños|el|생일|birthday
+viaje|el|여행|trip
+maleta|la|여행 가방|suitcase
+mapa|el|지도|map
+billete|el|표, 지폐|ticket, note
 #P A1
 un vaso de agua||물 한 잔|a glass of water
 una taza de café||커피 한 잔|a cup of coffee
@@ -229,6 +279,11 @@ tener fiebre||열이 나다|to have a fever
 el lunes por la mañana||월요일 아침에|on Monday morning
 en verano||여름에|in summer
 ir al cine||영화 보러 가다|to go to the cinema
+leer un libro||책을 읽다|to read a book
+escuchar música||음악을 듣다|to listen to music
+hacer la maleta||짐을 싸다|to pack a suitcase
+un billete de tren||기차표 한 장|a train ticket
+una fiesta de cumpleaños||생일 파티|a birthday party
 #S A1
 Me llamo Ana.||제 이름은 아나예요.|My name is Ana.
 ¿Cómo estás?||어떻게 지내?|How are you?
@@ -251,3 +306,6 @@ La habitación del hotel es pequeña.||호텔 방은 작아요.|The hotel room i
 Me duele el estómago.||배가 아파요.|My stomach hurts.
 El sábado voy al mercado.||토요일에 시장에 가요.|On Saturday I am going to the market.
 En otoño hace viento.||가을에는 바람이 불어요.|It is windy in autumn.
+Mi primo estudia en la biblioteca.||사촌은 도서관에서 공부해요.|My cousin studies in the library.
+Quiero comprar un regalo para mi tía.||이모께 드릴 선물을 사고 싶어요.|I want to buy a present for my aunt.
+El billete de avión es caro.||비행기표는 비싸요.|The plane ticket is expensive.
