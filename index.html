@@ -26,6 +26,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,'Segoe UI','Noto Sans KR',sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
 main{max-width:620px;margin:0 auto;padding:14px 14px 90px;display:flex;flex-direction:column;gap:18px}
 html[data-l=en] .ko,html[data-l=ko] .en{display:none!important}
+.uil{display:flex;gap:6px;justify-content:flex-end;margin-bottom:-4px}.uil button{font:600 13px system-ui,sans-serif;padding:5px 12px;border-radius:999px;border:1px solid #8886;background:transparent;color:inherit;cursor:pointer;opacity:.65}.uil button[aria-pressed=true]{opacity:1;border-color:currentColor}
 header{display:flex;align-items:center;gap:12px}
 header img{width:44px;height:44px;border-radius:10px;flex:none}
 h1{font-size:clamp(22px,6vw,28px);line-height:1.15;margin:0}
@@ -61,6 +62,7 @@ a{color:inherit}
 </head>
 <body>
 <main>
+  <div class="uil" id="uil" role="group" aria-label="Page language · 화면 언어"></div>
   <header>
     <img src="favicon.svg" alt="" width="44" height="44">
     <div>
@@ -98,7 +100,7 @@ a{color:inherit}
   </details>
 
   <details class="card"><summary><span class="en">Good to know</span><span class="ko">알아 두세요</span></summary>
-    <p class="fine"><span class="en"><b>Planned, no dates:</b> German→Korean, Spanish→Korean, Italian→Korean, Korean→English, Korean→German, Korean→French, Korean→Spanish, Russian→Polish, Ukrainian→Polish.</span><span class="ko"><b>계획 중(날짜 없음):</b> 독일어→한국어, 스페인어→한국어, 이탈리아어→한국어, 한국어→영어, 한국어→독일어, 한국어→프랑스어, 한국어→스페인어, 러시아어→폴란드어, 우크라이나어→폴란드어.</span></p>
+    <p class="fine"><span class="en"><b>Planned, no dates:</b> German→Korean, Spanish→Korean, Italian→Korean, Korean→English, Korean→German, Korean→French, Russian→Polish, Ukrainian→Polish.</span><span class="ko"><b>계획 중(날짜 없음):</b> 독일어→한국어, 스페인어→한국어, 이탈리아어→한국어, 한국어→영어, 한국어→독일어, 한국어→프랑스어, 러시아어→폴란드어, 우크라이나어→폴란드어.</span></p>
     <ul class="fine">
       <li><span class="en">Free, no sign-up, no ads. Your progress is saved on your own device, so clearing the browser's data resets it.</span><span class="ko">무료이고, 가입도 광고도 없어요. 진행 상황은 내 기기에만 저장돼서 브라우저 데이터를 지우면 초기화돼요.</span></li>
       <li><span class="en">The word lists, meanings, pronunciation guides and tips have not been reviewed by native speakers yet. Levels are rough estimates, not an official exam list.</span><span class="ko">단어 목록, 뜻, 발음 안내, 팁은 아직 원어민이 검수하지 않았어요. 레벨은 대략적인 추정이고 공식 시험 기준이 아니에요.</span></li>
@@ -127,14 +129,19 @@ const UI={
  fr:['1. Ma langue','2. Je veux apprendre','Commencer','Apprenez une langue, une lettre à la fois.']
 };
 const $=id=>document.getElementById(id);
-let nat='en',tgt='ko';
+let nat='en',tgt='ko',ui='en';
+// page language (English / Korean), independent of which game is picked
+function setUi(x){ui=x;keep('oml-home-ui',x)}
 const keep=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 function chip(box,label,on,fn){const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-pressed',on);b.onclick=fn;$(box).appendChild(b)}
 function draw(){
   const list=T[nat];if(!list.some(x=>x[0]===tgt))tgt=list[0][0];
-  const l=nat==='ko'?'ko':'en';document.documentElement.dataset.l=l;document.documentElement.lang=nat;
-  const [a,b,go,tag]=UI[nat];$('pk').textContent=a;$('lt').textContent=b;$('tag').textContent=tag;
-  $('native').innerHTML='';for(const [k,n] of NAT)chip('native',n,k===nat,()=>{nat=k;keep('oml-home-n',k);draw();$('native').querySelector('[aria-pressed=true]').focus()});
+  const changed=document.documentElement.dataset.l!==ui;document.documentElement.dataset.l=ui;document.documentElement.lang=ui;
+  $('uil').innerHTML='';for(const [k,n] of [['en','English'],['ko','한국어']])chip('uil',n,k===ui,()=>{setUi(k);nat=k;keep('oml-home-n',k);draw();$('uil').querySelector('[aria-pressed=true]').focus()});
+  if(changed)dispatchEvent(new Event('oml-ui'));
+  // Russian, Polish and French speakers keep the picker labels in their own language
+  const [a,b,go,tag]=UI[['ru','pl','fr'].includes(nat)?nat:ui];$('pk').textContent=a;$('lt').textContent=b;$('tag').textContent=tag;
+  $('native').innerHTML='';for(const [k,n] of NAT)chip('native',n,k===nat,()=>{nat=k;keep('oml-home-n',k);if(k==='en'||k==='ko')setUi(k);draw();$('native').querySelector('[aria-pressed=true]').focus()});
   $('target').innerHTML='';for(const [k,n] of list)chip('target',n,k===tgt,()=>{tgt=k;keep('oml-home-t',k);draw();$('target').querySelector('[aria-pressed=true]').focus()});
   const cur=list.find(x=>x[0]===tgt);$('desc').textContent=cur[2];$('start').href=cur[3];$('start').textContent=go+' →';
 }
@@ -164,6 +171,8 @@ function drawCont(){
   let n=null,t=null;try{n=localStorage.getItem('oml-home-n');t=localStorage.getItem('oml-home-t')}catch(e){}
   const bl=(navigator.language||'en').slice(0,2);
   nat=T[n]?n:(T[bl]?bl:'en');if(t)tgt=t;
+  let u=null;try{u=localStorage.getItem('oml-home-ui')}catch(e){}
+  ui=u==='ko'||u==='en'?u:(nat==='ko'?'ko':'en');
   draw();
 })();
 </script>

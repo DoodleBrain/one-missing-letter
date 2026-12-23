@@ -7,10 +7,14 @@
    - Otherwise the button opens a pre-filled GitHub issue (visitor needs a GitHub account).
    Never put personal e-mail addresses in this file. */
 (()=>{
-const KO=/^ko/i.test(navigator.language||'')||new URLSearchParams(location.search).get('ui')==='ko';
-const L=(ko,en)=>KO?ko:en;
-const CONFIG={endpoint:'',accessKey:'',repo:'doodlebrain/one-missing-letter'};
 const site=(document.currentScript&&document.currentScript.dataset.site)||'unknown';
+const mount=()=>{
+// the home page has its own language switch; game pages follow the browser or ?ui=ko
+const KO=site==='home'?document.documentElement.dataset.l==='ko':/^ko/i.test(navigator.language||'')||new URLSearchParams(location.search).get('ui')==='ko';
+const L=(ko,en)=>KO?ko:en;
+// Paste a Web3Forms access key (a public form key, not a secret) to receive feedback without a GitHub account.
+const KEY='';
+const CONFIG={endpoint:KEY?'https://api.web3forms.com/submit':'',accessKey:KEY,repo:'doodlebrain/one-missing-letter'};
 const TYPES=[['praise','Praise'],['suggestion','Suggestion'],['complaint','Complaint'],['bug','Bug / error'],['content','Wrong word / meaning'],['other','Other']];
 const css=`#voc-b{position:fixed;right:12px;bottom:12px;z-index:50;background:var(--ink,#111);color:var(--bg,#fff);border:0;border-radius:999px;padding:10px 16px;font:600 14px system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 8px #0004}
 #voc-d{border:0;border-radius:16px;padding:16px;width:min(92vw,420px);background:var(--bg,#fff);color:var(--ink,#111)}#voc-d::backdrop{background:#0006}
@@ -49,7 +53,7 @@ $('#voc-r').onclick=e=>{const t=e.target.closest('button');if(!t)return;rating=+
 $('#voc-f').addEventListener('submit',async e=>{
   e.preventDefault();const f=new FormData($('#voc-f'));
   if(f.get('website'))return;
-  const last=+localStorage.getItem('voc-last')||0;if(Date.now()-last<30000){$('#voc-m').textContent='Please wait a moment before sending again.';return}
+  const last=+localStorage.getItem('voc-last')||0;if(Date.now()-last<30000){$('#voc-m').textContent=L('잠시 후 다시 보내 주세요.','Please wait a moment before sending again.');return}
   const fx=tab==='fix',val=n=>String(f.get(n)||'').trim();
   if(fx?!val('fix'):!val('message'))return;
   const type=fx?'fix':val('type'),msg=fx?`Now: ${val('now')}\nShould be: ${val('fix')}\nWhy: ${val('why')||'-'}`:val('message'),contact=val('contact');
@@ -59,8 +63,8 @@ $('#voc-f').addEventListener('submit',async e=>{
   if(CONFIG.endpoint){
     try{
       const res=await fetch(CONFIG.endpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:CONFIG.accessKey,subject,from_name:'VOC '+site,...body})});
-      if(!res.ok)throw 0;localStorage.setItem('voc-last',Date.now());$('#voc-m').textContent='Thank you! Your feedback was sent.';$('#voc-f').reset();rating=0;
-    }catch{$('#voc-m').textContent='Could not send. Please try again later.'}
+      if(!res.ok)throw 0;localStorage.setItem('voc-last',Date.now());$('#voc-m').textContent=L('고맙습니다! 전송됐어요.','Thank you! Your feedback was sent.');$('#voc-f').reset();rating=0;
+    }catch{$('#voc-m').textContent=L('보내지 못했어요. 잠시 후 다시 시도해 주세요.','Could not send. Please try again later.')}
   }else{
     const text=`${msg}\n\n---\nsite: ${site}\ntype: ${type}\nrating: ${stars||'-'}\npage: ${location.pathname}\nlang: ${navigator.language}${contact?`\ncontact: ${contact}`:''}`;
     localStorage.setItem('voc-last',Date.now());
@@ -68,4 +72,8 @@ $('#voc-f').addEventListener('submit',async e=>{
     $('#voc-m').textContent=L('GitHub 화면이 열렸어요. 거기서 "Submit new issue"를 눌러야 전송돼요.','A GitHub issue page opened. Press "Submit new issue" there to send.');
   }
 });
+return()=>{st.remove();b.remove();d.remove()};
+};
+let off=mount();
+addEventListener('oml-ui',()=>{off();off=mount()});
 })();
