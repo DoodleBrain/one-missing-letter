@@ -148,6 +148,56 @@ cielo|el|하늘|sky
 nieve|la|눈 (내리는)|snow
 viento|el|바람|wind
 pájaro|el|새|bird
+cuello|el|목|neck
+pierna|la|다리|leg
+brazo|el|팔|arm
+pie|el|발|foot
+dedo|el|손가락|finger
+diente|el|이, 치아|tooth
+nariz|la|코|nose
+oreja|la|귀|ear
+pelo|el|머리카락|hair
+espalda|la|등|back
+estómago|el|위, 배|stomach
+enfermo||아픈|sick
+sano||건강한|healthy
+medicina|la|약|medicine
+dolor|el|통증|pain
+fiebre|la|열|fever
+rojo||빨간|red
+azul||파란|blue
+verde||초록색의|green
+amarillo||노란|yellow
+blanco||흰|white
+negro||검은|black
+gris||회색의|grey
+marrón||갈색의|brown
+lunes|el|월요일|Monday
+martes|el|화요일|Tuesday
+miércoles|el|수요일|Wednesday
+jueves|el|목요일|Thursday
+viernes|el|금요일|Friday
+sábado|el|토요일|Saturday
+domingo|el|일요일|Sunday
+primavera|la|봄|spring
+verano|el|여름|summer
+otoño|el|가을|autumn
+invierno|el|겨울|winter
+plaza|la|광장|square
+puente|el|다리 (건너는)|bridge
+mercado|el|시장|market
+supermercado|el|슈퍼마켓|supermarket
+panadería|la|빵집|bakery
+oficina|la|사무실|office
+cine|el|영화관|cinema
+teatro|el|극장|theatre
+biblioteca|la|도서관|library
+uno||하나|one
+dos||둘|two
+tres||셋|three
+cuatro||넷|four
+cinco||다섯|five
+diez||열|ten
 #P A1
 un vaso de agua||물 한 잔|a glass of water
 una taza de café||커피 한 잔|a cup of coffee
@@ -174,6 +224,11 @@ sopa de pollo||닭고기 수프|chicken soup
 zumo de limón||레몬 주스|lemon juice
 en el jardín||정원에서|in the garden
 en la playa||해변에서|on the beach
+dolor de cabeza||두통|a headache
+tener fiebre||열이 나다|to have a fever
+el lunes por la mañana||월요일 아침에|on Monday morning
+en verano||여름에|in summer
+ir al cine||영화 보러 가다|to go to the cinema
 #S A1
 Me llamo Ana.||제 이름은 아나예요.|My name is Ana.
 ¿Cómo estás?||어떻게 지내?|How are you?
@@ -193,3 +248,6 @@ Gracias por tu ayuda.||도와줘서 고마워.|Thank you for your help.
 Mi abuela hace sopa de pollo.||할머니가 닭고기 수프를 만드세요.|My grandmother makes chicken soup.
 Hay un pájaro en el árbol.||나무에 새 한 마리가 있어요.|There is a bird in the tree.
 La habitación del hotel es pequeña.||호텔 방은 작아요.|The hotel room is small.
+Me duele el estómago.||배가 아파요.|My stomach hurts.
+El sábado voy al mercado.||토요일에 시장에 가요.|On Saturday I am going to the market.
+En otoño hace viento.||가을에는 바람이 불어요.|It is windy in autumn.

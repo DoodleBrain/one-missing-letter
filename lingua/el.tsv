@@ -150,6 +150,56 @@
 χιόνι|το|눈 (내리는)|snow
 άνεμος|ο|바람|wind
 πουλί|το|새|bird
+λαιμός|ο|목|neck
+πόδι|το|다리, 발|leg, foot
+μπράτσο|το|팔|arm
+δάχτυλο|το|손가락|finger
+δόντι|το|이, 치아|tooth
+μύτη|η|코|nose
+αυτί|το|귀|ear
+μαλλιά|τα|머리카락|hair
+πλάτη|η|등|back
+στομάχι|το|위, 배|stomach
+άρρωστος||아픈|sick
+υγιής||건강한|healthy
+φάρμακο|το|약|medicine
+πόνος|ο|통증|pain
+πυρετός|ο|열|fever
+κόκκινος||빨간|red
+μπλε||파란|blue
+πράσινος||초록색의|green
+κίτρινος||노란|yellow
+άσπρος||흰|white
+μαύρος||검은|black
+γκρίζος||회색의|grey
+καφέ||갈색의|brown
+Δευτέρα|η|월요일|Monday
+Τρίτη|η|화요일|Tuesday
+Τετάρτη|η|수요일|Wednesday
+Πέμπτη|η|목요일|Thursday
+Παρασκευή|η|금요일|Friday
+Σάββατο|το|토요일|Saturday
+Κυριακή|η|일요일|Sunday
+άνοιξη|η|봄|spring
+καλοκαίρι|το|여름|summer
+φθινόπωρο|το|가을|autumn
+χειμώνας|ο|겨울|winter
+πλατεία|η|광장|square
+γέφυρα|η|다리 (건너는)|bridge
+αγορά|η|시장|market
+περίπτερο|το|가판점|kiosk
+φούρνος|ο|빵집, 오븐|bakery, oven
+γραφείο|το|사무실, 책상|office, desk
+σινεμά|το|영화관|cinema
+θέατρο|το|극장|theatre
+βιβλιοθήκη|η|도서관|library
+ένα||하나|one
+δύο||둘|two
+τρία||셋|three
+τέσσερα||넷|four
+πέντε||다섯|five
+έξι||여섯|six
+δέκα||열|ten
 #P A1
 ένα ποτήρι νερό||물 한 잔|a glass of water
 ένας καφές με γάλα||우유 넣은 커피 한 잔|a coffee with milk
@@ -176,6 +226,11 @@
 χυμός λεμόνι||레몬 주스|lemon juice
 στον κήπο||정원에서|in the garden
 στην παραλία||해변에서|on the beach
+πονοκέφαλος και πυρετός||두통과 열|headache and fever
+έχω πυρετό||열이 나요|I have a fever
+τη Δευτέρα το πρωί||월요일 아침에|on Monday morning
+το καλοκαίρι||여름에|in summer
+πάω σινεμά||영화 보러 가요|I go to the cinema
 #S A1
 Πώς σε λένε;||이름이 뭐야?|What is your name?
 Τι κάνεις;||어떻게 지내?|How are you?
@@ -195,3 +250,6 @@
 Η γιαγιά μου κάνει σούπα με κοτόπουλο.||할머니가 닭고기 수프를 만드세요.|My grandmother makes chicken soup.
 Υπάρχει ένα πουλί στο δέντρο.||나무에 새 한 마리가 있어요.|There is a bird in the tree.
 Το δωμάτιο του ξενοδοχείου είναι μικρό.||호텔 방은 작아요.|The hotel room is small.
+Με πονάει το στομάχι.||배가 아파요.|My stomach hurts.
+Το Σάββατο πάω στην αγορά.||토요일에 시장에 가요.|On Saturday I go to the market.
+Το φθινόπωρο φυσάει.||가을에는 바람이 불어요.|It is windy in autumn.
