@@ -152,16 +152,16 @@ LOCALE = {'en': 'en_US', 'ru': 'ru_RU', 'pl': 'pl_PL', 'fr': 'fr_FR'}
 ABOUT = {
  'en': ('Learn Korean for beginners: Hangul and basic vocabulary',
   ['A free browser game for English speakers learning Hangul. Each Korean word appears with one letter (jamo) missing from its syllable box; you pick the right one, three times per word, then see the meaning, the romanization and a note on sounds that English speakers often confuse.',
-   'It has 181 words in 6 levels, works on a phone, needs no sign-up and keeps your progress on your own device.']),
+   'It has 211 words in 6 levels, works on a phone, needs no sign-up and keeps your progress on your own device.']),
  'ru': ('Корейский язык для начинающих: хангыль и базовые слова',
   ['Бесплатная браузерная игра для русскоговорящих, которые учат хангыль. Корейское слово показывается с одной пропущенной буквой (чамо) в слоговой рамке: выберите нужную — по три раза на слово, затем вы увидите значение, романизацию и подсказку о звуках, которые русскоговорящие часто путают.',
-   '181 слово в 6 уровнях, игра работает на телефоне, регистрация не нужна, прогресс хранится на вашем устройстве.']),
+   '211 слов в 6 уровнях, игра работает на телефоне, регистрация не нужна, прогресс хранится на вашем устройстве.']),
  'pl': ('Nauka koreańskiego dla początkujących: hangul i podstawowe słownictwo',
   ['Darmowa gra w przeglądarce dla Polaków uczących się hangulu. Koreańskie słowo pojawia się z jedną brakującą literą (jamo) w ramce sylaby; wybierasz właściwą, trzy razy dla każdego słowa, a potem widzisz znaczenie, latynizację i wskazówkę o dźwiękach, które Polacy często mylą.',
-   '181 słów na 6 poziomach, działa na telefonie, bez rejestracji, a postęp zapisuje się na Twoim urządzeniu.']),
+   '211 słów na 6 poziomach, działa na telefonie, bez rejestracji, a postęp zapisuje się na Twoim urządzeniu.']),
  'fr': ('Apprendre le coréen pour débutants : hangul et vocabulaire de base',
   ['Un jeu gratuit dans le navigateur pour les francophones qui apprennent le hangul. Un mot coréen s’affiche avec une lettre (jamo) manquante dans sa case de syllabe ; vous choisissez la bonne, trois fois par mot, puis vous voyez le sens, la romanisation et une remarque sur les sons que les francophones confondent souvent.',
-   '181 mots répartis sur 6 niveaux, utilisable sur téléphone, sans inscription ; votre progression reste sur votre appareil.']),
+   '211 mots répartis sur 6 niveaux, utilisable sur téléphone, sans inscription ; votre progression reste sur votre appareil.']),
 }
 
 KW = {
