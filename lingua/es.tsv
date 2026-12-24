@@ -248,6 +248,8 @@ viaje|el|여행|trip
 maleta|la|여행 가방|suitcase
 mapa|el|지도|map
 billete|el|표, 지폐|ticket, note
+hoy||오늘|today
+ayer||어제|yesterday
 #P A1
 un vaso de agua||물 한 잔|a glass of water
 una taza de café||커피 한 잔|a cup of coffee
@@ -309,3 +311,62 @@ En otoño hace viento.||가을에는 바람이 불어요.|It is windy in autumn.
 Mi primo estudia en la biblioteca.||사촌은 도서관에서 공부해요.|My cousin studies in the library.
 Quiero comprar un regalo para mi tía.||이모께 드릴 선물을 사고 싶어요.|I want to buy a present for my aunt.
 El billete de avión es caro.||비행기표는 비싸요.|The plane ticket is expensive.
+#W A2
+aduana|la|세관|customs
+equipaje|el|짐|luggage
+pasaporte|el|여권|passport
+reserva|la|예약|booking
+recepción|la|접수처, 프런트|reception
+llegada|la|도착|arrival
+salida|la|출구; 출발|exit, departure
+esquina|la|모퉁이|corner
+semáforo|el|신호등|traffic light
+acera|la|인도|pavement
+empleo|el|일자리|job
+sueldo|el|월급|salary
+jefe|el|상사|boss
+reunión|la|회의|meeting
+empresa|la|회사|company
+compañero|el|동료|colleague
+salud|la|건강|health
+receta|la|처방전; 조리법|prescription, recipe
+pastilla|la|알약|pill
+herida|la|상처|wound
+resfriado|el|감기|cold
+tos|la|기침|cough
+cuenta|la|계산서; 계좌|bill, account
+propina|la|팁|tip
+precio|el|가격|price
+rebaja|la|할인|discount
+talla|la|치수|size
+probador|el|탈의실|fitting room
+viajar||여행하다|to travel
+reservar||예약하다|to book
+pagar||지불하다|to pay
+ganar||벌다; 이기다|to earn, win
+perder||잃다; 놓치다|to lose, miss
+encontrar||찾아내다|to find
+buscar||찾다|to look for
+pedir||주문하다, 부탁하다|to order, ask for
+volver||돌아오다|to return
+salir||나가다|to go out
+llegar||도착하다|to arrive
+empezar||시작하다|to begin
+ocupado||바쁜, 사용 중인|busy
+libre||자유로운, 비어 있는|free
+cansado||피곤한|tired
+peligroso||위험한|dangerous
+seguro||안전한; 확실한|safe, sure
+tranquilo||조용한, 평온한|calm, quiet
+ruidoso||시끄러운|noisy
+lleno||가득 찬|full
+#P A2
+hacer una reserva||예약하다|to make a booking
+el control de pasaportes||여권 검사|passport control
+pagar la cuenta||계산하다|to pay the bill
+buscar empleo||일자리를 찾다|to look for a job
+salir del trabajo||퇴근하다|to leave work
+#S A2
+Quiero reservar una habitación tranquila.||조용한 방을 예약하고 싶어요.|I want to book a quiet room.
+La reunión empieza a las diez.||회의는 10시에 시작해요.|The meeting begins at ten.
+¿Puedo pagar la cuenta aquí?||여기서 계산할 수 있어요?|Can I pay the bill here?
