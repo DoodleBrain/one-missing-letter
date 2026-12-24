@@ -21,4 +21,4 @@ Rules for the daily task: never push to `main`; work on branch `auto/daily-YYYY-
 
 ## Engineering
 - [ ] Extract shared CSS/JS (engine) from `index.html` and `korean-for-english/template.html` to remove duplication.
-- [ ] Add `sitemap.xml` and `robots.txt`.
+- [x] Add `sitemap.xml` and `robots.txt`.
