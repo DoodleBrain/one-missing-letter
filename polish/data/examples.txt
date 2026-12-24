@@ -721,3 +721,43 @@ mieć przesiadkę|W Monachium będziemy mieć przesiadkę.|뮌헨에서 갈아�
 kupić bilet|Muszę kupić bilet przed podróżą.|여행 전에 표를 사야 해요.|I have to buy a ticket before the trip.
 szukać pracy|Od miesiąca próbuję szukać pracy przez internet.|한 달째 인터넷으로 일자리를 찾고 있어요.|I've been trying to look for a job online for a month.
 wracać do domu|Nie lubię wracać do domu po ciemku.|어두울 때 집에 돌아가는 건 싫어요.|I don't like going home in the dark.
+paragon fiskalny|Proszę zachować paragon fiskalny.|영수증을 보관해 주세요.|Please keep your receipt.
+czy mogę dostać paragon|Przepraszam, czy mogę dostać paragon?|실례지만 영수증 받을 수 있을까요?|Excuse me, can I get a receipt?
+stać w kolejce|Nie lubię stać w kolejce.|줄 서는 걸 싫어해요.|I don't like standing in line.
+długa kolejka|Przed piekarnią jest długa kolejka.|빵집 앞에 긴 줄이 있어요.|There is a long queue outside the bakery.
+płacić czynsz|Muszę płacić czynsz do dziesiątego.|10일까지 집세를 내야 해요.|I have to pay the rent by the tenth.
+wysoki czynsz|To mieszkanie ma wysoki czynsz.|이 집은 집세가 비싸요.|This flat has a high rent.
+duże zakupy|W sobotę robimy duże zakupy.|토요일에는 장을 한꺼번에 봐요.|On Saturday we do a big shop.
+lista zakupów|Zapomniałem listy zakupów.|장보기 목록을 깜빡했어요.|I forgot the shopping list.
+bagaż podręczny|Mam tylko bagaż podręczny.|저는 기내 수하물만 있어요.|I only have hand luggage.
+odebrać bagaż|Gdzie mogę odebrać bagaż?|짐은 어디에서 찾나요?|Where can I collect my luggage?
+pociąg ma opóźnienie|Ten pociąg ma opóźnienie dwadzieścia minut.|이 기차는 20분 지연됐어요.|This train is twenty minutes late.
+przepraszam za opóźnienie|Przepraszam za opóźnienie, były korki.|늦어서 죄송해요, 길이 막혔어요.|Sorry for the delay, there was heavy traffic.
+zamawiać pizzę|W piątki lubimy zamawiać pizzę.|금요일마다 피자 주문해 먹는 걸 좋아해요.|On Fridays we like to order pizza.
+zamawiać przez internet|Coraz częściej zamawiam przez internet.|점점 더 자주 인터넷으로 주문해요.|I order online more and more often.
+pożyczać pieniądze|Nie lubię pożyczać pieniędzy.|돈 빌려주는 걸 좋아하지 않아요.|I don't like lending money.
+pożyczać od kolegi|Czasem muszę pożyczać notatki od kolegi.|가끔 친구에게서 필기를 빌려야 해요.|Sometimes I have to borrow notes from a friend.
+naprawiać rower|Tata lubi naprawiać rowery.|아빠는 자전거 고치는 걸 좋아해요.|Dad likes repairing bikes.
+naprawiać błędy|Trzeba naprawiać swoje błędy.|자기 잘못은 바로잡아야 해요.|You have to put your mistakes right.
+tylko gotówka|Tutaj przyjmują tylko gotówkę.|여기는 현금만 받아요.|They only take cash here.
+wypłacić gotówkę|Muszę wypłacić gotówkę z bankomatu.|현금인출기에서 돈을 찾아야 해요.|I need to withdraw cash from the machine.
+potwierdzenie zameldowania|Do wniosku potrzebne jest potwierdzenie zameldowania.|신청하려면 거주 등록 확인서가 필요해요.|The application requires proof of registration.
+zameldowanie na pobyt czasowy|Załatwiłem zameldowanie na pobyt czasowy.|임시 거주 등록을 마쳤어요.|I've done my temporary residence registration.
+udzielić pełnomocnictwa|Chcę udzielić pełnomocnictwa siostrze.|여동생에게 위임하고 싶어요.|I want to give my sister power of attorney.
+pisemne pełnomocnictwo|Paczkę można odebrać, mając pisemne pełnomocnictwo.|서면 위임장이 있으면 소포를 대신 받을 수 있어요.|You can collect the parcel with written authorisation.
+miesięczne wynagrodzenie|Miesięczne wynagrodzenie wpływa na konto pod koniec miesiąca.|월급은 월말에 계좌로 들어와요.|The monthly salary arrives at the end of the month.
+podwyżka wynagrodzenia|Poprosiłam szefa o podwyżkę wynagrodzenia.|상사에게 급여 인상을 요청했어요.|I asked my boss for a pay rise.
+świadczenie rodzinne|Świadczenie rodzinne przysługuje po spełnieniu warunków.|가족 수당은 조건을 충족하면 받을 수 있어요.|Family benefit is granted if you meet the conditions.
+pobierać świadczenie|Od maja będzie pobierać świadczenie.|5월부터 수당을 받게 될 거예요.|From May they will be receiving the benefit.
+okres wypowiedzenia|Mój okres wypowiedzenia to trzy miesiące.|제 퇴사 통보 기간은 3개월이에요.|My notice period is three months.
+złożyć wypowiedzenie|Postanowił złożyć wypowiedzenie.|그는 사직서를 내기로 했어요.|He decided to hand in his notice.
+oprocentowanie kredytu|Oprocentowanie kredytu znowu wzrosło.|대출 금리가 또 올랐어요.|The loan interest rate has gone up again.
+stałe oprocentowanie|Wybraliśmy stałe oprocentowanie.|우리는 고정 금리를 골랐어요.|We chose a fixed rate.
+rata kredytu|Rata kredytu jest płatna piątego.|대출 상환일은 5일이에요.|The loan instalment is due on the fifth.
+kupić na raty|Możemy kupić pralkę na raty.|세탁기는 할부로 살 수 있어요.|We can buy the washing machine in instalments.
+rozliczenie podatkowe|Rozliczenie podatkowe można złożyć przez internet.|세금 신고는 인터넷으로 할 수 있어요.|You can file your tax return online.
+rozliczenie roczne|Czekam na rozliczenie roczne.|연간 정산을 기다리고 있어요.|I'm waiting for the annual settlement.
+otrzymać dofinansowanie|Szkoła może otrzymać dofinansowanie.|학교는 보조금을 받을 수 있어요.|The school may receive a grant.
+dofinansowanie do kursu|Firma daje dofinansowanie do kursu.|회사에서 수강료를 지원해 줘요.|The company subsidises the course.
+skierowanie do specjalisty|Lekarz dał mi skierowanie do specjalisty.|의사가 전문의 의뢰서를 써 줬어요.|The doctor gave me a referral to a specialist.
+bez skierowania|Do dentysty można iść bez skierowania.|치과는 의뢰서 없이 갈 수 있어요.|You can see a dentist without a referral.
