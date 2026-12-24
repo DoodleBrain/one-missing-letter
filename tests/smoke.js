@@ -38,4 +38,15 @@ for(const [f,site] of pages){
    if(!(await p.$('#next')))throw new Error('no reveal at level '+lv)}
   const ok=!errs.length;console.log(ok?'PASS':'FAIL','hanja/index.html',ok?'':errs.join(' | '));if(!ok)fail++}
  catch(e){fail++;console.log('FAIL hanja',e.message,errs.join(' | '))}}
+// study records saved by earlier versions must still import. Never edit an old fixture: add a new one.
+for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).filter(x=>x.startsWith('record-'))){
+ const p=await (await b.newContext()).newPage();const errs=[];
+ p.on('pageerror',e=>errs.push(e.message));await p.route('https://gc.zgo.at/**',r=>r.abort());
+ try{const code=require('fs').readFileSync(path.join(__dirname,'fixtures',name),'utf8').trim(),want=JSON.parse(code.replace(/^OML\d+:/,''));
+  await p.goto('file://'+path.join(root,'polish/index.html'));await p.click('#mvh');await p.fill('#mvt',code);await p.click('#mvi');
+  await p.reload();await p.waitForTimeout(300);
+  const got=await p.evaluate(()=>JSON.parse(localStorage.getItem('wordgap-pl-en')));
+  const lost=['log','slog'].flatMap(k=>Object.entries(want[k]).filter(([w,v])=>!got[k][w]||['l','n','ok','last','due'].some(f=>v[f]!==undefined&&got[k][w][f]!==v[f])).map(([w])=>w));
+  const ok=!lost.length&&got.lv===want.lv&&!errs.length;console.log(ok?'PASS':'FAIL',name,ok?'':JSON.stringify({lost,lv:got.lv,errs}));if(!ok)fail++}
+ catch(e){fail++;console.log('FAIL',name,e.message)}}
 await b.close();process.exit(fail?1:0)})();

@@ -80,6 +80,7 @@ td.miss{color:var(--acc);font-weight:600}
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 </head>
 <body>
 <main>
@@ -106,6 +107,12 @@ td.miss{color:var(--acc);font-weight:600}
   </div>
   <table class="stack"><thead><tr><th></th><th></th><th></th><th></th><th></th></tr></thead><tbody id="rows"></tbody></table>
   <p class="note" id="note"></p>
+  <details id="mv"><summary id="mvh"></summary>
+    <p class="note" id="mvp"></p>
+    <textarea id="mvt" rows="4" style="width:100%;box-sizing:border-box;font-size:12px"></textarea>
+    <div class="row"><button class="ghost" id="mvc"></button><button class="ghost" id="mvi"></button></div>
+    <p class="note" id="mvm" role="status"></p>
+  </details>
 <p class="note" style="text-align:center"><a href="../" style="color:inherit">← All languages</a> · Learn Korean · 한국어 배우기: <a href="../korean-for-english/" style="color:inherit">English</a> · <a href="../korean-for-russian/" style="color:inherit">Русский</a> · <a href="../korean-for-polish/" style="color:inherit">Polski</a> · <a href="../korean-for-french/" style="color:inherit">Français</a></p>
 <section class="about">
 <h2>Learn Polish vocabulary — a calm, stress-free word game</h2>
@@ -481,7 +488,33 @@ function texts(){
   for(const o of $('o').options)o.textContent=t(o.value);
   document.querySelectorAll('thead th').forEach((h,i)=>h.textContent=T[S.ui].th[i]);
 }
+// ---- move the study record between devices (or from the artifact copy to the website)
+const MVT={ko:{h:'기록 옮기기 · 백업',p:'다른 기기나 앱으로 옮기는 방법: ① 기록이 있는 곳에서 "기록 복사" ② 옮길 곳의 칸에 붙여넣고 "가져오기". 같은 단어는 더 최근 기록을 남겨요.',c:'기록 복사',i:'가져오기',ok:'복사했어요 (단어 {n}개). 옮길 곳에 붙여넣으세요.',sel:'칸의 글자를 모두 선택해서 복사하세요 (단어 {n}개).',got:'가져왔어요: {n}개',bad:'기록 글자가 아니거나 일부가 잘렸어요.'},
+  en:{h:'Move or back up your record',p:'1) Press "Copy record" where your record is. 2) Paste it into this box on the other device and press "Import". For the same word the newer record wins.',c:'Copy record',i:'Import',ok:'Copied ({n} words). Paste it on the other device.',sel:'Select all the text in the box and copy it ({n} words).',got:'Imported: {n}',bad:'This is not a record, or part of it is missing.'}};
+const mvt=(k,n)=>MVT[S.ui][k].replace('{n}',n);
+function exportRecord(){return 'OML1:'+JSON.stringify({lv:S.lv,rep:S.rep,bl:S.bl,auto:S.auto,log:S.log,slog:S.slog})}
+// pasted text is not trusted: rebuild every entry from known fields with fixed types
+function importRecord(text){
+  const d=JSON.parse(text.trim().replace(/^OML1:/,''));
+  if(!d||typeof d.log!=='object'||!d.log)throw 0;
+  let n=0;
+  for(const [src,dst,sent] of [[d.log,S.log,false],[d.slog||{},S.slog,true]])for(const [w,v] of Object.entries(src)){
+    if(!v||w==='__proto__'||!LVS.includes(v.l))continue;
+    const num=k=>Number.isFinite(+v[k])?+v[k]:0;
+    const e={w,l:v.l,n:num('n'),ok:num('ok'),first:num('first'),last:num('last')};
+    if(sent)e.s=true;else{e.done=!!v.done;e.m=String(v.m||'');if(v.due!=null){e.box=num('box');e.due=num('due')}}
+    const old=Object.hasOwn(dst,w)?dst[w]:null;
+    if(!old||e.last>(old.last||0)){dst[w]=e;saveWord(e);n++}
+  }
+  if(LVS.includes(d.lv))S.lv=d.lv;
+  if(d.rep>=1&&d.rep<=5)S.rep=+d.rep;if(d.bl>=1&&d.bl<=3)S.bl=+d.bl;if(d.auto!=null)S.auto=!!d.auto;
+  return n;
+}
+$('mvc').onclick=async()=>{const box=$('mvt'),n=Object.keys(S.log).length;box.value=exportRecord();box.focus();box.select();
+  try{await navigator.clipboard.writeText(box.value);$('mvm').textContent=mvt('ok',n)}catch(e){$('mvm').textContent=mvt('sel',n)}};
+$('mvi').onclick=()=>{try{const n=importRecord($('mvt').value);$('mvt').value='';cur=null;clearTimeout(autoT);saveLocal();render();$('mvm').textContent=mvt('got',n)}catch(e){$('mvm').textContent=mvt('bad',0)}};
 function renderLog(){
+  {const L=MVT[S.ui];$('mvh').textContent=L.h;$('mvp').textContent=L.p;$('mvc').textContent=L.c;$('mvi').textContent=L.i}
   const th=T[S.ui].th;
   const q=$('q').value.trim().toLowerCase(),f=$('f').value,o=$('o').value;
   let rows=Object.values(S.log).filter(e=>e.done&&(!f||e.l===f)&&(!q||e.w.includes(q)||M(e.w).toLowerCase().includes(q)));

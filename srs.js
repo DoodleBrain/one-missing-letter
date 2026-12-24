@@ -25,3 +25,6 @@ const SRS=(()=>{
   const when=(e,l)=>e&&e.due?txt(l)[1].replace('{n}',Math.max(1,Math.round((e.due-day(Date.now()))/864e5))):'';
   return {DAYS,dueAt,isDue,next,choose,tag,when};
 })();
+// offline support on the website; skipped where this file is inlined (no script address)
+(()=>{const s=document.currentScript&&document.currentScript.src;
+  if(s&&'serviceWorker' in navigator&&/^https?:/.test(s))navigator.serviceWorker.register(new URL('sw.js',s)).catch(()=>{});})();
