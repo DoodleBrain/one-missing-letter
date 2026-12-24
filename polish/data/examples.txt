@@ -1,0 +1,723 @@
+ładna pogoda|Dzisiaj jest ładna pogoda, chodźmy na spacer.|오늘 날씨가 좋으니 산책 가요.|The weather is nice today, let's go for a walk.
+prognoza pogody|Sprawdzę prognozę pogody na jutro.|내일 일기예보를 확인해 볼게요.|I'll check the weather forecast for tomorrow.
+pada deszcz|Weź parasol, bo pada deszcz.|비가 오니까 우산을 챙겨요.|Take an umbrella, it's raining.
+w deszczu|Nie lubię czekać w deszczu.|비 맞으면서 기다리는 건 싫어요.|I don't like waiting in the rain.
+pada śnieg|Od rana pada śnieg.|아침부터 눈이 와요.|It has been snowing since morning.
+dużo śniegu|W tym roku jest dużo śniegu.|올해는 눈이 많아요.|There is a lot of snow this year.
+latem|Latem często jeździmy nad morze.|여름에는 자주 바다에 가요.|In summer we often go to the seaside.
+przez całe lato|Przez całe lato pracowałem w mieście.|여름 내내 도시에서 일했어요.|I worked in the city all summer.
+zimą|Zimą szybko robi się ciemno.|겨울에는 빨리 어두워져요.|In winter it gets dark quickly.
+mroźna zima|Zapowiadają mroźną zimę.|혹독하게 추운 겨울이 예보돼요.|They are forecasting a frosty winter.
+wiosną|Wiosną wszystko zaczyna kwitnąć.|봄에는 모든 게 꽃피기 시작해요.|In spring everything starts to bloom.
+na wiosnę|Na wiosnę chcę zacząć biegać.|봄이 되면 달리기를 시작하고 싶어요.|I want to start running in the spring.
+jesienią|Jesienią często pada.|가을에는 비가 자주 와요.|It often rains in autumn.
+złota polska jesień|W tym roku mamy piękną złotą polską jesień.|올해는 아름다운 황금빛 폴란드 가을이에요.|We have a beautiful golden Polish autumn this year.
+jechać pociągiem|Wolę jechać pociągiem niż samochodem.|차보다 기차로 가는 게 좋아요.|I prefer going by train to driving.
+spóźnić się na pociąg|Pospiesz się, bo spóźnimy się na pociąg.|서둘러요, 안 그러면 기차를 놓쳐요.|Hurry up or we'll miss the train.
+na lotnisku|Jesteśmy już na lotnisku.|우리 이미 공항에 있어요.|We are already at the airport.
+jechać na lotnisko|O której musimy jechać na lotnisko?|공항에는 몇 시에 가야 해요?|What time do we have to leave for the airport?
+bilet w jedną stronę|Poproszę bilet w jedną stronę do Gdańska.|그단스크행 편도표 한 장 주세요.|A one-way ticket to Gdańsk, please.
+iść do lekarza|Jeśli nadal boli, musisz iść do lekarza.|계속 아프면 병원에 가야 해요.|If it still hurts, you must see a doctor.
+u lekarza|Byłem rano u lekarza.|아침에 병원에 다녀왔어요.|I was at the doctor's this morning.
+w aptece|To można dostać w aptece bez recepty.|그건 약국에서 처방전 없이 살 수 있어요.|You can get it at the pharmacy without a prescription.
+kupić lek w aptece|Muszę kupić lek w aptece.|약국에서 약을 사야 해요.|I need to buy medicine at the pharmacy.
+leżeć w szpitalu|Mój dziadek leży w szpitalu.|할아버지가 병원에 입원해 계세요.|My grandfather is in hospital.
+trafić do szpitala|Po wypadku trafił do szpitala.|그는 사고 후 병원에 실려 갔어요.|He ended up in hospital after the accident.
+w kuchni|Mama jest w kuchni.|엄마는 부엌에 있어요.|Mum is in the kitchen.
+kuchnia polska|Bardzo smakuje mi kuchnia polska.|폴란드 요리가 입에 아주 잘 맞아요.|I really like Polish cuisine.
+w łazience|Ręcznik jest w łazience.|수건은 욕실에 있어요.|The towel is in the bathroom.
+iść do łazienki|Przepraszam, muszę iść do łazienki.|실례해요, 화장실에 다녀와야 해요.|Excuse me, I need to go to the bathroom.
+w sypialni|W sypialni jest bardzo cicho.|침실은 아주 조용해요.|It's very quiet in the bedroom.
+sypialnia dla gości|Mamy na piętrze sypialnię dla gości.|위층에 손님용 침실이 있어요.|We have a guest bedroom upstairs.
+zmienić ubranie|Muszę zmienić ubranie, bo zmokłem.|젖어서 옷을 갈아입어야 해요.|I have to change clothes because I got wet.
+ciepłe ubranie|Zabierz ciepłe ubranie w góry.|산에 갈 때 따뜻한 옷을 챙겨요.|Take warm clothes to the mountains.
+założyć sukienkę|Na wesele chcę założyć sukienkę.|결혼식에는 원피스를 입고 싶어요.|I want to wear a dress to the wedding.
+sukienka w kwiaty|Ładnie ci w tej sukience w kwiaty.|그 꽃무늬 원피스가 잘 어울려요.|That flowery dress suits you.
+założyć buty|Załóż buty, wychodzimy.|신발 신어요, 나가요.|Put your shoes on, we're leaving.
+zdjąć buty|W polskim domu często trzeba zdjąć buty.|폴란드 가정에서는 신발을 벗어야 할 때가 많아요.|In a Polish home you often have to take off your shoes.
+wczoraj wieczorem|Wczoraj wieczorem oglądaliśmy film.|어제 저녁에 영화를 봤어요.|We watched a film last night.
+wczoraj rano|Wczoraj rano było bardzo zimno.|어제 아침은 아주 추웠어요.|It was very cold yesterday morning.
+bardzo często|Bardzo często jem na mieście.|아주 자주 밖에서 먹어요.|I eat out very often.
+jak często?|Jak często chodzisz na siłownię?|헬스장에는 얼마나 자주 가요?|How often do you go to the gym?
+czasem tak, czasem nie|Czy gotujesz? Czasem tak, czasem nie.|요리해요? 할 때도 있고 안 할 때도 있어요.|Do you cook? Sometimes yes, sometimes no.
+czasem się zdarza|Czasem się zdarza, że zaśpię.|가끔 늦잠을 자기도 해요.|It sometimes happens that I oversleep.
+jak najszybciej|Proszę o odpowiedź jak najszybciej.|가능한 한 빨리 답해 주세요.|Please reply as soon as possible.
+szybko mówić|Proszę nie mówić tak szybko.|그렇게 빨리 말하지 말아 주세요.|Please don't speak so fast.
+zmęczony po pracy|Jestem zmęczony po pracy.|퇴근하니 피곤해요.|I'm tired after work.
+być zmęczonym czymś|Nie chcę być zmęczonym czymś, co kiedyś lubiłem.|예전에 좋아하던 것에 지치고 싶지 않아요.|I don't want to be tired of something I used to like.
+być głodnym|Zjem coś przed egzaminem, nie chcę być głodny.|시험 전에 뭘 좀 먹을게요, 배고프고 싶지 않아요.|I'll eat before the exam, I don't want to be hungry.
+głodny jak wilk|Zróbmy obiad, jestem głodny jak wilk.|점심 해요, 배고파 죽겠어요.|Let's make lunch, I'm starving.
+pomagać komuś|Lubię pomagać komuś w potrzebie.|어려운 사람을 돕는 걸 좋아해요.|I like helping someone in need.
+pomagać w domu|Dzieci powinny pomagać w domu.|아이들도 집안일을 도와야 해요.|Children should help at home.
+szukać kluczy|Od godziny szukam kluczy.|한 시간째 열쇠를 찾고 있어요.|I've been looking for my keys for an hour.
+pamiętać o czymś|Czy muszę o czymś pamiętać przed wyjazdem?|떠나기 전에 기억해야 할 게 있나요?|Do I need to remember something before leaving?
+dobrze pamiętać|To warto dobrze pamiętać.|그건 잘 기억해 둘 만해요.|It's worth remembering well.
+zapomnieć o czymś|Łatwo zapomnieć o czymś ważnym.|중요한 걸 잊기 쉬워요.|It's easy to forget about something important.
+zapomnieć kluczy|Uważaj, żeby nie zapomnieć kluczy.|열쇠 잊지 않게 조심해요.|Be careful not to forget your keys.
+na słońcu|Nie siedź długo na słońcu.|햇볕에 오래 앉아 있지 마요.|Don't sit in the sun for long.
+zachód słońca|Chodźmy zobaczyć zachód słońca.|해 지는 거 보러 가요.|Let's go and watch the sunset.
+czarne chmury|Idą czarne chmury, wracajmy.|먹구름이 몰려오니 돌아가요.|Black clouds are coming, let's go back.
+za chmurami|Słońce schowało się za chmurami.|해가 구름 뒤로 숨었어요.|The sun has hidden behind the clouds.
+silny wiatr|Silny wiatr połamał gałęzie.|강한 바람에 나뭇가지가 부러졌어요.|The strong wind broke the branches.
+wieje wiatr|Nad morzem zawsze wieje wiatr.|바닷가에는 늘 바람이 불어요.|The wind is always blowing by the sea.
+nad morzem|Odpoczywamy nad morzem.|우리는 바닷가에서 쉬고 있어요.|We are resting by the sea.
+jechać nad morze|W sierpniu chcemy jechać nad morze.|8월에는 바다에 가고 싶어요.|We want to go to the seaside in August.
+w górach|W górach pogoda szybko się zmienia.|산에서는 날씨가 빨리 변해요.|The weather changes fast in the mountains.
+jechać w góry|Na weekend możemy jechać w góry.|주말에 산에 갈 수 있어요.|We can go to the mountains for the weekend.
+nad rzeką|Zrobiliśmy piknik nad rzeką.|강가에서 소풍을 했어요.|We had a picnic by the river.
+przez rzekę|Most przez rzekę jest zamknięty.|강을 건너는 다리가 폐쇄됐어요.|The bridge over the river is closed.
+w lesie|W lesie jest chłodno i cicho.|숲속은 서늘하고 조용해요.|It's cool and quiet in the forest.
+spacer po lesie|Spacer po lesie dobrze mi robi.|숲길 산책은 나한테 좋아요.|A walk in the forest does me good.
+nad jeziorem|Mamy mały domek nad jeziorem.|호숫가에 작은 집이 있어요.|We have a small cottage by the lake.
+pływać w jeziorze|Latem lubię pływać w jeziorze.|여름에는 호수에서 수영하는 걸 좋아해요.|In summer I like swimming in the lake.
+na plaży|Spotkajmy się na plaży.|해변에서 만나요.|Let's meet on the beach.
+leżeć na plaży|Na urlopie chcę tylko leżeć na plaży.|휴가 때는 해변에 누워만 있고 싶어요.|On holiday I just want to lie on the beach.
+na wakacjach|Jestem teraz na wakacjach.|지금 방학 중이에요.|I'm on holiday now.
+jechać na wakacje|Dokąd chcesz jechać na wakacje?|휴가는 어디로 가고 싶어요?|Where do you want to go on holiday?
+być na urlopie|Od poniedziałku chcę być na urlopie.|월요일부터는 휴가를 쓰고 싶어요.|I want to be on leave from Monday.
+wziąć urlop|Muszę wziąć urlop w piątek.|금요일에 휴가를 내야 해요.|I need to take Friday off.
+w hotelu|W hotelu jest darmowy internet.|호텔에 무료 인터넷이 있어요.|There is free internet at the hotel.
+zarezerwować hotel|Chciałbym zarezerwować hotel na dwie noce.|호텔을 이틀 밤 예약하고 싶어요.|I'd like to book a hotel for two nights.
+spakować walizkę|Wieczorem muszę spakować walizkę.|저녁에 짐을 싸야 해요.|I have to pack my suitcase this evening.
+ciężka walizka|Pomogę ci, to ciężka walizka.|도와줄게요, 무거운 여행 가방이네요.|Let me help, that's a heavy suitcase.
+ważny paszport|Do tego kraju potrzebny jest ważny paszport.|그 나라에 가려면 유효한 여권이 필요해요.|You need a valid passport for that country.
+pokazać paszport|Na granicy trzeba pokazać paszport.|국경에서는 여권을 보여줘야 해요.|You have to show your passport at the border.
+na mapie|Nie mogę znaleźć tej ulicy na mapie.|지도에서 그 길을 못 찾겠어요.|I can't find that street on the map.
+mapa miasta|Czy dostanę tu mapę miasta?|여기서 시내 지도를 받을 수 있나요?|Can I get a city map here?
+na dworcu|Czekam na ciebie na dworcu.|역에서 기다리고 있어요.|I'm waiting for you at the station.
+dworzec autobusowy|Gdzie jest dworzec autobusowy?|버스 터미널이 어디예요?|Where is the bus station?
+na przystanku|Na przystanku stoi dużo ludzi.|정류장에 사람이 많이 서 있어요.|There are many people at the stop.
+wysiąść na przystanku|Musimy wysiąść na przystanku przy rynku.|광장 옆 정류장에서 내려야 해요.|We have to get off at the stop by the market square.
+lecieć samolotem|Nigdy nie boję się lecieć samolotem.|비행기 타는 건 전혀 무섭지 않아요.|I'm never afraid to fly.
+w samolocie|W samolocie zawsze śpię.|비행기에서는 늘 자요.|I always sleep on the plane.
+lot do Warszawy|Lot do Warszawy jest opóźniony.|바르샤바행 항공편이 지연됐어요.|The flight to Warsaw is delayed.
+udanego lotu!|Do widzenia i udanego lotu!|안녕히 가세요, 즐거운 비행 되세요!|Goodbye and have a good flight!
+podróżować po świecie|Na emeryturze chcę podróżować po świecie.|은퇴하면 세계 여행을 하고 싶어요.|When I retire I want to travel the world.
+podróżować pociągiem|Fajnie jest podróżować pociągiem nocnym.|야간열차 여행은 재미있어요.|It's nice to travel by night train.
+zwiedzać miasto|Jutro będziemy zwiedzać miasto.|내일은 시내를 구경할 거예요.|Tomorrow we'll be sightseeing in the city.
+zwiedzać muzeum|W deszcz najlepiej zwiedzać muzeum.|비 올 때는 박물관 구경이 제일 좋아요.|A museum is the best place on a rainy day.
+zrobić zdjęcie|Czy może nam pan zrobić zdjęcie?|저희 사진 좀 찍어 주시겠어요?|Could you take a photo of us?
+na zdjęciu|Kto jest na tym zdjęciu?|이 사진에 있는 사람이 누구예요?|Who is in this photo?
+dać prezent|Chcę jej dać prezent.|그녀에게 선물을 주고 싶어요.|I want to give her a present.
+prezent urodzinowy|To jest mój prezent urodzinowy.|이건 제 생일 선물이에요.|This is my birthday present.
+wszystkiego najlepszego z okazji urodzin|Wszystkiego najlepszego z okazji urodzin, Aniu!|아냐, 생일 진심으로 축하해!|Happy birthday, Ania!
+przyjęcie urodzinowe|W sobotę robimy przyjęcie urodzinowe.|토요일에 생일 파티를 해요.|We're having a birthday party on Saturday.
+najlepszy przyjaciel|Piotr to mój najlepszy przyjaciel.|피오트르는 내 가장 친한 친구예요.|Piotr is my best friend.
+spotkać się z przyjacielem|Dziś chcę spotkać się z przyjacielem.|오늘은 친구를 만나고 싶어요.|I want to meet a friend today.
+nowy sąsiad|To jest nasz nowy sąsiad z parteru.|1층에 새로 온 이웃이에요.|This is our new neighbour from the ground floor.
+u sąsiada|Zostawiłem klucze u sąsiada.|열쇠를 이웃집에 맡겼어요.|I left the keys at my neighbour's.
+kolega z pracy|To mój kolega z pracy.|제 직장 동료예요.|This is my colleague from work.
+kolega ze szkoły|Spotkałem kolegę ze szkoły.|학교 친구를 만났어요.|I met a friend from school.
+mieć gości|W weekend będziemy mieć gości.|주말에 손님이 와요.|We'll have guests at the weekend.
+zaprosić gości|Chcemy zaprosić gości na kolację.|손님을 저녁 식사에 초대하고 싶어요.|We want to invite guests for dinner.
+klucz do domu|Zgubiłem klucz do domu.|집 열쇠를 잃어버렸어요.|I've lost the house key.
+zgubić klucze|Łatwo zgubić klucze w tej torbie.|이 가방에서는 열쇠를 잃어버리기 쉬워요.|It's easy to lose keys in this bag.
+wynająć mieszkanie|Chcę wynająć mieszkanie w centrum.|시내 중심에 집을 빌리고 싶어요.|I want to rent a flat in the centre.
+w mieszkaniu|W mieszkaniu jest ciepło.|집 안이 따뜻해요.|It's warm in the flat.
+w ogrodzie|Dzieci bawią się w ogrodzie.|아이들이 정원에서 놀아요.|The children are playing in the garden.
+pracować w ogrodzie|Lubię pracować w ogrodzie.|정원 일을 좋아해요.|I like working in the garden.
+nosić okulary|Do czytania muszę nosić okulary.|읽을 때는 안경을 써야 해요.|I have to wear glasses to read.
+okulary przeciwsłoneczne|Gdzie są moje okulary przeciwsłoneczne?|내 선글라스 어디 있어요?|Where are my sunglasses?
+założyć kurtkę|Lepiej założyć kurtkę, jest chłodno.|쌀쌀하니 재킷을 입는 게 좋아요.|Better put a jacket on, it's chilly.
+kurtka zimowa|Na grudzień potrzebna mi kurtka zimowa.|12월에는 겨울 점퍼가 필요해요.|I need a winter jacket for December.
+biała koszula|Na rozmowę o pracę pasuje biała koszula.|면접에는 흰 셔츠가 어울려요.|A white shirt suits a job interview.
+prasować koszulę|Muszę jeszcze prasować koszulę na jutro.|내일 입을 셔츠를 아직 다려야 해요.|I still have to iron a shirt for tomorrow.
+długie spodnie|W teatrze lepsze będą długie spodnie.|극장에는 긴 바지가 나아요.|Long trousers are better at the theatre.
+założyć spodnie|Muszę jeszcze założyć spodnie.|바지만 더 입으면 돼요.|I still have to put my trousers on.
+ciepły płaszcz|Weź ciepły płaszcz, wieczorem będzie mróz.|따뜻한 코트를 챙겨요, 저녁에 영하가 돼요.|Take a warm coat, it'll freeze tonight.
+zdjąć płaszcz|Proszę zdjąć płaszcz i usiąść.|코트 벗고 앉으세요.|Please take off your coat and sit down.
+myć ręce|Przed jedzeniem trzeba myć ręce.|먹기 전에 손을 씻어야 해요.|You should wash your hands before eating.
+trzymać za rękę|Na przejściu trzeba mocno trzymać dziecko za rękę.|길을 건널 때는 아이 손을 꼭 잡아야 해요.|Hold a child's hand firmly at a crossing.
+boli mnie noga|Od wczoraj boli mnie noga.|어제부터 다리가 아파요.|My leg has hurt since yesterday.
+złamać nogę|Na nartach można łatwo złamać nogę.|스키 타다가는 다리가 부러지기 쉬워요.|It's easy to break a leg skiing.
+boli mnie głowa|Czy masz tabletkę? Boli mnie głowa.|알약 있어요? 머리가 아파요.|Do you have a pill? I have a headache.
+kiwać głową|Słuchał i tylko kiwał głową, czasem wystarczy kiwać głową.|그는 듣기만 하며 고개를 끄덕였어요. 때로는 끄덕임이면 충분해요.|He just nodded; sometimes nodding is enough.
+niebieskie oczy|Moja córka ma niebieskie oczy.|내 딸은 눈이 파래요.|My daughter has blue eyes.
+na własne oczy|Widziałem to na własne oczy.|내 두 눈으로 직접 봤어요.|I saw it with my own eyes.
+myć zęby|Trzeba myć zęby dwa razy dziennie.|이는 하루에 두 번 닦아야 해요.|You should brush your teeth twice a day.
+boli mnie ząb|Muszę iść do dentysty, boli mnie ząb.|치과에 가야 해요, 이가 아파요.|I have to see a dentist, my tooth hurts.
+ból głowy|Mam silny ból głowy.|두통이 심해요.|I have a bad headache.
+ból brzucha|Ból brzucha minął po herbacie.|차를 마시니 복통이 가셨어요.|The stomach ache went away after some tea.
+ciężka choroba|To była długa i ciężka choroba.|길고 심한 병이었어요.|It was a long and serious illness.
+z powodu choroby|Nie przyszedł z powodu choroby.|그는 아파서 오지 못했어요.|He didn't come because of illness.
+zdrowe jedzenie|Zdrowe jedzenie nie musi być drogie.|건강한 음식이 꼭 비싼 건 아니에요.|Healthy food doesn't have to be expensive.
+zdrowy styl życia|Sen to podstawa: tak wygląda zdrowy styl życia.|잠이 기본이에요. 그게 건강한 생활이에요.|Sleep is the basis of a healthy lifestyle.
+chory na grypę|Kto jest chory na grypę, powinien zostać w domu.|독감에 걸리면 집에 있어야 해요.|Anyone with flu should stay at home.
+być chorym|Nikt nie lubi być chory na urlopie.|휴가 중에 아픈 건 누구도 좋아하지 않아요.|Nobody likes being ill on holiday.
+tani bilet|Udało mi się znaleźć tani bilet.|싼 표를 구했어요.|I managed to find a cheap ticket.
+tanio kupić|Na targu można tanio kupić warzywa.|시장에서는 채소를 싸게 살 수 있어요.|You can buy vegetables cheaply at the market.
+drogi hotel|To bardzo drogi hotel.|여긴 아주 비싼 호텔이에요.|This is a very expensive hotel.
+Drogi Janie,|Drogi Janie, dziękuję za list.|친애하는 얀에게, 편지 고마워.|Dear Jan, thank you for your letter.
+łatwe pytanie|Mam do ciebie łatwe pytanie.|쉬운 질문 하나 할게요.|I have an easy question for you.
+łatwo powiedzieć|Łatwo powiedzieć, trudniej zrobić.|말은 쉽지만 하기는 어려워요.|Easier said than done.
+trudne pytanie|To trudne pytanie, muszę pomyśleć.|어려운 질문이네요, 생각해 볼게요.|That's a hard question, let me think.
+trudno powiedzieć|Trudno powiedzieć, kiedy wrócę.|언제 돌아올지 말하기 어려워요.|It's hard to say when I'll be back.
+ciekawa książka|W pociągu przyda się ciekawa książka.|기차에서는 재미있는 책이 있으면 좋아요.|An interesting book is handy on the train.
+jestem ciekawy|Jestem ciekawy, co powiesz.|뭐라고 할지 궁금해요.|I'm curious what you'll say.
+smacznego!|Obiad na stole, smacznego!|점심 차려 놨어요, 맛있게 드세요!|Lunch is on the table, enjoy!
+smaczne jedzenie|W tej restauracji podają smaczne jedzenie.|이 식당은 음식이 맛있어요.|This restaurant serves tasty food.
+wolny czas|Co robisz w wolny czas?|여가 시간에는 뭐 해요?|What do you do in your free time?
+czy to miejsce jest wolne?|Przepraszam, czy to miejsce jest wolne?|실례지만 여기 자리 비었나요?|Excuse me, is this seat free?
+pusty pokój|Po przeprowadzce został pusty pokój.|이사 뒤에 빈방이 남았어요.|An empty room was left after the move.
+z pustymi rękami|Nie wypada przyjść z pustymi rękami.|빈손으로 가는 건 실례예요.|It isn't polite to come empty-handed.
+pełny etat|Szukam pracy na pełny etat.|전일제 일자리를 찾고 있어요.|I'm looking for full-time work.
+pełna szklanka|Na stole stoi pełna szklanka.|탁자에 가득 찬 잔이 있어요.|There is a full glass on the table.
+wcześnie rano|Muszę jutro wstać wcześnie rano.|내일 아침 일찍 일어나야 해요.|I have to get up early tomorrow.
+za wcześnie|Jest za wcześnie, żeby o tym mówić.|그 얘기를 하기엔 너무 일러요.|It's too early to talk about that.
+za późno|Na przeprosiny nigdy nie jest za późno.|사과하기에 너무 늦은 때는 없어요.|It's never too late to apologise.
+późno w nocy|Dzwonił do mnie późno w nocy.|그가 밤늦게 전화했어요.|He called me late at night.
+jak zawsze|Spóźnił się, jak zawsze.|그는 늘 그렇듯 늦었어요.|He was late, as always.
+na zawsze|Zapamiętam ten dzień na zawsze.|이날을 영원히 기억할 거예요.|I'll remember this day forever.
+nigdy więcej|Nigdy więcej nie będę czekać do ostatniej chwili.|다시는 마지막 순간까지 미루지 않을게요.|I'll never again wait until the last minute.
+nigdy w życiu|Nigdy w życiu nie jadłem nic lepszego.|평생 이보다 맛있는 건 먹어 본 적 없어요.|I've never in my life eaten anything better.
+wszyscy razem|Na święta będziemy wszyscy razem.|명절에는 모두 함께 모일 거예요.|We'll all be together for the holidays.
+mieszkać razem|Od roku chcemy mieszkać razem.|우리는 1년 전부터 함께 살고 싶어 해요.|We have wanted to live together for a year.
+gotować obiad|Dziś moja kolej gotować obiad.|오늘은 내가 점심 할 차례예요.|It's my turn to cook lunch today.
+gotować wodę|Zacznij gotować wodę na herbatę.|차 마실 물을 끓이기 시작해요.|Start boiling water for tea.
+sprzątać mieszkanie|W sobotę muszę sprzątać mieszkanie.|토요일에는 집 청소를 해야 해요.|I have to clean the flat on Saturday.
+sprzątać po sobie|Naucz się sprzątać po sobie.|자기 뒷정리하는 법을 배워요.|Learn to clean up after yourself.
+płacić kartą|Czy można płacić kartą?|카드로 결제돼요?|Can I pay by card?
+płacić gotówką|Wolę płacić gotówką na targu.|시장에서는 현금으로 내는 게 편해요.|I prefer paying cash at the market.
+sprzedawać samochód|Nie chcę sprzedawać samochodu, ale się przeprowadzam.|차를 팔고 싶지 않지만 이사를 가요.|I don't want to sell my car, but I'm moving.
+sprzedawać przez internet|Można łatwo sprzedawać przez internet stare rzeczy.|헌 물건은 인터넷으로 쉽게 팔 수 있어요.|You can easily sell old things online.
+wracać z pracy|Zawsze wracam z pracy tramwajem.|퇴근할 때는 늘 트램을 타요.|I always come home from work by tram.
+czekać na kogoś|Nie lubię czekać na kogoś na mrozie.|추운 데서 누굴 기다리는 건 싫어요.|I don't like waiting for someone in the frost.
+czekać w kolejce|Trzeba czekać w kolejce pół godziny.|30분 동안 줄을 서야 해요.|You have to queue for half an hour.
+spotkać przyjaciela|Miło jest spotkać przyjaciela po latach.|오랜만에 친구를 만나면 반가워요.|It's nice to meet a friend after years.
+spotkać się z kimś|Muszę spotkać się z kimś z banku.|은행 직원과 만나야 해요.|I need to meet with someone from the bank.
+otwierać drzwi|Proszę nie otwierać drzwi obcym.|낯선 사람에게 문을 열어 주지 마세요.|Don't open the door to strangers.
+otwierać sklep|O siódmej zaczynają otwierać sklep.|7시에 가게 문을 열기 시작해요.|They start opening the shop at seven.
+zamykać okno|Na noc wolę zamykać okno.|밤에는 창문을 닫는 편이에요.|I prefer to close the window at night.
+zamykać na klucz|Pamiętaj zamykać drzwi na klucz.|문을 열쇠로 잠그는 거 잊지 마요.|Remember to lock the door.
+zaczynać pracę|Od jutra muszę zaczynać pracę o szóstej.|내일부터는 6시에 일을 시작해야 해요.|From tomorrow I have to start work at six.
+zaczynać od początku|Czasem trzeba zaczynać od początku.|때로는 처음부터 다시 시작해야 해요.|Sometimes you have to start from scratch.
+kończyć pracę|Dziś chcę wcześniej kończyć pracę.|오늘은 일찍 퇴근하고 싶어요.|Today I want to finish work earlier.
+kończyć studia|W tym roku będę kończyć studia.|올해 대학을 졸업해요.|I'm finishing university this year.
+myśleć o czymś|Nie mogę przestać myśleć o czymś innym.|자꾸 다른 생각이 나요.|I can't stop thinking about something else.
+myślę, że...|Myślę, że to dobry pomysł.|내 생각엔 좋은 아이디어 같아요.|I think it's a good idea.
+dzikie zwierzę|W nocy słychać jakieś dzikie zwierzę.|밤에 어떤 야생 동물 소리가 들려요.|A wild animal can be heard at night.
+karmić zwierzę|W zoo nie wolno karmić zwierząt.|동물원에서는 먹이를 주면 안 돼요.|You mustn't feed the animals at the zoo.
+śpiew ptaka|Rano budzi mnie śpiew ptaka.|아침에 새소리에 잠이 깨요.|Birdsong wakes me in the morning.
+karmić ptaki|Zimą lubimy karmić ptaki.|겨울에는 새 모이를 주곤 해요.|We like to feed the birds in winter.
+jeździć na koniu|Uczę się jeździć na koniu.|말 타는 법을 배우고 있어요.|I'm learning to ride a horse.
+czarny koń|Na łące pasie się czarny koń.|풀밭에서 검은 말이 풀을 뜯어요.|A black horse is grazing in the meadow.
+mleko od krowy|Wolisz mleko od krowy czy roślinne?|우유가 좋아요, 식물성 음료가 좋아요?|Do you prefer cow's milk or plant milk?
+doić krowę|Babcia nauczyła mnie doić krowę.|할머니가 소젖 짜는 법을 가르쳐 주셨어요.|Grandma taught me to milk a cow.
+pod drzewem|Usiądźmy pod drzewem, tam jest cień.|나무 아래 앉아요, 거기 그늘이 있어요.|Let's sit under the tree, there's shade.
+stare drzewo|Przed domem rośnie stare drzewo.|집 앞에 오래된 나무가 있어요.|An old tree grows in front of the house.
+bukiet kwiatów|Kupiłem jej bukiet kwiatów.|그녀에게 꽃다발을 사 줬어요.|I bought her a bunch of flowers.
+podlewać kwiaty|Czy możesz podlewać kwiaty, kiedy mnie nie będzie?|내가 없는 동안 꽃에 물 좀 줄래요?|Could you water the flowers while I'm away?
+błękitne niebo|Dziś jest błękitne niebo bez chmur.|오늘은 구름 없는 파란 하늘이에요.|The sky is blue without clouds today.
+patrzeć w niebo|Lubię leżeć i patrzeć w niebo.|누워서 하늘을 보는 게 좋아요.|I like lying and looking at the sky.
+leżeć na ziemi|Nie powinno się leżeć na ziemi, bo jest zimna.|바닥이 차니까 누워 있으면 안 돼요.|You shouldn't lie on the ground, it's cold.
+spaść na ziemię|Uważaj, telefon może spaść na ziemię.|조심해요, 휴대폰이 바닥에 떨어질 수 있어요.|Careful, the phone may fall on the ground.
+świeże powietrze|Otwórz okno, przyda nam się świeże powietrze.|창문 열어요, 신선한 공기가 필요해요.|Open the window, we could use some fresh air.
+na świeżym powietrzu|Śniadanie na świeżym powietrzu smakuje lepiej.|야외에서 먹는 아침이 더 맛있어요.|Breakfast tastes better outdoors.
+wolne miejsce|Czy jest tu wolne miejsce?|여기 빈자리 있어요?|Is there a free seat here?
+zająć miejsce|Proszę zająć miejsce, zaraz zaczynamy.|자리에 앉아 주세요, 곧 시작합니다.|Please take a seat, we're about to start.
+przejść przez most|Żeby dojść do rynku, trzeba przejść przez most.|광장에 가려면 다리를 건너야 해요.|To get to the square you have to cross the bridge.
+stać na moście|Samochody nie mogą stać na moście.|다리 위에는 차를 세울 수 없어요.|Cars can't stop on the bridge.
+na parkingu|Zostawiłem auto na parkingu.|차를 주차장에 뒀어요.|I left the car in the car park.
+szukać parkingu|Przez godzinę musieliśmy szukać parkingu.|한 시간 동안 주차장을 찾아야 했어요.|We had to look for parking for an hour.
+kierowca autobusu|Kierowca autobusu czeka na pasażerów.|버스 기사가 승객을 기다려요.|The bus driver is waiting for passengers.
+zapytać kierowcę|Jeśli nie wiesz, lepiej zapytać kierowcę.|모르면 기사에게 물어보는 게 좋아요.|If you don't know, better ask the driver.
+jechać na wycieczkę|W maju chcemy jechać na wycieczkę.|5월에 여행을 가고 싶어요.|We want to go on a trip in May.
+wycieczka w góry|Na sobotę planujemy wycieczkę w góry.|토요일에 산행을 계획하고 있어요.|We're planning a mountain trip for Saturday.
+rozbić namiot|Pomożesz mi rozbić namiot?|텐트 치는 것 좀 도와줄래요?|Will you help me pitch the tent?
+spać w namiocie|Pierwszy raz będę spać w namiocie.|텐트에서 자는 건 처음이에요.|It'll be my first time sleeping in a tent.
+w lodówce|Mleko jest w lodówce.|우유는 냉장고에 있어요.|The milk is in the fridge.
+otworzyć lodówkę|Żeby wyjąć mleko, trzeba otworzyć lodówkę.|우유를 꺼내려면 냉장고를 열어야 해요.|To get the milk out you have to open the fridge.
+włączyć pralkę|Czy możesz włączyć pralkę?|세탁기 좀 돌려 줄래요?|Can you switch on the washing machine?
+włożyć do pralki|Brudne skarpetki trzeba włożyć do pralki.|더러운 양말은 세탁기에 넣어야 해요.|Dirty socks go into the washing machine.
+czysty ręcznik|Czy mogę dostać czysty ręcznik?|깨끗한 수건 좀 받을 수 있을까요?|Could I have a clean towel?
+wytrzeć ręcznikiem|Po prysznicu trzeba się wytrzeć ręcznikiem.|샤워 후에는 수건으로 닦아야 해요.|After a shower you dry yourself with a towel.
+kostka mydła|W łazience leży tylko kostka mydła.|욕실에는 비누 한 개만 있어요.|There is only a bar of soap in the bathroom.
+myć ręce mydłem|Dzieci powinny myć ręce mydłem.|아이들은 비누로 손을 씻어야 해요.|Children should wash their hands with soap.
+nosić czapkę|Zimą trzeba nosić czapkę.|겨울에는 모자를 써야 해요.|You need to wear a hat in winter.
+ciepła czapka|Zimą na spacer przyda się ciepła czapka.|겨울 산책에는 따뜻한 모자가 좋아요.|A warm hat is handy for a winter walk.
+para rękawiczek|W kieszeni mam zapasową parę rękawiczek.|주머니에 여분의 장갑이 있어요.|I have a spare pair of gloves in my pocket.
+założyć rękawiczki|Trzeba założyć rękawiczki, jest mróz.|영하니까 장갑을 껴야 해요.|You need to put gloves on, it's freezing.
+para skarpetek|Spakuj dodatkową parę skarpetek.|양말을 한 켤레 더 챙겨요.|Pack an extra pair of socks.
+zdjąć skarpetki|W domu lubię zdjąć skarpetki.|집에서는 양말 벗는 게 좋아요.|I like taking my socks off at home.
+wełniany sweter|Ten wełniany sweter jest bardzo ciepły.|이 모직 스웨터는 아주 따뜻해요.|This woollen jumper is very warm.
+włożyć sweter|Musisz włożyć sweter, bo jest chłodno.|쌀쌀하니 스웨터를 입어야 해요.|You must put a jumper on, it's chilly.
+boli mnie ucho|Po basenie boli mnie ucho.|수영장에 다녀온 뒤로 귀가 아파요.|My ear hurts after the pool.
+szeptać do ucha|Nieładnie szeptać do ucha przy innych.|남들 앞에서 귓속말하는 건 실례예요.|It's rude to whisper in someone's ear in company.
+mam zatkany nos|Od rana mam zatkany nos.|아침부터 코가 막혔어요.|I've had a blocked nose since morning.
+wytrzeć nos|Masz chusteczkę? Muszę wytrzeć nos.|휴지 있어요? 코를 닦아야 해요.|Do you have a tissue? I need to wipe my nose.
+otworzyć usta|Proszę otworzyć usta i powiedzieć „aaa”.|입 벌리고 “아” 해 보세요.|Please open your mouth and say "aaa".
+całować w usta|W filmie bohaterowie zaczynają się całować w usta.|영화에서 주인공들이 입맞춤을 해요.|In the film the characters kiss on the lips.
+myć włosy|Staram się nie myć włosów codziennie.|머리를 매일 감지는 않으려고 해요.|I try not to wash my hair every day.
+długie włosy|Ona ma długie włosy.|그녀는 머리가 길어요.|She has long hair.
+boli mnie brzuch|Zjadłem za dużo i boli mnie brzuch.|너무 많이 먹어서 배가 아파요.|I ate too much and my stomach hurts.
+leżeć na brzuchu|Nie mogę leżeć na brzuchu, bo boli.|아파서 엎드려 누울 수가 없어요.|I can't lie on my stomach because it hurts.
+ból pleców|Od siedzenia męczy mnie ból pleców.|오래 앉아 있어서 허리가 아파요.|Sitting gives me back pain.
+leżeć na plecach|Lekarz kazał mi leżeć na plecach.|의사가 똑바로 누워 있으라고 했어요.|The doctor told me to lie on my back.
+mieć gorączkę|Można mieć gorączkę bez kaszlu.|기침 없이 열이 날 수도 있어요.|You can have a fever without a cough.
+wysoka gorączka|Jeśli utrzymuje się wysoka gorączka, idź do lekarza.|고열이 계속되면 병원에 가요.|If a high fever persists, see a doctor.
+suchy kaszel|Męczy mnie suchy kaszel.|마른기침 때문에 힘들어요.|A dry cough is bothering me.
+syrop na kaszel|Czy jest dobry syrop na kaszel?|좋은 기침 시럽 있나요?|Is there a good cough syrup?
+lek na receptę|To lek na receptę, nie można go kupić bez niej.|이건 처방약이라 처방전 없이는 못 사요.|It's a prescription drug; you can't buy it without one.
+wypisać receptę|Czy może pan wypisać receptę?|처방전 좀 써 주시겠어요?|Could you write a prescription?
+poprosić o rachunek|Chcielibyśmy poprosić o rachunek.|계산서 부탁드려요.|We'd like to ask for the bill.
+zapłacić rachunek|Muszę zapłacić rachunek za prąd.|전기 요금을 내야 해요.|I have to pay the electricity bill.
+wydać resztę|Kasjerka zapomniała wydać resztę.|계산원이 거스름돈을 주는 걸 잊었어요.|The cashier forgot to give me change.
+reszty nie trzeba|Proszę bardzo, reszty nie trzeba.|여기요, 거스름돈은 괜찮아요.|Here you are, keep the change.
+mały rozmiar|Czy jest ta koszulka? Szukam czegoś, co ma mały rozmiar.|이 티셔츠 작은 치수 있어요?|Do you have this T-shirt in a small size?
+jaki rozmiar?|Jaki rozmiar? Trzydzieści osiem.|치수가 어떻게 돼요? 38이에요.|What size? Thirty-eight.
+potrzebować pomocy|Starsza osoba może potrzebować pomocy.|어르신은 도움이 필요할 수 있어요.|An elderly person may need help.
+potrzebować czasu|Będę potrzebować czasu na odpowiedź.|답하려면 시간이 필요해요.|I'll need time to answer.
+pytać o drogę|Nie wstydź się pytać o drogę.|길 묻는 걸 부끄러워하지 마요.|Don't be shy about asking the way.
+pytać nauczyciela|Jeśli nie rozumiesz, możesz pytać nauczyciela.|이해가 안 되면 선생님께 물어보면 돼요.|If you don't understand, you can ask the teacher.
+odpowiadać na pytanie|Nie muszę od razu odpowiadać na pytanie.|질문에 바로 답할 필요는 없어요.|I don't have to answer the question right away.
+odpowiadać za coś|Kierownik musi odpowiadać za coś takiego.|이런 일은 관리자가 책임져야 해요.|A manager has to answer for something like that.
+opowiadać bajkę|Wieczorem tata lubi opowiadać bajkę.|저녁이면 아빠는 동화를 들려주길 좋아해요.|In the evening Dad likes telling a story.
+opowiadać o sobie|Na rozmowie trzeba opowiadać o sobie.|면접에서는 자기 이야기를 해야 해요.|At an interview you have to talk about yourself.
+płakać ze szczęścia|Mama zaczęła płakać ze szczęścia.|엄마는 기뻐서 울기 시작했어요.|Mum started crying with joy.
+płakać po nocach|Nie warto płakać po nocach z powodu pracy.|일 때문에 밤마다 울 필요는 없어요.|Work isn't worth crying over at night.
+biegać po parku|Lubię biegać po parku w niedzielę.|일요일에 공원에서 뛰는 걸 좋아해요.|I like running in the park on Sundays.
+biegać co rano|Staram się biegać co rano.|매일 아침 뛰려고 해요.|I try to run every morning.
+pływać w morzu|Bezpiecznie jest pływać w morzu tylko przy ratowniku.|바다 수영은 안전요원이 있을 때만 안전해요.|Swimming in the sea is safe only with a lifeguard.
+pływać łódką|W sobotę możemy pływać łódką.|토요일에 배를 탈 수 있어요.|We can go boating on Saturday.
+dawać prezenty|Lubię dawać prezenty bez okazji.|특별한 날이 아니어도 선물 주는 걸 좋아해요.|I like giving presents for no reason.
+dawać komuś radę|Łatwiej dawać komuś radę niż jej słuchać.|남에게 조언하기는 듣기보다 쉬워요.|It's easier to give someone advice than to take it.
+brać prysznic|Rano zawsze muszę brać prysznic.|아침에는 꼭 샤워를 해야 해요.|I always have to take a shower in the morning.
+brać udział w czymś|Chcę brać udział w czymś pożytecznym.|뭔가 보람 있는 일에 참여하고 싶어요.|I want to take part in something useful.
+dostać pracę|Udało mi się dostać pracę w szkole.|학교에 취직했어요.|I managed to get a job at a school.
+dostać list od mamy|Miło dostać list od mamy.|엄마한테서 편지를 받으면 좋아요.|It's nice to get a letter from Mum.
+przynieść wody|Czy możesz przynieść wody?|물 좀 가져다줄래요?|Could you bring some water?
+przynieść szczęście|Podobno czterolistna koniczyna może przynieść szczęście.|네잎클로버는 행운을 가져다준대요.|They say a four-leaf clover can bring luck.
+zgubić portfel|Łatwo zgubić portfel w tłumie.|사람 많은 데서는 지갑을 잃어버리기 쉬워요.|It's easy to lose a wallet in a crowd.
+zgubić drogę|Bez mapy można zgubić drogę.|지도 없이는 길을 잃을 수 있어요.|Without a map you can lose your way.
+znaleźć pracę|Trudno teraz znaleźć pracę.|요즘은 일자리 구하기가 어려워요.|It's hard to find a job now.
+znaleźć czas na coś|Trzeba znaleźć czas na coś przyjemnego.|즐거운 일을 할 시간을 내야 해요.|You need to find time for something nice.
+ciężki plecak|Od tego ciężkiego plecaka bolą mnie ramiona.|무거운 배낭 때문에 어깨가 아파요.|My shoulders hurt from this heavy backpack.
+ciężka praca|Budowa domu to ciężka praca.|집 짓기는 힘든 일이에요.|Building a house is hard work.
+lekka torba|Na weekend wystarczy lekka torba.|주말에는 가벼운 가방이면 충분해요.|A light bag is enough for the weekend.
+lekka kolacja|Na noc najlepsza jest lekka kolacja.|밤에는 가벼운 저녁이 제일 좋아요.|A light supper is best in the evening.
+zjawisko społeczne|Starzenie się to ważne zjawisko społeczne.|고령화는 중요한 사회 현상이에요.|Ageing is an important social phenomenon.
+zjawisko przyrodnicze|Tęcza to piękne zjawisko przyrodnicze.|무지개는 아름다운 자연 현상이에요.|A rainbow is a beautiful natural phenomenon.
+skutki uboczne|Ten lek ma skutki uboczne.|이 약은 부작용이 있어요.|This medicine has side effects.
+ze skutkiem natychmiastowym|Umowa została rozwiązana ze skutkiem natychmiastowym.|계약은 즉시 효력으로 해지됐어요.|The contract was terminated with immediate effect.
+przyjąć założenie|Musimy przyjąć założenie, że ceny wzrosną.|가격이 오른다고 가정해야 해요.|We have to assume that prices will rise.
+z założenia|Z założenia ten kurs jest dla początkujących.|이 강좌는 원래 초보자용이에요.|This course is by design for beginners.
+mieć wpływ na coś|Sen może mieć wpływ na coś takiego jak pamięć.|수면은 기억 같은 것에 영향을 줄 수 있어요.|Sleep can affect something like memory.
+pod wpływem alkoholu|Nie wolno prowadzić pod wpływem alkoholu.|음주 상태로 운전하면 안 돼요.|You mustn't drive under the influence of alcohol.
+nierówności społeczne|Rząd chce zmniejszyć nierówności społeczne.|정부는 사회적 불평등을 줄이려 해요.|The government wants to reduce social inequality.
+nierówność płac|Nierówność płac to nadal problem.|임금 격차는 여전히 문제예요.|Pay inequality is still a problem.
+znaleźć zatrudnienie|Po kursie łatwiej znaleźć zatrudnienie.|교육 과정을 마치면 취업이 더 쉬워요.|After the course it's easier to find employment.
+wzrost zatrudnienia|Raport pokazuje wzrost zatrudnienia.|보고서에 따르면 고용이 늘었어요.|The report shows a rise in employment.
+gospodarka rynkowa|W Polsce działa gospodarka rynkowa.|폴란드는 시장 경제예요.|Poland has a market economy.
+polska gospodarka|Polska gospodarka szybko się rozwija.|폴란드 경제는 빠르게 성장해요.|The Polish economy is growing fast.
+badanie krwi|Jutro mam badanie krwi.|내일 피검사가 있어요.|I have a blood test tomorrow.
+przeprowadzić badanie|Lekarz chce przeprowadzić badanie serca.|의사가 심장 검사를 하려고 해요.|The doctor wants to examine my heart.
+dowód osobisty|Proszę pokazać dowód osobisty.|신분증을 보여 주세요.|Please show your ID card.
+nie ma dowodów|Sprawę zamknięto, bo nie ma dowodów.|증거가 없어서 사건이 종결됐어요.|The case was closed because there is no evidence.
+podejście do problemu|Zmieniło się moje podejście do problemu.|문제를 대하는 내 태도가 바뀌었어요.|My approach to the problem has changed.
+zmienić podejście|Czasem warto zmienić podejście.|때로는 접근 방식을 바꾸는 게 좋아요.|Sometimes it's worth changing your approach.
+stracić zaufanie|Jednym kłamstwem można stracić zaufanie.|거짓말 한 번에 신뢰를 잃을 수 있어요.|One lie can lose you people's trust.
+zdobyć czyjeś zaufanie|Trudno zdobyć czyjeś zaufanie.|누군가의 신뢰를 얻기는 어려워요.|It's hard to win someone's trust.
+wywiązać się ze zobowiązań|Firma musi wywiązać się ze zobowiązań.|회사는 의무를 이행해야 해요.|The company must meet its obligations.
+bez zobowiązań|Możesz wypróbować aplikację bez zobowiązań.|부담 없이 앱을 써 볼 수 있어요.|You can try the app with no obligation.
+mieć przewagę nad kimś|Lepiej przygotowani mogą mieć przewagę nad kimś bez planu.|준비한 사람은 계획 없는 사람보다 유리할 수 있어요.|Those prepared can have the edge over someone with no plan.
+przewaga konkurencyjna|Znajomość języków to przewaga konkurencyjna.|외국어 실력은 경쟁력이에요.|Knowing languages is a competitive advantage.
+podjąć wyzwanie|Postanowiłem podjąć wyzwanie i biegać codziennie.|매일 뛰는 도전을 해 보기로 했어요.|I decided to take up the challenge and run daily.
+stanowić wyzwanie|Nauka polskiego może stanowić wyzwanie.|폴란드어 공부는 도전이 될 수 있어요.|Learning Polish can be a challenge.
+ograniczenie prędkości|Tu obowiązuje ograniczenie prędkości.|여기는 속도 제한이 있어요.|There is a speed limit here.
+bez ograniczeń|Internet działa bez ograniczeń.|인터넷은 제한 없이 쓸 수 있어요.|The internet works without limits.
+uwzględnić czyjeś zdanie|Przy planowaniu warto uwzględnić czyjeś zdanie.|계획할 때는 다른 사람의 의견을 반영하면 좋아요.|It's worth taking someone's opinion into account when planning.
+uwzględnić koszty|W budżecie trzeba uwzględnić koszty dojazdu.|예산에 교통비를 넣어야 해요.|The budget has to include travel costs.
+podkreślić znaczenie czegoś|Chcę podkreślić znaczenie czegoś prostego: snu.|단순한 것, 바로 잠의 중요성을 강조하고 싶어요.|I want to stress the importance of something simple: sleep.
+warto podkreślić, że...|Warto podkreślić, że wstęp jest darmowy.|강조하자면 입장은 무료예요.|It's worth stressing that admission is free.
+zapobiegać chorobom|Ruch pomaga zapobiegać chorobom.|운동은 질병 예방에 도움이 돼요.|Exercise helps prevent illness.
+zapobiegać wypadkom|Kaski pomagają zapobiegać wypadkom.|헬멧은 사고 예방에 도움이 돼요.|Helmets help prevent accidents.
+wymagać czasu|Nauka języka będzie wymagać czasu.|언어를 배우려면 시간이 필요해요.|Learning a language will take time.
+wymagać czegoś od kogoś|Nie można wymagać czegoś od kogoś bez wyjaśnienia.|설명 없이 남에게 무언가를 요구할 수는 없어요.|You can't demand something from someone without explaining.
+dostosować się do czegoś|Trudno się od razu dostosować do czegoś nowego.|새로운 것에 바로 적응하기는 어려워요.|It's hard to adapt to something new right away.
+dostosować ofertę|Sklep chce dostosować ofertę do klientów.|가게는 고객에 맞춰 상품을 조정하려 해요.|The shop wants to tailor its offer to customers.
+być u władzy|Ta partia chce być u władzy.|그 정당은 집권하고 싶어 해요.|That party wants to be in power.
+władze miasta|Władze miasta planują nowy park.|시 당국이 새 공원을 계획 중이에요.|The city authorities are planning a new park.
+społeczność lokalna|Społeczność lokalna pomogła po powodzi.|홍수 뒤에 지역 주민들이 도왔어요.|The local community helped after the flood.
+społeczność internetowa|Ta społeczność internetowa uczy się razem języków.|그 온라인 커뮤니티는 함께 언어를 배워요.|That online community learns languages together.
+tożsamość narodowa|Język tworzy tożsamość narodową.|언어는 민족 정체성을 만들어요.|Language shapes national identity.
+potwierdzić tożsamość|W banku trzeba potwierdzić tożsamość.|은행에서는 신원을 확인해야 해요.|At the bank you have to confirm your identity.
+stracić świadomość|Po uderzeniu można stracić świadomość.|머리를 부딪히면 의식을 잃을 수 있어요.|A blow can make you lose consciousness.
+świadomość ekologiczna|W szkołach rośnie świadomość ekologiczna.|학교에서 환경 의식이 높아지고 있어요.|Environmental awareness is growing in schools.
+różnorodność kulturowa|Atutem tego miasta jest różnorodność kulturowa.|이 도시의 강점은 문화 다양성이에요.|This city's strength is its cultural diversity.
+różnorodność biologiczna|Od lasów zależy różnorodność biologiczna.|생물 다양성은 숲에 달려 있어요.|Biodiversity depends on forests.
+równość płci|Firma wspiera równość płci.|그 회사는 성평등을 지지해요.|The company supports gender equality.
+równość wobec prawa|Konstytucja gwarantuje równość wobec prawa.|헌법은 법 앞의 평등을 보장해요.|The constitution guarantees equality before the law.
+wymiar sprawiedliwości|Wymiar sprawiedliwości wymaga reform.|사법 제도는 개혁이 필요해요.|The justice system needs reform.
+poczucie sprawiedliwości|Dzieci mają silne poczucie sprawiedliwości.|아이들은 정의감이 강해요.|Children have a strong sense of justice.
+wolność słowa|Wolność słowa jest ważna w demokracji.|표현의 자유는 민주주의에서 중요해요.|Freedom of speech matters in a democracy.
+na wolności|Ptak jest znowu na wolności.|새가 다시 자유로워졌어요.|The bird is free again.
+wysokie bezrobocie|W regionie panuje wysokie bezrobocie.|그 지역은 실업률이 높아요.|Unemployment is high in the region.
+walka z bezrobociem|Walka z bezrobociem trwa od lat.|실업과의 싸움은 수년째예요.|The fight against unemployment has lasted for years.
+miesięczny dochód|Jaki jest twój miesięczny dochód?|월 소득이 얼마예요?|What is your monthly income?
+dochód na osobę|Dochód na osobę w rodzinie jest niski.|가족 1인당 소득이 낮아요.|Income per person in the family is low.
+podatek dochodowy|Co roku rozliczam podatek dochodowy.|해마다 소득세를 정산해요.|Every year I file my income tax.
+płacić podatki|Wszyscy musimy płacić podatki.|우리 모두 세금을 내야 해요.|We all have to pay taxes.
+wysoka inflacja|Wysoka inflacja podnosi ceny.|높은 물가 상승률이 가격을 올려요.|High inflation pushes prices up.
+stopa inflacji|Stopa inflacji spadła w tym miesiącu.|이번 달 물가 상승률이 내려갔어요.|The inflation rate fell this month.
+inwestycja w przyszłość|Nauka to inwestycja w przyszłość.|공부는 미래를 위한 투자예요.|Learning is an investment in the future.
+zwrot z inwestycji|Zwrot z inwestycji jest niski.|투자 수익률이 낮아요.|The return on investment is low.
+rynek pracy|Rynek pracy szybko się zmienia.|노동 시장은 빠르게 변해요.|The job market changes fast.
+na rynku|Na rynku jest nowy telefon.|시장에 새 휴대폰이 나왔어요.|There is a new phone on the market.
+silna konkurencja|W tej branży jest silna konkurencja.|이 업계는 경쟁이 치열해요.|There is strong competition in this industry.
+poza konkurencją|Jej pierogi są poza konkurencją.|그녀의 피에로기는 비길 데가 없어요.|Her pierogi are unbeatable.
+rozwój osobisty|Kurs językowy to także rozwój osobisty.|어학 강좌는 자기 계발이기도 해요.|A language course is also personal development.
+zrównoważony rozwój|Miasto stawia na zrównoważony rozwój.|도시는 지속 가능한 발전을 중시해요.|The city focuses on sustainable development.
+robić postępy|Chcę robić postępy w polskim.|폴란드어 실력을 늘리고 싶어요.|I want to make progress in Polish.
+postęp techniczny|Postęp techniczny ułatwia życie.|기술 발전은 생활을 편리하게 해요.|Technical progress makes life easier.
+zasoby naturalne|Trzeba oszczędzać zasoby naturalne.|천연자원을 아껴야 해요.|We need to conserve natural resources.
+zasoby ludzkie|Zadzwoń do działu: zasoby ludzkie pomogą z umową.|계약 문제는 인사팀이 도와줄 거예요.|Call HR; they'll help with the contract.
+zanieczyszczenie powietrza|Zimą rośnie zanieczyszczenie powietrza.|겨울에는 대기 오염이 심해져요.|Air pollution rises in winter.
+zanieczyszczenie środowiska|Plastik powoduje zanieczyszczenie środowiska.|플라스틱은 환경 오염을 일으켜요.|Plastic causes environmental pollution.
+zmiany klimatu|Zmiany klimatu widać coraz wyraźniej.|기후 변화가 점점 뚜렷해요.|Climate change is more and more visible.
+przyjazny klimat|W tym regionie jest przyjazny klimat.|이 지역은 기후가 온화해요.|This region has a pleasant climate.
+ochrona danych|Ochrona danych jest obowiązkiem firmy.|개인정보 보호는 회사의 의무예요.|Data protection is the company's duty.
+pod ochroną|Ten gatunek jest pod ochroną.|이 종은 보호받고 있어요.|This species is protected.
+stanowić zagrożenie|Śliska droga może stanowić zagrożenie.|미끄러운 길은 위험할 수 있어요.|A slippery road can pose a danger.
+w razie zagrożenia|W razie zagrożenia dzwoń pod 112.|위험할 때는 112에 전화하세요.|In an emergency call 112.
+kryzys gospodarczy|Kryzys gospodarczy dotknął wiele rodzin.|경제 위기가 많은 가정에 타격을 줬어요.|The economic crisis hit many families.
+przezwyciężyć kryzys|Razem udało nam się przezwyciężyć kryzys.|우리는 함께 위기를 이겨냈어요.|Together we managed to overcome the crisis.
+rozwiązać konflikt|Lepiej rozwiązać konflikt rozmową.|갈등은 대화로 푸는 게 좋아요.|It's better to resolve a conflict by talking.
+konflikt interesów|Sędzia zrezygnował, bo miał konflikt interesów.|판사는 이해 충돌 때문에 물러났어요.|The judge stepped down because of a conflict of interest.
+dojść do porozumienia|Po godzinie udało się dojść do porozumienia.|한 시간 만에 합의에 이르렀어요.|After an hour we managed to reach an agreement.
+w porozumieniu z kimś|Zrobiłem to w porozumieniu z kimś z zarządu.|경영진과 협의해서 했어요.|I did it in agreement with someone from management.
+prowadzić negocjacje|Obie firmy zaczęły prowadzić negocjacje.|두 회사가 협상을 시작했어요.|The two companies started negotiating.
+negocjacje płacowe|Trwają negocjacje płacowe.|임금 협상이 진행 중이에요.|Pay negotiations are under way.
+zająć stanowisko|Rząd musi zająć stanowisko w tej sprawie.|정부는 이 문제에 입장을 밝혀야 해요.|The government must take a stand on this.
+stanowisko pracy|Moje stanowisko pracy jest przy oknie.|내 자리는 창가에 있어요.|My workstation is by the window.
+mocny argument|To naprawdę mocny argument.|그건 정말 강한 논거예요.|That's a really strong argument.
+przytoczyć argument|Czy możesz przytoczyć argument na poparcie?|뒷받침할 근거를 하나 들어 줄래요?|Can you give an argument in support?
+postawić tezę|W pracy trzeba postawić tezę.|논문에서는 주장을 세워야 해요.|In a paper you have to put forward a thesis.
+udowodnić tezę|Autorowi udało się udowodnić tezę.|저자는 주장을 입증했어요.|The author managed to prove the thesis.
+dojść do wniosku|Można dojść do wniosku, że to błąd.|실수라는 결론에 이를 수 있어요.|One can conclude that it was a mistake.
+złożyć wniosek|Trzeba złożyć wniosek do końca miesiąca.|이달 말까지 신청서를 내야 해요.|You have to submit the application by the end of the month.
+analiza danych|Analiza danych zajęła tydzień.|데이터 분석에 일주일이 걸렸어요.|The data analysis took a week.
+dokładna analiza|Potrzebna jest dokładna analiza.|정밀한 분석이 필요해요.|A thorough analysis is needed.
+dane osobowe|Nie wysyłaj e-mailem swoich danych osobowych.|개인정보를 이메일로 보내지 마요.|Don't send your personal data by e-mail.
+zbierać dane|Aplikacja nie powinna zbierać danych bez zgody.|앱은 동의 없이 데이터를 모으면 안 돼요.|An app shouldn't collect data without consent.
+źródło informacji|Sprawdź, czy to wiarygodne źródło informacji.|믿을 만한 정보 출처인지 확인해요.|Check whether it's a reliable source of information.
+źródło energii|Słońce to czyste źródło energii.|태양은 깨끗한 에너지원이에요.|The sun is a clean source of energy.
+nie mieć pojęcia|Możesz nie mieć pojęcia, jak to działa.|그게 어떻게 작동하는지 전혀 모를 수 있어요.|You may have no idea how it works.
+pojęcie abstrakcyjne|Czas to pojęcie abstrakcyjne.|시간은 추상적인 개념이에요.|Time is an abstract concept.
+uprzedzenia rasowe|Nadal zdarzają się uprzedzenia rasowe.|인종 편견은 아직도 있어요.|Racial prejudice still happens.
+mieć uprzedzenia do kogoś|Łatwo mieć uprzedzenia do kogoś, kogo nie znamy.|모르는 사람에게는 편견을 갖기 쉬워요.|It's easy to be prejudiced against someone we don't know.
+wyrazić opinię|Każdy może wyrazić opinię.|누구나 의견을 말할 수 있어요.|Everyone can express an opinion.
+opinia publiczna|Opinia publiczna jest podzielona.|여론이 갈려 있어요.|Public opinion is divided.
+w przekonaniu, że...|Wyjechał w przekonaniu, że wszystko jest załatwione.|그는 모든 일이 처리됐다고 믿고 떠났어요.|He left believing that everything was settled.
+z przekonaniem|Odpowiedziała z przekonaniem.|그녀는 확신 있게 대답했어요.|She answered with conviction.
+wartości rodzinne|Wartości rodzinne są dla niego ważne.|그에게는 가족의 가치가 중요해요.|Family values matter to him.
+mieć wartość|Stare zdjęcia mogą mieć wartość.|오래된 사진은 가치가 있을 수 있어요.|Old photos can have value.
+w zasadzie|W zasadzie się zgadzam.|원칙적으로는 동의해요.|In principle I agree.
+zasady gry|Najpierw poznaj zasady gry.|먼저 게임의 규칙을 알아야 해요.|First learn the rules of the game.
+z wyjątkiem|Sklep jest otwarty codziennie z wyjątkiem niedzieli.|가게는 일요일을 빼고 매일 열어요.|The shop is open daily except Sunday.
+bez wyjątku|Wszyscy bez wyjątku muszą mieć bilet.|모두 예외 없이 표가 있어야 해요.|Everyone without exception needs a ticket.
+polski odpowiednik|Jaki jest polski odpowiednik tego słowa?|이 단어에 해당하는 폴란드어가 뭐예요?|What is the Polish equivalent of this word?
+nie mieć odpowiednika|To słowo może nie mieć odpowiednika w angielskim.|이 단어는 영어에 대응어가 없을 수 있어요.|This word may have no equivalent in English.
+na czyjąś korzyść|Sędzia rozstrzygnął spór na czyjąś korzyść.|판사는 한쪽에 유리하게 판결했어요.|The judge settled the dispute in someone's favour.
+przynosić korzyści|Regularny ruch zaczyna przynosić korzyści po miesiącu.|규칙적인 운동은 한 달이면 효과가 나타나요.|Regular exercise starts to bring benefits after a month.
+wady i zalety|Każde rozwiązanie ma wady i zalety.|모든 해결책에는 장단점이 있어요.|Every solution has pros and cons.
+wada wymowy|Logopeda pomaga, gdy przeszkadza wada wymowy.|발음 장애가 불편하면 언어치료사가 도와줘요.|A speech therapist helps when a speech defect gets in the way.
+wielka zaleta|Cisza to wielka zaleta tej okolicy.|조용함이 이 동네의 큰 장점이에요.|Quiet is a great advantage of this area.
+mieć wiele zalet|To mieszkanie może mieć wiele zalet.|이 집은 장점이 많을 수 있어요.|This flat may have many advantages.
+podjąć ryzyko|Czasem trzeba podjąć ryzyko.|때로는 위험을 감수해야 해요.|Sometimes you have to take a risk.
+na własne ryzyko|Kąpiesz się tu na własne ryzyko.|여기서 수영하면 본인 책임이에요.|You swim here at your own risk.
+mieć skłonność do czegoś|Można mieć skłonność do czegoś i o tym nie wiedzieć.|어떤 성향이 있는데도 모를 수 있어요.|You can have a tendency without knowing it.
+skłonność do przesady|On ma skłonność do przesady.|그는 과장하는 버릇이 있어요.|He has a tendency to exaggerate.
+zły nawyk|Obgryzanie paznokci to zły nawyk.|손톱 물어뜯기는 나쁜 습관이에요.|Biting your nails is a bad habit.
+nawyki żywieniowe|Zdrowie zaczyna się tam, gdzie dobre są nawyki żywieniowe.|건강은 좋은 식습관에서 시작해요.|Health starts with good eating habits.
+wielkie osiągnięcie|Zdanie egzaminu to wielkie osiągnięcie.|시험에 붙은 건 대단한 성취예요.|Passing the exam is a great achievement.
+osiągnięcia naukowe|W życiorysie można wpisać osiągnięcia naukowe.|이력서에 학문적 성과를 적을 수 있어요.|You can list academic achievements on your CV.
+włożyć wysiłek w coś|Trzeba włożyć wysiłek w coś, żeby to umieć.|뭔가를 잘하려면 노력을 들여야 해요.|You have to put effort into something to master it.
+bez wysiłku|Wygrał bez wysiłku.|그는 힘들이지 않고 이겼어요.|He won without effort.
+pod presją|Nie lubię pracować pod presją.|압박 속에서 일하는 건 싫어요.|I don't like working under pressure.
+wywierać presję|Nie chcę wywierać presji na dziecko.|아이를 압박하고 싶지 않아요.|I don't want to pressure my child.
+radzić sobie ze stresem|Sport pomaga radzić sobie ze stresem.|운동은 스트레스를 이기는 데 도움이 돼요.|Sport helps you cope with stress.
+pod wpływem stresu|Pod wpływem stresu gorzej śpię.|스트레스를 받으면 잠을 잘 못 자요.|Under stress I sleep worse.
+ujawnić prawdę|Świadek postanowił ujawnić prawdę.|증인은 진실을 밝히기로 했어요.|The witness decided to reveal the truth.
+ujawnić tajemnicę|Nie mogę ujawnić tajemnicy przed urodzinami.|생일 전에는 비밀을 말할 수 없어요.|I can't reveal the secret before the birthday.
+oceniać sytuację|Trudno oceniać sytuację z daleka.|멀리서 상황을 판단하기는 어려워요.|It's hard to judge the situation from afar.
+oceniać kogoś po wyglądzie|Nie wolno oceniać kogoś po wyglądzie.|겉모습으로 사람을 판단하면 안 돼요.|You shouldn't judge someone by their looks.
+twierdzić, że...|Można twierdzić, że język to klucz do kultury.|언어가 문화의 열쇠라고 말할 수 있어요.|One can claim that language is the key to culture.
+jak twierdzą eksperci|Jak twierdzą eksperci, sen jest ważniejszy, niż myślimy.|전문가들 말로는 잠이 생각보다 중요해요.|As experts say, sleep matters more than we think.
+zaprzeczać plotkom|Aktor musiał zaprzeczać plotkom.|배우는 소문을 부인해야 했어요.|The actor had to deny the rumours.
+zaprzeczać samemu sobie|Nie chcę zaprzeczać samemu sobie.|스스로 모순되고 싶지 않아요.|I don't want to contradict myself.
+przewidywać przyszłość|Nikt nie umie przewidywać przyszłości.|아무도 미래를 예측할 수 없어요.|Nobody can predict the future.
+zgodnie z przewidywaniami|Zgodnie z przewidywaniami ceny wzrosły.|예상대로 가격이 올랐어요.|As predicted, prices rose.
+zwiększać sprzedaż|Reklama ma zwiększać sprzedaż.|광고는 매출을 늘리기 위한 거예요.|Advertising is meant to increase sales.
+zwiększać ryzyko|Palenie może zwiększać ryzyko chorób.|흡연은 질병 위험을 높일 수 있어요.|Smoking can increase the risk of disease.
+zmniejszać koszty|Firma chce zmniejszać koszty.|회사는 비용을 줄이려 해요.|The company wants to cut costs.
+zmniejszać ryzyko|Pasy pomagają zmniejszać ryzyko obrażeń.|안전벨트는 부상 위험을 줄여 줘요.|Seat belts help reduce the risk of injury.
+wspierać rodzinę|Staram się wspierać rodzinę.|가족을 뒷받침하려고 해요.|I try to support my family.
+wspierać się nawzajem|W trudnych chwilach trzeba wspierać się nawzajem.|힘들 때는 서로 도와야 해요.|In hard times we should support each other.
+rozważać możliwość|Zaczynam rozważać możliwość przeprowadzki.|이사 가능성을 생각해 보기 시작했어요.|I'm starting to consider the possibility of moving.
+rozważać za i przeciw|Przed decyzją warto rozważać za i przeciw.|결정하기 전에 장단점을 따져 보면 좋아요.|It's worth weighing the pros and cons before deciding.
+wprowadzać zmiany|W pracy lepiej wprowadzać zmiany powoli.|직장에서는 변화를 천천히 도입하는 게 좋아요.|At work it's better to introduce changes slowly.
+wprowadzać kogoś w błąd|Ta reklama może wprowadzać kogoś w błąd.|이 광고는 오해를 일으킬 수 있어요.|This advert may mislead someone.
+utrzymywać kontakt|Chcę utrzymywać kontakt z dawnymi kolegami.|옛 동료들과 연락하며 지내고 싶어요.|I want to keep in touch with old colleagues.
+utrzymywać rodzinę|Jedna pensja musi utrzymywać rodzinę.|월급 하나로 가족이 먹고살아야 해요.|One salary has to support the family.
+zapewniać bezpieczeństwo|Policja ma zapewniać bezpieczeństwo.|경찰은 안전을 보장해야 해요.|The police are meant to ensure safety.
+zapewniam cię, że...|Zapewniam cię, że nic ci nie grozi.|장담하는데 아무 위험도 없어요.|I assure you that you're in no danger.
+prowadzić przedsiębiorstwo|Niełatwo prowadzić przedsiębiorstwo.|기업을 운영하는 건 쉽지 않아요.|Running a business isn't easy.
+zysk przedsiębiorstwa|Zysk przedsiębiorstwa wzrósł o dziesięć procent.|기업의 이익이 10% 늘었어요.|The company's profit rose by ten percent.
+przemysł ciężki|Na Śląsku rozwinął się przemysł ciężki.|실레지아에서는 중공업이 발달했어요.|Heavy industry developed in Silesia.
+rozwój przemysłu|Kolej przyspieszyła rozwój przemysłu.|철도는 산업 발전을 앞당겼어요.|The railway sped up industrial development.
+rolnictwo ekologiczne|Na wsi coraz popularniejsze jest rolnictwo ekologiczne.|농촌에서 유기농업이 점점 인기를 얻고 있어요.|Organic farming is becoming more popular in the countryside.
+pracować w rolnictwie|Mój wujek chce pracować w rolnictwie.|삼촌은 농업에서 일하고 싶어 해요.|My uncle wants to work in farming.
+handel zagraniczny|Handel zagraniczny jest ważny dla Polski.|대외 무역은 폴란드에 중요해요.|Foreign trade matters for Poland.
+zakaz handlu|W święta obowiązuje zakaz handlu.|공휴일에는 상거래가 금지돼요.|A trading ban applies on holidays.
+budżet państwa|Budżet państwa uchwala Sejm.|국가 예산은 의회가 정해요.|The state budget is passed by the Sejm.
+mieścić się w budżecie|Wyjazd musi mieścić się w budżecie.|여행은 예산 안에서 해야 해요.|The trip has to fit within the budget.
+spłacać długi|Przez lata trzeba spłacać długi.|몇 년 동안 빚을 갚아야 해요.|Debts have to be repaid over years.
+wpaść w długi|Łatwo wpaść w długi przez kartę.|카드 때문에 빚지기 쉬워요.|It's easy to get into debt with a card.
+ponieść stratę|Firma musiała ponieść stratę.|회사는 손실을 볼 수밖에 없었어요.|The company had to take a loss.
+strata czasu|To zebranie to strata czasu.|이 회의는 시간 낭비예요.|This meeting is a waste of time.
+wydajność pracy|Przerwy poprawiają wydajność pracy.|휴식은 업무 효율을 높여요.|Breaks improve work efficiency.
+zwiększyć wydajność|Krótkie przerwy pomagają zwiększyć wydajność.|짧은 휴식은 효율을 높여 줘요.|Short breaks help raise efficiency.
+urządzenie elektryczne|To urządzenie elektryczne pobiera dużo prądu.|이 전기 기기는 전기를 많이 써요.|This electrical device uses a lot of power.
+włączyć urządzenie|Naciśnij przycisk, żeby włączyć urządzenie.|기기를 켜려면 버튼을 누르세요.|Press the button to switch on the device.
+zainstalować oprogramowanie|Muszę zainstalować oprogramowanie drukarki.|프린터 소프트웨어를 설치해야 해요.|I have to install the printer software.
+błąd w oprogramowaniu|Błąd w oprogramowaniu został naprawiony.|소프트웨어 오류가 고쳐졌어요.|The software bug has been fixed.
+sieć sklepów|Ta sieć sklepów ma dobre ceny.|이 체인점은 가격이 좋아요.|This chain of shops has good prices.
+szukać w sieci|Zacznij szukać w sieci taniego lotu.|싼 항공권을 인터넷에서 찾아봐요.|Start searching online for a cheap flight.
+chronić prywatność|Silne hasło pomaga chronić prywatność.|강한 비밀번호는 사생활 보호에 도움이 돼요.|A strong password helps protect privacy.
+naruszenie prywatności|Nagrywanie bez zgody to naruszenie prywatności.|동의 없는 녹화는 사생활 침해예요.|Recording without consent is a breach of privacy.
+popełnić przestępstwo|Kto chce popełnić przestępstwo, musi liczyć się z karą.|범죄를 저지르려면 처벌을 각오해야 해요.|Anyone who wants to commit a crime must expect punishment.
+ofiara przestępstwa|Ofiara przestępstwa zgłosiła się na policję.|범죄 피해자가 경찰에 신고했어요.|The crime victim went to the police.
+iść do sądu|Nie chcę iść do sądu z sąsiadem.|이웃과 법정까지 가고 싶지는 않아요.|I don't want to go to court with my neighbour.
+przed sądem|Wszyscy są równi przed sądem.|법정 앞에서는 모두 평등해요.|Everyone is equal before the court.
+wydać wyrok|Sąd ma jutro wydać wyrok.|법원이 내일 판결을 내려요.|The court is to give its verdict tomorrow.
+uzasadnienie wyroku|Uzasadnienie wyroku liczy sto stron.|판결 이유서는 100쪽이에요.|The grounds of the judgment run to a hundred pages.
+zasady demokracji|W szkole uczymy się, na czym polegają zasady demokracji.|학교에서 민주주의 원칙을 배워요.|At school we learn what the principles of democracy are.
+bronić demokracji|Obywatele wyszli na ulice bronić demokracji.|시민들은 민주주의를 지키려 거리로 나섰어요.|Citizens took to the streets to defend democracy.
+obóz dla uchodźców|Obóz dla uchodźców znajduje się przy granicy.|난민 수용소는 국경 근처에 있어요.|The refugee camp is near the border.
+pomagać uchodźcom|Wolontariusze chcą pomagać uchodźcom.|자원봉사자들은 난민을 돕고 싶어 해요.|Volunteers want to help refugees.
+mniejszość narodowa|Niemcy w Polsce to mniejszość narodowa.|폴란드의 독일인은 소수 민족이에요.|Germans in Poland are a national minority.
+prawa mniejszości|Konstytucja chroni prawa mniejszości.|헌법은 소수자의 권리를 보호해요.|The constitution protects minority rights.
+większość ludzi|Większość ludzi woli spokój.|대부분의 사람은 평온을 좋아해요.|Most people prefer peace and quiet.
+w większości przypadków|W większości przypadków to działa.|대부분의 경우에는 잘 돼요.|In most cases it works.
+stosować przemoc|Policja nie powinna stosować przemocy.|경찰은 폭력을 쓰면 안 돼요.|The police shouldn't use violence.
+ofiara przemocy|Ofiara przemocy może zadzwonić po pomoc.|폭력 피해자는 전화로 도움을 청할 수 있어요.|A victim of violence can call for help.
+uzależnienie od telefonu|Uzależnienie od telefonu to częsty problem.|휴대폰 중독은 흔한 문제예요.|Phone addiction is a common problem.
+wyjść z uzależnienia|Trudno wyjść z uzależnienia bez pomocy.|도움 없이 중독에서 벗어나기는 어려워요.|It's hard to beat an addiction without help.
+leczenie szpitalne|Leczenie szpitalne trwało tydzień.|입원 치료는 일주일 걸렸어요.|Hospital treatment lasted a week.
+rozpocząć leczenie|Trzeba jak najszybciej rozpocząć leczenie.|최대한 빨리 치료를 시작해야 해요.|Treatment must start as soon as possible.
+szczepionka przeciw grypie|Jesienią dostępna jest szczepionka przeciw grypie.|가을에는 독감 백신을 맞을 수 있어요.|The flu vaccine is available in autumn.
+podać szczepionkę|Pielęgniarka musi podać szczepionkę.|간호사가 백신을 놓아야 해요.|The nurse has to give the vaccine.
+segregować odpady|W naszym bloku trzeba segregować odpady.|우리 아파트에서는 쓰레기를 분리해야 해요.|In our block you have to sort waste.
+ilość odpadów|Ilość odpadów rośnie po świętach.|명절 뒤에는 쓰레기양이 늘어요.|The amount of waste grows after holidays.
+długa susza|Długa susza zniszczyła plony.|긴 가뭄이 농작물을 망쳤어요.|A long drought ruined the crops.
+z powodu suszy|Z powodu suszy trzeba oszczędzać wodę.|가뭄 때문에 물을 아껴야 해요.|Because of the drought we must save water.
+zagrożenie powodzią|Zagrożenie powodzią jest duże.|홍수 위험이 커요.|The flood risk is high.
+po powodzi|Po powodzi ludzie sprzątali domy.|홍수 뒤에 사람들은 집을 치웠어요.|After the flood people cleaned their houses.
+ceny paliwa|Ceny paliwa znowu wzrosły.|연료 가격이 또 올랐어요.|Fuel prices have risen again.
+zatankować paliwo|Przed podróżą muszę zatankować paliwo.|출발 전에 기름을 넣어야 해요.|I need to fill up before the trip.
+rzadki gatunek|W tym parku żyje rzadki gatunek ptaka.|이 공원에는 희귀한 새가 살아요.|A rare species of bird lives in this park.
+gatunek literacki|Reportaż to ważny gatunek literacki w Polsce.|르포는 폴란드에서 중요한 문학 장르예요.|Reportage is an important literary genre in Poland.
+chronić środowisko|Każdy może chronić środowisko.|누구나 환경을 보호할 수 있어요.|Everyone can protect the environment.
+chronić przed słońcem|Krem pomaga chronić przed słońcem.|선크림은 햇볕을 막아 줘요.|Cream helps protect against the sun.
+niszczyć przyrodę|Śmieci w lesie potrafią niszczyć przyrodę.|숲의 쓰레기는 자연을 훼손해요.|Litter in the forest can destroy nature.
+niszczyć zdrowie|Brak snu może niszczyć zdrowie.|수면 부족은 건강을 해칠 수 있어요.|Lack of sleep can damage your health.
+produkować samochody|Fabryka zacznie produkować samochody elektryczne.|공장은 전기차를 생산할 거예요.|The factory will start producing electric cars.
+produkować energię|Wiatraki pozwalają produkować energię.|풍차로 에너지를 생산할 수 있어요.|Wind turbines make it possible to produce energy.
+zużywać prąd|Stara lodówka może zużywać prąd w nadmiarze.|오래된 냉장고는 전기를 많이 먹을 수 있어요.|An old fridge can use too much electricity.
+zużywać dużo wody|Kąpiel w wannie potrafi zużywać dużo wody.|욕조 목욕은 물을 많이 써요.|A bath can use a lot of water.
+inwestować w akcje|Boję się inwestować w akcje.|주식에 투자하기가 겁나요.|I'm afraid to invest in shares.
+inwestować pieniądze|Warto rozsądnie inwestować pieniądze.|돈은 신중하게 투자하는 게 좋아요.|It pays to invest money sensibly.
+zarządzać firmą|Ona umie zarządzać firmą.|그녀는 회사를 경영할 줄 알아요.|She knows how to run a company.
+zarządzać czasem|Uczę się lepiej zarządzać czasem.|시간을 더 잘 관리하는 법을 배우고 있어요.|I'm learning to manage my time better.
+wdrażać reformę|Trudno wdrażać reformę bez pieniędzy.|돈 없이 개혁을 시행하기는 어려워요.|It's hard to implement a reform without money.
+wdrażać nowe rozwiązania|Firma lubi wdrażać nowe rozwiązania.|회사는 새 해결책 도입을 좋아해요.|The company likes implementing new solutions.
+obniżać ceny|Po świętach sklepy zaczynają obniżać ceny.|명절이 지나면 가게들이 가격을 내려요.|After the holidays shops start lowering prices.
+obniżać temperaturę|Na noc warto obniżać temperaturę w sypialni.|밤에는 침실 온도를 낮추면 좋아요.|It's good to lower the bedroom temperature at night.
+podnosić podatki|Rząd nie chce podnosić podatków przed wyborami.|정부는 선거 전에 세금을 올리려 하지 않아요.|The government doesn't want to raise taxes before the election.
+podnosić głos|Proszę na mnie nie podnosić głosu.|저한테 언성 높이지 말아 주세요.|Please don't raise your voice at me.
+uzyskać zgodę|Trzeba uzyskać zgodę rodziców.|부모의 동의를 받아야 해요.|You need to get the parents' consent.
+uzyskać dostęp|Zaloguj się, żeby uzyskać dostęp.|접속 권한을 얻으려면 로그인하세요.|Log in to get access.
+udowodnić winę|Prokurator musi udowodnić winę.|검사는 유죄를 입증해야 해요.|The prosecutor has to prove guilt.
+zauważyć błąd|Łatwo zauważyć błąd po przerwie.|쉬고 나면 실수를 알아차리기 쉬워요.|It's easy to notice a mistake after a break.
+zauważyć różnicę|Trudno zauważyć różnicę.|차이를 알아채기 어려워요.|It's hard to notice the difference.
+przekraczać prędkość|Nie wolno przekraczać prędkości.|과속하면 안 돼요.|You mustn't exceed the speed limit.
+przekraczać budżet|Staramy się nie przekraczać budżetu.|예산을 넘기지 않으려고 해요.|We try not to go over budget.
+przetrwać zimę|Ptakom trudno przetrwać zimę.|새들은 겨울을 나기 힘들어요.|It's hard for birds to survive the winter.
+przetrwać kryzys|Małym firmom trudno przetrwać kryzys.|작은 회사는 위기를 버티기 어려워요.|Small firms find it hard to survive a crisis.
+młody przedsiębiorca|Młody przedsiębiorca otworzył kawiarnię.|젊은 사업가가 카페를 열었어요.|A young entrepreneur opened a café.
+rozmowa z przedsiębiorcą|Czytałem rozmowę z przedsiębiorcą.|사업가 인터뷰를 읽었어요.|I read an interview with an entrepreneur.
+główny udziałowiec|Główny udziałowiec tej firmy to bank.|이 회사의 최대 주주는 은행이에요.|The company's main shareholder is a bank.
+zebranie udziałowców|Zebranie udziałowców odbędzie się w maju.|주주총회는 5월에 열려요.|The shareholders' meeting is in May.
+kupować akcje|Zaczął kupować akcje małych firm.|그는 작은 회사의 주식을 사기 시작했어요.|He started buying shares in small firms.
+akcja charytatywna|W szkole trwa akcja charytatywna.|학교에서 자선 행사가 열리고 있어요.|A charity drive is under way at school.
+założyć spółkę|Chcemy założyć spółkę we dwóch.|우리 둘이 회사를 세우고 싶어요.|The two of us want to set up a company.
+pracować w spółce|Chciałbym pracować w spółce zagranicznej.|외국계 회사에서 일하고 싶어요.|I'd like to work for a foreign company.
+wziąć kredyt|Musimy wziąć kredyt na mieszkanie.|집을 사려면 대출을 받아야 해요.|We have to take out a loan for a flat.
+spłata kredytu|Spłata kredytu potrwa dwadzieścia lat.|대출 상환은 20년 걸려요.|Repaying the loan will take twenty years.
+płacić odsetki|Nikt nie lubi płacić odsetek.|이자 내는 걸 좋아하는 사람은 없어요.|Nobody likes paying interest.
+wysokość odsetek|Wysokość odsetek zależy od banku.|이자율은 은행마다 달라요.|The interest amount depends on the bank.
+wymienić walutę|Gdzie mogę wymienić walutę?|어디에서 환전할 수 있어요?|Where can I exchange currency?
+kurs waluty|Sprawdź dzisiejszy kurs waluty.|오늘 환율을 확인해요.|Check today's exchange rate.
+grać na giełdzie|Nie umiem grać na giełdzie.|주식 투자는 할 줄 몰라요.|I don't know how to play the stock market.
+spadki na giełdzie|Spadki na giełdzie martwią inwestorów.|증시 하락에 투자자들이 걱정해요.|Stock market falls worry investors.
+zawrzeć transakcję|Udało się zawrzeć transakcję.|거래가 성사됐어요.|The deal was concluded.
+koszt transakcji|Koszt transakcji jest niewielki.|거래 비용은 적어요.|The transaction cost is small.
+wystawić fakturę|Czy może pan wystawić fakturę?|세금계산서를 발행해 주실 수 있나요?|Could you issue an invoice?
+zapłacić za fakturę|Muszę zapłacić za fakturę do piątku.|금요일까지 청구서를 결제해야 해요.|I have to pay the invoice by Friday.
+darmowa dostawa|Od stu złotych jest darmowa dostawa.|100즈워티부터 무료 배송이에요.|Delivery is free from 100 zloty.
+termin dostawy|Termin dostawy to trzy dni.|배송 기간은 3일이에요.|Delivery time is three days.
+zmienić dostawcę|Chcemy zmienić dostawcę internetu.|인터넷 업체를 바꾸고 싶어요.|We want to change our internet provider.
+umowa z dostawcą|Umowa z dostawcą kończy się w lipcu.|공급업체와의 계약은 7월에 끝나요.|The contract with the supplier ends in July.
+imię odbiorcy|Wpisz imię odbiorcy.|받는 사람 이름을 입력하세요.|Enter the recipient's name.
+dotrzeć do odbiorcy|Reklama musi dotrzeć do odbiorcy.|광고는 고객에게 닿아야 해요.|An advert has to reach its audience.
+przyjąć zlecenie|Możemy przyjąć zlecenie od przyszłego tygodnia.|다음 주부터 일을 맡을 수 있어요.|We can accept the job from next week.
+umowa zlecenie|Na lato dostałem umowę zlecenie.|여름 동안 위탁 계약을 받았어요.|I got a mandate contract for the summer.
+szukać nabywcy|Musimy szukać nabywcy na dom.|집을 살 사람을 찾아야 해요.|We need to look for a buyer for the house.
+nowy nabywca|Nowy nabywca przyjedzie jutro.|새 매수자가 내일 와요.|The new buyer is coming tomorrow.
+na sprzedaż|Ten dom jest na sprzedaż.|이 집은 팔려고 내놨어요.|This house is for sale.
+wzrost sprzedaży|Firma notuje wzrost sprzedaży.|회사의 판매가 늘고 있어요.|The company is seeing sales growth.
+zasób słów|Czytanie poszerza zasób słów.|독서는 어휘력을 늘려 줘요.|Reading widens your vocabulary.
+bogate zasoby|Kraj ma bogate zasoby węgla.|그 나라는 석탄 자원이 풍부해요.|The country has rich coal resources.
+cenny surowiec|Miedź to cenny surowiec.|구리는 귀중한 원자재예요.|Copper is a valuable raw material.
+import surowców|Import surowców podrożał.|원자재 수입이 비싸졌어요.|Raw material imports have become more expensive.
+elektrownia atomowa|Ma tam powstać elektrownia atomowa.|그곳에 원자력 발전소가 들어설 예정이에요.|A nuclear power plant is to be built there.
+budować elektrownię|Rząd planuje budować elektrownię.|정부가 발전소를 지으려 해요.|The government plans to build a power plant.
+emisja gazów|Emisja gazów musi spaść.|가스 배출이 줄어야 해요.|Gas emissions must fall.
+ograniczyć emisję|Chcemy ograniczyć emisję z transportu.|교통 부문 배출을 줄이고 싶어요.|We want to limit transport emissions.
+globalne ocieplenie|Globalne ocieplenie to fakt.|지구 온난화는 사실이에요.|Global warming is a fact.
+skutki ocieplenia|Skutki ocieplenia widać w górach.|온난화의 영향은 산에서 보여요.|The effects of warming show in the mountains.
+nadawać się do recyklingu|To opakowanie może nadawać się do recyklingu.|이 포장은 재활용할 수 있을지도 몰라요.|This packaging may be suitable for recycling.
+recykling odpadów|Recykling odpadów oszczędza surowce.|폐기물 재활용은 자원을 아껴요.|Recycling waste saves raw materials.
+wysypisko śmieci|Za miastem jest wysypisko śmieci.|도시 밖에 쓰레기 매립장이 있어요.|There is a rubbish dump outside town.
+trafić na wysypisko|Stary telewizor nie powinien trafić na wysypisko.|헌 TV가 매립장으로 가면 안 돼요.|An old TV shouldn't end up in a landfill.
+wyrządzić szkodę|Burza może wyrządzić dużą szkodę.|폭풍은 큰 피해를 줄 수 있어요.|A storm can cause great damage.
+naprawić szkody|Trzeba naprawić szkody po burzy.|폭풍 피해를 복구해야 해요.|The storm damage has to be repaired.
+ofiara wypadku|Ofiara wypadku jest w szpitalu.|사고 피해자는 병원에 있어요.|The accident victim is in hospital.
+pomagać ofiarom|Chcę pomagać ofiarom powodzi.|수재민을 돕고 싶어요.|I want to help flood victims.
+sprawca wypadku|Sprawca wypadku uciekł.|사고를 낸 사람은 도망쳤어요.|The person who caused the accident fled.
+zatrzymać sprawcę|Policji udało się zatrzymać sprawcę.|경찰이 범인을 붙잡았어요.|The police managed to catch the offender.
+prowadzić śledztwo|Prokuratura zaczęła prowadzić śledztwo.|검찰이 수사를 시작했어요.|The prosecutor's office started an investigation.
+w toku śledztwa|W toku śledztwa nie podajemy nazwisk.|수사 중이라 이름은 밝히지 않아요.|We don't give names while the investigation is ongoing.
+złożyć zeznanie|Świadek musi złożyć zeznanie.|증인은 진술해야 해요.|The witness has to testify.
+według zeznań|Według zeznań kierowca jechał szybko.|진술에 따르면 운전자는 과속했어요.|According to testimony, the driver was speeding.
+wynająć adwokata|Lepiej wynająć adwokata.|변호사를 선임하는 게 좋아요.|You'd better hire a lawyer.
+porada adwokata|Przyda się porada adwokata.|변호사의 조언이 도움이 될 거예요.|A lawyer's advice would help.
+decyzja sędziego|Decyzja sędziego jest ostateczna.|심판의 결정은 최종이에요.|The referee's decision is final.
+zwrócić się do sędziego|Możesz zwrócić się do sędziego o przerwę.|판사에게 휴정을 요청할 수 있어요.|You can ask the judge for a recess.
+trafić do więzienia|Za kradzież można trafić do więzienia.|절도로 감옥에 갈 수 있어요.|You can go to prison for theft.
+siedzieć w więzieniu|Nikt nie chce siedzieć w więzieniu.|감옥살이를 원하는 사람은 없어요.|Nobody wants to be in prison.
+głosować na kandydata|Chcę głosować na kandydata, który ma dobry program.|공약이 좋은 후보에게 투표하고 싶어요.|I want to vote for a candidate with a good programme.
+głosować za zmianą|Większość chce głosować za zmianą.|다수는 변화에 표를 던지려 해요.|Most people want to vote for change.
+kandydat na prezydenta|To nowy kandydat na prezydenta.|새 대통령 후보예요.|This is a new presidential candidate.
+poprzeć kandydata|Partia postanowiła poprzeć kandydata.|당은 그 후보를 지지하기로 했어요.|The party decided to back the candidate.
+wybory do samorządu|Wybory do samorządu są w kwietniu.|지방 선거는 4월에 있어요.|Local elections are in April.
+samorząd lokalny|Samorząd lokalny naprawia drogi.|지방 정부가 도로를 고쳐요.|The local government repairs the roads.
+ustawodawstwo unijne|Ustawodawstwo unijne chroni konsumentów.|유럽연합 법은 소비자를 보호해요.|EU legislation protects consumers.
+zmiany w ustawodawstwie|Zapowiadają zmiany w ustawodawstwie.|법 개정이 예고됐어요.|Changes in legislation have been announced.
+otrzymać obywatelstwo|Po kilku latach można otrzymać obywatelstwo.|몇 년 뒤에는 시민권을 받을 수 있어요.|After a few years you can receive citizenship.
+wniosek o obywatelstwo|Złożyłem wniosek o obywatelstwo.|시민권을 신청했어요.|I've applied for citizenship.
+integracja imigrantów|Integracja imigrantów wymaga czasu.|이민자 통합에는 시간이 필요해요.|Integrating immigrants takes time.
+przyjąć imigrantów|Miasto chce przyjąć imigrantów do pracy.|시는 일할 이민자를 받으려 해요.|The city wants to accept immigrants for work.
+opieka zdrowotna|Opieka zdrowotna jest tu dobra.|이곳은 의료 서비스가 좋아요.|Healthcare is good here.
+pod opieką lekarza|Pacjent jest pod opieką lekarza.|환자는 의사의 관리를 받고 있어요.|The patient is under a doctor's care.
+przejść na emeryturę|Tata chce przejść na emeryturę za rok.|아빠는 1년 뒤에 은퇴하고 싶어 해요.|Dad wants to retire in a year.
+wysokość emerytury|Wysokość emerytury zależy od stażu.|연금액은 근속 연수에 따라 달라요.|The pension amount depends on years worked.
+zasiłek dla bezrobotnych|Zasiłek dla bezrobotnych jest niski.|실업 급여는 적어요.|Unemployment benefit is low.
+pobierać zasiłek|Przez pół roku można pobierać zasiłek.|6개월 동안 수당을 받을 수 있어요.|You can draw the benefit for six months.
+przewlekłe schorzenie|To przewlekłe schorzenie wymaga leków.|이 만성 질환은 약이 필요해요.|This chronic condition needs medication.
+cierpieć na schorzenie|Mój dziadek zaczął cierpieć na schorzenie serca.|할아버지는 심장 질환을 앓기 시작했어요.|My grandfather began to suffer from a heart condition.
+pierwsze objawy|Pierwsze objawy pojawiły się w nocy.|첫 증상은 밤에 나타났어요.|The first symptoms appeared at night.
+objawy grypy|To typowe objawy grypy.|전형적인 독감 증상이에요.|These are typical flu symptoms.
+poddać się zabiegowi|Pacjent musi poddać się zabiegowi.|환자는 시술을 받아야 해요.|The patient has to undergo a procedure.
+prosty zabieg|To prosty zabieg, trwa kwadrans.|간단한 시술이라 15분이면 돼요.|It's a simple procedure, it takes fifteen minutes.
+dolegliwości żołądkowe|Mam dolegliwości żołądkowe po kolacji.|저녁 먹고 속이 안 좋아요.|I've had stomach trouble since dinner.
+skarżyć się na dolegliwości|Pacjenci zaczęli skarżyć się na dolegliwości.|환자들이 불편을 호소하기 시작했어요.|Patients began to complain of ailments.
+bujna wyobraźnia|Dzieci mają zwykle bujną wyobraźnię.|아이들은 대개 상상력이 풍부해요.|Children usually have a vivid imagination.
+brak wyobraźni|Zostawić psa w upale to brak wyobraźni.|더위에 개를 두고 가는 건 생각이 없는 거예요.|Leaving a dog in the heat shows a lack of imagination.
+twórczość poety|Na lekcji omawiamy twórczość poety.|수업에서 시인의 작품 세계를 다뤄요.|In class we discuss the poet's work.
+wpływ na twórczość|Wojna miała wielki wpływ na twórczość tego autora.|전쟁은 이 작가의 작품에 큰 영향을 줬어요.|The war had a great influence on this author's work.
+wybitne dzieło|To wybitne dzieło polskiej literatury.|폴란드 문학의 걸작이에요.|It is an outstanding work of Polish literature.
+autor dzieła|Autor dzieła jest nieznany.|작품의 작가는 알려지지 않았어요.|The author of the work is unknown.
+pełna widownia|W sobotę była pełna widownia.|토요일에는 객석이 꽉 찼어요.|The house was full on Saturday.
+siedzieć na widowni|Wolę siedzieć na widowni niż stać na scenie.|무대보다 객석에 앉는 게 좋아요.|I'd rather sit in the audience than stand on stage.
+nakład książki|Nakład książki szybko się wyczerpał.|책의 발행 부수가 금방 동났어요.|The print run of the book sold out fast.
+duży nakład pracy|Ogród to przyjemność, ale też duży nakład pracy.|정원은 즐거움이지만 손도 많이 가요.|A garden is a pleasure but also a lot of work.
+znane wydawnictwo|Wydaje ją znane wydawnictwo.|유명 출판사에서 책이 나와요.|A well-known publisher is bringing it out.
+pracować w wydawnictwie|Chciałbym pracować w wydawnictwie.|출판사에서 일하고 싶어요.|I'd like to work at a publishing house.
+szybkie łącze|Do pracy z domu potrzebne jest szybkie łącze.|재택근무에는 빠른 인터넷이 필요해요.|Working from home needs a fast connection.
+problemy z łączem|Mamy od rana problemy z łączem.|아침부터 인터넷 연결에 문제가 있어요.|We've had connection problems since morning.
+otworzyć w przeglądarce|Ten plik lepiej otworzyć w przeglądarce.|이 파일은 브라우저에서 여는 게 좋아요.|It's better to open this file in a browser.
+zaktualizować przeglądarkę|Trzeba zaktualizować przeglądarkę.|브라우저를 업데이트해야 해요.|You need to update the browser.
+nazwa użytkownika|Nazwa użytkownika jest już zajęta.|그 사용자 이름은 이미 있어요.|That username is already taken.
+dane użytkowników|Dane użytkowników są szyfrowane.|사용자 데이터는 암호화돼요.|User data is encrypted.
+zmienić ustawienia|Możesz zmienić ustawienia w każdej chwili.|설정은 언제든 바꿀 수 있어요.|You can change the settings at any time.
+ustawienia prywatności|Sprawdź ustawienia prywatności.|개인정보 설정을 확인해요.|Check your privacy settings.
+awaria prądu|W nocy była awaria prądu.|밤에 정전이 있었어요.|There was a power cut during the night.
+usunąć awarię|Elektryk przyjechał usunąć awarię.|전기 기사가 고장을 고치러 왔어요.|An electrician came to fix the fault.
+drobna usterka|To tylko drobna usterka.|사소한 고장일 뿐이에요.|It's only a minor fault.
+zgłosić usterkę|Chciałbym zgłosić usterkę w mieszkaniu.|집에 고장 난 곳을 신고하고 싶어요.|I'd like to report a fault in my flat.
+przełomowy wynalazek|Internet to przełomowy wynalazek.|인터넷은 획기적인 발명이에요.|The internet is a breakthrough invention.
+autor wynalazku|Autor wynalazku dostał nagrodę.|발명자가 상을 받았어요.|The inventor received a prize.
+zespół naukowców|Zespół naukowców bada ten problem.|과학자 팀이 그 문제를 연구해요.|A team of scientists is studying the problem.
+zostać naukowcem|Córka chce zostać naukowcem.|딸은 과학자가 되고 싶어 해요.|My daughter wants to be a scientist.
+studiować na uczelni|Chcę studiować na uczelni w Krakowie.|크라쿠프에 있는 대학에서 공부하고 싶어요.|I want to study at a university in Kraków.
+władze uczelni|Władze uczelni zmieniły zasady.|대학 당국이 규정을 바꿨어요.|The university authorities changed the rules.
+dostać stypendium|Udało jej się dostać stypendium.|그녀는 장학금을 받았어요.|She managed to get a scholarship.
+ubiegać się o stypendium|Możesz ubiegać się o stypendium do maja.|5월까지 장학금을 신청할 수 있어요.|You can apply for a scholarship until May.
+chodzić na wykłady|Lubię chodzić na wykłady z historii.|역사 강의 듣는 걸 좋아해요.|I like attending history lectures.
+temat wykładu|Jaki jest temat wykładu?|강의 주제가 뭐예요?|What is the topic of the lecture?
+wziąć udział w szkoleniu|Chcę wziąć udział w szkoleniu.|교육에 참가하고 싶어요.|I want to take part in the training.
+szkolenie dla pracowników|Jutro jest szkolenie dla pracowników.|내일 직원 교육이 있어요.|There is staff training tomorrow.
+podnosić kwalifikacje|Warto podnosić kwalifikacje.|자격을 높이는 건 가치 있어요.|It's worth improving your qualifications.
+brak kwalifikacji|Problemem jest brak kwalifikacji.|문제는 자격 부족이에요.|The problem is a lack of qualifications.
+proces rekrutacji|Proces rekrutacji trwa miesiąc.|채용 과정은 한 달 걸려요.|The recruitment process takes a month.
+prowadzić rekrutację|Firma zaczęła prowadzić rekrutację.|회사가 채용을 시작했어요.|The company has started recruiting.
+pracować na etacie|Wolę pracować na etacie.|정규직으로 일하는 게 좋아요.|I prefer salaried employment.
+pół etatu|Ona pracuje na pół etatu.|그녀는 반일제로 일해요.|She works half-time.
+rozmowa z przełożonym|Mam dziś rozmowę z przełożonym.|오늘 상사와 면담이 있어요.|I have a talk with my supervisor today.
+polecenie przełożonego|To było polecenie przełożonego.|상사의 지시였어요.|It was the supervisor's instruction.
+chwalić podwładnych|Dobry szef umie chwalić podwładnych.|좋은 상사는 부하 직원을 칭찬할 줄 알아요.|A good boss knows how to praise staff.
+szef i podwładny|Szef i podwładny powinni się szanować.|상사와 부하는 서로 존중해야 해요.|Boss and subordinate should respect each other.
+opóźniać decyzję|Nie chcę dłużej opóźniać decyzji.|결정을 더 미루고 싶지 않아요.|I don't want to delay the decision any longer.
+opóźniać lot|Mgła może opóźniać lot.|안개 때문에 비행이 늦어질 수 있어요.|Fog can delay a flight.
+przyspieszyć prace|Musimy przyspieszyć prace przed zimą.|겨울 전에 작업 속도를 높여야 해요.|We must speed up the work before winter.
+przyspieszyć kroku|Zaczęło padać, więc trzeba było przyspieszyć kroku.|비가 와서 걸음을 재촉해야 했어요.|It started raining, so we had to quicken our pace.
+ograniczyć koszty|Trzeba ograniczyć koszty.|비용을 줄여야 해요.|Costs have to be cut.
+ograniczyć prędkość|Przy szkole warto ograniczyć prędkość.|학교 근처에서는 속도를 줄여야 좋아요.|It's wise to reduce speed near a school.
+poszerzać wiedzę|Lubię poszerzać wiedzę o Polsce.|폴란드에 대한 지식을 넓히는 게 좋아요.|I like broadening my knowledge of Poland.
+poszerzać horyzonty|Podróże pomagają poszerzać horyzonty.|여행은 시야를 넓혀 줘요.|Travel helps broaden your horizons.
+przekształcić w park|Miasto chce ten plac przekształcić w park.|시는 그 광장을 공원으로 바꾸려 해요.|The city wants to turn the square into a park.
+przekształcić firmę|Właściciel chce przekształcić firmę w spółkę.|사장은 사업체를 회사 법인으로 바꾸려 해요.|The owner wants to turn the business into a company.
+odzyskać pieniądze|Udało mi się odzyskać pieniądze.|돈을 돌려받았어요.|I managed to get my money back.
+odzyskać zaufanie|Trudno odzyskać zaufanie.|신뢰를 되찾기는 어려워요.|It's hard to regain trust.
+przyznać rację|Muszę ci przyznać rację.|네 말이 맞다고 인정해야겠어요.|I have to admit you're right.
+przyznać nagrodę|Jury postanowiło przyznać nagrodę debiutantce.|심사위원단은 신인에게 상을 주기로 했어요.|The jury decided to award the prize to a newcomer.
+odrzucić propozycję|Musiałem odrzucić propozycję.|제안을 거절해야 했어요.|I had to turn down the offer.
+odrzucić wniosek|Urząd może odrzucić wniosek.|관청은 신청을 반려할 수 있어요.|The office may reject the application.
+zatwierdzić budżet|Sejm musi zatwierdzić budżet.|의회가 예산을 승인해야 해요.|Parliament has to approve the budget.
+zatwierdzić plan|Szef ma zatwierdzić plan do piątku.|상사가 금요일까지 계획을 승인해요.|The boss is to approve the plan by Friday.
+zawierać cukier|Ten sok może zawierać cukier.|이 주스에는 설탕이 들어 있을 수 있어요.|This juice may contain sugar.
+zawierać umowę|Warto zawierać umowę na piśmie.|계약은 서면으로 맺는 게 좋아요.|It's worth making a contract in writing.
+stanowić większość|Kobiety zaczynają stanowić większość na uczelni.|대학에서 여성이 다수를 차지하기 시작해요.|Women are becoming the majority at the university.
+stanowić problem|Hałas może stanowić problem.|소음이 문제가 될 수 있어요.|Noise can be a problem.
+spełniać wymagania|Kandydat musi spełniać wymagania.|지원자는 요건을 충족해야 해요.|A candidate must meet the requirements.
+spełniać normy|Zabawki muszą spełniać normy bezpieczeństwa.|장난감은 안전 기준을 충족해야 해요.|Toys must meet safety standards.
+ponosić koszty|Kto ma ponosić koszty naprawy?|수리비는 누가 부담해야 하나요?|Who is to bear the repair costs?
+ponosić winę|Nie chcę ponosić winy za cudze błędy.|남의 실수에 책임지고 싶지 않아요.|I don't want to take the blame for others' mistakes.
+podejmować decyzje|Nie lubię podejmować decyzji w pośpiechu.|서둘러 결정하는 건 싫어요.|I don't like making decisions in a hurry.
+podejmować ryzyko|Czasem warto podejmować ryzyko.|때로는 위험을 감수할 만해요.|Sometimes it's worth taking risks.
+wywoływać strach|Ciemność potrafi wywoływać strach.|어둠은 두려움을 일으키기도 해요.|Darkness can arouse fear.
+wywoływać dyskusję|Ten film zaczął wywoływać dyskusję.|그 영화는 논란을 일으키기 시작했어요.|The film began to spark discussion.
+odgrywać rolę|Dieta może odgrywać rolę w zdrowiu.|식단은 건강에 영향을 줄 수 있어요.|Diet can play a part in health.
+odgrywać scenę|Aktorzy będą odgrywać scenę z dramatu.|배우들이 희곡의 한 장면을 연기해요.|The actors will perform a scene from the play.
+nadużywać władzy|Urzędnikom nie wolno nadużywać władzy.|공무원은 권력을 남용하면 안 돼요.|Officials must not abuse power.
+nadużywać alkoholu|Nie należy nadużywać alkoholu.|술을 지나치게 마시면 안 돼요.|You shouldn't drink too much alcohol.
+zaopatrzenie sklepu|Zaopatrzenie sklepu przyjeżdża rano.|가게에 들일 물건은 아침에 와요.|The shop's supplies arrive in the morning.
+problemy z zaopatrzeniem|Zimą były problemy z zaopatrzeniem.|겨울에는 공급에 문제가 있었어요.|There were supply problems in winter.
+śliska nawierzchnia|Uwaga, śliska nawierzchnia!|조심하세요, 노면이 미끄러워요!|Caution, slippery surface!
+naprawa nawierzchni|Trwa naprawa nawierzchni.|도로 포장 보수 중이에요.|Road surface repairs are under way.
+lot z przesiadką|Wybrałem tańszy lot z przesiadką.|더 싼 경유 항공편을 골랐어요.|I chose a cheaper flight with a change.
+mieć przesiadkę|W Monachium będziemy mieć przesiadkę.|뮌헨에서 갈아타요.|We'll have a change in Munich.
+kupić bilet|Muszę kupić bilet przed podróżą.|여행 전에 표를 사야 해요.|I have to buy a ticket before the trip.
+szukać pracy|Od miesiąca próbuję szukać pracy przez internet.|한 달째 인터넷으로 일자리를 찾고 있어요.|I've been trying to look for a job online for a month.
+wracać do domu|Nie lubię wracać do domu po ciemku.|어두울 때 집에 돌아가는 건 싫어요.|I don't like going home in the dark.
