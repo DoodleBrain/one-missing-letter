@@ -4,6 +4,7 @@ import json, pathlib, re, sys
 d = pathlib.Path(__file__).parent
 sys.path.insert(0, str(d))
 from hangul import hangul
+from ipa import ipa
 import grammar
 from pron import pron
 root = d.parent
@@ -51,7 +52,7 @@ def read(lang):
 tpl = (d / 'template.html').read_text()
 for P in PAGES:
     ui, lang = P['ui'], P['lang']
-    data = {sec: {lv: [dict(k=r[0], a=r[1], h=hangul(lang, r[0]) if ui == 'ko' else '', m=r[2] if ui == 'ko' else r[3]) for r in rows] for lv, rows in lv_.items()} for sec, lv_ in read(lang).items()}
+    data = {sec: {lv: [dict(k=r[0], a=r[1], h=hangul(lang, r[0]) if ui == 'ko' else '', m=r[2] if ui == 'ko' else r[3], **({'i': ipa(r[0])} if lang == 'el' else {})) for r in rows] for lv, rows in lv_.items()} for sec, lv_ in read(lang).items()}
     links = ' · '.join([f'<a href="../{q["dir"]}/">{q["sub"]}</a>' for q in PAGES if q is not P] + [f'<a href="../">{"← 모든 언어" if ui == "ko" else "← All languages"}</a>'])
     rep = {'LANG': ui, 'TITLE': P['title'], 'DESC': P['desc'], 'URL': BASE + P['dir'] + '/', 'SUB': P['sub'],
            'SAVED': '이 기기에 저장돼요' if ui == 'ko' else 'Saved on this device',

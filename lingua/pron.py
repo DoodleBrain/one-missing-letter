@@ -1,5 +1,6 @@
 """Content of the Greek pronunciation tab (Korean UI). Grown by the scheduled runs; examples are word|reading|meaning."""
 from grammar import table
+from ipa import ipa
 
 ABC = 'Α α|알파|ㅏ;Β β|비따|ㅂ(v);Γ γ|가마|ㄱ·이(gh, y);Δ δ|델따|ㄷ(th, this);Ε ε|엡실론|ㅔ;Ζ ζ|지따|ㅈ(z);Η η|이따|ㅣ;Θ θ|씨따|ㅆ(th, think);Ι ι|이오따|ㅣ;Κ κ|까빠|ㄲ;Λ λ|람다|ㄹ(l);Μ μ|미|ㅁ;Ν ν|니|ㄴ;Ξ ξ|끄시|ㄱㅅ;Ο ο|오미끄론|ㅗ;Π π|삐|ㅃ;Ρ ρ|로|ㄹ(r);Σ σ ς|시그마|ㅅ;Τ τ|따프|ㄸ;Υ υ|입실론|ㅣ;Φ φ|피|ㅍ(f);Χ χ|히|ㅎ;Ψ ψ|프시|ㅍㅅ;Ω ω|오메가|ㅗ'
 
@@ -21,7 +22,12 @@ RULES = [
     ('단어가 이어질 때', 'τον, την 뒤에 π·τ·κ가 오면 b·d·g처럼 부드러워져요.', ['τον πατέρα|똠 바떼라|아버지를', 'στην Κρήτη|스띤 그리띠|크레타에']),
 ]
 
+def with_ipa(row):
+    word, hangul, meaning = row.split('|')
+    return f'{word}|/{ipa(word)}/|{hangul}|{meaning}'
+
+
 def pron():
     return ''.join(['<h2>알파벳</h2>', table(['글자', '이름', '소리'], ABC.split(';'))] +
-                   [f'<h2>{t}</h2><p>{d}</p>' + table(['단어', '읽기', '뜻'], ex) for t, d, ex in RULES] +
+                   [f'<h2>{t}</h2><p>{d}</p>' + table(['단어', '발음 기호', '한글', '뜻'], [with_ipa(e) for e in ex]) for t, d, ex in RULES] +
                    ['<p>한글 표기는 근사치이고 원어민 검수를 받지 않았어요.</p>'])
