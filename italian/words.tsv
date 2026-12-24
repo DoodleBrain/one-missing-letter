@@ -61,6 +61,16 @@ tempo|il|뗌뽀|시간; 날씨|time; weather|czas; pogoda
 grande||그란데|큰|big|duży
 piccolo||삑꼴로|작은|small|mały
 bello||벨로|예쁜, 멋진|beautiful|ładny
+nonno|il|논노|할아버지|grandfather|dziadek
+nonna|la|논나|할머니|grandmother|babcia
+figlio|il|필리오|아들|son|syn
+piazza|la|삐앗짜|광장|square|plac
+piatto|il|삐앗또|접시; 요리|plate; dish|talerz; danie
+forchetta|la|포르껫따|포크|fork|widelec
+coltello|il|꼴뗄로|칼|knife|nóż
+cucchiaio|il|꾹끼아이오|숟가락|spoon|łyżka
+camera|la|까메라|방, 침실|room; bedroom|pokój; sypialnia
+ombrello|l'|옴브렐로|우산|umbrella|parasol
 #3
 mangiare||만자레|먹다|to eat|jeść
 bere||베레|마시다|to drink|pić
@@ -92,6 +102,16 @@ trovare||뜨로바레|발견하다|to find|znaleźć
 prendere||쁘렌데레|잡다, 타다|to take|brać
 mettere||멧떼레|놓다|to put|kłaść
 piacere||삐아체레|마음에 들다|to be liked (I like)|podobać się
+arrivare||아르리바레|도착하다|to arrive|przybywać
+partire||빠르띠레|출발하다|to leave|wyjeżdżać
+uscire||우쉬레|나가다|to go out|wychodzić
+entrare||엔뜨라레|들어가다|to enter|wchodzić
+tornare||또르나레|돌아오다|to return|wracać
+vendere||벤데레|팔다|to sell|sprzedawać
+scegliere||셸리에레|고르다|to choose|wybierać
+dimenticare||디멘띠까레|잊다|to forget|zapominać
+ricordare||리꼬르다레|기억하다|to remember|pamiętać
+chiamare||끼아마레|부르다; 전화하다|to call|wołać; dzwonić
 #4
 viaggio|il|비앗조|여행|trip|podróż
 stazione|la|스따찌오네|역|station|stacja
@@ -123,6 +143,16 @@ pranzo|il|쁘란조|점심|lunch|obiad
 cena|la|체나|저녁 식사|dinner|kolacja
 bicchiere|il|빅끼에레|유리잔|glass|szklanka
 bottiglia|la|봇띨랴|병(容器)|bottle|butelka
+valigia|la|발리자|여행 가방|suitcase|walizka
+binario|il|비나리오|승강장, 선로|platform; track|peron; tor
+passaporto|il|빳사뽀르또|여권|passport|paszport
+bolletta|la|볼렛따|공과금 고지서|utility bill|rachunek (za media)
+affitto|l'|아핏또|집세, 임대료|rent|czynsz
+medico|il|메디꼬|의사|doctor|lekarz
+ricetta|la|리쳇따|처방전; 조리법|prescription; recipe|recepta; przepis
+orario|l'|오라리오|시간표|timetable|rozkład godzin
+sciopero|lo|쇼뻬로|파업|strike|strajk
+prenotazione|la|쁘레노따찌오네|예약|booking|rezerwacja
 #5
 salute|la|살루떼|건강|health|zdrowie
 pensiero|il|뻰시에로|생각|thought|myśl
