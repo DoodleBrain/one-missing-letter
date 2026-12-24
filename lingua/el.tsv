@@ -412,6 +412,56 @@
 κοντά||가까이|near
 μακριά||멀리|far
 αργά||늦게, 천천히|late, slowly
+άθλημα|το|스포츠|sport
+ποδόσφαιρο|το|축구|football
+κολύμβηση|η|수영|swimming
+πισίνα|η|수영장|swimming pool
+γυμναστήριο|το|헬스장|gym
+ομάδα|η|팀|team
+αγώνας|ο|경기|match
+μπάλα|η|공|ball
+ποδήλατο|το|자전거|bicycle
+χόμπι|το|취미|hobby
+άλογο|το|말|horse
+αγελάδα|η|암소|cow
+γουρούνι|το|돼지|pig
+πρόβατο|το|양|sheep
+κουνέλι|το|토끼|rabbit
+ποντίκι|το|쥐, 마우스|mouse
+αρκούδα|η|곰|bear
+λιοντάρι|το|사자|lion
+πάπια|η|오리|duck
+ζώο|το|동물|animal
+νοσοκόμα|η|간호사|nurse
+αστυνομικός|ο|경찰관|police officer
+πυροσβέστης|ο|소방관|firefighter
+μάγειρας|ο|요리사|cook
+σερβιτόρος|ο|종업원|waiter
+μηχανικός|ο|엔지니어, 정비사|engineer, mechanic
+δικηγόρος|ο|변호사|lawyer
+πωλητής|ο|판매원|salesperson
+κομμωτής|ο|미용사|hairdresser
+αγρότης|ο|농부|farmer
+μέλι|το|꿀|honey
+αλεύρι|το|밀가루|flour
+πιπέρι|το|후추|pepper
+γλυκό|το|단것, 후식|sweet, dessert
+παγωτό|το|아이스크림|ice cream
+μπισκότο|το|과자|biscuit
+πρωινό|το|아침 식사|breakfast
+μεσημεριανό|το|점심 식사|lunch
+βραδινό|το|저녁 식사|dinner
+κολυμπάω||수영하다|to swim
+χορεύω||춤추다|to dance
+τραγουδάω||노래하다|to sing
+ζωγραφίζω||그림을 그리다|to draw, paint
+ξεκουράζομαι||쉬다|to rest
+ετοιμάζω||준비하다|to prepare
+διαλέγω||고르다|to choose
+δοκιμάζω||맛보다, 입어 보다|to try
+οδηγώ||운전하다|to drive
+περιμένω||기다리다|to wait
+βοηθάω||돕다|to help
 #P A2
 κάνω κράτηση||예약해요|I make a booking
 έλεγχος διαβατηρίων||여권 검사|passport control
@@ -423,6 +473,11 @@
 βάζω πλυντήριο||세탁기를 돌려요|I do the washing
 στο χωριό||마을에서|in the village
 κάνει ζέστη||날씨가 더워요|it is hot
+παίζω ποδόσφαιρο||축구를 해요|I play football
+πάω με το ποδήλατο||자전거로 가요|I go by bicycle
+για γλυκό||후식으로|for dessert
+χοιρινό κρέας||돼지고기|pork
+πάω για κολύμπι||수영하러 가요|I go swimming
 #S A2
 Θέλω να κλείσω ένα ήσυχο δωμάτιο.||조용한 방을 예약하고 싶어요.|I want to book a quiet room.
 Η συνάντηση αρχίζει στις δέκα.||회의는 10시에 시작해요.|The meeting begins at ten.
@@ -430,3 +485,6 @@
 Ξέχασα τον κωδικό μου.||비밀번호를 잊었어요.|I forgot my password.
 Πάντα καθαρίζω την κουζίνα το βράδυ.||저는 항상 저녁에 부엌을 청소해요.|I always clean the kitchen in the evening.
 Μπορώ να κάνω μια ερώτηση;||질문해도 될까요?|May I ask a question?
+Το Σάββατο παίζω ποδόσφαιρο με την ομάδα μου.||토요일에 팀과 축구를 해요.|On Saturday I play football with my team.
+Μετά το βραδινό ξεκουράζομαι στον καναπέ.||저녁을 먹은 뒤 소파에서 쉬어요.|After dinner I rest on the sofa.
+Η νοσοκόμα δουλεύει στο νοσοκομείο.||간호사는 병원에서 일해요.|The nurse works in the hospital.
