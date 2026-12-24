@@ -718,3 +718,6 @@ problemy z zaopatrzeniem|Zimą były problemy z zaopatrzeniem.|겨울에는 공�
 naprawa nawierzchni|Trwa naprawa nawierzchni.|도로 포장 보수 중이에요.|Road surface repairs are under way.
 lot z przesiadką|Wybrałem tańszy lot z przesiadką.|더 싼 경유 항공편을 골랐어요.|I chose a cheaper flight with a change.
 mieć przesiadkę|W Monachium będziemy mieć przesiadkę.|뮌헨에서 갈아타요.|We'll have a change in Munich.
+kupić bilet|Muszę kupić bilet przed podróżą.|여행 전에 표를 사야 해요.|I have to buy a ticket before the trip.
+szukać pracy|Od miesiąca próbuję szukać pracy przez internet.|한 달째 인터넷으로 일자리를 찾고 있어요.|I've been trying to look for a job online for a month.
+wracać do domu|Nie lubię wracać do domu po ciemku.|어두울 때 집에 돌아가는 건 싫어요.|I don't like going home in the dark.
