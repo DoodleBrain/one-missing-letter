@@ -4,7 +4,7 @@
    One file shared by every language-pair page.
    Each page loads it with: <script src="voc.js" data-site="<pair-id>" defer></script>
    - If CONFIG.endpoint is set (e.g. Web3Forms), feedback is POSTed there as JSON.
-   - If FORM.url is set, the button opens the pre-filled Tally form (no account needed).
+   - If FORM.url is set, the button opens the pre-filled Google Form (no account needed).
    - Otherwise the button opens a pre-filled GitHub issue (visitor needs a GitHub account).
    Never put personal e-mail addresses in this file. */
 (()=>{
@@ -19,8 +19,8 @@ const KO=site==='home'?document.documentElement.dataset.l==='ko':/^ko/i.test(nav
 const L=(ko,en)=>KO?ko:en;
 // Paste a Web3Forms access key (a public form key, not a secret) to receive feedback without a GitHub account.
 const KEY='';
-// Tally form: public address and the names of its hidden fields. Not secrets.
-const FORM=window.VOC_FORM||{url:'https://tally.so/r/Ge0j8Q',type:'type',page:'page',message:'message',contact:'contact'};
+// Google Form: public address and the entry number of each question. Not secrets.
+const FORM=window.VOC_FORM||{url:'https://docs.google.com/forms/d/e/1FAIpQLSciu1d8LlvhD1LoE990cF1vU8vR4Dplbt2MNc5igEDWpw_54w/viewform',type:'entry.395260070',page:'entry.1291062302',message:'entry.1145146790',contact:'entry.336767116'};
 const CONFIG={endpoint:KEY?'https://api.web3forms.com/submit':'',accessKey:KEY,repo:'doodlebrain/one-missing-letter'};
 const TYPES=[['praise','Praise'],['suggestion','Suggestion'],['complaint','Complaint'],['bug','Bug / error'],['content','Wrong word / meaning'],['other','Other']];
 const css=`#voc-b{position:absolute;${site==='home'?'left':'right'}:12px;top:${site==='home'?14:6}px;z-index:5;background:var(--ink,#111);color:var(--bg,#fff);border:0;border-radius:999px;padding:10px 16px;font:600 14px system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 8px #0004}
@@ -74,7 +74,7 @@ $('#voc-f').addEventListener('submit',async e=>{
     }catch{$('#voc-m').textContent=L('보내지 못했어요. 잠시 후 다시 시도해 주세요.','Could not send. Please try again later.')}
   }else if(FORM.url){
     // long texts would make the address too long for some phones
-    const q=new URLSearchParams(),put=(k,v)=>{if(FORM[k]&&v)q.set(FORM[k],v)};
+    const q=new URLSearchParams({usp:'pp_url'}),put=(k,v)=>{if(FORM[k]&&v)q.set(FORM[k],v)};
     put('type',type+(stars?` ${stars}/5`:''));put('page',`${site} ${location.pathname}`);put('message',msg.slice(0,1200));put('contact',contact);
     localStorage.setItem('voc-last',Date.now());window.open(FORM.url+'?'+q,'_blank','noopener');
     $('#voc-m').textContent=L('설문지가 열렸어요. 거기서 "제출"을 눌러야 전송돼요.','The form opened. Press "Submit" there to send.');
