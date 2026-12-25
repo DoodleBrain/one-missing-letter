@@ -49,4 +49,15 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
   const lost=['log','slog'].flatMap(k=>Object.entries(want[k]).filter(([w,v])=>!got[k][w]||['l','n','ok','last','due'].some(f=>v[f]!==undefined&&got[k][w][f]!==v[f])).map(([w])=>w));
   const ok=!lost.length&&got.lv===want.lv&&!errs.length;console.log(ok?'PASS':'FAIL',name,ok?'':JSON.stringify({lost,lv:got.lv,errs}));if(!ok)fail++}
  catch(e){fail++;console.log('FAIL',name,e.message)}}
+// mock test: it reads its questions from the study app, so it needs a web server
+{const http=require('http'),fs=require('fs');
+ const srv=http.createServer((q,r)=>{let f=path.join(root,q.url.split('?')[0]);if(f.endsWith('/'))f+='index.html';fs.readFile(f,(e,d)=>{if(e){r.statusCode=404;return r.end()}r.setHeader('content-type',f.endsWith('.js')?'text/javascript':f.endsWith('.html')?'text/html; charset=utf-8':'application/octet-stream');r.end(d)})});
+ await new Promise(ok=>srv.listen(0,ok));
+ const p=await (await b.newContext({serviceWorkers:'block'})).newPage();const errs=[];
+ p.on('pageerror',e=>errs.push(e.message));await p.route('https://gc.zgo.at/**',r=>r.abort());
+ try{await p.goto(`http://localhost:${srv.address().port}/mock-test/`);await p.waitForSelector('[data-ver="1"]',{timeout:8000});
+  const bad=await p.evaluate(()=>{const out=[];for(const l of ['A1','A2','B1','B2','C1','C2'])for(let v=0;v<=15;v++){const q=__mock.build(l,'all',v);if(q.length!==50||q.some(x=>new Set(x.o).size!==4||!x.o.includes(x.a)))out.push(l+v)}return out});
+  const ok=!bad.length&&!errs.length;console.log(ok?'PASS':'FAIL','mock-test',ok?'':JSON.stringify({bad,errs}));if(!ok)fail++}
+ catch(e){fail++;console.log('FAIL mock-test',e.message,errs.join(' | '))}
+ srv.close()}
 await b.close();process.exit(fail?1:0)})();

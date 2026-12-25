@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Vocabulary: Mock Test · 폴란드어 모의고사</title>
+<meta name="description" content="Polish mock tests A1–C2: words, phrases, sentences, cases and listening, linked with your One Missing Letter study record.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+:root{--ink:#1b1417;--bg:#fff;--soft:#f4eded;--red:#dc143c;--ok:#157347;--line:#bbb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:520px;margin:0 auto;padding:64px 14px 40px}
+h1{font-size:22px;margin:0 0 10px}h1 small{display:block;font-size:13px;color:#555}
+h2{font-size:17px;margin:18px 0 8px}
+button,select{font:inherit;min-height:48px;border-radius:12px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);padding:0 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.go{background:var(--red);border-color:var(--red);color:#fff;font-weight:700;width:100%}
+.card{background:var(--soft);border-radius:14px;padding:14px;margin:10px 0}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.ver{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.ver button{padding:4px 0;line-height:1.2}.ver small{display:block;font-size:11px}
+.q{font-size:20px;font-weight:700;margin:6px 0 2px}.q mark{background:#ffe08a}
+.opts{display:flex;flex-direction:column;gap:8px;margin:12px 0}
+.opts button{text-align:left;padding:8px 14px;border-color:var(--line)}
+.opts button[aria-pressed=true]{border-color:var(--ink)}
+.bar{height:8px;background:var(--soft);border-radius:4px}.bar i{display:block;height:100%;background:var(--red);border-radius:4px}
+.note{font-size:13px;color:#555}
+.wrong{border-left:4px solid var(--red)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+</style>
+</head>
+<body>
+<main id="app"><p>…</p></main>
+<script src="../srs.js"></script>
+<script src="../voc.js" data-site="mock-test"></script>
+<script>
+{
+const OML='wordgap-pl-en', MINE='yv-mock';
+const read=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return {}}};
+const rec=()=>read(OML);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let ui=new URLSearchParams(location.search).get('ui')||read(MINE).ui||rec().ui||((navigator.language||'').startsWith('ko')?'ko':'en');
+if(ui!=='ko')ui='en';
+const ko=()=>ui==='ko', tr=(k,e)=>ko()?k:e;
+const SECTIONS=['w','p','s','c','l'], SNAME={w:['단어','Words'],p:['구문','Phrases'],s:['문장','Sentences'],c:['격변화','Cases'],l:['듣기','Listening']};
+const sname=k=>SNAME[k][ko()?0:1];
+const CASE={G:['Dopełniacz','생격','genitive'],D:['Celownik','여격','dative'],A:['Biernik','대격','accusative'],I:['Narzędnik','조격','instrumental'],L:['Miejscownik','전치격','locative'],V:['Wołacz','호격','vocative'],N:['Mianownik','주격','nominative']};
+const cname=c=>`${CASE[c][0]} · ${CASE[c][ko()?1:2]}`;
+let D,LVS,view='home',lv,sec='all',test;
+
+// ---- data: read straight from the study app, so new words appear here too
+async function load(){
+  const page=await (await fetch('../polish/index.html')).text();
+  const get=n=>{const m=page.match(new RegExp('^const '+n+'=(.*?);?$','m'));if(!m)throw new Error(n);return JSON.parse(m[1])};
+  const d={};for(const n of ['LV','PHR','SENT','CASES','EX','TALK'])d[n]=get(n);
+  for(const s of d.TALK)for(const [who,pl,k,e] of s.l){const l=s.id==='save'?'A2':'B1';if(who==='M')d.SENT[l].push([pl,e,k])}
+  return d;
+}
+// ---- fixed versions: the same level, section and number always give the same test
+const rng=seed=>{let a=2166136261;for(const c of seed)a=Math.imul(a^c.charCodeAt(0),16777619);return ()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t^=t+Math.imul(t^t>>>7,61|t);return((t^t>>>14)>>>0)/4294967296}};
+const shuffle=(a,r)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const uniq=(list,key)=>{const s=new Set();return list.filter(x=>!s.has(key(x))&&s.add(key(x)))};
+const phrases=l=>uniq(D.LV[l].flatMap(([w])=>(D.PHR[w]||[]).map(([pl,en,k])=>({pl,en,ko:k,head:w}))),x=>x.pl);
+const words=l=>D.LV[l].map(([pl,en,k])=>({pl,en,ko:k}));
+const sentences=l=>uniq([...D.SENT[l].map(([pl,en,k])=>({pl,en,ko:k})),...phrases(l).filter(p=>D.EX[p.pl]).map(p=>{const [pl,k,en]=D.EX[p.pl];return {pl,en,ko:k}})],x=>x.pl);
+const casesOf=l=>phrases(l).flatMap(p=>(D.CASES[p.pl]||[]).filter(e=>e[2]!=='N'&&CASE[e[2]]).slice(0,1).map(e=>({...p,form:e[0],base:e[1],c:e[2],gov:e[4]||''})));
+const mean=x=>ko()?x.ko:x.en;
+
+// four options: the answer and three different others
+function options(right,others,r){
+  const out=[right];for(const o of shuffle(others,r)){if(out.length>3)break;if(!out.includes(o))out.push(o)}
+  return shuffle(out,r);
+}
+const UNITS=['zero','jeden','dwa','trzy','cztery','pięć','sześć','siedem','osiem','dziewięć','dziesięć','jedenaście','dwanaście','trzynaście','czternaście','piętnaście','szesnaście','siedemnaście','osiemnaście','dziewiętnaście'];
+const TENS=['','','dwadzieścia','trzydzieści','czterdzieści','pięćdziesiąt','sześćdziesiąt','siedemdziesiąt','osiemdziesiąt','dziewięćdziesiąt'];
+const HUNDREDS=['','sto','dwieście','trzysta','czterysta','pięćset','sześćset','siedemset','osiemset','dziewięćset'];
+const numPl=n=>[HUNDREDS[Math.floor(n/100)],n%100<20?(n%100?UNITS[n%100]:''):TENS[Math.floor(n%100/10)],n%100>=20&&n%10?UNITS[n%10]:''].filter(Boolean).join(' ');
+const HOURS={8:'ósma',9:'dziewiąta',10:'dziesiąta',11:'jedenasta',12:'dwunasta',13:'trzynasta',14:'czternasta',15:'piętnasta',16:'szesnasta',17:'siedemnasta',18:'osiemnasta',19:'dziewiętnasta'};
+function numberQ(kind,r){
+  const int=(a,b)=>a+Math.floor(r()*(b-a+1));
+  if(kind==='price'){
+    const n=int(12,480),u=n%10>=2&&n%10<=4&&!(n%100>=12&&n%100<=14)?'złote':'złotych',right=n+' zł';
+    const near=[n+10,n-10,n+1,n%10+Math.floor(n/10)*10+(n%100<20?40:-n%100+n%100),n+100,n+5].filter(x=>x>0&&x!==n).map(x=>x+' zł');
+    return {say:numPl(n)+' '+u,a:right,o:options(right,near,r)};
+  }
+  const h=int(9,18),m=[0,15,20,30,45,50][int(0,5)],f=(a,b)=>a+':'+String(b).padStart(2,'0'),right=f(h,m);
+  return {say:HOURS[h]+(m?' '+numPl(m):''),a:right,o:options(right,[f(h+1,m),f(h-1,m),f(h,(m+15)%60),f(h,m===50?15:50),f(h+2,m)],r)};
+}
+function build(level,section,ver){
+  const mine=ver===0,r0=rec(),log=r0.log||{},slog=r0.slog||{};
+  // ten items: version n takes the n-th block of a fixed shuffle; "mine" puts studied items first
+  const take=(pool,k,n=10,studied)=>{
+    if(mine){const all=shuffle(pool,Math.random);return [...all.filter(studied),...all.filter(x=>!studied(x))].slice(0,n)}
+    const s=shuffle(pool,rng(level+k));return Array.from({length:Math.min(n,s.length)},(_,i)=>s[((ver-1)*n+i)%s.length]);
+  };
+  const seen=x=>slog[x.pl];
+  const r=rng(level+section+ver+(mine?Math.random():''));
+  // "mine": everything studied at any level, filled up from the chosen level only
+  const all=(l,studied)=>mine?uniq([...LVS.flatMap(l).filter(studied),...l(level)],x=>x.pl):l(level);
+  const out=[];
+  for(const k of section==='all'?SECTIONS:[section]){
+    if(k==='w'){const done=x=>log[x.pl]?.done,pool=all(words,done);take(pool,k,10,done).forEach((x,i)=>{
+      const toPl=i%2===1,right=toPl?x.pl:mean(x);
+      out.push({k,word:x.pl,q:esc(toPl?mean(x):x.pl),hint:toPl?tr('폴란드어로는?','In Polish?'):tr('무슨 뜻?','What does it mean?'),a:right,o:options(right,pool.map(y=>toPl?y.pl:mean(y)),r),why:`${x.pl} = ${mean(x)}`})})}
+    if(k==='p'){const pool=all(phrases,seen);take(pool,k,10,seen).forEach(x=>{
+      const sib=shuffle(pool.filter(y=>y.head===x.head&&y.pl!==x.pl),r).slice(0,1).map(y=>y.pl);
+      const o=shuffle(uniq([x.pl,...sib,...options(x.pl,pool.map(y=>y.pl),r).filter(y=>y!==x.pl)],y=>y).slice(0,4),r);
+      out.push({k,q:esc(mean(x)),hint:tr('폴란드어 구문을 고르세요','Pick the Polish phrase'),a:x.pl,o,why:`${x.pl} = ${mean(x)}`})})}
+    if(k==='s'){const pool=all(sentences,seen);take(pool,k,10,seen).forEach(x=>
+      out.push({k,q:esc(mean(x)),hint:tr('입으로 먼저 말해 보고 고르세요','Say it first, then pick'),a:x.pl,o:options(x.pl,pool.map(y=>y.pl),r),why:`${x.pl} = ${mean(x)}`}))}
+    if(k==='c'){const pool=all(casesOf,seen);take(pool,k,10,seen).forEach(x=>
+      out.push({k,q:x.pl.split(' ').map(t=>t===x.form?`<mark>${esc(t)}</mark>`:esc(t)).join(' '),hint:`${esc(mean(x))} — ${tr('표시한 단어는 몇 격?','Which case is the marked word?')}`,a:cname(x.c),o:options(cname(x.c),['G','D','A','I','L'].map(cname),r),why:`${x.form} ← ${x.base} · ${cname(x.c)}${x.gov&&x.gov!=='q'?' ('+x.gov+')':''}`}))}
+    if(k==='l'){const pool=uniq([...all(sentences,seen),...all(phrases,seen)],x=>x.pl);take(pool,k,7,seen).forEach(x=>
+      out.push({k,say:x.pl,q:'🔊',hint:tr('들은 말의 뜻은?','What did you hear?'),a:mean(x),o:options(mean(x),pool.map(mean),r),why:`${x.pl} = ${mean(x)}`}));
+      for(const kind of ['price','time','price']){const n=numberQ(kind,r);out.push({k,...n,q:'🔊',hint:kind==='price'?tr('얼마라고 했나요?','What price?'):tr('몇 시라고 했나요?','What time?'),why:`${n.say} = ${n.a}`})}}
+  }
+  return out;
+}
+function speak(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='pl-PL';u.rate=.95;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+
+// ---- screens
+const app=document.getElementById('app');
+const head=()=>`<div class="top"><h1><small>Your Vocabulary:</small>Mock Test · ${tr('폴란드어 모의고사','Polish mock test')}</h1><button id="ui">${tr('English','한국어')}</button></div>`;
+const key=(l,s,v)=>l+'.'+s+'.'+v;
+function home(){
+  const r0=rec(),nw=Object.values(r0.log||{}).filter(x=>x.done).length,ns=Object.keys(r0.slog||{}).length,best=read(MINE).best||{};
+  app.innerHTML=head()+`<div class="card">${nw||ns?`🔗 <b>${tr('OML 기록 연동됨','Linked with your OML record')}</b><br>${tr(`공부한 단어 ${nw} · 구문/문장 ${ns} · 현재 레벨 ${esc(r0.lv||'A1')}`,`Words ${nw} · phrases/sentences ${ns} · level ${esc(r0.lv||'A1')}`)}`:`${tr('이 브라우저에 OML 공부 기록이 없어요. 기록이 있으면 자동으로 연동돼요.','No OML study record in this browser yet. It links automatically once there is one.')} <a href="../polish/">One Missing Letter →</a>`}</div>
+  <h2>${tr('레벨','Level')}</h2><div class="row">${LVS.map(l=>`<button data-lv="${l}" aria-pressed="${l===lv}">${l}</button>`).join('')}</div>
+  <h2>${tr('항목','Section')}</h2><div class="row">${['all',...SECTIONS].map(s=>`<button data-sec="${s}" aria-pressed="${s===sec}">${s==='all'?tr('전체 50문제','All 50'):sname(s)+' 10'}</button>`).join('')}</div>
+  <h2>${tr('모의고사 1~15회','Tests 1–15')}</h2><div class="ver">${Array.from({length:15},(_,i)=>`<button data-ver="${i+1}">${i+1}${tr('회','')}<small>${best[key(lv,sec,i+1)]!=null?best[key(lv,sec,i+1)]+'%':'—'}</small></button>`).join('')}</div>
+  ${nw>=10?`<p><button class="go" data-ver="0">${tr('내가 공부한 것으로 시험 보기','Test me on what I studied')}</button></p>`:''}
+  <p class="note">${tr('A1·B1·C1·C2는 문장 수가 아직 적어 회차마다 문장 문제가 겹쳐요.','A1, B1, C1 and C2 have few sentences so far, so sentence questions repeat between tests.')}</p>`;
+}
+function ask(){
+  const t=test,q=t.qs[t.i];
+  app.innerHTML=`<div class="top"><button data-home>✕ ${tr('그만','Quit')}</button><span>${t.i+1} / ${t.qs.length} · ${sname(q.k)}</span></div><div class="bar"><i style="width:${t.i/t.qs.length*100}%"></i></div>
+  <p class="note">${q.hint}</p><p class="q">${q.q}</p>${q.say?`<button data-play>🔊 ${tr('다시 듣기','Play again')}</button>`:''}
+  <div class="opts">${q.o.map((o,j)=>`<button data-opt="${j}" aria-pressed="${t.pick===j}">${esc(o)}</button>`).join('')}</div>
+  <button class="go" data-next${t.pick==null?' disabled style="opacity:.4"':''}>${t.i+1<t.qs.length?tr('다음','Next'):tr('채점하기','Finish')}</button>`;
+}
+function finish(){
+  const t=test,right=t.ans.filter(Boolean).length,pct=Math.round(right/t.qs.length*100);
+  // send missed words that were already studied back into the OML review queue
+  const r0=rec();let back=0;
+  t.qs.forEach((q,i)=>{const e=!t.ans[i]&&q.word&&r0.log?.[q.word];if(e&&e.done){e.due=Date.now()-1;e.box=0;back++}});
+  if(back)try{localStorage.setItem(OML,JSON.stringify(r0))}catch(e){}
+  if(t.ver){const m=read(MINE);m.best=m.best||{};const k=key(t.lv,t.sec,t.ver);m.best[k]=Math.max(m.best[k]||0,pct);localStorage.setItem(MINE,JSON.stringify(m))}
+  const per=SECTIONS.filter(s=>t.qs.some(q=>q.k===s)).map(s=>{const ix=t.qs.map((q,i)=>q.k===s?i:-1).filter(i=>i>=0);return `${sname(s)} ${ix.filter(i=>t.ans[i]).length}/${ix.length}`});
+  app.innerHTML=head()+`<div class="card"><p class="q">${right} / ${t.qs.length} (${pct}%)</p><p>${per.join(' · ')}</p>${back?`<p>🔁 ${tr(`틀린 단어 ${back}개를 OML이 곧 다시 물어봐요.`,`OML will ask ${back} missed words again soon.`)}</p>`:''}</div>
+  <button class="go" data-home>${tr('처음으로','Back')}</button><h2>${tr('틀린 문제','Missed')}</h2>`+
+  (t.qs.map((q,i)=>t.ans[i]?'':`<div class="card wrong"><p class="note">${sname(q.k)} · ${q.hint}</p><p><b>${q.say?esc(q.say):q.q}</b></p><p>✗ ${esc(t.mine[i])}<br>✓ <b>${esc(q.a)}</b></p><p>💡 ${esc(q.why)}</p></div>`).join('')||`<p>${tr('모두 맞혔어요.','All correct.')}</p>`);
+  scrollTo(0,0);
+}
+app.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(b.id==='ui'){ui=ko()?'en':'ko';const m=read(MINE);m.ui=ui;localStorage.setItem(MINE,JSON.stringify(m));document.documentElement.lang=ui;home()}
+  else if(d.lv){lv=d.lv;home()}
+  else if(d.sec){sec=d.sec;home()}
+  else if(d.ver!=null){const ver=+d.ver;test={lv,sec,ver,qs:build(lv,sec,ver),i:0,pick:null,ans:[],mine:[]};if(test.qs.length){ask();scrollTo(0,0);if(test.qs[0].say)speak(test.qs[0].say)}}
+  else if('home' in d){test=null;home()}
+  else if('play' in d)speak(test.qs[test.i].say);
+  else if(d.opt!=null){test.pick=+d.opt;ask()}
+  else if('next' in d&&test.pick!=null){const q=test.qs[test.i];test.mine[test.i]=q.o[test.pick];test.ans[test.i]=q.o[test.pick]===q.a;test.pick=null;
+    if(++test.i>=test.qs.length)finish();else{ask();scrollTo(0,0);if(test.qs[test.i].say)speak(test.qs[test.i].say)}}
+});
+document.documentElement.lang=ui;
+load().then(d=>{D=d;LVS=Object.keys(d.LV);lv=LVS.includes(rec().lv)?rec().lv:'A1';home()})
+  .catch(()=>{app.innerHTML=head()+`<p>${tr('문제 데이터를 불러오지 못했어요. 인터넷 연결을 확인하고 새로고침해 주세요.','Could not load the questions. Check the connection and reload.')}</p>`});
+window.__mock={build:(...a)=>build(...a),get test(){return test}};
+}
+</script>
+</body>
+</html>
