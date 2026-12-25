@@ -33,3 +33,11 @@ No text by 20th-21st century popes or cardinals is used.
 ## Korean and Polish
 All meanings and titles are plain translations written by AI for this app, not from any published Bible
 or prayer book. **Not reviewed by a native speaker.** They may differ from familiar church wording.
+
+## Checks
+- `python3 verify.py`: every entry (321) is compared with the cited verse again; also quote marks and ko/pl fields.
+- `node test.js`: plays all four tabs. In the app, "원문 전체 / Źródła" lists every entry with its full verse.
+- Not checked: the JSON copy against the eBible.org original; translations by a native speaker.
+- Wrong-letter choices that would spell another word found in the downloaded WEB books are not offered;
+  a letter that spells a word outside those books can still appear (the meaning is shown as a hint).
+- Share file: `python3 bundle.py out.html`.
