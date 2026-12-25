@@ -40,8 +40,10 @@ const GROUPS=['aeo','aei','eiy','ou','uoa','bdp','pqg','mnh','nru','ckg','cse','
 const $=id=>document.getElementById(id);
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const day=(add=0)=>{const x=new Date();return new Date(x.getFullYear(),x.getMonth(),x.getDate()+add).getTime()};
-let S={lv:1,seen:{},mode:'w',ui:{ko:'ko',pl:'pl'}[(navigator.language||'').slice(0,2)]||'en',rep:3,adv:0,log:{}},cur=null,autoT=null,waitT=null;
+let S={lv:1,seen:{},mode:'w',ui:{ko:'ko',pl:'pl'}[(navigator.language||'').slice(0,2)]||'en',rep:1,adv:0,log:{}},cur=null,autoT=null,waitT=null;
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
+// one blank per word is the default, as in the Korean games (applied once to saved settings)
+if(!S.r1){S.rep=1;S.r1=1}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const id=x=>(kr()?'kr:':'')+S.mode+':'+x.k,isDue=e=>!!e&&e.due<=Date.now(),isL=c=>/[a-z]/.test(c);
 // a word comes back after 2, 3, 7, 14, 30, 60 days; a mistake sends it back to 2; early practice keeps the date
@@ -71,9 +73,8 @@ function steps(item){
   const at=[...item.k].flatMap((c,i)=>holesAt(item.k,i));let bag=[];
   return Array.from({length:S.rep},()=>{if(!bag.length)bag=shuf(at);return {...bag.pop(),text:item.k,part:item}});
 }
-// three levels per tab, by length (shortest first)
-const size=x=>x.parts?x.parts.reduce((n,p)=>n+p.k.length,0):x.k.length;
-const levelOf=all=>[...all].sort((a,b)=>size(a)-size(b)).filter((x,i)=>Math.floor(i*3/all.length)===S.lv-1);
+// three levels per tab, by the difficulty estimate from build.py
+const levelOf=all=>[...all].sort((a,b)=>a.d-b.d).filter((x,i)=>Math.floor(i*3/all.length)===S.lv-1);
 const X={
  ko:{level:'{n}단계',sub:'영어 · 한국어 사용자용',today:'오늘 {n} / 10',orig:'원문',home:'⌂ 메인',nat:'1. 사용 언어',tgt:'2. 배울 언어',target:'영어',desc:'단어 · 구문 · 문장 · 기도문 · 3단계',begin:'시작 →',tag:'빠진 글자 하나씩, 성경으로 언어를 배워요.',cont:'이어하기',how:'이렇게 해요',steps:['글자 하나가 빠진 단어나 문장이 나와요.','빠진 글자를 골라요. 단어는 여러 번 연속으로 나와요.','다 풀면 뜻과 성경 원문을 보여줘요.'],know:'알아 두세요',facts:['가입 없이 쓰고, 진행 상황은 이 기기에만 저장돼요.','영어 본문은 World English Bible(퍼블릭 도메인)이에요.','한국어·폴란드어 번역은 AI가 했고 원어민 감수를 받지 않았어요.']},
  en:{level:'Level {n}',sub:'Korean · for English speakers',today:'Today {n} / 10',orig:'Texts',home:'⌂ Home',nat:'1. I speak',tgt:'2. I want to learn',target:'Korean',desc:'Words · phrases · sentences · prayers · 3 levels',begin:'Start →',tag:'Learn a language from the Bible, one missing letter at a time.',cont:'Continue',how:'How it works',steps:['A word or sentence appears with one letter missing.','Pick the missing letter. A word comes several times in a row.','Then you see the meaning and the source verse.'],know:'Good to know',facts:['No sign-up. Progress is saved only on this device.','The English is the World English Bible (public domain).','The Korean and Polish translations are by AI and not reviewed by a native speaker.']},
@@ -107,9 +108,12 @@ function pick(){
   cur={item,steps:steps(item),round:0,ok:0,picked:null,opts:null,fin:false,review:isDue(S.log[id(item)])};render();
 }
 const bare=t=>t.replace(/[“”‘’ ]/g,'');
+const mark=(text,k)=>{const i=text.search(new RegExp(/^[a-z]+$/i.test(k)?`\\b${k}\\b`:k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'i'));return i<0?text:text.slice(0,i)+'<mark>'+text.slice(i,i+k.length)+'</mark>'+text.slice(i+k.length)};
+// the whole verse with the studied words marked, and its Korean where there is one
 function verseHTML(x){
-  if(!x.v||(!kr()&&bare(x.v)===bare(x.k)))return '';
-  return `<p class="verse">${x.v}</p>${S.ui==='ko'?`<p class="verse">${x.vko}</p>`:''}`;
+  if(!x.v||bare(x.v)===bare(kr()?x.en:x.k))return '';
+  const en=`<p class="verse">${mark(x.v,kr()?x.en.split(' / ')[0]:x.k)}</p>`;
+  return kr()?`<p class="verse">${mark(x.vko,x.k)}</p>${en}`:en+(S.ui==='ko'?`<p class="verse">${x.vko}</p>`:'');
 }
 const speak=t=>{try{const u=new SpeechSynthesisUtterance(t);u.lang=kr()?'ko-KR':'en-US';u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}catch{}};
 function drawHome(){
@@ -137,7 +141,7 @@ function render(){
   st.className=doc?'doc':'';
   if(doc){
     op.hidden=true;
-    const row=p=>`<p class="verse"><strong>${p.k}</strong>${p.rom?` <span class="ref">${p.rom}</span>`:''} · ${p[S.ui]}<br>${p.v} <span class="ref">${p.r} (WEB)</span>${S.ui==='ko'&&p.vko&&bare(p.v)!==bare(p.k)?`<br>${p.vko}`:''}</p>`;
+    const row=p=>`<p class="verse"><strong>${p.k}</strong>${p.rom?` <span class="ref">${p.rom}</span>`:''} · ${p[S.ui]}<br>${p.v} <span class="ref">${p.r} (WEB)</span>${S.ui!=='pl'&&p.vko&&bare(p.v)!==bare(kr()?p.en:p.k)?`<br>${p.vko}`:''}</p>`;
     st.innerHTML=`<p class="ref">${L.from} <a href="${SRC}" target="_blank" rel="noopener">${SRC.slice(8)}</a></p>${Object.entries(L.tabs).map(([m,t])=>`<details><summary>${t} (${data()[m].length})</summary>${m==='y'?data().y.map(y=>`<h3>${y.k} · ${y[S.ui]}</h3>${y.parts.map(row).join('')}`).join(''):data()[m].map(row).join('')}</details>`).join('')}`;
     return;
   }
@@ -171,6 +175,12 @@ $('opts').addEventListener('click',e=>{
   waitT=setTimeout(()=>{cur.round++;cur.picked=cur.opts=null;
     if(cur.round>=cur.steps.length){cur.fin=true;S.log[id(cur.item)]=schedule(S.log[id(cur.item)],cur.ok===cur.steps.length);S.day={d:todayKey(),n:todayN()+1};S.seen[S.ui]=1;save();if(S.adv)autoT=setTimeout(pick,S.adv*1000)}
     render()},right?700:1200);
+});
+// keyboard: 1-4 pick a letter, Enter or space goes on
+addEventListener('keydown',e=>{
+  if(view!=='game'||e.ctrlKey||e.metaKey||e.altKey||e.target.closest('button,a,select,summary'))return;
+  if(e.key>='1'&&e.key<='4'&&!$('opts').hidden)$('opts').children[e.key-1]?.click();
+  else if((e.key==='Enter'||e.key===' ')&&$('b')){e.preventDefault();$('b').click()}
 });
 const reset=()=>{clearTimeout(autoT);clearTimeout(waitT);cur=null};
 // main page <-> game, kept in the address as #ko / #en / #pl

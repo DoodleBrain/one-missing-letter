@@ -33,6 +33,8 @@ No text by 20th-21st century popes or cardinals is used.
 ## Korean and Polish
 All meanings and titles are plain translations written by AI for this app, not from any published Bible
 or prayer book. **Not reviewed by a native speaker.** They may differ from familiar church wording.
+On 2026-12-25 Polish lines that resembled the copyrighted Biblia Tysiąclecia were reworded. That check was made
+from memory, not against the book; do a proper comparison (Polish and Korean) before selling the app.
 
 ## Korean verse translations (KO→EN)
 `verses_ko.tsv`: AI-written plain translations of the 93 verses shown with words, phrases and sentences.
