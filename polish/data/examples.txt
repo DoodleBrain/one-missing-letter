@@ -761,3 +761,664 @@ otrzymać dofinansowanie|Szkoła może otrzymać dofinansowanie.|학교는 보�
 dofinansowanie do kursu|Firma daje dofinansowanie do kursu.|회사에서 수강료를 지원해 줘요.|The company subsidises the course.
 skierowanie do specjalisty|Lekarz dał mi skierowanie do specjalisty.|의사가 전문의 의뢰서를 써 줬어요.|The doctor gave me a referral to a specialist.
 bez skierowania|Do dentysty można iść bez skierowania.|치과는 의뢰서 없이 갈 수 있어요.|You can see a dentist without a referral.
+mieć doświadczenie|Mam już doświadczenie w tej pracy.|이 일은 이미 해 본 경험이 있어요.|I already have experience in this job.
+z doświadczenia|Wiem to z własnego doświadczenia.|제 경험으로 아는 거예요.|I know it from my own experience.
+umiejętności językowe|Chcę poprawić swoje umiejętności językowe.|제 언어 실력을 늘리고 싶어요.|I want to improve my language skills.
+rozwijać umiejętności|W tej pracy można rozwijać umiejętności.|이 직장에서는 실력을 키울 수 있어요.|You can develop your skills in this job.
+dokonać wyboru|Proszę o chwilę, muszę dokonać wyboru.|잠시만요, 선택을 해야 해서요.|Give me a moment, I have to make a choice.
+nie mieć wyboru|Trudno, nie mam wyboru.|할 수 없죠, 선택의 여지가 없어요.|Oh well, I have no choice.
+podjąć decyzję|Muszę podjąć decyzję do piątku.|금요일까지 결정해야 해요.|I have to make a decision by Friday.
+trudna decyzja|To dla mnie trudna decyzja.|저한테는 어려운 결정이에요.|It's a difficult decision for me.
+ochrona środowiska|Ochrona środowiska jest dla mnie ważna.|저는 환경 보호를 중요하게 생각해요.|Protecting the environment matters to me.
+środowisko pracy|Mamy tu przyjazne środowisko pracy.|여기는 근무 환경이 좋아요.|We have a friendly work environment here.
+na zdrowie!|Na zdrowie! Za nasze spotkanie!|건배! 우리의 만남을 위해!|Cheers! To our meeting!
+dbać o zdrowie|Musisz bardziej dbać o zdrowie.|건강을 더 챙겨야 해요.|You need to take better care of your health.
+członek społeczeństwa|Każdy członek społeczeństwa ma swoje prawa.|사회 구성원은 누구나 권리가 있어요.|Every member of society has rights.
+w społeczeństwie|To częsty problem w społeczeństwie.|사회에서 흔한 문제예요.|It's a common problem in society.
+rozmowa kwalifikacyjna|Jutro mam rozmowę kwalifikacyjną, trzymaj kciuki!|내일 면접이 있어요, 행운을 빌어 줘요!|I have a job interview tomorrow, wish me luck!
+prowadzić rozmowę|Trudno mi prowadzić rozmowę przez telefon.|전화로 대화하는 게 어려워요.|It's hard for me to hold a conversation on the phone.
+wysłać wiadomość|Czy może mi pan wysłać wiadomość?|메시지로 보내 주실 수 있나요?|Could you send me a message?
+dobra wiadomość|Mam dla ciebie dobrą wiadomość!|좋은 소식이 있어요!|I have good news for you!
+w podróży|Teraz jestem w podróży, zadzwonię później.|지금 이동 중이라 나중에 전화할게요.|I'm travelling now, I'll call later.
+szczęśliwej podróży!|Szczęśliwej podróży! Napisz, jak dojedziesz.|잘 다녀와요! 도착하면 연락 줘요.|Have a good trip! Write when you get there.
+w wyniku czegoś|W wyniku awarii nie ma prądu.|고장 때문에 전기가 안 들어와요.|There's no power as a result of a failure.
+dobry wynik|To bardzo dobry wynik, gratulacje!|아주 좋은 결과네요, 축하해요!|That's a very good result, congratulations!
+główna przyczyna|Jaka jest główna przyczyna problemu?|문제의 주된 원인이 뭐예요?|What is the main cause of the problem?
+z tej przyczyny|Z tej przyczyny spotkanie jest odwołane.|그런 이유로 모임이 취소됐어요.|For this reason the meeting is cancelled.
+znaleźć rozwiązanie|Spokojnie, na pewno znajdziemy rozwiązanie.|걱정 마요, 꼭 해결책을 찾을 거예요.|Don't worry, we'll surely find a solution.
+rozwiązanie problemu|Czy jest jakieś rozwiązanie tego problemu?|이 문제를 해결할 방법이 있나요?|Is there any solution to this problem?
+zmiana klimatu|Zmiana klimatu dotyczy nas wszystkich.|기후 변화는 우리 모두의 문제예요.|Climate change concerns all of us.
+na zmianę|Gotujemy na zmianę, raz ja, raz ty.|번갈아 요리해요, 한 번은 나, 한 번은 너.|We take turns cooking, once me, once you.
+mieć możliwość|Czy mam możliwość zwrotu?|반품할 수 있나요?|Is it possible for me to return it?
+w miarę możliwości|W miarę możliwości proszę o szybką odpowiedź.|가능하면 빨리 답해 주세요.|If possible, please reply quickly.
+to zależy od ciebie|Nie wiem, to zależy od ciebie.|모르겠어요, 당신에게 달렸어요.|I don't know, it's up to you.
+zależy mi na tym|Proszę mi pomóc, bardzo mi na tym zależy.|도와주세요, 저한테 정말 중요해요.|Please help me, it's very important to me.
+porównać ceny|Najpierw chcę porównać ceny.|먼저 가격을 비교해 보고 싶어요.|First I want to compare prices.
+porównać coś z czymś|Nie da się porównać tego telefonu z tamtym.|이 휴대폰은 저것과 비교가 안 돼요.|You can't compare this phone with that one.
+wyjaśnić sytuację|Czy może mi pani wyjaśnić sytuację?|상황을 설명해 주실 수 있나요?|Could you explain the situation to me?
+wyjaśnić nieporozumienie|Chcę tylko wyjaśnić to nieporozumienie.|그냥 이 오해를 풀고 싶어요.|I just want to clear up this misunderstanding.
+uczestniczyć w spotkaniu|Dzisiaj nie mogę uczestniczyć w spotkaniu.|오늘은 회의에 참석할 수 없어요.|I can't take part in the meeting today.
+uczestniczyć w kursie|Od września uczestniczę w kursie polskiego.|9월부터 폴란드어 수업을 듣고 있어요.|I've been attending a Polish course since September.
+oczekiwać pomocy|Nie oczekuję pomocy, dam sobie radę.|도움은 안 바라요, 혼자 할 수 있어요.|I don't expect help, I'll manage.
+oczekiwać na odpowiedź|Nadal oczekuję na odpowiedź z urzędu.|아직 관청의 답변을 기다리고 있어요.|I'm still waiting for a reply from the office.
+kultura polska|Interesuje mnie kultura polska.|저는 폴란드 문화에 관심이 있어요.|I'm interested in Polish culture.
+dom kultury|W domu kultury jest dzisiaj koncert.|오늘 문화회관에서 콘서트가 있어요.|There's a concert at the community centre today.
+zgodnie z tradycją|Zgodnie z tradycją jemy dziś karpia.|전통대로 오늘은 잉어를 먹어요.|According to tradition, we eat carp today.
+kultywować tradycję|W naszej rodzinie kultywujemy tę tradycję.|우리 가족은 이 전통을 이어 가고 있어요.|In our family we keep up this tradition.
+historia Polski|Historia Polski jest naprawdę ciekawa.|폴란드 역사는 정말 흥미로워요.|The history of Poland is really interesting.
+opowiedzieć historię|Opowiem ci śmieszną historię.|재미있는 이야기 하나 해 줄게요.|I'll tell you a funny story.
+nauka języka|Nauka języka wymaga czasu.|언어를 배우는 데는 시간이 걸려요.|Learning a language takes time.
+w nauce|Ta aplikacja pomaga mi w nauce.|이 앱이 공부에 도움이 돼요.|This app helps me with my studies.
+wiedza ogólna|To jest pytanie z wiedzy ogólnej.|이건 상식 문제예요.|It's a general knowledge question.
+zdobywać wiedzę|Najlepiej zdobywać wiedzę w praktyce.|지식은 실제로 해 보며 얻는 게 최고예요.|It's best to gain knowledge in practice.
+podpisać umowę|Gdzie mam podpisać umowę?|계약서 어디에 서명하면 돼요?|Where should I sign the contract?
+umowa o pracę|Czy dostanę umowę o pracę?|정식 근로 계약을 맺을 수 있나요?|Will I get an employment contract?
+wypadek samochodowy|Jest korek, bo był wypadek samochodowy.|교통사고가 나서 길이 막혀요.|There's a traffic jam because of a car accident.
+na wszelki wypadek|Weź parasol na wszelki wypadek.|혹시 모르니까 우산 챙겨요.|Take an umbrella just in case.
+w niebezpieczeństwie|Proszę o pomoc, ktoś jest w niebezpieczeństwie!|도와주세요, 누가 위험해요!|Please help, someone is in danger!
+unikać niebezpieczeństwa|Lepiej unikać niebezpieczeństwa i wrócić taksówką.|위험은 피하는 게 좋으니 택시 타고 가요.|Better avoid danger and go back by taxi.
+ponosić odpowiedzialność|Kto ponosi odpowiedzialność za tę szkodę?|이 손해는 누가 책임지나요?|Who is responsible for this damage?
+poczucie odpowiedzialności|Ona ma duże poczucie odpowiedzialności.|그 사람은 책임감이 강해요.|She has a strong sense of responsibility.
+mieć obowiązek|Pracodawca ma obowiązek dać umowę.|고용주는 계약서를 줄 의무가 있어요.|The employer is obliged to give a contract.
+obowiązki domowe|Dzielimy się obowiązkami domowymi.|우리는 집안일을 나눠서 해요.|We share the housework.
+prawo jazdy|Czy moje prawo jazdy jest tu ważne?|제 운전면허가 여기서 유효한가요?|Is my driving licence valid here?
+mieć prawo do czegoś|Mam prawo do zwrotu pieniędzy.|저는 환불받을 권리가 있어요.|I have the right to a refund.
+polski rząd|Polski rząd zmienił przepisy.|폴란드 정부가 규정을 바꿨어요.|The Polish government changed the rules.
+w pierwszym rzędzie|Mamy miejsca w pierwszym rzędzie!|우리 자리는 맨 앞줄이에요!|We have seats in the front row!
+wybory prezydenckie|Kiedy są wybory prezydenckie?|대통령 선거가 언제예요?|When are the presidential elections?
+iść na wybory|Idziesz w niedzielę na wybory?|일요일에 투표하러 가요?|Are you going to vote on Sunday?
+zajmować się polityką|Nie zajmuję się polityką.|저는 정치는 안 해요.|I don't deal with politics.
+polityka firmy|Przykro mi, taka jest polityka firmy.|죄송하지만 회사 방침이 그래요.|I'm sorry, that's company policy.
+wysoka cena|To za wysoka cena, może być taniej?|너무 비싸요, 좀 깎아 주실 수 있나요?|The price is too high, could it be cheaper?
+w niskiej cenie|Szukam czegoś dobrego w niskiej cenie.|싸고 좋은 걸 찾고 있어요.|I'm looking for something good at a low price.
+na koszt firmy|Kawa jest na koszt firmy.|커피는 서비스예요.|The coffee is on the house.
+koszty utrzymania|W Warszawie koszty utrzymania są wysokie.|바르샤바는 생활비가 비싸요.|Living costs are high in Warsaw.
+przynosić zysk|Ten sklep wreszcie przynosi zysk.|이 가게가 드디어 이익을 내요.|This shop is finally making a profit.
+zysk netto|Ile wynosi zysk netto?|순이익이 얼마예요?|How much is the net profit?
+pracować w firmie|Od roku pracuję w tej firmie.|이 회사에서 일한 지 1년 됐어요.|I've been working at this company for a year.
+założyć firmę|Chcę założyć w Polsce własną firmę.|폴란드에서 제 회사를 차리고 싶어요.|I want to start my own company in Poland.
+mój szef|Mój szef jest dziś na urlopie.|제 상사는 오늘 휴가예요.|My boss is on holiday today.
+rozmawiać z szefem|Muszę o tym porozmawiać z szefem.|그건 상사와 얘기해 봐야 해요.|I need to talk to my boss about it.
+nowy pracownik|To nasz nowy pracownik, pan Adam.|새로 온 직원 아담 씨예요.|This is our new employee, Mr Adam.
+zatrudnić pracownika|Chcemy zatrudnić nowego pracownika.|새 직원을 뽑으려고 해요.|We want to hire a new employee.
+obsługa klienta|Proszę mnie połączyć z obsługą klienta.|고객센터로 연결해 주세요.|Please connect me with customer service.
+stały klient|Jestem tu stałym klientem, jest zniżka?|저 여기 단골인데 할인되나요?|I'm a regular here, is there a discount?
+umówić się na spotkanie|Chcę się umówić na spotkanie.|약속을 잡고 싶어요.|I'd like to arrange a meeting.
+na spotkaniu|Nie mogę rozmawiać, jestem na spotkaniu.|통화 못 해요, 회의 중이에요.|I can't talk, I'm in a meeting.
+dobry pomysł|Dobry pomysł, tak zróbmy!|좋은 생각이에요, 그렇게 해요!|Good idea, let's do that!
+wpaść na pomysł|Jak na to wpadłeś? Świetny pomysł!|그걸 어떻게 생각해 냈어요? 멋진 아이디어예요!|How did you come up with that? Great idea!
+osiągnąć cel|Jeszcze trochę i osiągniesz cel.|조금만 더 하면 목표를 이룰 거예요.|A bit more and you'll reach your goal.
+w tym celu|W tym celu proszę wypełnić formularz.|그러려면 이 양식을 작성해 주세요.|For this purpose, please fill in the form.
+mieć plany|Masz jakieś plany na weekend?|주말에 무슨 계획 있어요?|Do you have any plans for the weekend?
+zgodnie z planem|Wszystko idzie zgodnie z planem.|모든 게 계획대로 되고 있어요.|Everything is going according to plan.
+odnieść sukces|Na pewno odniesiesz sukces.|분명히 성공할 거예요.|You will surely succeed.
+klucz do sukcesu|Cierpliwość to klucz do sukcesu.|인내심이 성공의 열쇠예요.|Patience is the key to success.
+popełnić błąd|Każdy może popełnić błąd.|누구나 실수할 수 있어요.|Anyone can make a mistake.
+przez błąd|Straciliśmy godzinę przez błąd w adresie.|주소가 잘못돼서 한 시간을 날렸어요.|We lost an hour because of a mistake in the address.
+udzielić porady|Czy może mi pani udzielić porady?|조언 좀 해 주실 수 있나요?|Could you give me some advice?
+porada prawna|Potrzebuję porady prawnej w sprawie umowy.|계약 때문에 법률 상담이 필요해요.|I need legal advice about a contract.
+zadać pytanie|Czy mogę zadać pytanie?|질문해도 될까요?|May I ask a question?
+odpowiedzieć na pytanie|Nie umiem odpowiedzieć na to pytanie.|그 질문에는 답을 못 하겠어요.|I can't answer that question.
+w odpowiedzi na|Dzwonię w odpowiedzi na ogłoszenie.|광고를 보고 전화드려요.|I'm calling in response to the advertisement.
+dostać odpowiedź|Kiedy dostanę odpowiedź?|언제 답을 받을 수 있나요?|When will I get an answer?
+okazywać uczucia|Nie każdy umie okazywać uczucia.|누구나 감정 표현을 잘하는 건 아니에요.|Not everyone knows how to show feelings.
+dziwne uczucie|Mam dziwne uczucie, że o czymś zapomniałem.|뭔가 잊은 것 같은 이상한 느낌이에요. (남성)|I have a strange feeling that I forgot something. (man)
+ze strachu|Aż krzyknęła ze strachu.|그 사람은 무서워서 소리를 질렀어요.|She actually screamed with fear.
+strach przed czymś|Strach przed mówieniem po polsku mija z czasem.|폴란드어로 말하는 두려움은 시간이 지나면 없어져요.|The fear of speaking Polish passes with time.
+z radością|Z radością pomogę!|기꺼이 도와드릴게요!|I'll gladly help!
+skakać z radości|Dzieci skakały z radości.|아이들이 기뻐서 펄쩍펄쩍 뛰었어요.|The children were jumping for joy.
+ze smutkiem|Ze smutkiem muszę odmówić.|아쉽지만 거절해야겠어요.|Sadly, I have to say no.
+smutek i żal|Rozumiem twój smutek i żal.|슬프고 속상한 마음 이해해요.|I understand your sadness and grief.
+ze złości|Trzasnął drzwiami ze złości.|그 사람은 화가 나서 문을 쾅 닫았어요.|He slammed the door in anger.
+wpaść w złość|Tylko nie wpadaj w złość, dobrze?|화내지만 말아요, 알았죠?|Just don't get angry, okay?
+mieć nadzieję|Mam nadzieję, że wszystko będzie dobrze.|다 잘되길 바라요.|I hope everything will be fine.
+w nadziei, że|Dzwonię w nadziei, że pan mi pomoże.|도와주실까 해서 전화드려요.|I'm calling in the hope that you'll help me.
+miłość od pierwszego wejrzenia|To była miłość od pierwszego wejrzenia.|첫눈에 반한 사랑이었어요.|It was love at first sight.
+z miłości|Przeprowadziła się do Polski z miłości.|그 사람은 사랑 때문에 폴란드로 이사했어요.|She moved to Poland for love.
+prawdziwa przyjaźń|Prawdziwa przyjaźń przetrwa wszystko.|진짜 우정은 무엇이든 이겨 내요.|True friendship survives everything.
+z przyjaźni|Mówię ci to z przyjaźni.|친구니까 하는 말이에요.|I'm telling you this as a friend.
+w związku z tym|W związku z tym mam jedno pytanie.|그것과 관련해서 질문이 하나 있어요.|I have one question in connection with that.
+być w związku|Jesteśmy w związku od trzech lat.|우리는 사귄 지 3년 됐어요.|We've been together for three years.
+brać ślub|Bierzemy ślub w czerwcu!|우리 6월에 결혼해요!|We're getting married in June!
+na ślubie|Spotkaliśmy się na ślubie Ani.|우리는 아니아의 결혼식에서 만났어요.|We met at Ania's wedding.
+w dzieciństwie|W dzieciństwie często tu bywaliśmy.|어릴 때 여기 자주 왔어요.|We often came here in childhood.
+od dzieciństwa|Znamy się od dzieciństwa.|우리는 어릴 때부터 아는 사이예요.|We've known each other since childhood.
+w młodości|Tata w młodości grał w piłkę.|아빠는 젊었을 때 축구를 했어요.|Dad played football in his youth.
+druga młodość|Babcia przeżywa drugą młodość.|할머니는 제2의 청춘을 보내고 계세요.|Grandma is enjoying a second youth.
+na starość|Na starość chcę mieszkać nad morzem.|늙으면 바닷가에서 살고 싶어요.|In my old age I want to live by the sea.
+spokojna starość|Odkładam pieniądze na spokojną starość.|편안한 노후를 위해 돈을 모아요.|I'm saving money for a peaceful old age.
+na pamięć|Znam ten numer na pamięć.|그 번호는 외우고 있어요.|I know that number by heart.
+dobra pamięć|Masz naprawdę dobrą pamięć!|기억력이 정말 좋네요!|You have a really good memory!
+dobre zachowanie|Dziękuję dzieciom za dobre zachowanie.|얌전히 있어 준 아이들에게 고마워요.|I thank the children for their good behaviour.
+zachowanie w pracy|Takie zachowanie w pracy jest niedopuszczalne.|직장에서 그런 행동은 안 돼요.|Such behaviour at work is unacceptable.
+mieć silny charakter|Poradzi sobie, ma silny charakter.|그 사람은 의지가 강해서 잘 해낼 거예요.|He'll manage, he has a strong character.
+cecha charakteru|Cierpliwość to dobra cecha charakteru.|참을성은 좋은 성격이에요.|Patience is a good character trait.
+przekonać kogoś do czegoś|Nie przekonasz mnie do tego pomysłu.|그 아이디어로 나를 설득할 수는 없어요.|You won't convince me of that idea.
+przekonać się|Spróbuj, a sam się przekonasz.|한번 해 봐요, 직접 알게 될 거예요.|Try it and you'll see for yourself.
+odmówić pomocy|Nie mogę mu odmówić pomocy.|그 사람 도움 요청은 거절할 수 없어요.|I can't refuse to help him.
+odmówić komuś|Głupio mi mu odmówić.|그 사람한테 거절하기가 미안해요.|I feel bad saying no to him.
+obiecać coś komuś|Nie mogę ci tego obiecać.|그건 약속 못 해요.|I can't promise you that.
+obiecuję, że...|Obiecuję, że jutro oddam.|내일 꼭 돌려줄게요, 약속해요.|I promise I'll give it back tomorrow.
+pozwolić komuś|Pozwól mi to wyjaśnić.|제가 설명할게요.|Let me explain it.
+pozwolić sobie na coś|Nie mogę sobie na to pozwolić.|저는 그럴 여유가 없어요.|I can't afford it.
+zabronić komuś czegoś|Lekarz zabronił mi alkoholu.|의사가 술을 못 마시게 했어요.|The doctor told me not to drink alcohol.
+surowo zabronione|Palenie jest tu surowo zabronione.|여기는 흡연이 엄격히 금지돼 있어요.|Smoking is strictly forbidden here.
+poprawić błąd|Chwileczkę, muszę poprawić ten błąd.|잠깐만요, 이 실수를 고쳐야 해요.|One moment, I have to correct this mistake.
+poprawić komuś humor|Ta piosenka zawsze poprawia mi humor.|이 노래는 늘 기분을 좋게 해 줘요.|This song always cheers me up.
+osiągnąć sukces|Osiągnęliśmy sukces, bo pracowaliśmy razem.|함께 일해서 성공했어요.|We achieved success because we worked together.
+osiągnąć porozumienie|Wreszcie osiągnęliśmy porozumienie.|드디어 합의했어요.|We've finally reached an agreement.
+unikać problemów|Wolę unikać problemów.|저는 문제를 만들고 싶지 않아요.|I prefer to avoid problems.
+unikać kogoś|Mam wrażenie, że mnie unikasz.|나를 피하는 것 같아요.|I get the feeling you're avoiding me.
+przygotować obiad|Dzisiaj ja przygotuję obiad.|오늘은 제가 점심을 준비할게요.|I'll make lunch today.
+przygotować się do egzaminu|Muszę się przygotować do egzaminu z polskiego.|폴란드어 시험 준비를 해야 해요.|I have to prepare for my Polish exam.
+zorganizować imprezę|Zorganizujmy imprezę u mnie w domu.|우리 집에서 파티해요.|Let's have a party at my place.
+zorganizować spotkanie|Czy możemy zorganizować spotkanie w środę?|수요일에 회의를 잡을 수 있을까요?|Can we organise a meeting on Wednesday?
+rozwijać firmę|Chcemy rozwijać firmę w całej Polsce.|폴란드 전역으로 회사를 키우고 싶어요.|We want to grow the company across Poland.
+rozwijać się|Chcę się dalej rozwijać.|계속 발전하고 싶어요.|I want to keep developing.
+zmieniać zdanie|Przepraszam, zmieniam zdanie, poproszę herbatę.|미안해요, 마음이 바뀌었어요. 차로 주세요.|Sorry, I am changing my mind, tea please.
+zmieniać pracę|Myślę o tym, żeby zmienić pracę.|직장을 옮길까 생각 중이에요.|I'm thinking about changing jobs.
+wpływać na coś|Pogoda wpływa na mój nastrój.|날씨가 제 기분에 영향을 줘요.|The weather affects my mood.
+wpływać na decyzję|Cena bardzo wpływa na moją decyzję.|가격이 제 결정에 큰 영향을 줘요.|The price strongly affects my decision.
+to nie dotyczy ciebie|Spokojnie, to nie dotyczy ciebie.|걱정 마요, 당신 얘기가 아니에요.|Relax, it doesn't concern you.
+dotyczyć wszystkich|Ta zasada dotyczy wszystkich.|이 규칙은 모두에게 적용돼요.|This rule applies to everyone.
+wyższe wykształcenie|Mam wyższe wykształcenie.|저는 대학을 나왔어요.|I have a university degree.
+zdobyć wykształcenie|Gdzie zdobyłaś wykształcenie?|어디서 공부했어요? (여성에게)|Where did you get your education? (to a woman)
+wykonywać zawód|Jaki zawód pan wykonuje?|어떤 일을 하세요?|What do you do for a living?
+z zawodu jestem lekarzem|Z zawodu jestem lekarzem, a pan?|저는 직업이 의사예요, 선생님은요?|I'm a doctor by profession, and you?
+miesięczna pensja|Jaka jest miesięczna pensja?|월급이 얼마예요?|What is the monthly salary?
+dostać pensję|Kiedy dostanę pensję?|월급은 언제 받나요?|When will I get my pay?
+prosić o podwyżkę|Chcę poprosić szefa o podwyżkę.|상사에게 월급을 올려 달라고 하고 싶어요.|I want to ask my boss for a raise.
+podwyżka cen|Znowu podwyżka cen, wszystko drożeje!|또 가격 인상이라니, 다 비싸지네요!|Another price rise, everything is getting dearer!
+iść do urzędu|Jutro rano idę do urzędu.|내일 아침에 관청에 가요.|I'm going to the office tomorrow morning.
+urząd pracy|Gdzie jest urząd pracy?|고용센터가 어디예요?|Where is the job centre?
+wypełnić formularz|Czy pomoże mi pani wypełnić formularz?|양식 작성을 도와주시겠어요?|Will you help me fill in the form?
+formularz zgłoszeniowy|Formularz zgłoszeniowy jest na stronie.|신청서는 홈페이지에 있어요.|The application form is on the website.
+złożyć podpis|Proszę złożyć podpis tutaj.|여기에 서명해 주세요.|Please sign here.
+czytelny podpis|Potrzebny jest czytelny podpis.|알아볼 수 있는 서명이 필요해요.|A legible signature is needed.
+pokazać dokumenty|Proszę pokazać dokumenty.|서류를 보여 주세요.|Please show your documents.
+ważny dokument|To ważny dokument, nie zgub go.|중요한 서류니까 잃어버리지 마요.|It's an important document, don't lose it.
+ubezpieczenie zdrowotne|Mam ubezpieczenie zdrowotne z pracy.|직장 건강보험이 있어요.|I have health insurance through work.
+wykupić ubezpieczenie|Przed wyjazdem trzeba wykupić ubezpieczenie.|떠나기 전에 보험을 들어야 해요.|You need to buy insurance before the trip.
+wziąć pożyczkę|Nie chcę brać pożyczki.|대출은 받고 싶지 않아요.|I don't want to take a loan.
+spłacać pożyczkę|Jeszcze rok spłacam pożyczkę.|대출을 1년 더 갚아야 해요.|I'm still paying off the loan for another year.
+opłata za wstęp|Ile wynosi opłata za wstęp?|입장료가 얼마예요?|How much is the entrance fee?
+bez opłat|Czy mogę to anulować bez opłat?|수수료 없이 취소할 수 있나요?|Can I cancel it free of charge?
+obywatel Polski|Mój mąż jest obywatelem Polski.|제 남편은 폴란드 국민이에요.|My husband is a Polish citizen.
+prawa obywatela|Znam swoje prawa obywatela.|저는 시민으로서의 권리를 알고 있어요.|I know my rights as a citizen.
+karta dla cudzoziemca|Gdzie złożę wniosek o kartę dla cudzoziemca?|외국인 카드 신청은 어디서 하나요?|Where can I apply for a foreigner's card?
+jestem cudzoziemcem|Jestem cudzoziemcem, proszę mówić wolniej.|저는 외국인이에요, 천천히 말씀해 주세요.|I'm a foreigner, please speak more slowly.
+przekroczyć granicę|Do przekroczenia granicy potrzebny jest paszport.|국경을 넘으려면 여권이 필요해요.|You need a passport to cross the border.
+za granicą|Mieszkam za granicą od pięciu lat.|외국에 산 지 5년 됐어요.|I've lived abroad for five years.
+święto narodowe|Jutro święto narodowe, sklepy są zamknięte.|내일은 국경일이라 가게가 문을 닫아요.|Tomorrow is a national holiday, shops are closed.
+obchodzić święto|Jak u was obchodzi się to święto?|당신 나라에서는 이 명절을 어떻게 보내요?|How do you celebrate this holiday in your country?
+stary zwyczaj|To stary polski zwyczaj.|이건 오래된 폴란드 풍습이에요.|It's an old Polish custom.
+mieć w zwyczaju|Mam w zwyczaju wstawać wcześnie.|저는 일찍 일어나는 습관이 있어요.|I'm in the habit of getting up early.
+ważne wydarzenie|To dla nas ważne wydarzenie.|우리에게 중요한 일이에요.|It's an important event for us.
+brać udział w wydarzeniu|Chcę wziąć udział w tym wydarzeniu.|이 행사에 참가하고 싶어요.|I want to take part in this event.
+iść na wystawę|Może pójdziemy razem na wystawę?|같이 전시회 갈래요?|Shall we go to the exhibition together?
+wystawa obrazów|Ta wystawa obrazów jest za darmo.|이 그림 전시회는 무료예요.|This painting exhibition is free.
+dzieło sztuki|Ten tort to prawdziwe dzieło sztuki!|이 케이크는 정말 예술이에요!|This cake is a real work of art!
+sztuka współczesna|Nie rozumiem sztuki współczesnej.|저는 현대 미술을 잘 모르겠어요.|I don't understand modern art.
+czytać powieść|Czytam teraz świetną powieść.|지금 아주 재미있는 소설을 읽고 있어요.|I'm reading a great novel now.
+autor powieści|Kto jest autorem tej powieści?|이 소설 작가가 누구예요?|Who is the author of this novel?
+udzielić wywiadu|Nie chcę udzielać wywiadu.|인터뷰는 하고 싶지 않아요.|I don't want to give an interview.
+przeprowadzić wywiad|Czy możemy przeprowadzić z panem krótki wywiad?|짧게 인터뷰해도 될까요?|May we do a short interview with you?
+reklama w telewizji|Znowu ta reklama w telewizji!|텔레비전에 또 그 광고예요!|That advert is on TV again!
+oglądać reklamy|Nie lubię oglądać reklam.|광고 보는 건 싫어요.|I don't like watching adverts.
+wpisać hasło|Proszę wpisać hasło jeszcze raz.|비밀번호를 다시 입력해 주세요.|Please enter the password again.
+zapomnieć hasła|Co mam zrobić, jeśli zapomnę hasła?|비밀번호를 잊어버리면 어떻게 해요?|What do I do if I forget my password?
+pierwsze wrażenie|Pierwsze wrażenie jest ważne.|첫인상이 중요해요.|First impressions matter.
+robić wrażenie na kimś|Ten widok robi na mnie wrażenie.|이 풍경은 정말 인상적이에요.|This view impresses me.
+budzić zainteresowanie|Ta oferta budzi duże zainteresowanie.|이 상품은 관심을 많이 받고 있어요.|This offer is attracting a lot of interest.
+z zainteresowaniem|Słucham z zainteresowaniem, mów dalej.|흥미롭게 듣고 있어요, 계속 말해요.|I'm listening with interest, go on.
+spełnić marzenie|Wreszcie spełniam swoje marzenie.|드디어 꿈을 이루고 있어요.|I'm finally making my dream come true.
+mieć marzenia|Dobrze jest mieć marzenia.|꿈이 있는 건 좋은 거예요.|It's good to have dreams.
+miłe wspomnienie|Mam stąd same miłe wspomnienia.|여기는 좋은 추억뿐이에요.|I have only nice memories of this place.
+wspomnienia z dzieciństwa|Opowiedz mi swoje wspomnienia z dzieciństwa.|어린 시절 추억을 들려줘요.|Tell me your childhood memories.
+kłótnia o pieniądze|Znowu kłótnia o pieniądze? Dajcie spokój.|또 돈 때문에 싸워요? 그만해요.|Another argument about money? Give it a rest.
+po kłótni|Po kłótni zawsze się godzimy.|우리는 싸운 뒤에 항상 화해해요.|We always make up after an argument.
+prosić o pomoc|Nie bój się prosić o pomoc.|도움을 청하는 걸 겁내지 마요.|Don't be afraid to ask for help.
+pierwsza pomoc|Czy ktoś zna pierwszą pomoc?|응급처치 할 줄 아는 분 있나요?|Does anyone know first aid?
+dostać zaproszenie|Dziękuję, dostaliśmy zaproszenie!|고마워요, 초대장 받았어요!|Thank you, we got the invitation!
+zaproszenie na ślub|To jest zaproszenie na nasz ślub.|우리 결혼식 초대장이에요.|This is an invitation to our wedding.
+narzekać na pogodę|Wszyscy narzekają na pogodę.|다들 날씨 불평을 해요.|Everyone complains about the weather.
+narzekać na ból|Mama narzeka na ból pleców.|엄마가 허리가 아프다고 하세요.|Mum complains of back pain.
+przepraszać za spóźnienie|Bardzo przepraszam za spóźnienie.|늦어서 정말 죄송합니다.|I'm very sorry for being late.
+przepraszać szefa|Musisz przeprosić szefa.|상사에게 사과해야 해요.|You have to apologise to the boss.
+dziękować za pomoc|Bardzo dziękuję za pomoc!|도와주셔서 정말 감사합니다!|Thank you very much for your help!
+dziękować rodzicom|Podziękuj ode mnie rodzicom.|부모님께 고맙다고 전해 줘요.|Thank your parents for me.
+wybaczyć komuś|Nie potrafię mu wybaczyć.|그 사람을 용서할 수가 없어요.|I can't forgive him.
+wybaczyć błąd|Proszę mi wybaczyć ten błąd.|이 실수를 용서해 주세요.|Please forgive me this mistake.
+zdecydować o czymś|Sam musisz o tym zdecydować.|그건 스스로 결정해야 해요.|You have to decide about it yourself.
+zdecydować się na zakup|Jeszcze nie zdecydowaliśmy się na zakup.|아직 살지 말지 안 정했어요.|We haven't decided to buy it yet.
+spróbować zupy|Spróbuj zupy, jest pyszna.|수프 좀 먹어 봐요, 맛있어요.|Try the soup, it's delicious.
+spróbować jeszcze raz|Nic nie szkodzi, spróbuj jeszcze raz.|괜찮아요, 다시 해 봐요.|No problem, try again.
+planować wakacje|Już planujemy wakacje w Grecji.|벌써 그리스 휴가를 계획하고 있어요.|We're already planning a holiday in Greece.
+planować przyszłość|Trudno planować przyszłość.|미래를 계획하기는 어려워요.|It's hard to plan the future.
+oszczędzać pieniądze|Muszę bardziej oszczędzać pieniądze.|돈을 더 아껴야 해요.|I need to save more money.
+oszczędzać na mieszkanie|Oszczędzamy na mieszkanie.|우리는 집을 사려고 돈을 모으고 있어요.|We're saving for a flat.
+zarabiać na życie|Jak zarabiasz na życie?|무슨 일로 생활해요?|How do you earn a living?
+dużo zarabiać|Nie zarabiam dużo, ale lubię tę pracę.|많이 벌지는 않지만 이 일이 좋아요.|I don't earn much, but I like this job.
+zatrudnić na etat|Czy zatrudnią mnie na cały etat?|저를 정규 풀타임으로 고용해 줄까요?|Will they hire me full time?
+zatrudnić nową osobę|Musimy zatrudnić nową osobę.|새 사람을 뽑아야 해요.|We have to hire a new person.
+wynająć pokój|Chcę wynająć pokój blisko centrum.|시내 근처에 방을 빌리고 싶어요.|I want to rent a room near the centre.
+wynająć od właściciela|Wolę wynająć mieszkanie od właściciela.|집주인에게 직접 빌리는 게 좋아요.|I prefer to rent a flat directly from the owner.
+naprawić samochód|Gdzie mogę tu naprawić samochód?|여기 어디서 차를 고칠 수 있어요?|Where can I get my car repaired here?
+naprawić błąd|Zaraz naprawię ten błąd.|이 실수를 바로 바로잡을게요.|I'll fix this mistake right away.
+przetłumaczyć tekst|Czy możesz mi przetłumaczyć ten tekst?|이 글을 번역해 줄 수 있어요?|Can you translate this text for me?
+przetłumaczyć na polski|Jak to przetłumaczyć na polski?|이걸 폴란드어로 어떻게 번역해요?|How do you translate this into Polish?
+szczera rozmowa|Potrzebujemy szczerej rozmowy.|우리는 솔직한 대화가 필요해요.|We need an honest talk.
+być szczerym|Będę szczery, nie podoba mi się to.|솔직히 말해서 마음에 안 들어요.|I'll be honest, I don't like it.
+uczciwy człowiek|Można mu zaufać, to uczciwy człowiek.|믿어도 돼요, 정직한 사람이에요.|You can trust him, he's an honest man.
+uczciwa cena|To uczciwa cena, biorę.|적당한 가격이네요, 살게요.|That's a fair price, I'll take it.
+nieśmiały chłopak|To miły, ale nieśmiały chłopak.|착하지만 수줍은 남자애예요.|He's a nice but shy boy.
+nieśmiały uśmiech|Odpowiedziała z nieśmiałym uśmiechem.|그 사람은 수줍게 웃으며 대답했어요.|She answered with a shy smile.
+odważna decyzja|Gratuluję, to była odważna decyzja.|축하해요, 용감한 결정이었어요.|Congratulations, that was a brave decision.
+odważny krok|Wyjazd za granicę to odważny krok.|외국으로 떠나는 건 용기 있는 한 걸음이에요.|Moving abroad is a brave step.
+samotny wieczór|Czeka mnie samotny wieczór z książką.|오늘 저녁은 책과 혼자 보낼 거예요.|A lonely evening with a book awaits me.
+czuć się samotnym|Czasem czuję się tu samotny.|가끔 여기서 외로워요. (남성)|Sometimes I feel lonely here. (man)
+dumny z syna|Jestem bardzo dumny z syna.|아들이 정말 자랑스러워요.|I'm very proud of my son.
+być dumnym|Możesz być z siebie dumny!|스스로 자랑스러워해도 돼요!|You can be proud of yourself!
+wreszcie w domu|Uff, wreszcie w domu!|휴, 드디어 집이다!|Phew, home at last!
+no wreszcie!|No wreszcie! Czekam od godziny.|드디어 왔네요! 한 시간 기다렸어요.|At last! I've been waiting for an hour.
+złożyć podanie|Gdzie mogę złożyć podanie?|신청서는 어디에 내면 돼요?|Where can I submit the application?
+podanie o pracę|Wysyłam dziś trzy podania o pracę.|오늘 입사 지원서를 세 개 보내요.|I'm sending three job applications today.
+zaświadczenie lekarskie|Potrzebuję zaświadczenia lekarskiego do pracy.|직장에 낼 진단서가 필요해요.|I need a medical certificate for work.
+wydać zaświadczenie|Czy może pani wydać mi zaświadczenie?|증명서를 발급해 주실 수 있나요?|Could you issue me a certificate?
+oszczędności życia|Wydali na dom oszczędności życia.|평생 모은 돈을 집에 썼어요.|They spent their life savings on a house.
+mieć oszczędności|Na szczęście mam trochę oszczędności.|다행히 모아 둔 돈이 조금 있어요.|Luckily I have some savings.
+być na zwolnieniu|Do piątku jestem na zwolnieniu.|금요일까지 병가예요.|I'm on sick leave until Friday.
+zwolnienie lekarskie|Czy mogę dostać zwolnienie lekarskie?|병가 진단서를 받을 수 있을까요?|Can I get a sick note?
+dostęp do internetu|Nie mam dostępu do internetu.|인터넷 연결이 안 돼요.|I don't have internet access.
+mieć dostęp|Kto ma dostęp do tych danych?|이 자료에 누가 접근할 수 있어요?|Who has access to this data?
+złożyć reklamację|Chcę złożyć reklamację, te buty się rozkleiły.|제품 불만을 접수하고 싶어요, 신발 밑창이 떨어졌어요.|I want to make a complaint, these shoes came apart.
+uznać reklamację|Czy sklep uznał reklamację?|가게가 불만 신고를 받아들였나요?|Did the shop accept the complaint?
+zgłaszać problem|Zgłaszam problem z internetem.|인터넷 문제를 신고하려고요.|I'm reporting a problem with the internet.
+zgłaszać się na ochotnika|Kto zgłasza się na ochotnika?|자원하실 분 있나요?|Who is volunteering?
+załatwiać sprawy w urzędzie|Muszę załatwić sprawę w urzędzie.|관청에서 처리할 일이 있어요.|I have to sort something out at the office.
+załatwiać formalności|Jeszcze załatwiamy formalności.|아직 서류 절차를 밟고 있어요.|We're still dealing with the formalities.
+przedłużać umowę|Chcę przedłużyć umowę o rok.|계약을 1년 연장하고 싶어요.|I want to extend the contract by a year.
+przedłużać wizę|Gdzie mogę przedłużyć wizę?|비자는 어디서 연장하나요?|Where can I extend my visa?
+wymieniać pieniądze|Gdzie można wymienić pieniądze?|환전은 어디서 할 수 있어요?|Where can I exchange money?
+wymieniać opony|Przed zimą trzeba wymienić opony.|겨울 전에 타이어를 바꿔야 해요.|You need to change the tyres before winter.
+szklanka wody|Poproszę szklankę wody.|물 한 잔 주세요.|A glass of water, please.
+pić wodę|Pij dużo wody, jest gorąco.|물 많이 마셔요, 더워요.|Drink a lot of water, it's hot.
+kromka chleba|Chcesz jeszcze kromkę chleba?|빵 한 조각 더 먹을래요?|Would you like another slice of bread?
+chleb z masłem|Rano jem tylko chleb z masłem.|아침에는 버터 바른 빵만 먹어요.|In the morning I only eat bread and butter.
+kawa z mlekiem|Poproszę dużą kawę z mlekiem.|우유 넣은 커피 큰 걸로 주세요.|A large coffee with milk, please.
+butelka mleka|Kup po drodze butelkę mleka.|오는 길에 우유 한 병 사 와요.|Buy a bottle of milk on the way.
+filiżanka kawy|Masz czas na filiżankę kawy?|커피 한 잔 할 시간 있어요?|Do you have time for a cup of coffee?
+iść na kawę|Może pójdziemy na kawę?|커피 마시러 갈까요?|Shall we go for a coffee?
+herbata z cytryną|Dla mnie herbata z cytryną.|저는 레몬 넣은 차로 할게요.|Tea with lemon for me.
+zrobić herbatę|Zrobić ci herbatę?|차 끓여 줄까요?|Shall I make you some tea?
+zjeść jabłko|Zjedz jabłko, jeśli jesteś głodny.|배고프면 사과 먹어요.|Eat an apple if you're hungry.
+kilo jabłek|Poproszę kilo jabłek.|사과 1킬로 주세요.|A kilo of apples, please.
+Dzień Matki|Kiedy w Polsce jest Dzień Matki?|폴란드는 어머니날이 언제예요?|When is Mother's Day in Poland?
+dzwonić do matki|Codziennie dzwonię do matki.|저는 매일 어머니께 전화해요.|I call my mother every day.
+ojciec i syn|Ojciec i syn mają takie same oczy.|아버지와 아들 눈이 똑같아요.|Father and son have the same eyes.
+pomagać ojcu|W soboty pomagam ojcu w ogrodzie.|토요일마다 정원에서 아버지를 도와요.|On Saturdays I help my father in the garden.
+starszy brat|Mój starszy brat mieszka w Seulu.|제 형은 서울에 살아요.|My older brother lives in Seoul.
+młodszy brat|To jest mój młodszy brat.|제 남동생이에요.|This is my younger brother.
+starsza siostra|Moja starsza siostra jest nauczycielką.|제 누나는 선생님이에요.|My older sister is a teacher.
+młodsza siostra|Moja młodsza siostra jeszcze się uczy.|제 여동생은 아직 학생이에요.|My younger sister is still a student.
+wyjść z psem|Muszę wyjść z psem.|개를 산책시켜야 해요.|I have to walk the dog.
+pies sąsiada|Pies sąsiada znowu szczeka.|이웃집 개가 또 짖어요.|The neighbour's dog is barking again.
+iść do szkoły|O ósmej dzieci idą do szkoły.|아이들은 8시에 학교에 가요.|The children go to school at eight.
+w szkole|Dzieci są jeszcze w szkole.|아이들은 아직 학교에 있어요.|The children are still at school.
+iść do pracy|Muszę już iść do pracy.|이제 일하러 가야 해요.|I have to go to work now.
+dzień dobry|Dzień dobry, mam pytanie.|안녕하세요, 질문이 있어요.|Hello, I have a question.
+cały dzień|Cały dzień pada.|하루 종일 비가 와요.|It's been raining all day.
+jeść śniadanie|O której jesz śniadanie?|아침은 몇 시에 먹어요?|What time do you eat breakfast?
+jeść obiad w domu|Dzisiaj jemy obiad w domu.|오늘은 집에서 점심 먹어요.|We're eating lunch at home today.
+mieszkać w Polsce|Mieszkam w Polsce od dwóch lat.|폴란드에 산 지 2년 됐어요.|I've lived in Poland for two years.
+mieszkać z rodzicami|Mieszkam jeszcze z rodzicami.|아직 부모님과 같이 살아요.|I still live with my parents.
+lubić kawę|Lubię kawę, ale bez cukru.|커피를 좋아하는데 설탕은 안 넣어요.|I like coffee, but without sugar.
+lubić czytać|Lubię czytać przed snem.|자기 전에 책 읽는 걸 좋아해요.|I like reading before bed.
+kupić coś w sklepie|Kupić ci coś w sklepie?|가게에서 뭐 사다 줄까요?|Shall I buy you something at the shop?
+czytać książkę|Jaką książkę teraz czytasz?|지금 무슨 책 읽어요?|What book are you reading now?
+czytać na głos|Czytaj na głos, to pomaga.|소리 내어 읽어요, 도움이 돼요.|Read aloud, it helps.
+otworzyć okno|Czy mogę otworzyć okno?|창문 열어도 될까요?|May I open the window?
+przy oknie|Poproszę stolik przy oknie.|창가 자리로 주세요.|A table by the window, please.
+na stole|Klucze leżą na stole.|열쇠는 식탁 위에 있어요.|The keys are on the table.
+siedzieć przy stole|Wszyscy już siedzą przy stole.|다들 벌써 식탁에 앉아 있어요.|Everyone is already sitting at the table.
+w centrum miasta|Szukam hotelu w centrum miasta.|시내 중심에 있는 호텔을 찾고 있어요.|I'm looking for a hotel in the city centre.
+mieszkać w mieście|Wolę mieszkać w mieście.|저는 도시에 사는 게 더 좋아요.|I prefer living in the city.
+iść do sklepu|Idę do sklepu, potrzebujesz czegoś?|가게 가는데 필요한 거 있어요?|I'm going to the shop, do you need anything?
+sklep spożywczy|Czy jest tu blisko sklep spożywczy?|근처에 식료품점 있어요?|Is there a grocery shop near here?
+w domu|Będę w domu o szóstej.|6시에 집에 있을 거예요.|I'll be home at six.
+mój mąż|To jest mój mąż, Tomek.|제 남편 토메크예요.|This is my husband, Tomek.
+wyjść za mąż|Moja siostra wychodzi za mąż w maju.|우리 언니가 5월에 결혼해요.|My sister is getting married in May.
+moja żona|Moja żona nie je mięsa.|제 아내는 고기를 안 먹어요.|My wife doesn't eat meat.
+mąż i żona|Mąż i żona pracują w tej samej firmie.|부부가 같은 회사에서 일해요.|The husband and wife work at the same company.
+najstarszy syn|Mój najstarszy syn ma dziesięć lat.|큰아들은 열 살이에요.|My eldest son is ten.
+mieć syna|Mam syna i córkę.|아들 하나 딸 하나 있어요.|I have a son and a daughter.
+mieć córkę|Mamy córkę, ma trzy lata.|딸이 있는데 세 살이에요.|We have a daughter, she's three.
+córka sąsiadów|Córka sąsiadów gra na pianinie.|이웃집 딸이 피아노를 쳐요.|The neighbours' daughter plays the piano.
+mieć dziecko|Oni mają małe dziecko.|그 사람들은 어린아이가 있어요.|They have a small child.
+opiekować się dzieckiem|Kto dzisiaj opiekuje się dzieckiem?|오늘은 누가 아이를 봐요?|Who's looking after the child today?
+cała rodzina|W niedzielę przyjdzie cała rodzina.|일요일에 온 가족이 와요.|The whole family is coming on Sunday.
+z rodziną|Święta spędzam z rodziną.|명절은 가족과 보내요.|I spend the holidays with my family.
+u babci|W weekend będziemy u babci.|주말에 할머니 댁에 있을 거예요.|We'll be at grandma's at the weekend.
+odwiedzić babcię|Chcę odwiedzić babcię w szpitalu.|병원에 계신 할머니를 찾아뵙고 싶어요.|I want to visit grandma in hospital.
+dziadek i babcia|Dziadek i babcia mieszkają na wsi.|할아버지 할머니는 시골에 사세요.|Grandpa and grandma live in the country.
+pomagać dziadkowi|Pomagam dziadkowi robić zakupy.|할아버지 장보기를 도와드려요.|I help grandpa do the shopping.
+karmić kota|Czy możesz karmić mojego kota, jak wyjadę?|제가 없을 때 고양이 밥 좀 줄 수 있어요?|Can you feed my cat while I'm away?
+mieć kota|Mam kota, nazywa się Mruczek.|고양이가 있는데 이름은 므루체크예요.|I have a cat, his name is Mruczek.
+łowić ryby|Tata lubi łowić ryby.|아빠는 낚시를 좋아하세요.|Dad likes fishing.
+ryba z frytkami|Poproszę rybę z frytkami.|생선과 감자튀김 주세요.|Fish and chips, please.
+jeść mięso|Nie jem mięsa.|저는 고기를 안 먹어요.|I don't eat meat.
+bez mięsa|Czy macie coś bez mięsa?|고기 안 들어간 거 있어요?|Do you have anything without meat?
+kanapka z serem|Poproszę jedną kanapkę z serem.|치즈 샌드위치 하나 주세요.|One cheese sandwich, please.
+kawałek sera|Poproszę mały kawałek tego sera.|이 치즈 작은 조각으로 주세요.|A small piece of this cheese, please.
+jajko na twardo|Na śniadanie jem jajko na twardo.|아침으로 삶은 달걀을 먹어요.|I eat a hard-boiled egg for breakfast.
+jajko sadzone|Wolisz jajko sadzone czy na twardo?|달걀 프라이가 좋아요, 삶은 게 좋아요?|Do you prefer a fried egg or a boiled one?
+talerz zupy|Zjem tylko talerz zupy.|수프 한 접시만 먹을게요.|I'll just have a bowl of soup.
+zupa pomidorowa|Dzisiaj jest zupa pomidorowa.|오늘은 토마토 수프예요.|It's tomato soup today.
+sok pomarańczowy|Dla mnie sok pomarańczowy bez lodu.|저는 얼음 뺀 오렌지 주스요.|Orange juice without ice for me.
+szklanka soku|Napijesz się szklanki soku?|주스 한 잔 마실래요?|Will you have a glass of juice?
+iść na piwo|Idziemy dziś na piwo?|오늘 맥주 마시러 갈까요?|Shall we go for a beer today?
+zimne piwo|Poproszę dwa zimne piwa.|시원한 맥주 두 잔 주세요.|Two cold beers, please.
+kieliszek wina|Poproszę kieliszek wina.|와인 한 잔 주세요.|A glass of wine, please.
+czerwone wino|Wolę czerwone wino niż białe.|저는 화이트보다 레드 와인이 좋아요.|I prefer red wine to white.
+kawa bez cukru|Kawa bez cukru, proszę.|설탕 뺀 커피 주세요.|Coffee without sugar, please.
+łyżeczka cukru|Tylko jedna łyżeczka cukru, dziękuję.|설탕은 한 티스푼만요, 고마워요.|Just one teaspoon of sugar, thank you.
+szczypta soli|Dodaj jeszcze szczyptę soli.|소금을 한 꼬집 더 넣어요.|Add another pinch of salt.
+podać sól|Możesz mi podać sól?|소금 좀 건네줄래요?|Can you pass me the salt?
+świeże owoce|Gdzie kupię świeże owoce?|신선한 과일은 어디서 사요?|Where can I buy fresh fruit?
+jeść owoce|Codziennie jem owoce.|저는 매일 과일을 먹어요.|I eat fruit every day.
+sałatka z pomidorów|Zrobię szybko sałatkę z pomidorów.|토마토 샐러드 금방 만들게요.|I'll quickly make a tomato salad.
+kilo pomidorów|Ile kosztuje kilo pomidorów?|토마토 1킬로에 얼마예요?|How much is a kilo of tomatoes?
+obierać ziemniaki|Pomożesz mi obierać ziemniaki?|감자 껍질 벗기는 것 좀 도와줄래요?|Will you help me peel potatoes?
+ziemniaki z masłem|Najbardziej lubię ziemniaki z masłem.|버터 넣은 감자를 제일 좋아해요.|I like potatoes with butter the most.
+na śniadanie|Co jesz na śniadanie?|아침으로 뭐 먹어요?|What do you eat for breakfast?
+jeść obiad|O drugiej jemy obiad.|2시에 점심 먹어요.|We have lunch at two.
+na obiad|Co dzisiaj na obiad?|오늘 점심은 뭐예요?|What's for lunch today?
+zaprosić na kolację|Chcę cię zaprosić na kolację.|저녁 식사에 초대하고 싶어요.|I want to invite you to dinner.
+po kolacji|Zadzwonię do ciebie po kolacji.|저녁 먹고 전화할게요.|I'll call you after dinner.
+pokój dzienny|Pokój dzienny jest duży i jasny.|거실이 넓고 밝아요.|The living room is big and bright.
+wejść do pokoju|Czy mogę wejść do pokoju?|방에 들어가도 돼요?|May I come into the room?
+iść do łóżka|Jest późno, idę do łóżka.|늦었네요, 자러 갈게요.|It's late, I'm going to bed.
+leżeć w łóżku|Jestem chory, leżę w łóżku.|아파서 침대에 누워 있어요.|I'm ill, I'm lying in bed.
+zamknąć drzwi|Zamknij drzwi, proszę.|문 좀 닫아 주세요.|Close the door, please.
+pukać do drzwi|Ktoś puka do drzwi.|누가 문을 두드려요.|Someone is knocking at the door.
+usiąść na krześle|Proszę usiąść na tym krześle.|이 의자에 앉으세요.|Please sit on this chair.
+wolne krzesło|Czy to krzesło jest wolne?|이 의자 비어 있어요?|Is this chair free?
+na ulicy|Samochód stoi na ulicy.|차는 길에 세워져 있어요.|The car is parked on the street.
+przejść przez ulicę|Tutaj można przejść przez ulicę.|여기서 길을 건널 수 있어요.|You can cross the street here.
+jechać samochodem|Jedziemy samochodem czy pociągiem?|차로 가요, 기차로 가요?|Are we going by car or by train?
+prowadzić samochód|Umiesz prowadzić samochód?|운전할 줄 알아요?|Can you drive a car?
+jechać autobusem|Lepiej jechać autobusem.|버스로 가는 게 나아요.|It's better to go by bus.
+czekać na autobus|Czekam na autobus, spóźnia się.|버스 기다리는데 늦네요.|I'm waiting for the bus, it's late.
+jeździć na rowerze|Lubię jeździć na rowerze.|자전거 타는 걸 좋아해요.|I like riding a bike.
+jechać rowerem do pracy|Latem jeżdżę rowerem do pracy.|여름에는 자전거로 출근해요.|In summer I cycle to work.
+pożyczyć książkę|Możesz mi pożyczyć tę książkę?|이 책 빌려줄 수 있어요?|Can you lend me this book?
+rozmawiać przez telefon|Cicho, rozmawiam przez telefon.|조용히 해요, 통화 중이에요.|Quiet, I'm on the phone.
+odebrać telefon|Odbierz telefon, proszę.|전화 좀 받아 주세요.|Answer the phone, please.
+pracować na komputerze|Cały dzień pracuję na komputerze.|하루 종일 컴퓨터로 일해요.|I work on the computer all day.
+włączyć komputer|Nie mogę włączyć komputera.|컴퓨터가 안 켜져요.|I can't turn on the computer.
+wydawać pieniądze|Wydaję za dużo pieniędzy.|돈을 너무 많이 써요.|I spend too much money.
+nie mieć pieniędzy|Nie mam przy sobie pieniędzy.|지금 가진 돈이 없어요.|I don't have any money on me.
+nie mieć czasu|Przepraszam, nie mam teraz czasu.|미안해요, 지금 시간이 없어요.|Sorry, I don't have time now.
+w wolnym czasie|Co robisz w wolnym czasie?|한가할 때 뭐 해요?|What do you do in your free time?
+w zeszłym roku|W zeszłym roku byliśmy w Krakowie.|작년에 크라쿠프에 갔었어요.|Last year we were in Kraków.
+co roku|Co roku jeździmy nad morze.|우리는 해마다 바다에 가요.|We go to the seaside every year.
+w przyszłym tygodniu|Zobaczymy się w przyszłym tygodniu.|다음 주에 봐요.|See you next week.
+raz w tygodniu|Raz w tygodniu chodzę na basen.|일주일에 한 번 수영장에 가요.|I go to the pool once a week.
+w tym miesiącu|W tym miesiącu mam dużo pracy.|이번 달은 일이 많아요.|I have a lot of work this month.
+za miesiąc|Za miesiąc jadę do Korei.|한 달 뒤에 한국에 가요.|I'm going to Korea in a month.
+za godzinę|Będę za godzinę.|한 시간 뒤에 도착해요.|I'll be there in an hour.
+o której godzinie?|O której godzinie zaczynamy?|몇 시에 시작해요?|What time do we start?
+w nocy|W nocy było bardzo zimno.|밤에 정말 추웠어요.|It was very cold at night.
+całą noc|Dziecko płakało całą noc.|아이가 밤새 울었어요.|The baby cried all night.
+dobry wieczór|Dobry wieczór, mamy rezerwację.|안녕하세요, 저녁 예약했어요.|Good evening, we have a reservation.
+w sobotę wieczorem|Co robisz w sobotę wieczorem?|토요일 저녁에 뭐 해요?|What are you doing on Saturday evening?
+być w domu|Jesteś już w domu?|벌써 집이에요?|Are you home already?
+być zmęczonym|Jestem zmęczony, idę spać.|피곤해서 자러 갈게요.|I'm tired, I'm going to bed.
+mieć czas|Masz jutro czas?|내일 시간 있어요?|Do you have time tomorrow?
+mieć rację|Masz rację, przepraszam.|당신 말이 맞아요, 미안해요.|You're right, I'm sorry.
+iść na spacer|Chodźmy na spacer!|산책 가요!|Let's go for a walk!
+iść pieszo|To blisko, możemy iść pieszo.|가까워요, 걸어가도 돼요.|It's close, we can walk.
+pić kawę|Nie piję kawy wieczorem.|저녁에는 커피를 안 마셔요.|I don't drink coffee in the evening.
+coś do picia|Chcesz coś do picia?|뭐 마실래요?|Do you want something to drink?
+iść spać|Idę spać, dobranoc!|자러 갈게요, 잘 자요!|I'm going to sleep, good night!
+spać do południa|W niedzielę śpię do południa.|일요일에는 정오까지 자요.|On Sundays I sleep till noon.
+mówić po polsku|Mówię trochę po polsku.|폴란드어를 조금 해요.|I speak a little Polish.
+mówić prawdę|Zawsze mów mi prawdę.|저한테 늘 솔직하게 말해요.|Always tell me the truth.
+robić zakupy|Gdzie zwykle robisz zakupy?|보통 어디서 장을 봐요?|Where do you usually shop?
+robić zdjęcia|Czy można tu robić zdjęcia?|여기서 사진 찍어도 돼요?|Can I take photos here?
+nie wiem|Nie wiem, zapytaj Anię.|몰라요, 아니아한테 물어봐요.|I don't know, ask Ania.
+wiedzieć o tym|Wiem o tym, dziękuję.|알고 있어요, 고마워요.|I know about it, thank you.
+chcieć pić|Chce mi się pić.|목말라요.|I'm thirsty.
+chcieć odpocząć|Chcę dzisiaj odpocząć.|오늘은 쉬고 싶어요.|I want to rest today.
+pisać list|Piszę list do babci.|할머니께 편지를 쓰고 있어요.|I'm writing a letter to grandma.
+pisać do kogoś|Napisz do mnie wieczorem.|저녁에 연락 줘요.|Write to me in the evening.
+ładna dziewczyna|Kim jest ta ładna dziewczyna?|저 예쁜 여자분은 누구예요?|Who is that pretty girl?
+moja dziewczyna|Moja dziewczyna jest z Gdańska.|제 여자친구는 그단스크 출신이에요.|My girlfriend is from Gdańsk.
+chłopak siostry|To jest chłopak mojej siostry.|제 여동생 남자친구예요.|This is my sister's boyfriend.
+wysoki chłopak|Ten wysoki chłopak to mój brat.|저 키 큰 남자가 제 동생이에요.|That tall boy is my brother.
+młody mężczyzna|Szuka pana jakiś młody mężczyzna.|어떤 젊은 남자분이 선생님을 찾아요.|Some young man is looking for you.
+ubrania dla mężczyzn|Gdzie są ubrania dla mężczyzn?|남자 옷은 어디 있어요?|Where are the men's clothes?
+Dzień Kobiet|Kwiaty dla ciebie na Dzień Kobiet!|여성의 날 꽃이에요!|Flowers for you for Women's Day!
+rozmawiać z kobietą|Tomek rozmawia z tą kobietą od godziny.|토메크가 저 여자분과 한 시간째 얘기해요.|Tomek has been talking to that woman for an hour.
+dobry człowiek|Twój tata to dobry człowiek.|아버님은 좋은 분이세요.|Your dad is a good man.
+życie człowieka|Życie człowieka jest krótkie.|사람의 인생은 짧아요.|Human life is short.
+dom rodziców|Dom rodziców jest niedaleko.|부모님 댁은 멀지 않아요.|My parents' house isn't far.
+odwiedzić rodziców|W święta odwiedzimy rodziców.|명절에 부모님을 뵈러 갈 거예요.|We'll visit my parents over the holidays.
+u wujka|Latem mieszkam u wujka.|여름에는 삼촌 댁에서 지내요.|In summer I stay at my uncle's.
+pomóc wujkowi|Jutro muszę pomóc wujkowi.|내일 삼촌을 도와드려야 해요.|Tomorrow I have to help my uncle.
+prezent dla cioci|Szukam prezentu dla cioci.|이모 선물을 찾고 있어요.|I'm looking for a present for my aunt.
+odwiedzić ciocię|W sobotę chcemy odwiedzić ciocię.|토요일에 이모를 뵈러 가려고요.|We want to visit our aunt on Saturday.
+podać imię|Proszę podać imię.|이름을 말씀해 주세요.|Please give your first name.
+mówić po imieniu|Możemy mówić sobie po imieniu?|서로 이름 부르며 편하게 말할까요?|Can we use first names?
+imię i nazwisko|Proszę wpisać imię i nazwisko.|이름과 성을 써 주세요.|Please write your first name and surname.
+zmienić nazwisko|Nie chcę zmieniać nazwiska po ślubie.|결혼 후에 성을 바꾸고 싶지 않아요.|I don't want to change my surname after the wedding.
+podać adres|Może mi pan podać adres?|주소 좀 알려 주시겠어요?|Could you give me the address?
+pod tym adresem|Nikt nie mieszka pod tym adresem.|이 주소에는 아무도 안 살아요.|Nobody lives at this address.
+numer telefonu|Jaki jest twój numer telefonu?|전화번호가 뭐예요?|What's your phone number?
+zapisać numer|Chwileczkę, zapiszę numer.|잠깐만요, 번호 적을게요.|One moment, I'll write down the number.
+mój kraj|Tęsknię za moim krajem.|우리 나라가 그리워요.|I miss my country.
+za granicami kraju|Pierwszy raz jestem za granicami kraju.|나라 밖은 처음이에요.|It's my first time outside the country.
+język polski|Język polski jest trudny, ale ładny.|폴란드어는 어렵지만 아름다워요.|Polish is difficult but beautiful.
+uczyć się języka|Od roku uczę się języka polskiego.|폴란드어를 배운 지 1년 됐어요.|I've been learning Polish for a year.
+nauczyciel polskiego|Mój nauczyciel polskiego jest bardzo miły.|제 폴란드어 선생님은 아주 친절해요.|My Polish teacher is very nice.
+zapytać nauczyciela|Lepiej zapytaj nauczyciela.|선생님께 물어보는 게 좋겠어요.|You'd better ask the teacher.
+dobry uczeń|Pana syn to dobry uczeń.|아드님은 공부를 잘해요.|Your son is a good pupil.
+zeszyt ucznia|To jest zeszyt ucznia, nie nauczyciela.|이건 선생님 게 아니라 학생 공책이에요.|This is a pupil's notebook, not the teacher's.
+na lekcji|Na lekcji mówimy tylko po polsku.|수업 때는 폴란드어로만 말해요.|In class we speak only Polish.
+po lekcjach|Spotkajmy się po lekcjach.|수업 끝나고 만나요.|Let's meet after classes.
+pisać długopisem|Proszę pisać długopisem, nie ołówkiem.|연필 말고 볼펜으로 쓰세요.|Please write in pen, not pencil.
+czerwony długopis|Masz może czerwony długopis?|혹시 빨간 볼펜 있어요?|Do you happen to have a red pen?
+pisać w zeszycie|Napisz to w zeszycie.|공책에 써요.|Write it in your notebook.
+otworzyć zeszyt|Otwórzcie zeszyty, zaczynamy.|공책을 펴세요, 시작해요.|Open your notebooks, we're starting.
+iść do parku|Jest ładnie, chodźmy do parku.|날씨 좋네요, 공원에 가요.|It's nice out, let's go to the park.
+spacer po parku|Po obiedzie zwykle jest spacer po parku.|점심 뒤에는 보통 공원을 산책해요.|After lunch there's usually a walk in the park.
+iść do kina|Idziemy wieczorem do kina?|저녁에 영화관 갈래요?|Shall we go to the cinema tonight?
+w kinie|Co teraz grają w kinie?|지금 영화관에서 뭐 해요?|What's on at the cinema now?
+konto w banku|Chcę otworzyć konto w banku.|은행 계좌를 만들고 싶어요.|I want to open a bank account.
+iść do banku|Muszę dziś iść do banku.|오늘 은행에 가야 해요.|I have to go to the bank today.
+na poczcie|Jestem na poczcie, jest długa kolejka.|우체국인데 줄이 길어요.|I'm at the post office, there's a long queue.
+wysłać pocztą|Wyślę ci to pocztą.|우편으로 보내 줄게요.|I'll send it to you by post.
+jeść w restauracji|Dzisiaj jemy w restauracji.|오늘은 식당에서 먹어요.|We're eating in a restaurant today.
+dobra restauracja|Znasz tu jakąś dobrą restaurację?|여기 괜찮은 식당 알아요?|Do you know a good restaurant here?
+gdzie jest toaleta?|Przepraszam, gdzie jest toaleta?|실례지만 화장실이 어디예요?|Excuse me, where is the toilet?
+iść do toalety|Muszę iść do toalety.|화장실에 가야겠어요.|I need to go to the toilet.
+chleb z masłem i serem|Zrobię ci chleb z masłem i serem.|버터와 치즈 넣은 빵 해 줄게요.|I'll make you bread with butter and cheese.
+kostka masła|Kup jeszcze kostkę masła.|버터 한 덩이도 사 와요.|Buy a block of butter too.
+świeża bułka|Poproszę dwie świeże bułki.|갓 구운 롤빵 두 개 주세요.|Two fresh rolls, please.
+bułka z serem|Dla mnie bułka z serem.|저는 치즈 롤빵으로 할게요.|A cheese roll for me.
+ryż z warzywami|Poproszę ryż z warzywami.|채소 넣은 밥 주세요.|Rice with vegetables, please.
+gotować ryż|Jak długo gotować ten ryż?|이 쌀은 얼마나 끓여요?|How long should I cook this rice?
+zjeść banana|Zjem banana i wychodzę.|바나나 하나 먹고 나갈게요.|I'll eat a banana and go.
+kilo bananów|Poproszę kilo bananów.|바나나 1킬로 주세요.|A kilo of bananas, please.
+lody truskawkowe|Poproszę lody truskawkowe.|딸기 아이스크림 주세요.|Strawberry ice cream, please.
+koszyk truskawek|Po ile jest koszyk truskawek?|딸기 한 바구니에 얼마예요?|How much is a basket of strawberries?
+sok z marchewki|Sok z marchewki jest zdrowy.|당근 주스는 건강에 좋아요.|Carrot juice is healthy.
+obierać marchewkę|Obierz marchewkę, a ja zrobię resztę.|당근 껍질만 벗겨요, 나머지는 내가 할게요.|Peel the carrots and I'll do the rest.
+kroić cebulę|Zawsze płaczę, kiedy kroję cebulę.|양파를 썰 때면 늘 눈물이 나요.|I always cry when I cut onions.
+zupa cebulowa|Zupa cebulowa jest gorąca, uważaj.|양파 수프 뜨거우니까 조심해요.|The onion soup is hot, be careful.
+piec ciasto|W sobotę piekę ciasto.|토요일에 케이크를 구워요.|I'm baking a cake on Saturday.
+kawałek ciasta|Chcesz kawałek ciasta?|케이크 한 조각 먹을래요?|Would you like a piece of cake?
+na talerzu|Zostaw mi trochę na talerzu.|접시에 조금 남겨 줘요.|Leave me a little on the plate.
+umyć talerz|Umyj po sobie talerz.|먹은 접시는 씻어 놔요.|Wash your plate after yourself.
+jeść łyżką|To się je łyżką czy widelcem?|이건 숟가락으로 먹어요, 포크로 먹어요?|Do you eat this with a spoon or a fork?
+łyżka cukru|Dodaj dwie łyżki cukru.|설탕 두 숟갈 넣어요.|Add two spoons of sugar.
+nóż i widelec|Poproszę nóż i widelec.|나이프와 포크 주세요.|A knife and fork, please.
+jeść widelcem|Mogę jeść widelcem?|포크로 먹어도 돼요?|Can I eat with a fork?
+ostry nóż|Uważaj, to bardzo ostry nóż.|조심해요, 아주 날카로운 칼이에요.|Be careful, it's a very sharp knife.
+kroić nożem chleb|Kroję chleb tym dużym nożem.|이 큰 칼로 빵을 썰어요.|I cut bread with this big knife.
+widzieć morze|Z okna widzę morze!|창문에서 바다가 보여요!|I can see the sea from the window!
+widzieć bez okularów|Nic nie widzę bez okularów.|안경 없이는 아무것도 안 보여요.|I can't see anything without glasses.
+słuchać radia|W samochodzie słucham radia.|차에서 라디오를 들어요.|I listen to the radio in the car.
+słuchać nauczyciela|Słuchajcie nauczyciela.|선생님 말씀 들으세요.|Listen to the teacher.
+rozumieć po polsku|Rozumiem po polsku, ale mówię słabo.|폴란드어를 알아듣지만 말은 잘 못해요.|I understand Polish, but I speak it badly.
+rozumieć pytanie|Przepraszam, nie rozumiem pytania.|죄송해요, 질문을 이해 못 했어요.|Sorry, I don't understand the question.
+mały chłopiec|Ten mały chłopiec szuka mamy.|저 어린 남자아이가 엄마를 찾아요.|That little boy is looking for his mum.
+imię chłopca|Nie pamiętam imienia tego chłopca.|저 남자아이 이름이 기억 안 나요.|I don't remember that boy's name.
+miła dziewczynka|Jaka miła dziewczynka!|정말 착한 여자아이네요!|What a nice little girl!
+pies dziewczynki|Pies tej dziewczynki uciekł do parku.|저 여자아이 개가 공원으로 도망갔어요.|That girl's dog ran away to the park.
+list od koleżanki|Dostałam list od koleżanki.|친구한테서 편지를 받았어요. (여성)|I got a letter from a friend. (woman)
+iść z koleżanką|Idę z koleżanką na zakupy.|친구랑 쇼핑하러 가요.|I'm going shopping with a friend.
+starszy pan|Ten starszy pan potrzebuje pomocy.|저 어르신이 도움이 필요하세요.|That elderly gentleman needs help.
+zapytać pana|Czy mogę pana o coś zapytać?|뭐 좀 여쭤봐도 될까요?|May I ask you something, sir?
+dzień dobry pani|Dzień dobry pani, w czym mogę pomóc?|안녕하세요, 무엇을 도와드릴까요?|Good morning, madam, how can I help?
+pomóc pani|Czy mogę pani pomóc?|도와드릴까요?|Can I help you, madam?
+grać w piłkę|Chłopcy grają w piłkę.|남자아이들이 공놀이를 해요.|The boys are playing football.
+czerwona piłka|Czyja jest ta czerwona piłka?|저 빨간 공 누구 거예요?|Whose is that red ball?
+nowa zabawka|To twoja nowa zabawka?|이거 네 새 장난감이야?|Is this your new toy?
+bawić się zabawką|Mogę się pobawić twoją zabawką?|네 장난감 가지고 놀아도 돼?|Can I play with your toy?
+słuchać muzyki|Jakiej muzyki słuchasz?|어떤 음악을 들어요?|What music do you listen to?
+głośna muzyka|Ta muzyka jest za głośna.|이 음악은 너무 시끄러워요.|This music is too loud.
+śpiewać piosenkę|Zaśpiewajmy razem tę piosenkę.|이 노래 같이 불러요.|Let's sing this song together.
+polska piosenka|Znasz jakąś polską piosenkę?|아는 폴란드 노래 있어요?|Do you know any Polish song?
+oglądać film|Oglądamy dziś jakiś film?|오늘 영화 하나 볼까요?|Shall we watch a film today?
+iść na film|Idziemy na ten nowy film.|우리 그 새 영화 보러 가요.|We're going to see that new film.
+czytać gazetę|Dziadek czyta gazetę przy kawie.|할아버지는 커피 마시며 신문을 읽으세요.|Grandpa reads the paper over coffee.
+w gazecie|Co piszą w gazecie?|신문에 뭐라고 나왔어요?|What does the paper say?
+nosić zegarek|Nie noszę zegarka, mam telefon.|시계는 안 차요, 휴대폰이 있으니까요.|I don't wear a watch, I have a phone.
+patrzeć na zegarek|Spójrz na zegarek, już późno!|시계 좀 봐요, 벌써 늦었어요!|Look at your watch, it's late!
+zapisać w kalendarzu|Zapiszę to w kalendarzu.|달력에 적어 둘게요.|I'll write it in my calendar.
+kalendarz na ścianie|Na ścianie wisi kalendarz, sprawdź datę.|벽에 달력이 있으니 날짜 확인해 봐요.|There's a calendar on the wall, check the date.
+torba na zakupy|Mam swoją torbę na zakupy.|장바구니 가져왔어요.|I have my own shopping bag.
+nosić torbę|Daj, poniosę ci torbę.|줘요, 가방 들어 줄게요.|Here, I'll carry your bag.
+spakować plecak|Spakuj plecak już dziś.|배낭은 오늘 미리 싸요.|Pack your backpack today.
+w plecaku|Wodę mam w plecaku.|물은 배낭에 있어요.|I have water in my backpack.
+pieniądze w portfelu|Nie mam pieniędzy w portfelu.|지갑에 돈이 없어요.|I have no money in my wallet.
+otworzyć portfel|Otwieram portfel, a tam pusto.|지갑을 열었는데 텅 비었어요.|I open my wallet and it's empty.
+obraz na ścianie|Podoba mi się ten obraz na ścianie.|벽에 걸린 저 그림이 마음에 들어요.|I like that picture on the wall.
+biała ściana|Ta biała ściana już jest brudna.|이 하얀 벽이 벌써 더러워졌어요.|This white wall is already dirty.
+leżeć na podłodze|Twój telefon leży na podłodze.|휴대폰이 바닥에 떨어져 있어요.|Your phone is lying on the floor.
+myć podłogę|Uważaj, właśnie myję podłogę.|조심해요, 지금 바닥 닦고 있어요.|Careful, I'm washing the floor.
+zupa ze śmietaną|Lubię zupę ze śmietaną.|크림 넣은 수프를 좋아해요.|I like soup with cream.
+kupić śmietanę|Zapomnieliśmy kupić śmietanę.|크림 사는 걸 잊었어요.|We forgot to buy cream.
+jeść jogurt|Rano jem tylko jogurt.|아침에는 요구르트만 먹어요.|I only eat yoghurt in the morning.
+jogurt z owocami|Czy jest jogurt z owocami?|과일 든 요구르트 있어요?|Is there any yoghurt with fruit?
+herbata z miodem|Na gardło najlepsza jest herbata z miodem.|목 아플 땐 꿀차가 최고예요.|Tea with honey is best for a sore throat.
+słoik miodu|Przywiozę ci słoik miodu.|꿀 한 병 가져다줄게요.|I'll bring you a jar of honey.
+chleb z dżemem|Dzieci chcą chleb z dżemem.|아이들이 잼 바른 빵을 먹고 싶대요.|The children want bread with jam.
+dżem truskawkowy|Dżem truskawkowy jest w lodówce.|딸기잼은 냉장고에 있어요.|The strawberry jam is in the fridge.
+zrobić kanapkę|Zrobić ci kanapkę do pracy?|직장에 가져갈 샌드위치 싸 줄까요?|Shall I make you a sandwich for work?
+kanapka z szynką|Poproszę kanapkę z szynką.|햄 샌드위치 주세요.|A ham sandwich, please.
+zupa ogórkowa|Zupa ogórkowa to moja ulubiona.|오이 피클 수프를 제일 좋아해요.|Pickle soup is my favourite.
+kroić ogórek|Pokrój ogórek w plasterki.|오이를 얇게 썰어요.|Cut the cucumber into slices.
+zupa z kapusty|Babcia robi najlepszą zupę z kapusty.|할머니가 양배추 수프를 제일 잘 만드세요.|Grandma makes the best cabbage soup.
+kwaszona kapusta|Kwaszona kapusta smakuje trochę jak kimchi.|자우어크라우트는 김치 맛이 좀 나요.|Sauerkraut tastes a bit like kimchi.
+ząbek czosnku|Dodaj jeden ząbek czosnku.|마늘 한 쪽 넣어요.|Add one clove of garlic.
+chleb z czosnkiem|Zamówmy chleb z czosnkiem.|마늘빵 시켜요.|Let's order garlic bread.
+słodka gruszka|Spróbuj, to bardzo słodka gruszka.|먹어 봐요, 아주 단 배예요.|Try it, it's a very sweet pear.
+zjeść gruszkę|Mogę zjeść tę gruszkę?|이 배 먹어도 돼요?|Can I eat this pear?
+plaster cytryny|Poproszę wodę z plastrem cytryny.|레몬 한 조각 넣은 물 주세요.|Water with a slice of lemon, please.
+woda z cytryną|Dla mnie tylko woda z cytryną.|저는 레몬 물만 주세요.|Just water with lemon for me.
+gorąca czekolada|Zimą najlepsza jest gorąca czekolada.|겨울엔 핫초코가 최고예요.|Hot chocolate is best in winter.
+tabliczka czekolady|Kupię jej tabliczkę czekolady.|그 친구한테 초콜릿 하나 사 줄게요.|I'll buy her a bar of chocolate.
+sól i pieprz|Gdzie jest sól i pieprz?|소금과 후추 어디 있어요?|Where are the salt and pepper?
+dodać pieprzu|Dodaj trochę pieprzu.|후추를 조금 넣어요.|Add a little pepper.
+zimny napój|Masz jakiś zimny napój?|시원한 음료 있어요?|Do you have a cold drink?
+zamówić napój|Chcę zamówić napój.|음료를 주문하고 싶어요.|I'd like to order a drink.
+kubek kawy|Bez kubka kawy nie mogę się obudzić.|커피 한 잔 없이는 잠이 안 깨요.|I can't wake up without a mug of coffee.
+pić z kubka|Kto pije z mojego kubka?|누가 내 컵으로 마셔요?|Who's drinking from my mug?
+garnek zupy|Mamy cały garnek zupy, zostań na obiad.|수프가 한 냄비 있으니 점심 먹고 가요.|We have a whole pot of soup, stay for lunch.
+w garnku|Co tam masz w garnku?|냄비에 든 게 뭐예요?|What do you have in the pot?
+smażyć na patelni|Smaż to na patelni pięć minut.|프라이팬에 5분 구워요.|Fry it in the pan for five minutes.
+gorąca patelnia|Uważaj, patelnia jest gorąca!|조심해요, 프라이팬 뜨거워요!|Careful, the pan is hot!
+siedzieć w fotelu|Dziadek siedzi w fotelu i śpi.|할아버지가 안락의자에서 주무세요.|Grandpa is sitting in the armchair asleep.
+wygodny fotel|Jaki wygodny fotel!|정말 편한 안락의자네요!|What a comfortable armchair!
+spać na kanapie|Mogę spać na kanapie, nie ma problemu.|저는 소파에서 자도 괜찮아요.|I can sleep on the sofa, no problem.
+usiąść na kanapie|Usiądź na kanapie, zrobię herbatę.|소파에 앉아요, 차 끓일게요.|Sit on the sofa, I'll make tea.
+leżeć na dywanie|Pies lubi leżeć na dywanie.|개가 카펫에 누워 있는 걸 좋아해요.|The dog likes lying on the carpet.
+czyścić dywan|Czym najlepiej czyścić dywan?|카펫은 뭘로 청소하는 게 제일 좋아요?|What's best for cleaning a carpet?
+patrzeć w lustro|Popatrz w lustro, masz coś na twarzy.|거울 봐요, 얼굴에 뭐 묻었어요.|Look in the mirror, you have something on your face.
+przed lustrem|Ona godzinę stoi przed lustrem.|그 사람은 거울 앞에 한 시간씩 서 있어요.|She stands in front of the mirror for an hour.
+książki na półce|Połóż te książki na półce.|이 책들을 선반에 놓아요.|Put these books on the shelf.
+pusta półka|Ta półka jest pusta, możesz jej użyć.|이 선반은 비어 있으니 써도 돼요.|This shelf is empty, you can use it.
+siedzieć przy biurku|Nie mogę tak długo siedzieć przy biurku.|책상에 그렇게 오래 못 앉아 있어요.|I can't sit at a desk for so long.
+leżeć na biurku|Dokumenty leżą na biurku.|서류는 책상 위에 있어요.|The documents are on the desk.
+pod prysznicem|Oddzwonię, byłem pod prysznicem.|다시 걸게요, 샤워 중이었어요. (남성)|I'll call back, I was in the shower. (man)
+szybki prysznic|Wezmę tylko szybki prysznic.|얼른 샤워만 할게요.|I'll just take a quick shower.
+miękka poduszka|Czy mogę dostać bardziej miękką poduszkę?|더 푹신한 베개 있을까요?|Could I get a softer pillow?
+głowa na poduszce|Kładę głowę na poduszce i od razu śpię.|베개에 머리만 대면 바로 자요.|I put my head on the pillow and I'm asleep at once.
+pić kawę na balkonie|Latem piję kawę na balkonie.|여름에는 발코니에서 커피를 마셔요.|In summer I drink coffee on the balcony.
+wyjść na balkon|Wyjdźmy na balkon, tu jest gorąco.|발코니로 나가요, 여기 더워요.|Let's go out on the balcony, it's hot here.
+iść po schodach|Winda nie działa, musimy iść po schodach.|엘리베이터가 고장 나서 계단으로 가야 해요.|The lift isn't working, we have to take the stairs.
+strome schody|Uwaga, tu są strome schody.|조심하세요, 계단이 가팔라요.|Careful, the stairs are steep here.
+jechać windą|Jedziemy windą czy idziemy pieszo?|엘리베이터 탈까요, 걸어갈까요?|Shall we take the lift or walk?
+czekać na windę|Długo czekasz na windę?|엘리베이터 오래 기다렸어요?|Have you been waiting long for the lift?
+na drugim piętrze|Mieszkam na drugim piętrze.|저는 3층에 살아요. (폴란드식 2층)|I live on the second floor.
+wejść na piętro|Proszę wejść na pierwsze piętro.|2층으로 올라오세요. (폴란드식 1층)|Please go up to the first floor.
+w klasie|Ile osób jest w klasie?|반에 몇 명 있어요?|How many people are in the class?
+pierwsza klasa|Córka idzie do pierwszej klasy.|딸이 1학년에 들어가요.|My daughter is starting first grade.
+pisać ołówkiem|Mogę pisać ołówkiem?|연필로 써도 돼요?|Can I write in pencil?
+ostry ołówek|Potrzebuję ostrego ołówka.|뾰족한 연필이 필요해요.|I need a sharp pencil.
+szukać w słowniku|Poszukaj tego słowa w słowniku.|그 단어를 사전에서 찾아봐요.|Look the word up in the dictionary.
+słownik polski|Ten słownik polski bardzo mi pomaga.|이 폴란드어 사전이 큰 도움이 돼요.|This Polish dictionary helps me a lot.
+zadanie domowe|Co było na zadanie domowe?|숙제가 뭐였어요?|What was the homework?
+zrobić zadanie|Pomożesz mi zrobić to zadanie?|이 문제 푸는 것 좀 도와줄래요?|Will you help me do this exercise?
+w czasie przerwy|Zadzwonię w czasie przerwy.|쉬는 시간에 전화할게요.|I'll call during the break.
+zrobić przerwę|Zróbmy krótką przerwę.|잠깐 쉬어요.|Let's take a short break.
+kupić w piekarni|Lepszy chleb kupisz w piekarni.|더 맛있는 빵은 빵집에서 살 수 있어요.|You can buy better bread at the bakery.
+iść do piekarni|Rano idę do piekarni po bułki.|아침에 롤빵 사러 빵집에 가요.|In the morning I go to the bakery for rolls.
+iść do teatru|Chcesz iść ze mną do teatru?|저랑 연극 보러 갈래요?|Do you want to go to the theatre with me?
+w teatrze|W teatrze trzeba wyłączyć telefon.|극장에서는 휴대폰을 꺼야 해요.|You have to turn off your phone in the theatre.
+pływać w basenie|Dzieci pływają w basenie.|아이들이 수영장에서 수영해요.|The children are swimming in the pool.
+iść na basen|Idę po pracy na basen.|퇴근하고 수영장에 가요.|I'm going to the pool after work.
+mieszkać na wsi|Dobrze się mieszka na wsi.|시골에서 사는 건 좋아요.|It's nice living in the country.
+jechać na wieś|W weekend jedziemy na wieś.|주말에 시골에 가요.|We're going to the country at the weekend.
+ulubiony kolor|Jaki jest twój ulubiony kolor?|제일 좋아하는 색이 뭐예요?|What's your favourite colour?
+jakiego koloru?|Jakiego koloru jest twój samochód?|차가 무슨 색이에요?|What colour is your car?
+nowe słowo|Codziennie uczę się pięciu nowych słów.|매일 새 단어를 다섯 개씩 외워요.|I learn five new words every day.
+powtórzyć słowo|Może pan powtórzyć to słowo?|그 단어 다시 말씀해 주시겠어요?|Could you repeat that word?
+duża liczba|Dziesięć tysięcy to duża liczba.|만은 큰 수예요.|Ten thousand is a big number.
+liczba ludzi|Liczba ludzi w kolejce rośnie.|줄 선 사람이 점점 늘어나요.|The number of people in the queue is growing.
+za pięć minut|Będę za pięć minut!|5분 뒤에 도착해요!|I'll be there in five minutes!
+jedna minuta|Jeszcze jedna minuta, proszę.|1분만 더 주세요.|One more minute, please.
+w poniedziałek|Widzimy się w poniedziałek.|월요일에 봐요.|See you on Monday.
+od poniedziałku|Od poniedziałku jestem na urlopie.|월요일부터 휴가예요.|I'm on holiday from Monday.
+w niedzielę|W niedzielę sklepy są zamknięte.|일요일에는 가게가 문을 닫아요.|Shops are closed on Sunday.
+do niedzieli|Zostajemy tu do niedzieli.|일요일까지 여기 있을 거예요.|We're staying here until Sunday.
+wstawać wcześnie|Nie lubię wstawać wcześnie.|일찍 일어나는 건 싫어요.|I don't like getting up early.
+wstawać z łóżka|Wstawaj z łóżka, już ósma!|침대에서 일어나요, 벌써 8시예요!|Get out of bed, it's eight already!
+pracować w biurze|Pracuję w biurze od dziewiątej do piątej.|사무실에서 9시부터 5시까지 일해요.|I work in an office from nine to five.
+pracować w domu|W piątki pracuję w domu.|금요일마다 집에서 일해요.|On Fridays I work at home.
+odpoczywać po pracy|Jak odpoczywasz po pracy?|퇴근하고 어떻게 쉬어요?|How do you relax after work?
+odpoczywać na kanapie|Dziś tylko odpoczywam na kanapie.|오늘은 소파에서 쉬기만 해요.|Today I'm just resting on the sofa.
+oglądać telewizję|Rzadko oglądam telewizję.|텔레비전은 거의 안 봐요.|I rarely watch television.
+oglądać zdjęcia|Chcesz obejrzeć zdjęcia z wakacji?|휴가 사진 볼래요?|Do you want to see the holiday photos?
+kochać rodzinę|Bardzo kocham moją rodzinę.|우리 가족을 많이 사랑해요.|I love my family very much.
+kochać zwierzęta|Moja córka kocha zwierzęta.|제 딸은 동물을 정말 좋아해요.|My daughter loves animals.
+dzwonić do domu|Muszę zadzwonić do domu.|집에 전화해야 해요.|I have to call home.
+dzwonić po taksówkę|Dzwonię po taksówkę.|택시 부를게요.|I'm calling a taxi.
+chodzić do szkoły|Do której szkoły chodzi twój syn?|아들이 어느 학교에 다녀요?|Which school does your son go to?
+chodzić po parku|Lubię chodzić po parku rano.|아침에 공원 걷는 걸 좋아해요.|I like walking in the park in the morning.
+rysować kota|Narysuj mi kota!|고양이 그려 줘!|Draw me a cat!
+rysować ołówkiem|Wolę rysować ołówkiem.|저는 연필로 그리는 게 좋아요.|I prefer drawing in pencil.
+liczyć pieniądze|Policz pieniądze, czy wszystko się zgadza.|돈이 맞는지 세어 봐요.|Count the money and see if it's right.
+liczyć do dziesięciu|Policz do dziesięciu i się uspokój.|열까지 세고 진정해요.|Count to ten and calm down.
+uczyć się polskiego|Uczę się polskiego, proszę mówić powoli.|폴란드어를 배우고 있으니 천천히 말씀해 주세요.|I'm learning Polish, please speak slowly.
+uczyć dzieci|Moja żona uczy dzieci muzyki.|제 아내는 아이들에게 음악을 가르쳐요.|My wife teaches children music.
+kroić chleb|Czy może pani pokroić chleb?|빵을 썰어 주실 수 있나요?|Could you slice the bread?
+kroić nożem|Lepiej kroić ostrym nożem.|잘 드는 칼로 써는 게 좋아요.|It's better to cut with a sharp knife.
+prać ubrania|Piorę ubrania w sobotę.|토요일에 빨래해요.|I wash clothes on Saturday.
+prać w pralce|Czy to można prać w pralce?|이거 세탁기에 돌려도 돼요?|Can this be washed in a washing machine?
+prosić o wodę|Czy mogę prosić o wodę?|물 좀 주시겠어요?|Could I have some water?
+prosić do stołu|Obiad gotowy, proszę do stołu!|점심 다 됐어요, 식탁으로 오세요!|Lunch is ready, please come to the table!
+wyglądać przez okno|Wyjrzyj przez okno, pada śnieg!|창밖을 봐요, 눈이 와요!|Look out of the window, it's snowing!
+wyglądać na zmęczonego|Wyglądasz na zmęczonego, odpocznij.|피곤해 보여요, 좀 쉬어요. (남성에게)|You look tired, get some rest. (to a man)
