@@ -40,10 +40,10 @@ const GROUPS=['aeo','aei','eiy','ou','uoa','bdp','pqg','mnh','nru','ckg','cse','
 const $=id=>document.getElementById(id);
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const day=(add=0)=>{const x=new Date();return new Date(x.getFullYear(),x.getMonth(),x.getDate()+add).getTime()};
-let S={lv:1,seen:{},mode:'w',ui:{ko:'ko',pl:'pl'}[(navigator.language||'').slice(0,2)]||'en',rep:1,adv:0,log:{}},cur=null,autoT=null,waitT=null;
+let S={lv:1,seen:{},mode:'w',ui:{ko:'ko',pl:'pl'}[(navigator.language||'').slice(0,2)]||'en',rep:3,adv:0,log:{}},cur=null,autoT=null,waitT=null;
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
-// one blank per word is the default, as in the Korean games (applied once to saved settings)
-if(!S.r1){S.rep=1;S.r1=1}
+// three rounds per word is the default (owner's decision; applied once to saved settings)
+if(!S.r3){S.rep=3;S.r3=1}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const id=x=>(kr()?'kr:':'')+S.mode+':'+x.k,isDue=e=>!!e&&e.due<=Date.now(),isL=c=>/[a-z]/.test(c);
 // a word comes back after 2, 3, 7, 14, 30, 60 days; a mistake sends it back to 2; early practice keeps the date
