@@ -1422,3 +1422,378 @@ prosić o wodę|Czy mogę prosić o wodę?|물 좀 주시겠어요?|Could I have
 prosić do stołu|Obiad gotowy, proszę do stołu!|점심 다 됐어요, 식탁으로 오세요!|Lunch is ready, please come to the table!
 wyglądać przez okno|Wyjrzyj przez okno, pada śnieg!|창밖을 봐요, 눈이 와요!|Look out of the window, it's snowing!
 wyglądać na zmęczonego|Wyglądasz na zmęczonego, odpocznij.|피곤해 보여요, 좀 쉬어요. (남성에게)|You look tired, get some rest. (to a man)
+odporność na stres|W tej pracy potrzebna jest odporność na stres.|이 일에는 스트레스를 견디는 힘이 필요해요.|This job requires resistance to stress.
+budować odporność|Sen i ruch pomagają budować odporność.|잠과 운동은 면역력을 키우는 데 도움이 돼요.|Sleep and exercise help build immunity.
+głębokie rozważania|Zostawmy głębokie rozważania na później.|깊은 고민은 나중으로 미뤄요.|Let's leave the deep reflections for later.
+przedmiot rozważań|To ciekawy przedmiot rozważań, ale wróćmy do tematu.|생각해 볼 만한 주제지만 본론으로 돌아가요.|It's an interesting subject to consider, but let's get back to the topic.
+wyrazić pogląd|Każdy może tu swobodnie wyrazić swój pogląd.|여기서는 누구나 자유롭게 견해를 말할 수 있어요.|Everyone can freely express their view here.
+zmiana poglądów|Skąd u ciebie taka nagła zmiana poglądów?|왜 갑자기 생각이 바뀌었어요?|Why such a sudden change of views?
+śmiałe stwierdzenie|To dość śmiałe stwierdzenie, masz na to dowody?|꽤 대담한 말인데, 근거가 있어요?|That's quite a bold statement, do you have proof?
+zgodzić się ze stwierdzeniem|Nie mogę się zgodzić z tym stwierdzeniem.|그 말에는 동의할 수 없어요.|I can't agree with that statement.
+postawić zarzut|Postawiono mu poważny zarzut.|그 사람은 중대한 혐의를 받았어요.|A serious charge was brought against him.
+bez zarzutu|Wszystko działa bez zarzutu.|모든 게 흠잡을 데 없이 잘 돼요.|Everything works perfectly.
+mieć zastrzeżenia|Mam pewne zastrzeżenia do tej umowy.|이 계약서에 몇 가지 걸리는 점이 있어요.|I have some reservations about this contract.
+bez zastrzeżeń|Popieram ten pomysł bez zastrzeżeń.|그 아이디어를 전적으로 지지해요.|I support this idea without reservation.
+bez przesady|Bez przesady, nie jest aż tak źle.|에이, 그 정도로 나쁘진 않아요.|Come on, it's not that bad.
+popadać w przesadę|Dbaj o porządek, ale nie popadaj w przesadę.|깔끔한 건 좋지만 지나치게는 하지 마요.|Keep things tidy, but don't overdo it.
+przez niedopatrzenie|Przez niedopatrzenie nie wysłaliśmy faktury.|부주의로 청구서를 못 보냈어요.|Through an oversight we didn't send the invoice.
+drobne niedopatrzenie|To tylko drobne niedopatrzenie, zaraz poprawimy.|사소한 실수예요, 바로 고칠게요.|It's just a minor oversight, we'll fix it right away.
+popełnić wykroczenie|Jakie wykroczenie popełniłem, panie policjancie?|경찰관님, 제가 뭘 위반했나요? (남성)|What offence did I commit, officer? (man)
+wykroczenie drogowe|Za to wykroczenie drogowe grozi mandat.|이 교통 위반은 벌금을 물어요.|You can be fined for this traffic offence.
+wydać orzeczenie|Kiedy lekarz wyda orzeczenie?|의사 판정서는 언제 나오나요?|When will the doctor issue the decision?
+orzeczenie sądu|Czekamy na orzeczenie sądu.|법원 판정을 기다리고 있어요.|We're waiting for the court's ruling.
+wydać rozporządzenie|Ministerstwo wydało nowe rozporządzenie.|정부 부처가 새 시행령을 냈어요.|The ministry issued a new regulation.
+na mocy rozporządzenia|Na mocy rozporządzenia sklep musi być zamknięty.|시행령에 따라 가게는 문을 닫아야 해요.|Under the regulation the shop must be closed.
+nowelizacja ustawy|Co zmienia ta nowelizacja ustawy?|이번 법 개정으로 뭐가 바뀌어요?|What does this amendment to the act change?
+przyjąć nowelizację|Sejm przyjął wczoraj nowelizację.|하원이 어제 개정안을 통과시켰어요.|The Sejm passed the amendment yesterday.
+ogłosić przetarg|Miasto ogłosiło przetarg na budowę szkoły.|시에서 학교 건설 입찰을 공고했어요.|The city announced a tender for building a school.
+wygrać przetarg|Nasza firma wygrała przetarg!|우리 회사가 낙찰받았어요!|Our company won the tender!
+nadwyżka budżetowa|Na co pójdzie nadwyżka budżetowa?|예산 흑자는 어디에 쓰여요?|What will the budget surplus be spent on?
+wypracować nadwyżkę|W tym roku udało się wypracować nadwyżkę.|올해는 흑자를 냈어요.|This year we managed to generate a surplus.
+deficyt budżetowy|Deficyt budżetowy znowu rośnie.|재정 적자가 또 늘고 있어요.|The budget deficit is growing again.
+zmniejszyć deficyt|Rząd chce zmniejszyć deficyt, więc tnie wydatki.|정부가 적자를 줄이려고 지출을 깎아요.|The government wants to reduce the deficit, so it's cutting spending.
+dobra koniunktura|Dopóki jest dobra koniunktura, pracy nie brakuje.|경기가 좋은 동안에는 일자리가 부족하지 않아요.|As long as the economy is good, there's no shortage of work.
+pogorszenie koniunktury|Wszyscy boją się pogorszenia koniunktury.|다들 경기가 나빠질까 봐 걱정해요.|Everyone fears an economic downturn.
+płynność finansowa|Małej firmie trudno utrzymać płynność finansową.|작은 회사는 자금 흐름을 유지하기 어려워요.|It's hard for a small company to keep its cash flow.
+utrata płynności|Firmie grozi utrata płynności.|회사가 자금난을 겪을 위험이 있어요.|The company is at risk of losing liquidity.
+przesłanie filmu|Jakie jest według ciebie przesłanie tego filmu?|이 영화가 전하려는 게 뭐라고 생각해요?|What do you think is the message of this film?
+uniwersalne przesłanie|Ta bajka ma uniwersalne przesłanie.|이 동화에는 누구에게나 통하는 메시지가 있어요.|This tale has a universal message.
+negatywny wydźwięk|To słowo ma negatywny wydźwięk, lepiej go nie używać.|그 단어는 부정적인 느낌이라 안 쓰는 게 좋아요.|This word has a negative ring, better not use it.
+polityczny wydźwięk|Ten żart ma polityczny wydźwięk.|그 농담에는 정치적인 뜻이 있어요.|This joke has a political undertone.
+ulegać złudzeniu|Nie ulegaj złudzeniu, że to będzie łatwe.|쉬울 거라는 착각은 하지 마요.|Don't be under the illusion that it'll be easy.
+złudzenie optyczne|To tylko złudzenie optyczne, linie są równe.|착시일 뿐이에요, 선 길이는 같아요.|It's just an optical illusion, the lines are equal.
+złe przeczucie|Mam złe przeczucie, zadzwońmy do niego.|느낌이 안 좋아요, 그 사람한테 전화해 봐요.|I have a bad feeling, let's call him.
+mieć przeczucie|Mam przeczucie, że się uda.|잘될 것 같은 예감이 들어요.|I have a feeling it will work out.
+wytrwałość w pracy|Szef chwalił ją za wytrwałość w pracy.|상사가 그 사람의 끈기를 칭찬했어요.|The boss praised her for her perseverance at work.
+wymagać wytrwałości|Nauka polskiego wymaga wytrwałości.|폴란드어 공부에는 끈기가 필요해요.|Learning Polish takes perseverance.
+ze stanowczością|Trzeba mu to powiedzieć ze stanowczością.|그 사람한테 단호하게 말해야 해요.|He needs to be told that firmly.
+brak stanowczości|Brak stanowczości to jego największa wada.|우유부단한 게 그 사람의 가장 큰 단점이에요.|Lack of firmness is his biggest fault.
+wprawić w zakłopotanie|To pytanie wprawiło mnie w zakłopotanie.|그 질문에 난처했어요.|That question embarrassed me.
+z zakłopotaniem|Uśmiechnął się z zakłopotaniem.|그 사람은 멋쩍게 웃었어요.|He smiled with embarrassment.
+czuć rozgoryczenie|Po tej decyzji wszyscy czuli rozgoryczenie.|그 결정에 모두 씁쓸해했어요.|Everyone felt bitter after that decision.
+z rozgoryczeniem|Mówiła o byłej pracy z rozgoryczeniem.|그 사람은 전 직장 얘기를 씁쓸하게 했어요.|She spoke of her former job with bitterness.
+bez obaw|Bez obaw, wszystkim się zajmę.|걱정 마요, 제가 다 알아서 할게요.|No worries, I'll take care of everything.
+budzić obawy|Ta diagnoza budzi moje obawy.|그 진단이 걱정스러워요.|This diagnosis worries me.
+rozstrzygać spór|Niech ktoś trzeci rozstrzygnie ten spór.|제삼자가 이 다툼을 판단하게 해요.|Let a third person settle this dispute.
+rozstrzygać o wyniku|O wyniku rozstrzygnie ostatni mecz.|마지막 경기가 결과를 가를 거예요.|The last match will decide the outcome.
+uzasadniać decyzję|Proszę uzasadnić swoją decyzję.|결정한 이유를 설명해 주세요.|Please justify your decision.
+uzasadniać opinię|Umiesz uzasadnić swoją opinię?|의견의 근거를 댈 수 있어요?|Can you back up your opinion?
+obalać mity|Ten lekarz w internecie obala mity o diecie.|이 의사는 인터넷에서 식단에 관한 잘못된 상식을 깨 줘요.|This doctor debunks diet myths online.
+obalać rząd|Nikt tu nie chce obalać rządu.|여기서 정부를 뒤엎으려는 사람은 없어요.|Nobody here wants to overthrow the government.
+wywierać wpływ|Reklama wywiera wpływ na nas wszystkich.|광고는 우리 모두에게 영향을 줘요.|Advertising influences all of us.
+wywierać nacisk|Proszę nie wywierać na mnie nacisku.|저한테 압력을 넣지 마세요.|Please don't put pressure on me.
+powstrzymać łzy|Na ślubie nie mogłam powstrzymać łez.|결혼식에서 눈물을 참을 수가 없었어요. (여성)|I couldn't hold back my tears at the wedding. (woman)
+powstrzymać agresję|Kiedy pije, nie umie powstrzymać agresji.|그 사람은 술을 마시면 폭력성을 못 참아요.|When he drinks, he can't hold back his aggression.
+zobowiązywać do milczenia|Umowa zobowiązuje nas do milczenia.|계약 때문에 우리는 말할 수 없어요.|The contract obliges us to keep silent.
+zobowiązywać strony|Ta umowa zobowiązuje obie strony.|이 계약은 양쪽 모두 지켜야 해요.|This contract binds both parties.
+przytaczać przykłady|Mogę przytoczyć kilka przykładów.|예를 몇 가지 들 수 있어요.|I can give a few examples.
+przytaczać słowa|Przytoczę słowa mojej babci.|우리 할머니 말씀을 그대로 옮겨 볼게요.|I'll quote my grandma's words.
+nadmieniać o sprawie|Szef tylko nadmienił o tej sprawie.|상사가 그 일을 잠깐 언급만 했어요.|The boss only mentioned the matter in passing.
+warto nadmienić|Warto nadmienić, że wstęp jest bezpłatny.|입장이 무료라는 점도 알려 드릴게요.|It's worth mentioning that admission is free.
+umożliwiać dostęp|Ta karta umożliwia dostęp do budynku.|이 카드로 건물에 들어갈 수 있어요.|This card gives access to the building.
+umożliwiać rozwój|Szukam pracy, która umożliwia rozwój.|성장할 수 있는 직장을 찾고 있어요.|I'm looking for a job that allows growth.
+utrudniać pracę|Ten hałas strasznie utrudnia mi pracę.|이 소음 때문에 일하기가 너무 힘들어요.|This noise makes my work terribly difficult.
+utrudniać śledztwo|Zatrzymano go za utrudnianie śledztwa.|그 사람은 수사 방해로 붙잡혔어요.|He was detained for obstructing the investigation.
+pogłębiać wiedzę|Chcę pogłębiać wiedzę o Polsce.|폴란드를 더 깊이 알고 싶어요.|I want to deepen my knowledge of Poland.
+pogłębiać kryzys|Takie decyzje tylko pogłębiają kryzys.|그런 결정은 위기를 키울 뿐이에요.|Such decisions only deepen the crisis.
+niweczyć plany|Deszcz zniweczył nasze plany.|비 때문에 계획이 엉망이 됐어요.|The rain ruined our plans.
+niweczyć wysiłki|Jeden błąd może zniweczyć nasze wysiłki.|실수 하나로 우리 노력이 헛될 수 있어요.|One mistake can undo our efforts.
+zażegnać kryzys|Na szczęście udało się zażegnać kryzys.|다행히 위기를 넘겼어요.|Luckily the crisis was averted.
+zażegnać spór|Jedna szczera rozmowa zażegnała spór.|솔직한 대화 한 번으로 다툼이 풀렸어요.|One honest talk ended the dispute.
+złożone zagadnienie|To złożone zagadnienie, nie ma prostej odpowiedzi.|복잡한 문제라 간단한 답은 없어요.|It's a complex issue, there's no simple answer.
+omówić zagadnienie|Omówmy to zagadnienie na następnym spotkaniu.|이 문제는 다음 회의에서 얘기해요.|Let's discuss this issue at the next meeting.
+główny wątek|Zgubiłam główny wątek tego serialu.|이 드라마의 큰 줄거리를 놓쳤어요. (여성)|I've lost the main plot of this series. (woman)
+podjąć wątek|Chcę jeszcze podjąć wątek, o którym mówiła Anna.|안나 씨가 말한 얘기를 이어서 하고 싶어요.|I'd like to pick up the point Anna mentioned.
+nowe ujęcie tematu|Podoba mi się to nowe ujęcie tematu.|주제를 새롭게 다룬 점이 마음에 들어요.|I like this new take on the subject.
+w szerokim ujęciu|W szerokim ujęciu to problem całej branży.|넓게 보면 업계 전체의 문제예요.|Broadly speaking, it's a problem for the whole industry.
+przesunięcie terminu|Czy możliwe jest przesunięcie terminu?|날짜를 미룰 수 있을까요?|Is it possible to move the date?
+wyraźne przesunięcie|Na zdjęciu widać wyraźne przesunięcie kości.|사진을 보면 뼈가 확실히 어긋나 있어요.|The scan shows a clear displacement of the bone.
+natężenie ruchu|O ósmej natężenie ruchu jest największe.|8시에 교통량이 가장 많아요.|Traffic is heaviest at eight.
+duże natężenie|Uważaj, tu jest duże natężenie ruchu.|조심해요, 여기는 차가 많이 다녀요.|Be careful, there's heavy traffic here.
+na dużą skalę|Produkują to już na dużą skalę.|이제 그걸 대규모로 생산해요.|They already make it on a large scale.
+skala problemu|Nie zdawaliśmy sobie sprawy ze skali problemu.|문제가 이렇게 큰 줄 몰랐어요.|We didn't realise the scale of the problem.
+przebieg wydarzeń|Nikt nie spodziewał się takiego przebiegu wydarzeń.|일이 이렇게 흘러갈 줄 아무도 몰랐어요.|Nobody expected this course of events.
+opisać przebieg|Proszę opisać przebieg wypadku.|사고가 어떻게 났는지 설명해 주세요.|Please describe how the accident happened.
+przejaw szacunku|W Korei ukłon to przejaw szacunku.|한국에서 인사로 숙이는 건 존중의 표시예요.|In Korea a bow is a sign of respect.
+wszelkie przejawy|Reagujmy na wszelkie przejawy przemocy.|어떤 형태의 폭력이든 그냥 넘기지 말아요.|Let's react to all signs of violence.
+dla dobra ogółu|Zrezygnował dla dobra ogółu.|그 사람은 모두를 위해 물러났어요.|He stepped down for the common good.
+ogół społeczeństwa|Ogół społeczeństwa popiera tę zmianę.|사회 전체가 이 변화를 지지해요.|Society as a whole supports this change.
+u schyłku wieku|Ten dom zbudowano u schyłku XIX wieku.|이 집은 19세기 말에 지어졌어요.|This house was built at the end of the 19th century.
+schyłek epoki|Zamknięcie tego kina to schyłek pewnej epoki.|이 영화관이 문을 닫다니 한 시대가 저무네요.|The closing of this cinema is the end of an era.
+rozkwit kultury|To był czas rozkwitu kultury.|문화가 꽃피던 시기였어요.|It was a time when culture flourished.
+w pełnym rozkwicie|Przyjedź w maju, ogród jest wtedy w pełnym rozkwicie.|5월에 와요, 그때 정원이 한창이에요.|Come in May, the garden is in full bloom then.
+upadek imperium|Oglądam serial o upadku imperium.|제국의 몰락을 다룬 드라마를 보고 있어요.|I'm watching a series about the fall of an empire.
+chronić przed upadkiem|Ta barierka chroni dzieci przed upadkiem.|이 난간은 아이들이 떨어지지 않게 막아 줘요.|This rail protects children from falling.
+ład społeczny|Bez zasad nie ma ładu społecznego.|규칙이 없으면 사회 질서도 없어요.|Without rules there is no social order.
+doprowadzić do ładu|Muszę wreszcie doprowadzić pokój do ładu.|드디어 방을 좀 정리해야겠어요.|I finally have to put my room in order.
+rozłam w partii|W telewizji mówią o rozłamie w partii.|텔레비전에서 당이 갈라졌다고 해요.|They're talking about a split in the party on TV.
+doprowadzić do rozłamu|Ta kłótnia doprowadziła do rozłamu w zespole.|그 다툼 때문에 팀이 갈라졌어요.|That argument led to a split in the team.
+zmowa cenowa|Wszędzie ta sama cena, to chyba zmowa cenowa.|어디나 값이 같네요, 담합 같아요.|The same price everywhere, it must be price fixing.
+zmowa milczenia|Wszyscy wiedzą, ale panuje zmowa milczenia.|다들 알면서 서로 입을 다물고 있어요.|Everyone knows, but there's a conspiracy of silence.
+nabrać rozgłosu|Sprawa szybko nabrała rozgłosu.|그 일은 금방 널리 알려졌어요.|The case quickly gained publicity.
+bez rozgłosu|Załatwmy to bez rozgłosu.|조용히 처리해요.|Let's settle this quietly.
+szeroki oddźwięk|Jej artykuł miał szeroki oddźwięk.|그 사람의 기사는 반향이 컸어요.|Her article had a wide response.
+spotkać się z oddźwiękiem|Nasz apel spotkał się z dużym oddźwiękiem.|우리의 호소에 많은 사람이 호응했어요.|Our appeal met with a big response.
+z niskich pobudek|Zrobił to z niskich pobudek.|그 사람은 비열한 동기로 그랬어요.|He did it from base motives.
+szlachetne pobudki|Miała szlachetne pobudki, ale wyszło źle.|좋은 뜻으로 했는데 결과가 안 좋았어요.|She had noble motives, but it turned out badly.
+rozbieżność zdań|Między nami jest rozbieżność zdań.|우리는 의견이 달라요.|There's a difference of opinion between us.
+duże rozbieżności|Są duże rozbieżności między tymi rachunkami.|이 계산서들은 서로 차이가 커요.|There are big discrepancies between these bills.
+zbieżność poglądów|Cieszy mnie taka zbieżność poglądów.|생각이 이렇게 비슷하니 반갑네요.|I'm glad our views are so similar.
+przypadkowa zbieżność|To przypadkowa zbieżność nazwisk.|성이 같은 건 우연이에요.|It's a coincidence that the surnames match.
+odstępstwo od reguły|To jest odstępstwo od reguły, trzeba zapamiętać.|이건 규칙의 예외라 외워야 해요.|This is an exception to the rule, you have to memorise it.
+dopuścić odstępstwo|Czy regulamin dopuszcza jakieś odstępstwa?|규정에 예외가 있나요?|Do the rules allow any exceptions?
+drobne uchybienia|Poza drobnymi uchybieniami wszystko jest w porządku.|사소한 문제 말고는 다 괜찮아요.|Apart from minor shortcomings everything is fine.
+wytknąć uchybienia|Kontrola wytknęła nam kilka uchybień.|점검에서 문제점 몇 가지를 지적받았어요.|The inspection pointed out a few shortcomings to us.
+obywatelska powinność|Głosowanie to nasza obywatelska powinność.|투표는 시민의 의무예요.|Voting is our civic duty.
+spełnić powinność|Spełniłem tylko swoją powinność.|제 할 일을 했을 뿐이에요. (남성)|I only did my duty. (man)
+według ustaleń|Według ustaleń policji nikt nie zawinił.|경찰 조사로는 아무도 잘못이 없대요.|According to police findings, nobody was to blame.
+dokonać ustaleń|Dokonajmy najpierw kilku ustaleń.|먼저 몇 가지를 정해요.|Let's first agree on a few things.
+wytyczne ministerstwa|Czekamy na nowe wytyczne ministerstwa.|부처의 새 지침을 기다리고 있어요.|We're waiting for the ministry's new guidelines.
+zgodnie z wytycznymi|Zrobiliśmy wszystko zgodnie z wytycznymi.|모두 지침대로 했어요.|We did everything according to the guidelines.
+przesłuchanie świadka|O dziesiątej jest przesłuchanie świadka.|10시에 증인 신문이 있어요.|The witness is being questioned at ten.
+wezwać na przesłuchanie|Wezwali mnie na przesłuchanie jako świadka.|증인으로 조사에 나오라고 했어요.|They called me in for questioning as a witness.
+złożyć odwołanie|Do kiedy mogę złożyć odwołanie?|이의 신청은 언제까지 할 수 있어요?|Until when can I file an appeal?
+odwołanie od decyzji|Chcę złożyć odwołanie od decyzji urzędu.|관청 결정에 이의를 신청하고 싶어요.|I want to appeal against the office's decision.
+uregulować należność|Proszę uregulować należność do piątku.|금요일까지 대금을 내 주세요.|Please settle the amount by Friday.
+zaległe należności|Czy mam jakieś zaległe należności?|제가 밀린 돈이 있나요?|Do I have any overdue payments?
+wysokie zadłużenie|Szpital ma bardzo wysokie zadłużenie.|그 병원은 빚이 아주 많아요.|The hospital has very high debt.
+spłata zadłużenia|Czy możliwa jest spłata zadłużenia w ratach?|빚을 나눠서 갚을 수 있나요?|Is it possible to repay the debt in instalments?
+przyznać dotację|Przyznali nam dotację na remont!|수리 보조금을 받게 됐어요!|They granted us a subsidy for the renovation!
+dotacja z Unii|Tę drogę zbudowano dzięki dotacji z Unii.|이 길은 유럽연합 보조금으로 만들었어요.|This road was built with an EU grant.
+roczny przychód|Jaki jest roczny przychód firmy?|회사의 연 매출이 얼마예요?|What is the company's annual revenue?
+wzrost przychodów|W tym kwartale widać wzrost przychodów.|이번 분기에는 매출이 늘었어요.|This quarter shows a rise in revenue.
+zbędny wydatek|Dla mnie to zbędny wydatek.|저한테는 불필요한 지출이에요.|For me it's an unnecessary expense.
+ograniczać wydatki|Musimy ograniczyć wydatki.|지출을 줄여야 해요.|We have to cut our spending.
+popyt na mieszkania|Popyt na mieszkania jest ogromny, więc ceny rosną.|집을 찾는 사람이 너무 많아서 값이 올라요.|Demand for flats is huge, so prices are rising.
+wzrost popytu|Przed świętami zawsze jest wzrost popytu.|명절 전에는 늘 수요가 늘어요.|Demand always rises before the holidays.
+popyt i podaż|Cena zależy od popytu i podaży.|가격은 수요와 공급에 달려 있어요.|The price depends on supply and demand.
+nadmiar podaży|Jabłka są tanie przez nadmiar podaży.|공급이 넘쳐서 사과가 싸요.|Apples are cheap because of oversupply.
+nadmiar informacji|Męczy mnie nadmiar informacji.|정보가 너무 많아서 피곤해요.|Too much information tires me out.
+w nadmiarze|Nawet witaminy w nadmiarze szkodzą.|비타민도 지나치면 해로워요.|Even vitamins are harmful in excess.
+niedobór wody|Latem mamy tu niedobór wody.|여름에는 여기 물이 부족해요.|In summer we have a water shortage here.
+cierpieć na niedobór|Zimą wiele osób cierpi na niedobór witaminy D.|겨울에는 비타민 D가 부족한 사람이 많아요.|In winter many people suffer from vitamin D deficiency.
+wysoki odsetek|Wysoki odsetek uczniów zdał egzamin.|많은 비율의 학생이 시험에 합격했어요.|A high percentage of students passed the exam.
+odsetek bezrobotnych|Odsetek bezrobotnych spadł w tym roku.|올해 실업자 비율이 줄었어요.|The percentage of unemployed fell this year.
+wskaźnik inflacji|Ile wynosi teraz wskaźnik inflacji?|지금 물가 상승률이 얼마예요?|What is the inflation rate now?
+kluczowy wskaźnik|Dla nas kluczowym wskaźnikiem jest zadowolenie klientów.|우리에게 핵심 지표는 고객 만족이에요.|For us the key indicator is customer satisfaction.
+prognozować wzrost|Eksperci prognozują wzrost cen.|전문가들은 가격이 오를 거라고 예상해요.|Experts forecast a rise in prices.
+prognozować pogodę|Trudno prognozować pogodę w górach.|산 날씨는 예측하기 어려워요.|It's hard to forecast the weather in the mountains.
+szacować koszty|Czy może pan oszacować koszty naprawy?|수리비가 얼마나 들지 견적 내 주시겠어요?|Could you estimate the repair costs?
+szacować straty|Po powodzi ludzie szacują straty.|홍수 뒤에 사람들이 피해를 따져 보고 있어요.|After the flood people are estimating the losses.
+zakładać firmę|Ania zakłada własną firmę.|아니아가 자기 회사를 차려요.|Ania is starting her own company.
+zakładać najgorsze|Nie zakładaj od razu najgorszego.|처음부터 최악을 생각하지 마요.|Don't assume the worst straight away.
+wnioskować o urlop|Muszę wnioskować o urlop z wyprzedzeniem.|휴가는 미리 신청해야 해요.|I have to apply for leave in advance.
+wnioskować z danych|Co można wnioskować z tych danych?|이 자료에서 무엇을 알 수 있나요?|What can be concluded from this data?
+rozpatrywać wniosek|Jak długo rozpatrują taki wniosek?|이런 신청은 심사가 얼마나 걸려요?|How long do they take to process such an application?
+rozpatrywać skargę|Bank wciąż rozpatruje moją skargę.|은행이 아직 제 민원을 검토하고 있어요.|The bank is still considering my complaint.
+przyczyniać się do rozwoju|Turystyka przyczynia się do rozwoju miasta.|관광은 도시 발전에 도움이 돼요.|Tourism contributes to the city's development.
+przyczyniać się do zmian|Każdy z nas może się przyczynić do zmian.|우리 모두가 변화를 만들 수 있어요.|Each of us can contribute to change.
+wynikać z błędu|Ta różnica wynika z błędu w systemie.|이 차이는 시스템 오류 때문이에요.|This difference results from a system error.
+wynikać z badań|Z badań wynika, że krew jest w normie.|검사 결과 혈액은 정상이에요.|The tests show that your blood is normal.
+polegać na zaufaniu|Przyjaźń polega na zaufaniu.|우정은 믿음이 바탕이에요.|Friendship is based on trust.
+polegać na przyjacielu|Dobrze jest móc polegać na przyjacielu.|의지할 친구가 있다는 건 좋은 거예요.|It's good to be able to rely on a friend.
+świadczyć o talencie|Ten rysunek świadczy o talencie.|이 그림을 보면 재능이 있어요.|This drawing shows talent.
+świadczyć usługi|Czy świadczą państwo usługi też w weekendy?|주말에도 서비스하시나요?|Do you provide services at weekends too?
+wykazywać zainteresowanie|Kilka osób wykazuje zainteresowanie tym mieszkaniem.|이 집에 관심을 보이는 분이 몇 분 있어요.|A few people are showing interest in this flat.
+wykazywać cierpliwość|Dziękuję, że wykazuje pan tyle cierpliwości.|이렇게 참아 주셔서 감사해요.|Thank you for showing so much patience.
+zachowywać spokój|Proszę zachować spokój, pomoc już jedzie.|침착하세요, 도와줄 사람이 오고 있어요.|Please stay calm, help is on the way.
+zachowywać ostrożność|Proszę zachować ostrożność, podłoga jest mokra.|바닥이 젖었으니 조심하세요.|Please be careful, the floor is wet.
+poddawać analizie|Najpierw poddamy te wyniki analizie.|먼저 이 결과를 분석할게요.|First we'll analyse these results.
+poddawać krytyce|Łatwo poddawać wszystko krytyce.|뭐든 비판하기는 쉬워요.|It's easy to criticise everything.
+dążyć do celu|Podziwiam, jak wytrwale dążysz do celu.|목표를 향해 꾸준히 가는 모습이 대단해요.|I admire how persistently you pursue your goal.
+dążyć do porozumienia|Obie strony dążą do porozumienia.|양쪽 모두 합의하려고 해요.|Both sides are seeking an agreement.
+sprzeciwiać się władzy|Niewielu miało odwagę sprzeciwiać się władzy.|권력에 맞설 용기가 있는 사람은 적었어요.|Few had the courage to oppose the authorities.
+sprzeciwiać się przemocy|Musimy głośno sprzeciwiać się przemocy.|폭력에 큰 소리로 반대해야 해요.|We must speak out against violence.
+ulegać presji|Nie ulegaj presji, masz czas na decyzję.|압박에 넘어가지 마요, 결정할 시간은 있어요.|Don't give in to pressure, you have time to decide.
+ulegać zmianom|Godziny otwarcia mogą ulec zmianom.|영업시간은 바뀔 수 있어요.|Opening hours may be subject to change.
+zawrzeć ugodę|Wolimy zawrzeć ugodę niż iść do sądu.|재판보다는 합의를 보고 싶어요.|We'd rather settle than go to court.
+ugoda sądowa|Skończyło się na ugodzie sądowej.|결국 법원 화해로 끝났어요.|It ended in a court settlement.
+poręczenie kredytu|Bank wymaga poręczenia kredytu.|은행이 대출 보증을 요구해요.|The bank requires a loan guarantee.
+udzielić poręczenia|Nie chcę nikomu udzielać poręczenia.|누구한테도 보증은 서고 싶지 않아요.|I don't want to act as guarantor for anyone.
+kredyt pod hipotekę|Wzięli kredyt pod hipotekę domu.|그 사람들은 집을 담보로 대출받았어요.|They took out a loan secured on the house.
+spłacić hipotekę|Jeszcze pięć lat i spłacimy hipotekę!|5년만 더 있으면 담보 대출을 다 갚아요!|Five more years and we'll pay off the mortgage!
+spłacić wierzycieli|Sprzedał dom, żeby spłacić wierzycieli.|그 사람은 빚쟁이들에게 갚으려고 집을 팔았어요.|He sold the house to pay off his creditors.
+żądanie wierzyciela|Dostałem pismo z żądaniem wierzyciela, co robić?|채권자가 돈을 갚으라는 서류를 보냈는데 어떡하죠? (남성)|I got a letter with a creditor's demand, what should I do? (man)
+rejestr dłużników|Czy jestem w rejestrze dłużników?|제가 채무 불이행자 명부에 있나요?|Am I on the debtors' register?
+ścigać dłużnika|Firma od lat ściga tego dłużnika.|회사가 몇 년째 이 채무자를 쫓고 있어요.|The company has been pursuing this debtor for years.
+ogłosić upadłość|Biuro podróży ogłosiło upadłość, a my mamy bilety!|여행사가 파산했는데 우리 표가 있어요!|The travel agency declared bankruptcy and we have tickets!
+wniosek o upadłość|Firma złożyła wniosek o upadłość.|회사가 파산을 신청했어요.|The company filed for bankruptcy.
+firma windykacyjna|Dzwoni do mnie jakaś firma windykacyjna.|어떤 추심 회사에서 전화가 와요.|Some debt collection company keeps calling me.
+windykacja długów|Oni zajmują się windykacją długów.|그 사람들은 빚 받아 내는 일을 해요.|They deal with debt collection.
+rzecznik rządu|Rzecznik rządu nie odpowiedział na pytanie.|정부 대변인이 질문에 답하지 않았어요.|The government spokesman didn't answer the question.
+oświadczenie rzecznika|Czekamy na oświadczenie rzecznika.|대변인 발표를 기다리고 있어요.|We're waiting for the spokesperson's statement.
+wydać oświadczenie|Linia lotnicza wydała oświadczenie w sprawie strajku.|항공사가 파업에 대해 공식 입장을 냈어요.|The airline issued a statement about the strike.
+treść oświadczenia|Proszę przeczytać treść oświadczenia i podpisać.|진술 내용을 읽고 서명해 주세요.|Please read the text of the statement and sign it.
+zażądać sprostowania|To nieprawda, zażądam sprostowania.|사실이 아니에요, 정정을 요구할 거예요.|That's not true, I'll demand a correction.
+opublikować sprostowanie|Gazeta opublikowała sprostowanie.|신문이 정정 기사를 냈어요.|The newspaper published a correction.
+przeciek do mediów|Skąd ten przeciek do mediów?|이게 어떻게 언론에 샜어요?|How did this leak to the media?
+źródło przecieku|Szef szuka źródła przecieku.|상사가 누가 흘렸는지 찾고 있어요.|The boss is looking for the source of the leak.
+wszcząć dochodzenie|Policja wszczęła dochodzenie w sprawie kradzieży.|경찰이 절도 사건 조사를 시작했어요.|The police opened an inquiry into the theft.
+wyniki dochodzenia|Kiedy poznamy wyniki dochodzenia?|조사 결과는 언제 나와요?|When will we know the results of the inquiry?
+oparty na poszlakach|To oskarżenie oparte tylko na poszlakach.|정황만으로 한 고발이에요.|It's an accusation based only on circumstantial evidence.
+jedyna poszlaka|Ten numer telefonu to jedyna poszlaka.|이 전화번호가 유일한 단서예요.|This phone number is the only clue.
+snuć domysły|Nie snujmy domysłów, zapytajmy ją.|추측하지 말고 그 사람한테 물어봐요.|Let's not speculate, let's ask her.
+to tylko domysły|Nie martw się, to tylko domysły.|걱정 마요, 그냥 추측이에요.|Don't worry, it's only guesswork.
+krążą pogłoski|Krążą pogłoski, że zamykają nasze biuro.|우리 사무실이 문을 닫는다는 소문이 있어요.|There are rumours that they're closing our office.
+zdementować pogłoskę|Aktor zdementował pogłoski o rozwodzie.|그 배우는 이혼 소문을 부인했어요.|The actor denied the rumours of a divorce.
+akt wiarołomstwa|Dla niej to był akt wiarołomstwa.|그 사람에게는 배신 행위였어요.|For her it was an act of betrayal.
+oskarżyć o wiarołomstwo|Oskarżyła męża o wiarołomstwo.|그 사람은 남편이 배신했다고 비난했어요.|She accused her husband of infidelity.
+zyskać przychylność|Uśmiechem łatwo zyskać przychylność ludzi.|웃으면 사람들의 호감을 얻기 쉬워요.|It's easy to win people's favour with a smile.
+z przychylnością|Komisja patrzy na nas z przychylnością.|심사위원들이 우리를 좋게 봐요.|The committee looks on us favourably.
+czuć niechęć|Nie wiem czemu, ale czuję do niego niechęć.|왠지 모르겠지만 그 사람이 싫어요.|I don't know why, but I feel an aversion to him.
+niechęć do zmian|Skąd u was taka niechęć do zmian?|왜 그렇게 변화를 싫어해요?|Why are you all so reluctant to change?
+przez roztargnienie|Przez roztargnienie zostawiłam klucze w pracy.|깜빡하고 열쇠를 직장에 두고 왔어요. (여성)|I absent-mindedly left my keys at work. (woman)
+chwila roztargnienia|Chwila roztargnienia i przegapiłem przystanek.|잠깐 딴생각하다가 정류장을 지나쳤어요. (남성)|A moment of distraction and I missed my stop. (man)
+zachować opanowanie|W takiej sytuacji trudno zachować opanowanie.|그런 상황에서는 침착하기 어려워요.|It's hard to keep your composure in such a situation.
+z opanowaniem|Odpowiedziała na skargę z opanowaniem.|그 사람은 불만에 침착하게 답했어요.|She answered the complaint calmly.
+okazać wyrozumiałość|Dziękuję, że okazała mi pani wyrozumiałość.|이해해 주셔서 감사합니다.|Thank you for showing me understanding.
+prosić o wyrozumiałość|Dopiero się uczę, proszę o wyrozumiałość.|아직 배우는 중이니 양해 부탁드려요.|I'm still learning, please bear with me.
+dzięki zapobiegliwości|Dzięki zapobiegliwości babci mamy zapas wody.|할머니가 미리 챙겨 두셔서 물이 넉넉해요.|Thanks to grandma's foresight we have a supply of water.
+wielka zapobiegliwość|Babcia słynie z wielkiej zapobiegliwości.|할머니는 뭐든 미리 챙기시기로 유명해요.|Grandma is known for her great foresight.
+z przezorności|Z przezorności wzięłam dwa parasole.|혹시 몰라서 우산을 두 개 챙겼어요. (여성)|I took two umbrellas to be on the safe side. (woman)
+wykazać przezorność|Warto wykazać przezorność i zrobić kopię.|신중하게 사본을 만들어 두는 게 좋아요.|It's worth being prudent and making a copy.
+sedno sprawy|Przejdźmy od razu do sedna sprawy.|바로 핵심으로 들어가요.|Let's get straight to the heart of the matter.
+trafić w sedno|Trafiłaś w sedno!|정곡을 찔렀네요! (여성에게)|You've hit the nail on the head! (to a woman)
+meandry polityki|Gubię się w meandrach polityki.|정치는 복잡해서 따라가기 힘들어요.|I get lost in the twists and turns of politics.
+ciemny zakamarek|Kot schował się w jakimś ciemnym zakamarku.|고양이가 어두운 구석에 숨었어요.|The cat hid in some dark corner.
+w zakamarkach pamięci|To imię mam gdzieś w zakamarkach pamięci.|그 이름이 기억 한구석에 있긴 해요.|That name is somewhere in the back of my mind.
+zrobić rozgardiasz|Dzieci zrobiły w salonie straszny rozgardiasz.|아이들이 거실을 난장판으로 만들었어요.|The children made a terrible mess in the living room.
+w całym rozgardiaszu|W całym tym rozgardiaszu zgubiłam telefon.|이 난리 속에 휴대폰을 잃어버렸어요. (여성)|In all this chaos I lost my phone. (woman)
+narobić harmidru|Ale narobiliście harmidru, sąsiedzi śpią!|정말 시끄럽네요, 이웃들이 자고 있어요!|What a racket you've made, the neighbours are asleep!
+wprowadzać zamęt|Ta zmiana tylko wprowadza zamęt.|이 변화는 혼란만 일으켜요.|This change only causes confusion.
+zamęt w głowie|Po tym spotkaniu mam zamęt w głowie.|그 회의 뒤로 머릿속이 복잡해요.|After that meeting my head is in a muddle.
+w ferworze dyskusji|W ferworze dyskusji zapomnieliśmy o obiedzie.|토론에 열중하다가 점심도 잊었어요.|In the heat of the discussion we forgot about lunch.
+z animuszem|Zabrał się do sprzątania z animuszem.|그 사람은 기세 좋게 청소를 시작했어요.|He set about cleaning with gusto.
+darzyć estymą|Wszyscy darzą naszego profesora estymą.|모두 우리 교수님을 존경해요.|Everyone holds our professor in esteem.
+z atencją|Kelner traktował nas z wielką atencją.|종업원이 우리를 아주 정중하게 대했어요.|The waiter treated us with great courtesy.
+utyskiwać na los|Zamiast utyskiwać na los, zrób coś.|신세 한탄만 하지 말고 뭐라도 해 봐요.|Instead of moaning about your fate, do something.
+dywagować o polityce|Wujek potrafi godzinami dywagować o polityce.|삼촌은 정치 얘기를 몇 시간이고 해요.|My uncle can ramble about politics for hours.
+pomstować na rząd|W kolejce wszyscy pomstowali na rząd.|줄 선 사람들이 다 정부를 욕했어요.|Everyone in the queue was cursing the government.
+kpić z zasad|Nie kpij sobie z zasad.|규칙을 우습게 보지 마요.|Don't mock the rules.
+drwić z niebezpieczeństwa|Tylko głupiec drwi z niebezpieczeństwa.|위험을 비웃는 건 어리석은 사람뿐이에요.|Only a fool laughs at danger.
+schlebiać gustom|Ten serial schlebia masowym gustom.|이 드라마는 대중 취향에만 맞춰요.|This series panders to mass tastes.
+piętnować korupcję|Dziennikarze powinni piętnować korupcję.|기자들은 부패를 고발해야 해요.|Journalists should condemn corruption.
+gmatwać sprawę|Nie gmatwaj sprawy, powiedz prosto.|복잡하게 만들지 말고 간단히 말해요.|Don't complicate things, say it simply.
+tuszować skandal|Firma próbowała zatuszować skandal.|회사가 추문을 덮으려고 했어요.|The company tried to hush up the scandal.
+trudne do uchwycenia imponderabilia|O atmosferze decydują trudne do uchwycenia imponderabilia.|분위기는 딱 잡아 말하기 어려운 것들이 정해요.|Atmosphere is decided by elusive intangibles.
+kierować się imponderabiliami|W życiu kieruję się nie zyskiem, a imponderabiliami.|저는 이익보다 눈에 안 보이는 가치를 따라요.|In life I'm guided not by profit but by intangible values.
+z dezynwolturą|Spóźnił się godzinę i wszedł z dezynwolturą.|그 사람은 한 시간 늦고도 태연하게 들어왔어요.|He was an hour late and strolled in casually.
+razić dezynwolturą|Jego zachowanie razi dezynwolturą.|그 사람은 너무 제멋대로라 거슬려요.|His behaviour is off-puttingly offhand.
+stracić rezon|Na to pytanie zupełnie stracił rezon.|그 질문에 그 사람은 완전히 기가 죽었어요.|That question completely threw him.
+odzyskać rezon|Po chwili odzyskała rezon i zaczęła żartować.|잠시 뒤 그 사람은 다시 기운을 차리고 농담했어요.|After a moment she recovered and began to joke.
+mieć tupet|Ale on ma tupet, wepchnął się bez kolejki!|정말 뻔뻔하네요, 새치기했어요!|He's got a nerve, he jumped the queue!
+niebywały tupet|Co za niebywały tupet!|정말 어이없게 뻔뻔하네요!|What incredible cheek!
+dla krotochwili|Powiedział to tylko dla krotochwili.|그 사람은 그냥 장난으로 말한 거예요.|He said it just for fun.
+wesoła krotochwila|W teatrze grają dziś wesołą krotochwilę.|오늘 극장에서 유쾌한 익살극을 해요.|They're playing a merry farce at the theatre today.
+opowiadać facecje|Dziadek uwielbia opowiadać facecje przy stole.|할아버지는 식탁에서 우스개 하는 걸 정말 좋아하세요.|Grandpa loves telling funny stories at the table.
+dowcipna facecja|Zaczął przemówienie od dowcipnej facecji.|그 사람은 재치 있는 우스개로 연설을 시작했어요.|He began his speech with a witty anecdote.
+opowiadać dykteryjki|Przewodnik opowiadał nam zabawne dykteryjki.|가이드가 재미있는 일화를 들려줬어요.|The guide told us amusing anecdotes.
+zabawna dykteryjka|Znam o nim jedną zabawną dykteryjkę.|그 사람에 관한 재미있는 일화를 하나 알아요.|I know one amusing anecdote about him.
+długa perora|Po tej długiej perorze wszyscy zasnęli.|그 긴 연설에 다들 잠들었어요.|After that long speech everyone fell asleep.
+wygłosić perorę|Szef znowu wygłosił perorę o punktualności.|상사가 또 시간 엄수에 대해 장황하게 말했어요.|The boss gave another long speech about punctuality.
+wygłosić tyradę|Wygłosiła tyradę, bo nie wyniosłem śmieci.|쓰레기를 안 버렸다고 그 사람이 한바탕 퍼부었어요. (남성)|She launched into a tirade because I hadn't taken the rubbish out. (man)
+gniewna tyrada|Przeczekałem jego gniewną tyradę i wyszedłem.|그 사람의 성난 말이 끝나길 기다렸다가 나왔어요. (남성)|I waited out his angry tirade and left. (man)
+ostra filipika|Jego artykuł to ostra filipika przeciw bankom.|그 사람의 기사는 은행을 날 세워 비난해요.|His article is a sharp attack on the banks.
+filipika przeciw władzy|Kabaret skończył się filipiką przeciw władzy.|코미디 공연은 당국 비판으로 끝났어요.|The cabaret ended with a tirade against the authorities.
+apoteoza wolności|Ta piosenka to prawdziwa apoteoza wolności.|이 노래는 정말 자유를 찬양하는 노래예요.|This song is a true celebration of freedom.
+apoteoza przyrody|Ten film to piękna apoteoza przyrody.|이 영화는 자연을 아름답게 예찬해요.|This film is a beautiful tribute to nature.
+apologia rozumu|Jej książka to apologia rozumu.|그 사람의 책은 이성을 옹호해요.|Her book is a defence of reason.
+napisać apologię|Napisał apologię swojego mistrza.|그 사람은 스승을 옹호하는 글을 썼어요.|He wrote a defence of his master.
+napisać paszkwil|Ktoś napisał o nim paszkwil w internecie.|누가 인터넷에 그 사람을 비방하는 글을 썼어요.|Someone wrote a smear piece about him online.
+anonimowy paszkwil|Nie przejmuj się, to anonimowy paszkwil.|신경 쓰지 마요, 익명의 비방문이에요.|Don't worry, it's an anonymous smear.
+rzucać kalumnie|Przestań rzucać na nią kalumnie.|그 사람을 헐뜯지 마요.|Stop slandering her.
+paść ofiarą kalumnii|Nauczyciel padł ofiarą kalumnii.|선생님이 모함을 당했어요.|The teacher fell victim to slander.
+szerzyć oszczerstwa|Kto szerzy te oszczerstwa?|누가 이런 비방을 퍼뜨려요?|Who is spreading these slanders?
+podłe oszczerstwo|To podłe oszczerstwo, nigdy tego nie mówiłam!|비열한 비방이에요, 저는 그런 말 한 적 없어요! (여성)|That's a vile slander, I never said that! (woman)
+bezpodstawne pomówienia|Nie będę słuchać bezpodstawnych pomówień.|근거 없는 모함은 듣지 않겠어요.|I won't listen to baseless accusations.
+pozwać za pomówienie|Uważaj, bo cię pozwie za pomówienie.|조심해요, 명예 훼손으로 고소당할 수 있어요.|Careful, or he'll sue you for defamation.
+skończony ignorant|W sprawach komputerów jestem skończonym ignorantem.|저는 컴퓨터에 대해선 아무것도 몰라요. (남성)|When it comes to computers I'm a complete ignoramus. (man)
+uchodzić za ignoranta|Nie chcę uchodzić za ignoranta, więc pytam.|무식해 보이기 싫어서 물어보는 거예요. (남성)|I don't want to pass for an ignoramus, so I'm asking. (man)
+zwykły dyletant|Nie słuchaj go, to zwykły dyletant.|그 사람 말 듣지 마요, 그냥 아마추어예요.|Don't listen to him, he's just an amateur.
+opinia dyletanta|To tylko opinia dyletanta, ale wino jest świetne.|잘 모르는 사람 의견이지만 와인이 훌륭해요.|It's only a layman's opinion, but the wine is great.
+sprytny hochsztapler|Okazało się, że to sprytny hochsztapler.|알고 보니 교활한 사기꾼이었어요.|He turned out to be a clever con man.
+paść ofiarą hochsztaplera|Moja ciocia padła ofiarą hochsztaplera.|우리 이모가 사기꾼에게 당했어요.|My aunt fell victim to a con man.
+zdemaskować szalbierza|Dziennikarka zdemaskowała szalbierza.|기자가 사기꾼의 정체를 밝혔어요.|The journalist exposed the fraudster.
+stary szalbierz|Nie wierz mu, to stary szalbierz.|그 사람 믿지 마요, 늙은 사기꾼이에요.|Don't believe him, he's an old trickster.
+nazwać hipokrytą|Nazwała go hipokrytą i wyszła.|그 사람은 그를 위선자라고 부르고 나갔어요.|She called him a hypocrite and left.
+skończony hipokryta|Mówi jedno, robi drugie, skończony hipokryta.|말과 행동이 다르니 완전한 위선자예요.|He says one thing and does another, a complete hypocrite.
+sądowy pieniacz|Nasz sąsiad to znany sądowy pieniacz.|우리 이웃은 소송 걸기로 유명해요.|Our neighbour is a notorious serial litigant.
+kłócić się z pieniaczem|Szkoda czasu kłócić się z pieniaczem.|트집쟁이와 다투는 건 시간 낭비예요.|It's a waste of time arguing with a troublemaker.
+wieczny malkontent|Nie bądź wiecznym malkontentem!|맨날 불평만 하지 마요!|Don't be such an eternal grumbler!
+uciszyć malkontentów|Ten wynik uciszy malkontentów.|이 결과면 불평꾼들도 조용해질 거예요.|This result will silence the grumblers.
+życie sybaryty|Na urlopie prowadzę życie sybaryty.|휴가 때는 마음껏 즐기며 지내요.|On holiday I live a life of luxury.
+urodzony sybaryta|Mój brat to urodzony sybaryta.|제 형은 타고나길 즐기며 사는 사람이에요.|My brother is a born pleasure-seeker.
+żyć jak asceta|Bez kawy i słodyczy żyję jak asceta.|커피도 단것도 없이 수도승처럼 살아요.|Without coffee and sweets I live like an ascetic.
+surowy asceta|Wygląda na surowego ascetę, ale lubi dobre wino.|엄격한 금욕주의자 같은데 좋은 와인을 좋아해요.|He looks like a strict ascetic, but he likes good wine.
+zgorzkniały mizantrop|Po rozwodzie stał się zgorzkniałym mizantropem.|그 사람은 이혼 뒤에 냉소적으로 사람을 싫어하게 됐어요.|After the divorce he became a bitter misanthrope.
+uchodzić za mizantropa|Uchodzi za mizantropa, a jest tylko nieśmiały.|사람을 싫어한다고들 하지만 그냥 수줍은 거예요.|He passes for a misanthrope, but he's just shy.
+hojny filantrop|Szpital zbudował hojny filantrop.|병원은 한 후한 자선가가 지었어요.|The hospital was built by a generous philanthropist.
+darowizna filantropa|Dzięki darowiźnie filantropa mamy nową salę.|자선가의 기부로 새 강당이 생겼어요.|Thanks to a philanthropist's donation we have a new hall.
+polityczny oportunista|Znowu zmienił partię, polityczny oportunista.|또 당을 바꿨네요, 정치적 기회주의자예요.|He's changed parties again, a political opportunist.
+zachowanie oportunisty|Zmieniać zdanie dla awansu to zachowanie oportunisty.|승진 때문에 말을 바꾸는 건 기회주의자나 하는 짓이에요.|Changing your mind for a promotion is opportunistic behaviour.
+zarzucać koniunkturalizm|Krytycy zarzucają mu koniunkturalizm.|비평가들은 그 사람이 시류를 탄다고 비난해요.|Critics accuse him of opportunism.
+polityczny koniunkturalizm|Wyborcy mają dość politycznego koniunkturalizmu.|유권자들은 시류만 따르는 정치에 질렸어요.|Voters are fed up with political opportunism.
+urzędnicze asekuranctwo|Nikt nie chce podpisać, typowe urzędnicze asekuranctwo.|아무도 서명을 안 하려 해요, 전형적인 관료의 몸 사리기죠.|Nobody wants to sign, typical bureaucratic back-covering.
+z obawy i asekuranctwa|Milczał z obawy i asekuranctwa.|그 사람은 두렵고 몸을 사리느라 말이 없었어요.|He kept quiet out of fear and caution.
+walczyć z kołtunerią|Ta pisarka całe życie walczyła z kołtunerią.|이 작가는 평생 편협함과 싸웠어요.|This writer fought narrow-mindedness all her life.
+mieszczańska kołtuneria|Ta sztuka wyśmiewa mieszczańską kołtunerię.|이 연극은 속물적인 편협함을 비웃어요.|This play mocks bourgeois narrow-mindedness.
+kulturalny zaścianek|Nasze miasto to już nie kulturalny zaścianek.|우리 도시는 이제 문화의 변두리가 아니에요.|Our town is no longer a cultural backwater.
+mentalność zaścianka|Wyjechała, bo męczyła ją mentalność zaścianka.|그 사람은 우물 안 사고방식이 지겨워서 떠났어요.|She left because the small-town mentality wore her out.
+blichtr sławy|Nie zależy mi na blichtrze sławy.|저는 명성의 화려한 겉모습엔 관심 없어요.|I don't care about the glitter of fame.
+tani blichtr|Ładny hotel? Raczej tani blichtr.|멋진 호텔요? 싸구려 겉치레에 가까워요.|A nice hotel? More like cheap glitz.
+dodawać splendoru|Kwiaty dodają splendoru całej sali.|꽃이 홀 전체를 화려하게 해 줘요.|The flowers add splendour to the whole room.
+w pełnym splendorze|Zamek zobaczysz w pełnym splendorze wieczorem.|저녁에 보면 성이 가장 화려해요.|You'll see the castle in its full splendour in the evening.
+dodać prestiżu|Ta nagroda doda firmie prestiżu.|이 상으로 회사의 위신이 높아질 거예요.|This award will add to the company's prestige.
+utrata prestiżu|Ten błąd oznacza dla nich utratę prestiżu.|이 실수로 그들의 위신이 떨어져요.|This mistake means a loss of prestige for them.
+narobić ambarasu|Przepraszam, narobiłem ambarasu.|죄송해요, 곤란하게 해 드렸네요. (남성)|I'm sorry, I've caused trouble. (man)
+być w ambarasie|Jestem w ambarasie, obie oferty są dobre.|난처하네요, 두 제안이 다 좋아요.|I'm in a quandary, both offers are good.
+wpaść w tarapaty|Wpadliśmy w tarapaty, pomożesz nam?|우리 곤란해졌어요, 도와줄래요?|We're in trouble, will you help us?
+wyjść z tarapatów|Dzięki tobie wyszliśmy z tarapatów.|덕분에 곤경에서 벗어났어요.|Thanks to you we got out of trouble.
+znaleźć się w impasie|Rozmowy znalazły się w impasie.|대화가 막혀 버렸어요.|The talks have reached a deadlock.
+przełamać impas|Musimy jakoś przełamać ten impas.|어떻게든 이 교착 상태를 풀어야 해요.|We have to break this deadlock somehow.
+popaść w marazm|Zimą łatwo popaść w marazm.|겨울에는 무기력해지기 쉬워요.|It's easy to fall into apathy in winter.
+wyrwać z marazmu|Nowa praca wyrwała mnie z marazmu.|새 직장 덕분에 무기력에서 벗어났어요.|A new job pulled me out of my apathy.
+zapaść w letarg|Po sezonie miasteczko zapada w letarg.|철이 지나면 이 작은 도시는 잠든 것 같아요.|After the season the town falls into lethargy.
+obudzić z letargu|Ta wiadomość obudziła nas z letargu.|그 소식에 우리는 정신이 번쩍 들었어요.|That news woke us from our lethargy.
+dawne animozje|Zapomnijmy o dawnych animozjach.|해묵은 감정은 잊어요.|Let's forget old animosities.
+budzić animozje|Temat spadku budzi w rodzinie animozje.|유산 얘기만 나오면 가족끼리 감정이 상해요.|The subject of inheritance stirs up bad feeling in the family.
+awersja do kłamstwa|Mam awersję do kłamstwa.|저는 거짓말을 정말 싫어해요.|I have an aversion to lying.
+czuć awersję|Od dziecka czuję awersję do szpinaku.|어릴 때부터 시금치가 정말 싫어요.|I've had an aversion to spinach since childhood.
+działać w afekcie|Adwokat mówi, że działał w afekcie.|변호사는 그 사람이 격정에 휩싸여 그랬다고 해요.|The lawyer says he acted in the heat of passion.
+zbrodnia w afekcie|Ten kryminał opowiada o zbrodni w afekcie.|이 추리물은 격정 범죄 이야기예요.|This crime novel is about a crime of passion.
+darzyć sentymentem|Darzę to miejsce wielkim sentymentem.|저는 이곳에 애정이 깊어요.|I'm very fond of this place.
+z sentymentem|Z sentymentem wspominam tamte wakacje.|그 휴가를 애틋하게 떠올려요.|I look back on that holiday fondly.
+bez skrupułów|Bez skrupułów zjadł ostatni kawałek ciasta.|그 사람은 거리낌 없이 마지막 케이크를 먹었어요.|He ate the last piece of cake without any scruples.
+mieć skrupuły|Mam skrupuły, żeby prosić o więcej.|더 부탁하기가 마음에 걸려요.|I have qualms about asking for more.
+łamać konwenanse|Lubi łamać konwenanse, przyszła na ślub w trampkach.|관습 깨는 걸 좋아해서 결혼식에 운동화를 신고 왔어요.|She likes breaking conventions, she came to the wedding in trainers.
+wbrew konwenansom|Wbrew konwenansom to ona się oświadczyła.|관습과 달리 그 여자가 청혼했어요.|Contrary to convention, she was the one who proposed.
+imperatyw moralny|Pomoc sąsiadom to dla mnie imperatyw moralny.|이웃을 돕는 건 저에게 도덕적 의무예요.|Helping neighbours is a moral imperative for me.
+wewnętrzny imperatyw|Czułam wewnętrzny imperatyw, żeby to powiedzieć.|꼭 말해야 한다는 마음이 들었어요. (여성)|I felt an inner need to say it. (woman)
+trzymać się pryncypiów|Zawsze trzymam się swoich pryncypiów.|저는 늘 제 원칙을 지켜요.|I always stick to my principles.
+naczelne pryncypium|Uczciwość to moje naczelne pryncypium.|정직이 저의 첫째 원칙이에요.|Honesty is my guiding principle.
+przyjąć jako aksjomat|Przyjmijmy jako aksjomat, że klient ma rację.|고객이 옳다는 걸 당연한 전제로 해요.|Let's take it as an axiom that the customer is right.
+aksjomat matematyczny|To nie aksjomat matematyczny, można dyskutować.|수학 공리도 아닌데 얘기해 볼 수 있죠.|It's not a mathematical axiom, we can discuss it.
+prawdziwy ewenement|Śnieg w maju to prawdziwy ewenement!|5월에 눈이라니 정말 드문 일이에요!|Snow in May is truly unusual!
+ewenement na skalę światową|Ta kopalnia soli to ewenement na skalę światową.|이 소금 광산은 세계적으로 드문 곳이에요.|This salt mine is unique in the world.
+bez precedensu|To sytuacja bez precedensu.|전에 없던 상황이에요.|It's an unprecedented situation.
+stworzyć precedens|Jeśli się zgodzimy, stworzymy precedens.|우리가 동의하면 선례가 될 거예요.|If we agree, we'll set a precedent.
+reminiscencje z dzieciństwa|Zapach ciasta budzi reminiscencje z dzieciństwa.|케이크 냄새를 맡으면 어린 시절이 떠올라요.|The smell of cake brings back childhood memories.
+literackie reminiscencje|W tym filmie jest wiele literackich reminiscencji.|이 영화에는 문학 작품을 떠올리게 하는 장면이 많아요.|This film has many literary echoes.
+ostry antagonizm|Między kibicami jest ostry antagonizm.|팬들 사이에 대립이 심해요.|There's a sharp antagonism between the fans.
+łagodzić antagonizmy|Dobry szef umie łagodzić antagonizmy.|좋은 상사는 갈등을 누그러뜨릴 줄 알아요.|A good boss knows how to ease antagonisms.
+synteza wiedzy|Ten podręcznik to świetna synteza wiedzy.|이 교재는 지식을 훌륭하게 정리했어요.|This textbook is a great synthesis of knowledge.
+dokonać syntezy|Spróbuj dokonać syntezy tych trzech tekstów.|이 세 글을 하나로 종합해 봐요.|Try to synthesise these three texts.
+dychotomia dobra i zła|Świat to nie prosta dychotomia dobra i zła.|세상은 선과 악으로 딱 나뉘지 않아요.|The world is not a simple dichotomy of good and evil.
+fałszywa dychotomia|Praca albo rodzina? To fałszywa dychotomia.|일 아니면 가족이라고요? 잘못된 이분법이에요.|Work or family? That's a false dichotomy.
+idiosynkrazja do hałasu|Przy mojej idiosynkrazji do hałasu open space odpada.|저는 소음에 예민해서 트인 사무실은 안 돼요.|With my aversion to noise, an open-plan office is out.
+osobista idiosynkrazja|To moja osobista idiosynkrazja, nie znoszę kolendry.|개인적으로 유별난 건데, 저는 고수를 못 견뎌요.|It's a personal quirk, I can't stand coriander.
+polityczna efemeryda|Ta partia to polityczna efemeryda, za rok zniknie.|이 당은 반짝하고 1년 뒤엔 사라질 거예요.|This party is a political flash in the pan, it'll be gone in a year.
+okazać się efemerydą|Ta moda okazała się efemerydą.|그 유행은 반짝하고 끝났어요.|That fashion turned out to be short-lived.
+siła perswazji|Masz niezwykłą siłę perswazji!|설득하는 힘이 대단하네요!|You have extraordinary powers of persuasion!
+drogą perswazji|Lepiej działać drogą perswazji niż krzykiem.|소리치는 것보다 설득하는 게 나아요.|It's better to use persuasion than shouting.
+urzędnicza indolencja|Czekam trzy miesiące, to urzędnicza indolencja.|석 달째 기다려요, 관청이 너무 무능해요.|I've been waiting three months, it's bureaucratic indolence.
+zarzucać indolencję|Mieszkańcy zarzucają władzom indolencję.|주민들은 당국이 손을 놓고 있다고 비난해요.|Residents accuse the authorities of indolence.
+walczyć z prokrastynacją|Jak walczysz z prokrastynacją?|미루는 버릇은 어떻게 고쳐요?|How do you fight procrastination?
+skutki prokrastynacji|Siedzę w nocy nad raportem, oto skutki prokrastynacji.|밤에 보고서를 쓰고 있어요, 미룬 대가죠.|I'm up at night with a report, such are the effects of procrastination.
+walka z obskurantyzmem|Dobra szkoła to najlepsza walka z obskurantyzmem.|좋은 학교가 무지에 맞서는 최선의 방법이에요.|A good school is the best way to fight obscurantism.
+średniowieczny obskurantyzm|Zakaz czytania książek? To średniowieczny obskurantyzm!|책을 못 읽게 한다고요? 중세 같은 몽매함이네요!|A ban on reading books? That's medieval obscurantism!

@@ -4,6 +4,7 @@
    One file shared by every language-pair page.
    Each page loads it with: <script src="voc.js" data-site="<pair-id>" defer></script>
    - If CONFIG.endpoint is set (e.g. Web3Forms), feedback is POSTed there as JSON.
+   - If FORM.url is set, the button opens the pre-filled Google Form (no account needed).
    - Otherwise the button opens a pre-filled GitHub issue (visitor needs a GitHub account).
    Never put personal e-mail addresses in this file. */
 (()=>{
@@ -18,6 +19,8 @@ const KO=site==='home'?document.documentElement.dataset.l==='ko':/^ko/i.test(nav
 const L=(ko,en)=>KO?ko:en;
 // Paste a Web3Forms access key (a public form key, not a secret) to receive feedback without a GitHub account.
 const KEY='';
+// Google Form: public address and the entry number of each question. Not secrets.
+const FORM=window.VOC_FORM||{url:'',type:'',page:'',message:'',contact:''};
 const CONFIG={endpoint:KEY?'https://api.web3forms.com/submit':'',accessKey:KEY,repo:'doodlebrain/one-missing-letter'};
 const TYPES=[['praise','Praise'],['suggestion','Suggestion'],['complaint','Complaint'],['bug','Bug / error'],['content','Wrong word / meaning'],['other','Other']];
 const css=`#voc-b{position:absolute;${site==='home'?'left':'right'}:12px;top:${site==='home'?14:6}px;z-index:5;background:var(--ink,#111);color:var(--bg,#fff);border:0;border-radius:999px;padding:10px 16px;font:600 14px system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 8px #0004}
@@ -37,7 +40,7 @@ d.innerHTML=`<form method="dialog" id="voc-f">
 <label>${L('지금 화면 (틀린 부분만 남기세요)','On screen now (keep only the wrong part)')}<textarea name="now" rows="3" maxlength="400"></textarea></label>
 <label>${L('이렇게 고쳐야 해요','It should be')}<textarea name="fix" rows="2" maxlength="600"></textarea></label>
 <label>${L('이유 (선택)','Why (optional)')}<input type="text" name="why" maxlength="200"></label>
-${CONFIG.endpoint?'':`<a href="https://github.com/${CONFIG.repo}/issues?q=is%3Aissue+in%3Atitle+FIX" target="_blank" rel="noopener">${L('다른 사람들의 수정 제안 보기','See suggestions from others')}</a>`}</div>
+${CONFIG.endpoint||FORM.url?'':`<a href="https://github.com/${CONFIG.repo}/issues?q=is%3Aissue+in%3Atitle+FIX" target="_blank" rel="noopener">${L('다른 사람들의 수정 제안 보기','See suggestions from others')}</a>`}</div>
 <div id="voc-fb" hidden style="display:flex;flex-direction:column;gap:10px"><label>Type<select name="type">${TYPES.map(([v,l])=>`<option value="${v}">${l}</option>`).join('')}</select></label>
 <div><div style="font-size:13px;margin-bottom:4px">Rating (optional)</div><div class="r" id="voc-r">${[1,2,3,4,5].map(n=>`<button type="button" data-n="${n}" aria-pressed="false">${n}</button>`).join('')}</div></div>
 <label>Message<textarea name="message" rows="5" maxlength="1500"></textarea></label></div>
@@ -51,7 +54,7 @@ let tab='fix';
 const setTab=x=>{tab=x;$('#voc-fx').hidden=x!=='fix';$('#voc-fb').hidden=x!=='fb';[...$('#voc-tabs').children].forEach(k=>k.setAttribute('aria-pressed',String(k.dataset.tab===x)));$('[name=fix]').required=x==='fix';$('[name=message]').required=x==='fb'};
 $('#voc-tabs').onclick=e=>{const k=e.target.closest('button');if(k)setTab(k.dataset.tab)};setTab('fix');
 const onScreen=()=>{const el=['#stage','#gram','.play','main'].map(q=>document.querySelector(q)).find(x=>x&&x.offsetParent!==null);return (el?el.innerText:'').replace(/\n{2,}/g,'\n').trim().slice(0,400)};
-b.onclick=()=>{$('[name=now]').value=onScreen();$('#voc-m').textContent=CONFIG.endpoint?L('보낸 내용은 Web3Forms를 거쳐 운영자 메일로 전달돼요.','Your message is sent to the owner by e-mail through Web3Forms.'):L('보내기를 누르면 GitHub 이슈 화면이 열려요 (GitHub 계정 필요).','Sending opens a pre-filled GitHub issue (GitHub account needed).');d.showModal()};
+b.onclick=()=>{$('[name=now]').value=onScreen();$('#voc-m').textContent=CONFIG.endpoint?L('보낸 내용은 Web3Forms를 거쳐 운영자 메일로 전달돼요.','Your message is sent to the owner by e-mail through Web3Forms.'):FORM.url?L('보내기를 누르면 구글 설문지가 열려요. 거기서 "제출"을 눌러 주세요. 계정은 필요 없어요.','Sending opens a Google Form with your text filled in. Press "Submit" there. No account needed.'):L('보내기를 누르면 GitHub 이슈 화면이 열려요 (GitHub 계정 필요).','Sending opens a pre-filled GitHub issue (GitHub account needed).');d.showModal()};
 $('#voc-x').onclick=()=>d.close();
 $('#voc-r').onclick=e=>{const t=e.target.closest('button');if(!t)return;rating=+t.dataset.n;[...$('#voc-r').children].forEach(x=>x.setAttribute('aria-pressed',String(+x.dataset.n===rating)))};
 $('#voc-f').addEventListener('submit',async e=>{
@@ -69,6 +72,12 @@ $('#voc-f').addEventListener('submit',async e=>{
       const res=await fetch(CONFIG.endpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:CONFIG.accessKey,subject,from_name:'VOC '+site,...body})});
       if(!res.ok)throw 0;localStorage.setItem('voc-last',Date.now());$('#voc-m').textContent=L('고맙습니다! 전송됐어요.','Thank you! Your feedback was sent.');$('#voc-f').reset();rating=0;
     }catch{$('#voc-m').textContent=L('보내지 못했어요. 잠시 후 다시 시도해 주세요.','Could not send. Please try again later.')}
+  }else if(FORM.url){
+    // long texts would make the address too long for some phones
+    const q=new URLSearchParams({usp:'pp_url'}),put=(k,v)=>{if(FORM[k]&&v)q.set(FORM[k],v)};
+    put('type',type+(stars?` ${stars}/5`:''));put('page',`${site} ${location.pathname}`);put('message',msg.slice(0,1200));put('contact',contact);
+    localStorage.setItem('voc-last',Date.now());window.open(FORM.url+'?'+q,'_blank','noopener');
+    $('#voc-m').textContent=L('구글 설문지가 열렸어요. 거기서 "제출"을 눌러야 전송돼요.','A Google Form opened. Press "Submit" there to send.');
   }else{
     const text=`${msg}\n\n---\nsite: ${site}\ntype: ${type}\nrating: ${stars||'-'}\npage: ${location.pathname}\nlang: ${navigator.language}${contact?`\ncontact: ${contact}`:''}`;
     localStorage.setItem('voc-last',Date.now());
