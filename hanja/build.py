@@ -100,7 +100,7 @@ for w, rd, mean in words:
     if any(x[0] == w for x in W) or not all(c in shown_set for c in w):
         continue
     W.append([w, rd, mean])
-for c in shown_set:
+for c in sorted(shown_set):
     own = [i for i, x in enumerate(W) if c in x[0]]
     four = [i for i in own if len(W[i][0]) >= 4][:1]
     two = [i for i in own if len(W[i][0]) < 4][:2]
@@ -108,7 +108,7 @@ for c in shown_set:
         EX[c] = two + four
 print(f'words: {len(W)} shown, {len(bad)} left out; characters with examples: {len(EX)}')
 used = {x for o in order for x in o['p'] if x}
-CM = {x: [cname(x), comps.get(x, {}).get('s') or COMP_STROKES.get(x, 5), 0 if x in RADICAL_OK else comps.get(x, {}).get('z', 0)] for x in used}
+CM = {x: [cname(x), comps.get(x, {}).get('s') or COMP_STROKES.get(x, 5), 0 if x in RADICAL_OK else comps.get(x, {}).get('z', 0)] for x in sorted(used)}
 
 tpl = (d / 'template.html').read_text()
 js = json.dumps({'H': H, 'CM': CM, 'W': W, 'EX': EX}, ensure_ascii=False, separators=(',', ':'))

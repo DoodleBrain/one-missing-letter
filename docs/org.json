@@ -1,0 +1,28 @@
+{
+  "asof": "2026-12-25",
+  "owner": "소유자 (승인)",
+  "lead": "게임 만들기 대화 (총괄·승인 창구)",
+  "note": "시간은 서울 기준. '월수금토'는 2일에 한 번(일요일 휴무).",
+  "teams": [
+    {"name": "기록·관리", "agents": [
+      {"name": "오케스트레이션 기록", "when": "매일 07:47", "out": "일일 기록 1쪽", "right": "읽기만"}]},
+    {"name": "제작", "agents": [
+      {"name": "폴란드어", "when": "월수금토 01:13", "out": "auto/pl", "right": "브랜치 push"},
+      {"name": "한국어", "when": "월수금토 02:13", "out": "auto/ko", "right": "브랜치 push"},
+      {"name": "이탈리아어", "when": "월수금토 03:13", "out": "auto/it", "right": "브랜치 push"},
+      {"name": "스페인어", "when": "월수금토 05:13", "out": "auto/es", "right": "12-26 12:00부터"},
+      {"name": "그리스어", "when": "월수금토 06:13", "out": "auto/el", "right": "12-26 12:00부터"},
+      {"name": "스페인·그리스 3일 성장", "when": "6시간마다", "out": "preview/es-el", "right": "12-26 종료 예정"},
+      {"name": "매일 업그레이드·의견", "when": "매일 04:17", "out": "auto/daily", "right": "브랜치 push"},
+      {"name": "성경 앱 제작", "when": "요청 시", "out": "new/bible", "right": "브랜치 push"},
+      {"name": "테스트앱 (전담 없음)", "when": "요청 시", "out": "총괄이 제작 중", "right": "-"}]},
+    {"name": "검수·배포", "agents": [
+      {"name": "검증·병합", "when": "매일 06:43", "out": "main (실서비스)", "right": "auto/* 병합"},
+      {"name": "앱 심사 검수 (지금은 OML만)", "when": "매일 07:13", "out": "auto/store", "right": "main 불가"}]}
+  ],
+  "series": [
+    {"app": "One Missing Letter", "leaves": ["제작: 언어 5 + 업그레이드", "검수: 검증·병합, 심사", "데이터: 단어 TSV + 기기 저장", "상태: 웹 운영 중"]},
+    {"app": "Lumen Words (성경)", "leaves": ["제작: 성경 앱 제작", "검수: 없음 (추가 대기)", "데이터: WEB 성경 + AI 번역", "상태: 시험판, main 미반영"]},
+    {"app": "테스트앱 (모의시험)", "leaves": ["제작: 총괄 대화", "검수: 없음 (추가 대기)", "데이터: OML 학습 기록 연동", "상태: 만드는 중"]}
+  ]
+}

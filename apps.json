@@ -1,0 +1,18 @@
+{
+  "base": "https://doodlebrain.github.io/one-missing-letter/",
+  "apps": [
+    {"id": "polish", "engine": "quiz", "source": "polish/", "build": null, "data": null, "branch": "auto/pl",
+     "pages": [{"path": "polish", "voc": "pl-ko-en"}]},
+    {"id": "korean", "engine": "quiz", "source": "korean/", "build": "korean/build.py", "data": "korean/words.tsv", "branch": "auto/ko",
+     "pages": [{"path": "korean-for-english", "voc": "en-ko"}, {"path": "korean-for-russian", "voc": "ru-ko"},
+               {"path": "korean-for-polish", "voc": "pl-ko"}, {"path": "korean-for-french", "voc": "fr-ko"}]},
+    {"id": "italian", "engine": "quiz", "source": "italian/", "build": "italian/build.py", "data": "italian/words.tsv", "branch": "auto/it",
+     "pages": [{"path": "italian-for-korean", "voc": "it-ko"}, {"path": "italian-for-polish", "voc": "it-pl"}, {"path": "italian-for-english", "voc": "it-en"}]},
+    {"id": "spanish", "engine": "quiz", "source": "lingua/", "build": "lingua/build.py", "data": "lingua/es.tsv", "branch": "auto/es",
+     "pages": [{"path": "spanish-for-korean", "voc": "es-ko"}, {"path": "spanish-for-english", "voc": "es-en"}]},
+    {"id": "greek", "engine": "quiz", "source": "lingua/", "build": "lingua/build.py", "data": "lingua/el.tsv", "branch": "auto/el",
+     "pages": [{"path": "greek-for-korean", "voc": "el-ko"}]},
+    {"id": "hanja", "engine": "hanja", "source": "hanja/", "build": "hanja/build.py", "data": "hanja/data/", "branch": "auto/daily",
+     "pages": [{"path": "hanja", "voc": "hanja"}]}
+  ]
+}
