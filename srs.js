@@ -9,14 +9,24 @@ const SRS=(()=>{
   const isDue=(e,now=Date.now())=>!!e&&dueAt(e)<=now;
   // schedule after a word was studied; old is its entry before, ok means no mistake
   // study dates (this device only), kept only after the visitor picked a study style on the home page
-  const mark=(now=Date.now())=>{try{
+  // monthly totals for the home page summary: a new key, kept on this device only
+  const tally=(now,ok)=>{try{
+    const x=new Date(now),ym=x.getFullYear()*100+x.getMonth()+1,h=x.getHours();
+    const all=JSON.parse(localStorage.getItem('oml-stats')||'{}'),m=all[ym]||(all[ym]={d:[],n:0,g:0,ok:0,t:[0,0,0,0]});
+    if(!m.d.includes(x.getDate()))m.d.push(x.getDate());
+    m.n++;if(ok!==undefined){m.g++;if(ok)m.ok++}
+    m.t[h>=5&&h<11?0:h>=11&&h<15?1:h>=15&&h<22?2:3]++;
+    for(const k of Object.keys(all).sort().slice(0,-24))delete all[k];
+    localStorage.setItem('oml-stats',JSON.stringify(all));
+  }catch(e){}};
+  const mark=(now=Date.now(),ok)=>{tally(now,ok);try{
     const st=JSON.parse(localStorage.getItem('oml-style')||'null');if(!st||st.s==='none')return;
     const x=new Date(now),d=x.getFullYear()*1e4+(x.getMonth()+1)*100+x.getDate();
     const a=JSON.parse(localStorage.getItem('oml-days')||'[]');
     if(a[a.length-1]!==d&&!a.includes(d))localStorage.setItem('oml-days',JSON.stringify([...a,d].slice(-60)));
   }catch(e){}};
   const next=(old,ok,now=Date.now())=>{
-    mark(now);
+    mark(now,!!ok);
     if(!old||!ok)return {box:0,due:day(now,DAYS[0])};
     if(!isDue(old,now))return {box:old.box||0,due:dueAt(old)};
     const box=Math.min((old.box||0)+1,DAYS.length-1);return {box,due:day(now,DAYS[box])};
