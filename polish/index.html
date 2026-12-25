@@ -32,7 +32,7 @@ h2{font:700 20px 'Space Grotesk',sans-serif;margin:8px 0 0}
 .modes{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}.tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;background:var(--soft);border-radius:12px;padding:3px;flex:1 1 100%}#modes{grid-auto-columns:auto}#modes button{min-width:0;padding:0 2px;font-size:clamp(11px,3.2vw,14px)}.tabs button{background:transparent;padding:0 6px;font-weight:600;min-height:36px;white-space:nowrap;font-size:14px}.setb{margin-left:auto}@media(max-width:420px){.tabs button{font-size:14px;padding:0 2px}}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.rep{min-height:36px;font-size:13px;padding:0 10px}.lvsel{font:700 15px 'Space Grotesk',sans-serif;min-height:36px;padding:0 8px;border-radius:12px;border:2px solid var(--acc);background:var(--key);color:var(--ink);margin-right:auto}.rep[hidden]{display:none}.setb[hidden]{display:none}.setb{display:flex;gap:3px;flex-wrap:nowrap;justify-content:flex-end;align-items:center;flex:1 1 100%}.setb .rep{padding:0 6px;white-space:nowrap;font-size:12px;flex:none}.setb .lvsel{flex:0 0 auto;font-size:15px;padding:0 4px}
 .sent{font:600 clamp(22px,6vw,30px)/1.7 'Space Grotesk',sans-serif;max-width:30ch}.sent .nw{display:inline-block;white-space:nowrap}.exm{background:var(--key);border-radius:12px;padding:8px 12px;margin:8px 0}.exm p{margin:3px 0}.exm .exp{font-weight:700;font-size:19px}.exm .exh{font-size:12px;opacity:.7}.exm .exh button{padding:2px 8px;min-height:0;font-size:14px}.tp{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}.tp button{min-height:48px;padding:0 12px}#gram summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:700}.tpl{font-weight:700;font-size:19px}.why{text-align:left;font-size:14px;line-height:1.5;margin:6px 0}.why p{margin:4px 0}.why b{margin-right:4px}.sent i{font-style:normal;display:inline-block;min-width:.85em;border-radius:6px;line-height:1.25}.sent i.blank{border:2px dashed var(--acc);color:var(--acc)}.sent i.later{border:2px dashed currentColor;opacity:.4}.sent i.ok{background:var(--ok);color:var(--bg)}.sent i.no{background:var(--acc);color:#fff}
 .ling{width:100%;max-width:440px;text-align:left;font-size:14px;line-height:1.5;border-top:1px solid color-mix(in srgb,var(--ink) 20%,transparent);padding-top:10px}.ling p{margin:0 0 5px}.ling b{font-family:'Space Grotesk',sans-serif}
-#gram .tabs.gsub,.tabs.gsub{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr))}#gram{display:flex;flex-direction:column;gap:10px}#gram[hidden]{display:none}#gram article{background:var(--soft);border-radius:14px;padding:12px 14px}#gram h3{margin:0 0 4px;font:700 22px 'Space Grotesk',sans-serif;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}#gram h3 small{font:400 13px Inter,sans-serif;opacity:.7}#gram p{margin:0 0 6px}.ex b{font-family:'Space Grotesk',sans-serif}.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{background:var(--key);border-radius:999px;padding:3px 10px;font-size:14px}.chip.kn{background:var(--ok);color:var(--bg)}.gsub{align-self:flex-start}.gsub button{padding:0 14px}
+#gram .tabs.gsub,.tabs.gsub{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr))}.tabs.gsub button{white-space:normal;line-height:1.25;padding:6px 4px}#gram{display:flex;flex-direction:column;gap:10px}#gram[hidden]{display:none}#gram article{background:var(--soft);border-radius:14px;padding:12px 14px}#gram h3{margin:0 0 4px;font:700 22px 'Space Grotesk',sans-serif;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}#gram h3 small{font:400 13px Inter,sans-serif;opacity:.7}#gram p{margin:0 0 6px}.ex b{font-family:'Space Grotesk',sans-serif}.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{background:var(--key);border-radius:999px;padding:3px 10px;font-size:14px}.chip.kn{background:var(--ok);color:var(--bg)}.gsub{align-self:flex-start}.gsub button{padding:0 14px}
 .phr{width:100%;max-width:440px;display:flex;flex-direction:column;gap:6px;text-align:left}.ph{margin:0;font-size:13px;opacity:.7}.morph{width:100%;max-width:440px;background:var(--key);border-radius:10px;padding:8px 10px;margin:0 0 8px}.morph p{margin:0 0 4px}.mg{opacity:.75;font-size:13px}.mg2{font-size:13px;opacity:.75}
 .pb{user-select:text;-webkit-user-select:text;cursor:pointer;display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;background:var(--key);border-radius:12px;padding:8px 12px;text-align:left;min-height:44px}.pb b{font:700 18px 'Space Grotesk',sans-serif;width:100%}.pb .pr{font-size:13px;opacity:.7}.pb span{font-size:15px}
 .badge{font-size:13px;text-align:center;opacity:.75}.badge:empty{display:none}.badge.hl{opacity:1;color:var(--acc);font-weight:600}.badge[hidden]{display:none}
@@ -63,7 +63,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 table{width:100%;border-collapse:collapse;font-size:15px}
 th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--soft);vertical-align:top}
 th{font-size:13px;font-weight:600;opacity:.7}
-td.w{font:700 17px 'Space Grotesk',sans-serif}
+td.w{font:700 17px 'Space Grotesk',sans-serif}.wb{font:inherit;background:var(--key);border:2px solid var(--soft);padding:0 14px;min-height:48px}
 td.miss{color:var(--acc);font-weight:600}
 .note{font-size:13px;opacity:.65;margin:0}
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;opacity:.65;font:400 13px Inter,sans-serif}}
@@ -105,6 +105,7 @@ td.miss{color:var(--acc);font-weight:600}
     <select id="f" aria-label="Level filter"><option value=""></option></select>
     <select id="o" aria-label="Sort"><option value="last"></option><option value="miss"></option><option value="abc"></option></select>
   </div>
+  <p class="note" id="redoh"></p>
   <table class="stack"><thead><tr><th></th><th></th><th></th><th></th><th></th></tr></thead><tbody id="rows"></tbody></table>
   <p class="note" id="note"></p>
   <details id="mv"><summary id="mvh"></summary>
@@ -154,7 +155,7 @@ let S={lv:'A1',log:{},last:null,mode:'w',rep:3,rv:1,adv:0,auto:true,streak:0,wro
 const T={"en": {"lang": "Polish", "sw": "한국어", "learned": "Learned in {l}: <b>{k}</b> / {t}", "dev": "Saved on this device", "acct": "Saved to your account", "fail": "Account save failed; saved on this device", "log": "Study log", "q": "Search word or meaning", "all": "All levels", "last": "Most recent", "miss": "Most mistakes", "abc": "A to Z", "th": ["Word", "Meaning", "Level", "Correct", "Last"], "note": "Levels are an estimate based on CEFR, and each word shows its most common meaning only. Pronunciation needs a Polish voice on your device.", "none": "No matching words", "empty": "Nothing yet. Solve a word three times and it will appear here.", "intro": "Pick the missing letter in a {l} Polish word.<br>Solve the same word three times to see its meaning.", "start": "Start", "corr": "{a}/{b} correct", "listen": "Listen", "next": "Next word", "round": "Round {n}", "ok": "Correct", "ans": "Answer: {c}"}, "ko": {"lang": "폴란드어", "sw": "English", "learned": "{l}에서 익힌 단어 <b>{k}</b> / {t}", "dev": "이 기기에 저장 중", "acct": "계정에 저장됨", "fail": "계정 저장 실패, 이 기기에는 저장됨", "log": "공부 기록", "q": "단어나 뜻으로 찾기", "all": "모든 레벨", "last": "최근 공부한 순", "miss": "많이 틀린 순", "abc": "알파벳 순", "th": ["단어", "뜻", "레벨", "정답", "마지막"], "note": "레벨 구분은 CEFR을 참고한 추정이고, 뜻은 대표적인 것 하나만 적었어요. 발음은 기기에 폴란드어 음성이 있어야 나오고, 한글 발음은 철자를 자동 변환한 대략적인 소리예요.", "none": "찾는 단어가 없어요", "empty": "아직 기록이 없어요. 한 단어를 세 번 풀면 여기에 쌓여요.", "intro": "{l} 폴란드어 단어에서 빈 글자 하나를 고르세요.<br>같은 단어를 세 번 풀면 뜻을 알려드려요.", "start": "시작", "corr": "{a}/{b} 맞힘", "listen": "발음 듣기", "next": "다음 단어", "round": "{n}번째", "ok": "맞았어요", "ans": "정답은 {c}"}};
 Object.assign(T.en,{auto:'Auto: on',autoff:'Auto: off',streak:'In a row: {n}/3',probe:'Challenge · {l} (one level up)',nok:'Challenge passed ({l} {n}/2)',nno:'{l} is still tough. Back to {m}.',nup:'Two challenges passed. Level up to {l}!',ndown:'Three misses in a row. Back to {l}.'});Object.assign(T.ko,{auto:'자동 켬',autoff:'자동 끔',streak:'연속 정답 {n}/3',probe:'도전 · {l} (한 단계 위)',nok:'도전 성공 ({l} {n}/2)',nno:'{l}은 아직 어려워요. {m}로 돌아가요.',nup:'도전 2번 통과! {l}로 올라가요.',ndown:'연속으로 틀려서 {l}로 내려가요.'});
 Object.assign(T.en,{mg:'Grammar',mp:'Phrases',plearned:'Phrases done in {l}: <b>{k}</b> / {t}',pintro:'Fill the missing letters in a {l} Polish phrase.<br>Phrases are chunks to memorize whole.',pnone:'No phrases for {l} yet. Phrases exist for A1, A2, B1 and B2 for now.'});Object.assign(T.ko,{mg:'문법',mp:'구문',plearned:'{l}에서 푼 구문 <b>{k}</b> / {t}',pintro:'{l} 폴란드어 구문의 빈 글자를 채워보세요.<br>구문은 덩어리째 외우는 게 좋아요.',pnone:'{l}에는 아직 구문이 없어요. 지금은 A1, A2, B1, B2에만 있어요.'});
-Object.assign(T.en,{adv:'Next {n}s',advm:'Next: tap',bl:'Blanks {n}'});Object.assign(T.ko,{adv:'넘김 {n}초',advm:'넘김 수동',bl:'빈칸 {n}'});
+Object.assign(T.en,{adv:'Next {n}s',advm:'Next: tap',bl:'Blanks {n}'});Object.assign(T.en,{redo:'↻ Again',redoh:'Tap a word to solve it again.'});Object.assign(T.ko,{redo:'↻ 다시',redoh:'단어를 누르면 다시 풀 수 있어요.',adv:'넘김 {n}초',advm:'넘김 수동',bl:'빈칸 {n}'});
 Object.assign(T.en,{mc:'Cases'});Object.assign(T.ko,{mc:'격변화'});Object.assign(T.en,{"mw": "Words", "mt": "Talk", "ms": "Sentences", "rep": "Rep ×{n}", "slearned": "Sentences done in {l}: <b>{k}</b> / {t}", "sintro": "Fill the missing letters in a {l} Polish sentence.<br>Then see what it means."});Object.assign(T.ko,{"mw": "단어", "mt": "회화", "ms": "문장", "rep": "반복 {n}", "slearned": "{l}에서 푼 문장 <b>{k}</b> / {t}", "sintro": "{l} 폴란드어 문장의 빈 글자를 채워보세요.<br>다 채우면 뜻을 알려드려요."});
 const t=(k,o={})=>T[S.ui][k].replace(/\{(\w)\}/g,(_,x)=>o[x]);
 const M=w=>MEAN[w]?.[S.ui]||S.log[w]?.m||'';
@@ -190,8 +191,11 @@ const total=l=>(SL()?SP():LV)[l].length;
 let pickLvl='A1';
 const nextLv=()=>LVS[LVS.indexOf(S.lv)+1];
 const pickNext=()=>{const n=nextLv();pickLvl=S.auto&&(S.streak||0)>=3&&n&&(S.mode!=='p'||PHRL[n].length)?n:S.lv;SL()?pickSent():pickWord()};
+function redo(){const c=cur;c.kind==='s'?startSent(c.w,c.lv||S.lv,c.ph,{again:true}):startWord(c.w,c.lv||S.lv,{again:true})}
+// a word picked in the study log starts its quiz
+$('rows').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(!b||!MEAN[b.dataset.w])return;const x=S.log[b.dataset.w];S.mode='w';startWord(b.dataset.w,x?.l||S.lv,{again:true});$('stage').scrollIntoView({block:'center'})});
 function judge(){
-  if(!S.auto)return;
+  if(!S.auto||cur.again)return;
   if(!cur.probe&&cur.lv&&cur.lv!==S.lv)return; // a review from another level does not move the level
   const tot=cur.kind==='s'?cur.tot:cur.holes.length,good=cur.ok===tot,bad=cur.ok*2<tot,i=LVS.indexOf(S.lv);
   if(cur.probe){S.streak=0;
@@ -214,11 +218,15 @@ function pickWord(){
   let w,wl=lv;
   if(review)[w,wl]=SRS.choose(studied,([x])=>S.log[x])||studied[Math.floor(Math.random()*studied.length)];
   else{const from=fresh.length?fresh:pool.filter(([x])=>x!==S.last);w=(from.length?from:pool)[Math.floor(Math.random()*(from.length||pool.length))][0]}
+  startWord(w,wl,{probe,review});
+}
+function startWord(w,wl,more){
+  clearTimeout(autoT);
   S.last=w;
   const n=[...w].length;
   const gs=Math.max(1,Math.min(S.bl||1,n-2));let bag=[];const holes=[];
   for(let g=0;g<S.rep;g++){if(bag.length<gs)bag=shuf([...Array(n).keys()]);holes.push(...bag.splice(0,gs).sort((a,b)=>a-b))}
-  cur={kind:'w',lv:wl,probe,w,review,holes,gs,res:[],round:0,picked:null,ok:0};
+  cur={kind:'w',lv:wl,w,...more,holes,gs,res:[],round:0,picked:null,ok:0};
   saveLocal();render();
 }
 function pickSent(){
@@ -235,10 +243,14 @@ function pickSent(){
     if(!from.length)from=set.filter(([x])=>x!==S.last);
     p=(from.length?from:pool)[Math.floor(Math.random()*(from.length||pool.length))][0];
   }
+  startSent(p,pl,S.mode==='p',{probe});
+}
+function startSent(p,pl,ph,more){
+  clearTimeout(autoT);
   S.last=p;
   const ch=[...p],ws=[];let a=-1;
   ch.forEach((c,i)=>{if(/\p{L}/u.test(c)){if(a<0)a=i}else if(a>=0){ws.push([a,i]);a=-1}});if(a>=0)ws.push([a,ch.length]);
-  cur={kind:'s',lv:pl,probe,ph:S.mode==='p',w:p,ws,holes:sHoles(ws,pl),round:0,picked:null,ok:0,res:[],pass:0,tot:0};saveLocal();render();
+  cur={kind:'s',lv:pl,ph,...more,w:p,ws,holes:sHoles(ws,pl),round:0,picked:null,ok:0,res:[],pass:0,tot:0};saveLocal();render();
 }
 function sHoles(ws,lv){const out=[];for(const [x,y] of ws){const len=y-x,k=Math.min(S.bl||1,Math.max(1,len-1));out.push(...shuf([...Array(len).keys()]).slice(0,k).map(d=>x+d))}return out.sort((a,b)=>a-b)}
 function sentHTML(L,state){
@@ -543,11 +555,11 @@ $('mvv').onclick=async()=>{const box=$('mvt');
 $('mvi').onclick=()=>{try{const n=importRecord($('mvt').value);$('mvt').value='';cur=null;clearTimeout(autoT);saveLocal();render();$('mvm').textContent=mvt('got',n)}catch(e){$('mvm').textContent=mvt('bad',0)}};
 function renderLog(){
   {const L=MVT[S.ui];for(const [id,k] of [['mvh','h'],['mvh1','h1'],['mvh2','h2'],['mvc','c'],['mvv','v'],['mvi','i']])$(id).textContent=L[k];$('mvt').placeholder=L.ph}
-  const th=T[S.ui].th;
+  const th=T[S.ui].th;$('redoh').textContent=t('redoh');
   const q=$('q').value.trim().toLowerCase(),f=$('f').value,o=$('o').value;
   let rows=Object.values(S.log).filter(e=>e.done&&!(cur&&cur.kind==='w'&&!cur.fin&&e.w===cur.w)&&(!f||e.l===f)&&(!q||e.w.includes(q)||M(e.w).toLowerCase().includes(q)));
   rows.sort(o==='abc'?(a,b)=>a.w.localeCompare(b.w,'pl'):o==='miss'?(a,b)=>(b.n-b.ok)-(a.n-a.ok)||b.last-a.last:(a,b)=>b.last-a.last);
-  $('rows').innerHTML=rows.map(e=>`<tr><td class="w" data-l="${th[0]}">${esc(e.w)}</td><td data-l="${th[1]}">${esc(M(e.w))}</td><td data-l="${th[2]}">${esc(e.l)}</td><td data-l="${th[3]}" class="${e.n-e.ok>e.n/3?'miss':''}">${e.ok}/${e.n}</td><td data-l="${th[4]}">${fmt(e.last)}</td></tr>`).join('')
+  $('rows').innerHTML=rows.map(e=>`<tr><td class="w" data-l="${th[0]}"><button class="wb" data-w="${esc(e.w)}">${esc(e.w)} ↻</button></td><td data-l="${th[1]}">${esc(M(e.w))}</td><td data-l="${th[2]}">${esc(e.l)}</td><td data-l="${th[3]}" class="${e.n-e.ok>e.n/3?'miss':''}">${e.ok}/${e.n}</td><td data-l="${th[4]}">${fmt(e.last)}</td></tr>`).join('')
     ||`<tr><td colspan="5">${Object.keys(S.log).length?t('none'):t('empty')}</td></tr>`;
 }
 // ---- grammar notes under phrases and sentences: which case, and why the ending changed
@@ -641,9 +653,9 @@ function render(){
   const sen=cur.kind==='s';
   if(cur.round>=n){
     op.hidden=true;
-    if(sen){st.innerHTML=`${wise(cur.w)}<p class="sent">${colored(cur.w)}</p>${pron(cur.w)}<p class="mean" style="font-size:20px">${esc((cur.ph?PMEAN:SMEAN)[cur.w]?.[S.ui]||'')}</p>${whyHTML(cur.w)}${!cur.ph&&TIP[cur.w]?`<div class="why"><p>💡 ${esc(TIP[cur.w][S.ui])}</p></div>`:''}${cur.ph?exHTML(cur.w):''}${cur.ph&&PMEAN[cur.w]?`<p class="hint">${S.ui==='ko'?'단어':'Word'}: <b>${esc(PMEAN[cur.w].w)}</b> · ${esc(M(PMEAN[cur.w].w))}</p>`:''}<p class="hint">${t('corr',{a:cur.ok,b:cur.tot})}</p><div class="row"><button class="ghost" id="sp">${t('listen')}</button><button class="go" id="b">${t('next')}</button></div>${caseHTML(cur.w)}`;if($('exs'))$('exs').onclick=()=>{clearTimeout(autoT);speak(EX[cur.w][0])};$('sp').onclick=()=>{clearTimeout(autoT);speak(cur.w)};$('b').onclick=pickNext;$('b').focus({preventScroll:true});return}
-    st.innerHTML=`${wordHTML(L,-1)}${pron(cur.w)}<p class="mean">${esc(M(cur.w))}</p><p class="hint">${t('corr',{a:cur.ok,b:n})} · ${SRS.when(S.log[cur.w],S.ui)}</p>${phrHTML(cur.w)}<div class="ling">${explain(cur.w)}</div><div class="row"><button class="ghost" id="sp">${t('listen')}</button><button class="go" id="b">${t('next')}</button></div>`;
-    $('sp').onclick=()=>{clearTimeout(autoT);speak(cur.w)};$('b').onclick=pickNext;$('b').focus({preventScroll:true});
+    if(sen){st.innerHTML=`${wise(cur.w)}<p class="sent">${colored(cur.w)}</p>${pron(cur.w)}<p class="mean" style="font-size:20px">${esc((cur.ph?PMEAN:SMEAN)[cur.w]?.[S.ui]||'')}</p>${whyHTML(cur.w)}${!cur.ph&&TIP[cur.w]?`<div class="why"><p>💡 ${esc(TIP[cur.w][S.ui])}</p></div>`:''}${cur.ph?exHTML(cur.w):''}${cur.ph&&PMEAN[cur.w]?`<p class="hint">${S.ui==='ko'?'단어':'Word'}: <b>${esc(PMEAN[cur.w].w)}</b> · ${esc(M(PMEAN[cur.w].w))}</p>`:''}<p class="hint">${t('corr',{a:cur.ok,b:cur.tot})}</p><div class="row"><button class="ghost" id="sp">${t('listen')}</button><button class="ghost" id="re">${t('redo')}</button><button class="go" id="b">${t('next')}</button></div>${caseHTML(cur.w)}`;if($('exs'))$('exs').onclick=()=>{clearTimeout(autoT);speak(EX[cur.w][0])};$('sp').onclick=()=>{clearTimeout(autoT);speak(cur.w)};$('re').onclick=redo;$('b').onclick=pickNext;$('b').focus({preventScroll:true});return}
+    st.innerHTML=`${wordHTML(L,-1)}${pron(cur.w)}<p class="mean">${esc(M(cur.w))}</p><p class="hint">${t('corr',{a:cur.ok,b:n})} · ${SRS.when(S.log[cur.w],S.ui)}</p>${phrHTML(cur.w)}<div class="ling">${explain(cur.w)}</div><div class="row"><button class="ghost" id="sp">${t('listen')}</button><button class="ghost" id="re">${t('redo')}</button><button class="go" id="b">${t('next')}</button></div>`;
+    $('sp').onclick=()=>{clearTimeout(autoT);speak(cur.w)};$('re').onclick=redo;$('b').onclick=pickNext;$('b').focus({preventScroll:true});
     return;
   }
   const hole=cur.holes[cur.round],state=cur.picked==null?'q':(cur.picked===L[hole]?'ok':'no');
