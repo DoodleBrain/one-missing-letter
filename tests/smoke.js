@@ -83,4 +83,13 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     let ok=false,why='';
     try{const {p,errs}=await open(seed);await p.waitForTimeout(wait);const r=await state(p);ok=r.lv==='B1'&&r.rows===3&&r.sent.every(x=>x==='B1')&&!errs.length;why=JSON.stringify({r,errs})}catch(e){why=e.message}
     console.log(ok?'PASS':'FAIL',name,ok?'':why);if(!ok)fail++}}
+  {const p=await (await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));await p.route(/gc\.zgo\.at|fonts\./,r=>r.abort());
+  let ok=false,why='';
+  try{await p.goto('file://'+path.join(root,'polish/index.html'));await p.click('[data-m="g"]');
+    const early=await p.isVisible('.prac .gm'),other=await p.isVisible('#stage');await p.click('.go4 button');
+    const done=await p.isVisible('.prac .gr')&&await p.isVisible('.go4 .ok');await p.reload();
+    const kept=await p.evaluate(()=>Object.keys(JSON.parse(localStorage.getItem('wordgap-pl-en')).glog).length);
+    ok=!early&&!other&&done&&kept===1&&!errs.length;why=JSON.stringify({early,other,done,kept,errs})}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','polish grammar practice',ok?'':why);if(!ok)fail++}
   await b.close();process.exit(fail?1:0)})();

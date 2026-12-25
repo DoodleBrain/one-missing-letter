@@ -1,0 +1,401 @@
+# level|kind|phrase|form|base|case|wrong|wrong|wrong  (see polish/tools/gquiz.py)
+A1|p|w szkole|szkole|szkoła|L|szkoła|szkołą|szkołom
+A1|p|w teatrze|teatrze|teatr|L|teatrem|teatrowi|teatru
+A1|p|w niedzielę|niedzielę|niedziela|A|niedziela|niedzielą|niedziel
+A1|p|iść do parku|parku|park|G|park|parkowi|parkiem
+A1|p|grać w piłkę|piłkę|piłka|A|piłka|piłką|piłek
+A1|p|konto w banku|banku|bank|L|bankiem|bankowi|bankami
+A1|p|iść na spacer|spacer|spacer|A|spacerowi|spaceru|spacerem
+A1|p|w poniedziałek|poniedziałek|poniedziałek|A|poniedziałkowi|poniedziałkiem|poniedziałkami
+A1|p|chleb z dżemem|dżemem|dżem|I|dżem|dżemowi|dżemie
+A1|p|czekać na windę|windę|winda|A|winda|windą|wind
+A1|p|pracować w domu|domu|dom|L|domem|domowi|domom
+A1|p|prezent dla cioci|cioci|ciocia|G|ciocia|ciocią|ciocię
+A1|p|jeździć na rowerze|rowerze|rower|L|rowerem|roweru|rowerowi
+A1|p|w sobotę wieczorem|sobotę|sobota|A|sobota|sobotą|sobotom
+A1|p|w przyszłym tygodniu|tygodniu|tydzień|L|tygodnia|tygodniem|tygodniowi
+A1|p|jechać rowerem do pracy|pracy|praca|G|praca|pracę|pracą
+A1|v|pić kawę|kawę|kawa|A|kawa|kawą|kawie
+A1|v|mieć syna|syna|syn|A|syn|synowi|synu
+A1|v|mieć czas|czas|czas|A|czasie|czasem|czasowi
+A1|v|jeść obiad|obiad|obiad|A|obiadem|obiadowi|obiedzie
+A1|v|pomóc pani|pani|pani|D|panią|paniach|paniami
+A1|v|pisać list|list|list|A|listem|listowi|liście
+A1|v|myć podłogę|podłogę|podłoga|A|podłoga|podłogą|podłodze
+A1|v|robić zakupy|zakupy|zakupy|Ap|zakupom|zakupach|zakupami
+A1|v|jeść widelcem|widelcem|widelec|I|widelec|widelcowi|widelca
+A1|v|wysłać pocztą|pocztą|poczta|I|poczta|poczty|pocztach
+A1|v|robić zdjęcia|zdjęcia|zdjęcie|Ap|zdjęciach|zdjęciami|zdjęciom
+A1|v|otworzyć okno|okno|okno|A|oknem|oknie|oknu
+A1|v|pisać ołówkiem|ołówkiem|ołówek|I|ołówek|ołówkowi|ołówku
+A1|v|słuchać muzyki|muzyki|muzyka|G|muzyka|muzyką|muzykę
+A1|v|odwiedzić babcię|babcię|babcia|A|babcia|babcią|babciach
+A1|v|opiekować się dzieckiem|dzieckiem|dziecko|I|dziecko|dziecku|dziecka
+A1|n|łyżka cukru|cukru|cukier|G|cukier|cukrem|cukrze
+A1|n|szklanka wody|wody|woda|G|woda|wodą|wodę
+A1|n|szczypta soli|soli|sól|G|sól|solą|solom
+A1|n|kieliszek wina|wina|wino|G|wino|winu|winie
+A1|n|kilo pomidorów|pomidorów|pomidor|Gp|pomidory|pomidorach|pomidorami
+A1|n|życie człowieka|człowieka|człowiek|G|człowiek|człowiekiem|człowiekowi
+A1|n|chłopak siostry|siostry|siostra|G|siostra|siostrze|siostrę
+A1|n|plaster cytryny|cytryny|cytryna|G|cytryna|cytryną|cytrynę
+A1|n|za granicami kraju|kraju|kraj|G|kraj|krajem|krajowi
+A1|a|moja żona|moja|mój|N|mój|moje|mojego
+A1|a|wygodny fotel|wygodny|wygodny|N|wygodną|wygodnemu|wygodne
+A1|a|pierwsza klasa|pierwsza|pierwszy|N|pierwszy|pierwszym|pierwsze
+A1|a|zadanie domowe|domowe|domowy|N|domowy|domowym|domowej
+A1|a|w zeszłym roku|zeszłym|zeszły|L|zeszłe|zeszłą|zeszła
+A1|a|zupa pomidorowa|pomidorowa|pomidorowy|N|pomidorowy|pomidorowym|pomidorowemu
+A1|a|szybki prysznic|szybki|szybki|N|szybkim|szybkiego|szybka
+A1|a|lody truskawkowe|truskawkowe|truskawkowy|Np|truskawkowymi|truskawkowych|truskawkowi
+A1|a|gorąca czekolada|gorąca|gorący|N|gorący|gorącą|gorącemu
+A2|p|w lesie|lesie|las|L|lasem|lasu|lasowi
+A2|p|w kuchni|kuchni|kuchnia|L|kuchnia|kuchnią|kuchniom
+A2|p|nad rzeką|rzeką|rzeka|I|rzeka|rzece|rzekach
+A2|p|u sąsiada|sąsiada|sąsiad|G|sąsiad|sąsiadem|sąsiadowi
+A2|p|w deszczu|deszczu|deszcz|L|deszczem|deszczowi|deszczy
+A2|p|na dworcu|dworcu|dworzec|L|dworcowi|dworca|dworcem
+A2|p|w sypialni|sypialni|sypialnia|L|sypialnia|sypialnią|sypialniami
+A2|p|w ogrodzie|ogrodzie|ogród|L|ogrodowi|ogrodu|ogrodem
+A2|p|na zdjęciu|zdjęciu|zdjęcie|L|zdjęciem|zdjęć|zdjęciom
+A2|p|pod drzewem|drzewem|drzewo|I|drzewu|drzewie|drzewach
+A2|p|za chmurami|chmurami|chmura|Ip|chmurach|chmurom|chmur
+A2|p|na parkingu|parkingu|parking|L|parkingiem|parkingowi|parkingów
+A2|p|na wakacjach|wakacjach|wakacje|Lp|wakacjami|wakacjom|wakacji
+A2|p|jechać w góry|góry|góry|Ap|górami|gór|górom
+A2|p|pytać o drogę|drogę|droga|A|droga|drogą|drogom
+A2|p|chory na grypę|grypę|grypa|A|grypa|grypą|grypami
+A2|p|pomagać w domu|domu|dom|L|domowi|domem|domów
+A2|p|iść do lekarza|lekarza|lekarz|G|lekarz|lekarzu|lekarzem
+A2|p|leżeć na ziemi|ziemi|ziemia|L|ziemia|ziemią|ziemiami
+A2|p|iść do łazienki|łazienki|łazienka|G|łazienka|łazienkę|łazienką
+A2|p|patrzeć w niebo|niebo|niebo|A|niebu|niebem|niebom
+A2|p|zamykać na klucz|klucz|klucz|A|kluczem|kluczowi|klucza
+A2|p|z pustymi rękami|rękami|ręka|Ip|rękach|ręce|rękom
+A2|p|jeździć na koniu|koniu|koń|L|koń|koniem|koniowi
+A2|p|płakać po nocach|nocach|noc|Lp|nocom|nocami|nocą
+A2|p|przejść przez most|most|most|A|moście|mostowi|mostu
+A2|p|poprosić o rachunek|rachunek|rachunek|A|rachunkowi|rachunkiem|rachunkami
+A2|p|sypialnia dla gości|gości|gość|Gp|gośćmi|goście|gościom
+A2|p|płakać ze szczęścia|szczęścia|szczęście|G|szczęście|szczęściu|szczęściach
+A2|p|bilet w jedną stronę|stronę|strona|A|strona|stroną|stronom
+A2|p|na świeżym powietrzu|powietrzu|powietrze|L|powietrzem|powietrzom|powietrzami
+A2|p|wysiąść na przystanku|przystanku|przystanek|L|przystankowi|przystankiem|przystanka
+A2|p|Co z oczu, to z serca.|oczu|oko|Gp|oczy|oczom|oczach
+A2|p|Nie od razu Kraków zbudowano.|razu|raz|G|raz|razowi|razem
+A2|p|wszystkiego najlepszego z okazji urodzin|okazji|okazja|G|okazja|okazję|okazje
+A2|v|myć zęby|zęby|ząb|Ap|zębach|zębom|zębami
+A2|v|zdjąć buty|buty|but|Ap|butom|butami|butach
+A2|v|doić krowę|krowę|krowa|A|krowa|krową|krowie
+A2|v|wytrzeć nos|nos|nos|A|nosowi|nosie|nosach
+A2|v|kupić bilet|bilet|bilet|A|biletowi|biletem|bilecie
+A2|v|kiwać głową|głową|głowa|I|głowa|głowie|głowę
+A2|v|złamać nogę|nogę|noga|A|noga|nodze|nogą
+A2|v|dać prezent|prezent|prezent|A|prezentem|prezentowi|prezencie
+A2|v|płacić kartą|kartą|karta|I|karta|kartę|karty
+A2|v|pływać łódką|łódką|łódka|I|łódka|łódki|łódkę
+A2|v|nosić czapkę|czapkę|czapka|A|czapka|czapką|czapce
+A2|v|otworzyć usta|usta|usta|Ap|ustach|ustami|ustom
+A2|v|nosić okulary|okulary|okulary|Ap|okularach|okularom|okularami
+A2|v|mieć gorączkę|gorączkę|gorączka|A|gorączka|gorączką|gorączce
+A2|v|kończyć pracę|pracę|praca|A|praca|pracą|pracach
+A2|v|rozbić namiot|namiot|namiot|A|namiocie|namiotem|namiotowi
+A2|v|otwierać sklep|sklep|sklep|A|sklepem|sklepowi|sklepie
+A2|v|włączyć pralkę|pralkę|pralka|A|pralka|pralką|pralce
+A2|v|zgubić portfel|portfel|portfel|A|portfelem|portfelu|portfelowi
+A2|v|zwiedzać muzeum|muzeum|muzeum|A|muzeami|muzeach|muzeom
+A2|v|podlewać kwiaty|kwiaty|kwiat|Ap|kwiatom|kwiatami|kwiatach
+A2|v|zmienić ubranie|ubranie|ubranie|A|ubraniu|ubraniem|ubraniach
+A2|v|wypisać receptę|receptę|recepta|A|recepta|receptą|recepcie
+A2|v|dawać komuś radę|radę|rada|A|rada|radą|radzie
+A2|v|otworzyć lodówkę|lodówkę|lodówka|A|lodówka|lodówce|lodówką
+A2|v|lecieć samolotem|samolotem|samolot|I|samolot|samolocie|samolotowi
+A2|v|spakować walizkę|walizkę|walizka|A|walizka|walizką|walizce
+A2|v|pokazać paszport|paszport|paszport|A|paszporcie|paszportowi|paszportem
+A2|v|potrzebować czasu|czasu|czas|G|czas|czasem|czasie
+A2|v|wynająć mieszkanie|mieszkanie|mieszkanie|A|mieszkaniem|mieszkaniu|mieszkaniach
+A2|v|zarezerwować hotel|hotel|hotel|A|hotelem|hotelowi|hotelom
+A2|v|kupić lek w aptece|lek|lek|A|lekowi|lekiem|lekach
+A2|v|wytrzeć ręcznikiem|ręcznikiem|ręcznik|I|ręcznika|ręczniku|ręcznikowi
+A2|v|brać udział w czymś|udział|udział|A|udziałem|udziale|udziałowi
+A2|n|ból pleców|pleców|plecy|Gp|plecy|plecom|plecami
+A2|n|ból brzucha|brzucha|brzuch|G|brzuch|brzuchem|brzuchu
+A2|n|mapa miasta|miasta|miasto|G|miasto|mieście|miastem
+A2|n|śpiew ptaka|ptaka|ptak|G|ptak|ptakowi|ptakiem
+A2|n|dużo śniegu|śniegu|śnieg|G|śnieg|śniegowi|śniegiem
+A2|n|kostka mydła|mydła|mydło|G|mydło|mydle|mydłu
+A2|n|zachód słońca|słońca|słońce|G|słońce|słońcu|słońcem
+A2|v|przynieść wody|wody|woda|G|woda|wodzie|wodą
+A2|n|prognoza pogody|pogody|pogoda|G|pogoda|pogodą|pogodzie
+A2|n|z powodu choroby|choroby|choroba|G|choroba|chorobę|chorobą
+A2|n|zdrowy styl życia|życia|życie|G|życie|życiem|życiu
+A2|n|kierowca autobusu|autobusu|autobus|G|autobus|autobusem|autobusowi
+A2|n|Apetyt rośnie w miarę jedzenia.|jedzenia|jedzenie|G|jedzenie|jedzeniem|jedzeniu
+A2|a|tani bilet|tani|tani|N|tanią|tanim|taniej
+A2|a|pełny etat|pełny|pełny|N|pełna|pełnego|pełnej
+A2|a|drogi hotel|drogi|drogi|N|drogiej|droga|drogim
+A2|a|pusty pokój|pusty|pusty|N|pustego|pustą|pustemu
+A2|a|silny wiatr|silny|silny|N|silnemu|silnej|silna
+A2|a|lekka torba|lekka|lekki|N|lekki|lekkiemu|lekką
+A2|a|czarne chmury|czarne|czarny|Np|czarni|czarnym|czarnych
+A2|a|jaki rozmiar?|jaki|jaki|N|jakiej|jakiego|jaka
+A2|a|kurtka zimowa|zimowa|zimowy|N|zimowy|zimowe|zimowego
+A2|a|wolne miejsce|wolne|wolny|N|wolny|wolna|wolnego
+A2|a|czysty ręcznik|czysty|czysty|N|czystemu|czystą|czysta
+A2|a|ciepłe ubranie|ciepłe|ciepły|N|ciepły|ciepłego|ciepła
+A2|a|trudne pytanie|trudne|trudny|N|trudny|trudną|trudnego
+A2|a|ciężka choroba|ciężka|ciężki|N|ciężki|ciężkie|ciężkiego
+A2|a|błękitne niebo|błękitne|błękitny|N|błękitny|błękitną|błękitnej
+A2|a|prezent urodzinowy|urodzinowy|urodzinowy|N|urodzinowym|urodzinowej|urodzinowemu
+A2|a|dworzec autobusowy|autobusowy|autobusowy|N|autobusowym|autobusowego|autobusowemu
+A2|a|okulary przeciwsłoneczne|przeciwsłoneczne|przeciwsłoneczny|Np|przeciwsłonecznymi|przeciwsłoneczni|przeciwsłonecznym
+B1|p|po kłótni|kłótni|kłótnia|L|kłótnia|kłótnią|kłótniami
+B1|p|bez opłat|opłat|opłata|Gp|opłatach|opłatami|opłatom
+B1|p|za granicą|granicą|granica|I|granica|granicy|granicom
+B1|p|dumny z syna|syna|syn|G|syn|synu|synowi
+B1|p|iść do urzędu|urzędu|urząd|G|urząd|urzędem|urzędzie
+B1|p|iść na wystawę|wystawę|wystawa|A|wystawa|wystawą|wystawom
+B1|p|prosić o pomoc|pomoc|pomoc|A|pomocą|pomocami|pomocom
+B1|p|opłata za wstęp|wstęp|wstęp|A|wstępowi|wstępie|wstępu
+B1|p|narzekać na ból|ból|ból|A|bólowi|bólem|bólom
+B1|p|wreszcie w domu|domu|dom|L|domowi|domem|domom
+B1|p|mieć w zwyczaju|zwyczaju|zwyczaj|L|zwyczajem|zwyczajowi|zwyczajom
+B1|p|prosić o podwyżkę|podwyżkę|podwyżka|A|podwyżka|podwyżką|podwyżkom
+B1|p|zatrudnić na etat|etat|etat|A|etatowi|etatem|etatu
+B1|p|zarabiać na życie|życie|życie|A|życiem|życiami|życiom
+B1|p|dziękować za pomoc|pomoc|pomoc|A|pomocy|pomocom|pomocach
+B1|p|z zainteresowaniem|zainteresowaniem|zainteresowanie|I|zainteresowanie|zainteresowaniu|zainteresowaniach
+B1|p|narzekać na pogodę|pogodę|pogoda|A|pogoda|pogodą|pogód
+B1|p|zaproszenie na ślub|ślub|ślub|A|ślubem|ślubowi|ślubu
+B1|p|reklama w telewizji|telewizji|telewizja|L|telewizja|telewizją|telewizjom
+B1|p|To zależy od pogody.|pogody|pogoda|G|pogoda|pogodą|pogodzie
+B1|p|karta dla cudzoziemca|cudzoziemca|cudzoziemiec|G|cudzoziemiec|cudzoziemcem|cudzoziemcowi
+B1|p|wynająć od właściciela|właściciela|właściciel|G|właściciel|właścicielu|właścicielowi
+B1|p|zdecydować się na zakup|zakup|zakup|A|zakupowi|zakupu|zakupem
+B1|p|Szewc bez butów chodzi.|butów|but|Gp|buty|butom|butami
+B1|p|przetłumaczyć na polski|polski|polski|A|polskiego|polskiemu|polskimi
+B1|p|oszczędzać na mieszkanie|mieszkanie|mieszkanie|A|mieszkaniem|mieszkaniom|mieszkaniami
+B1|p|z zawodu jestem lekarzem|zawodu|zawód|G|zawód|zawodzie|zawodowi
+B1|p|brać udział w wydarzeniu|wydarzeniu|wydarzenie|L|wydarzeniem|wydarzeniami|wydarzeniom
+B1|p|O wilku mowa, a wilk tu.|wilku|wilk|L|wilk|wilkowi|wilkiem
+B1|p|wspomnienia z dzieciństwa|dzieciństwa|dzieciństwo|G|dzieciństwo|dzieciństwu|dzieciństwie
+B1|p|przepraszać za spóźnienie|spóźnienie|spóźnienie|A|spóźnieniu|spóźnień|spóźnieniom
+B1|p|Im dalej w las, tym więcej drzew.|las|las|A|lasu|lasowi|lasem
+B1|p|Przyjaciół poznaje się w biedzie.|biedzie|bieda|L|bieda|biedą|biedom
+B1|p|Mam duże doświadczenie w tej pracy.|pracy|praca|L|praca|pracą|pracami
+B1|p|Nie chwal dnia przed zachodem słońca.|zachodem|zachód|I|zachodu|zachodzie|zachodowi
+B1|v|wpisać hasło|hasło|hasło|A|hasłem|hasłu|haśle
+B1|v|złożyć podpis|podpis|podpis|A|podpisowi|podpisem|podpisie
+B1|v|mieć marzenia|marzenia|marzenie|Ap|marzeniom|marzeniami|marzeniach
+B1|v|dostać pensję|pensję|pensja|A|pensja|pensją|pensjami
+B1|v|naprawić błąd|błąd|błąd|A|błędowi|błędem|błędzie
+B1|v|wynająć pokój|pokój|pokój|A|pokojem|pokojowi|pokojom
+B1|v|wybaczyć błąd|błąd|błąd|A|błędem|błędzie|błędach
+B1|v|czytać powieść|powieść|powieść|A|powieścią|powieściom|powieściami
+B1|v|spróbować zupy|zupy|zupa|G|zupa|zupą|zupie
+B1|v|wybaczyć komuś|komuś|ktoś|D|ktoś|kimś|kogoś
+B1|v|wziąć pożyczkę|pożyczkę|pożyczka|A|pożyczka|pożyczką|pożyczce
+B1|v|oglądać reklamy|reklamy|reklama|Ap|reklamom|reklamami|reklamach
+B1|v|zapomnieć hasła|hasła|hasło|G|haśle|hasłem|hasłu
+B1|v|wykonywać zawód|zawód|zawód|A|zawodowi|zawodem|zawodzie
+B1|v|obchodzić święto|święto|święto|A|świętem|święcie|świętu
+B1|v|planować wakacje|wakacje|wakacje|Ap|wakacjom|wakacjami|wakacjach
+B1|v|spłacać pożyczkę|pożyczkę|pożyczka|A|pożyczka|pożyczce|pożyczką
+B1|v|udzielić wywiadu|wywiadu|wywiad|G|wywiad|wywiadowi|wywiadzie
+B1|v|naprawić samochód|samochód|samochód|A|samochodowi|samochodem|samochodzie
+B1|v|pokazać dokumenty|dokumenty|dokument|Ap|dokumentom|dokumentach|dokumentami
+B1|v|przepraszać szefa|szefa|szef|A|szef|szefem|szefowi
+B1|v|dziękować rodzicom|rodzicom|rodzice|Dp|rodzice|rodzicach|rodzicami
+B1|v|dostać zaproszenie|zaproszenie|zaproszenie|A|zaproszeniu|zaproszeniem|zaproszeniami
+B1|v|wypełnić formularz|formularz|formularz|A|formularzu|formularzowi|formularzem
+B1|v|przetłumaczyć tekst|tekst|tekst|A|tekście|tekstowi|tekstem
+B1|v|planować przyszłość|przyszłość|przyszłość|A|przyszłością|przyszłościom|przyszłościach
+B1|v|jestem cudzoziemcem|cudzoziemcem|cudzoziemiec|I|cudzoziemiec|cudzoziemca|cudzoziemcu
+B1|v|przekroczyć granicę|granicę|granica|A|granica|granicą|granicami
+B1|v|przeprowadzić wywiad|wywiad|wywiad|A|wywiadowi|wywiadzie|wywiadem
+B1|v|zatrudnić nową osobę|osobę|osoba|A|osoba|osobie|osobą
+B1|v|zdobyć wykształcenie|wykształcenie|wykształcenie|A|wykształceniem|wykształceniu|wykształceniom
+B1|v|wykupić ubezpieczenie|ubezpieczenie|ubezpieczenie|A|ubezpieczeniem|ubezpieczeniu|ubezpieczeniom
+B1|v|robić wrażenie na kimś|wrażenie|wrażenie|A|wrażeniu|wrażeniem|wrażeniom
+B1|v|budzić zainteresowanie|zainteresowanie|zainteresowanie|A|zainteresowaniu|zainteresowaniem|zainteresowaniach
+B1|v|Ćwiczenie czyni mistrza.|mistrza|mistrz|A|mistrz|mistrzu|mistrzowi
+B1|v|Podjąłem trudną decyzję.|decyzję|decyzja|A|decyzja|decyzją|decyzjach
+B1|v|Chciałbym porównać te dwie oferty.|oferty|oferta|Ap|ofertom|ofertami|ofertach
+B1|v|Czego Jaś się nie nauczy, tego Jan nie będzie umiał.|Czego|co|G|Co|Czemu|Czym
+B1|n|urząd pracy|pracy|praca|G|praca|pracę|pracą
+B1|n|podwyżka cen|cen|cena|Gp|cenom|cenach|cenami
+B1|n|dzieło sztuki|sztuki|sztuka|G|sztuka|sztuką|sztuce
+B1|n|autor powieści|powieści|powieść|G|powieść|powieścią|powieściom
+B1|n|wystawa obrazów|obrazów|obraz|Gp|obrazach|obrazy|obrazami
+B1|n|obywatel Polski|Polski|Polska|G|Polska|Polsce|Polską
+B1|n|prawa obywatela|obywatela|obywatel|G|obywatel|obywatelem|obywatelowi
+B1|n|Gdzie kucharek sześć, tam nie ma co jeść.|kucharek|kucharka|Gp|kucharkom|kucharkami|kucharkach
+B1|a|odważny krok|odważny|odważny|N|odważną|odważnej|odważnego
+B1|a|uczciwa cena|uczciwa|uczciwy|N|uczciwy|uczciwym|uczciwego
+B1|a|stary zwyczaj|stary|stary|N|stara|stare|starym
+B1|a|pierwsza pomoc|pierwsza|pierwszy|N|pierwszy|pierwszej|pierwszego
+B1|a|ważny dokument|ważny|ważny|N|ważną|ważnym|ważnemu
+B1|a|szczera rozmowa|szczera|szczery|N|szczery|szczerej|szczere
+B1|a|święto narodowe|narodowe|narodowy|N|narodowy|narodowego|narodowym
+B1|a|samotny wieczór|samotny|samotny|N|samotnemu|samotnej|samotne
+B1|a|czytelny podpis|czytelny|czytelny|N|czytelne|czytelnej|czytelnemu
+B1|a|odważna decyzja|odważna|odważny|N|odważny|odważnej|odważną
+B1|a|miłe wspomnienie|miłe|miły|N|miły|miłą|miłej
+B1|a|ważne wydarzenie|ważne|ważny|N|ważny|ważnym|ważna
+B1|a|uczciwy człowiek|uczciwy|uczciwy|N|uczciwą|uczciwego|uczciwe
+B1|a|nieśmiały chłopak|nieśmiały|nieśmiały|N|nieśmiałe|nieśmiałą|nieśmiałego
+B1|a|miesięczna pensja|miesięczna|miesięczny|N|miesięczny|miesięcznej|miesięczną
+B1|a|sztuka współczesna|współczesna|współczesny|N|współczesny|współczesną|współczesnemu
+B1|a|formularz zgłoszeniowy|zgłoszeniowy|zgłoszeniowy|N|zgłoszeniowego|zgłoszeniowemu|zgłoszeniowa
+B1|a|ubezpieczenie zdrowotne|zdrowotne|zdrowotny|N|zdrowotny|zdrowotną|zdrowotna
+B1|a|Ta podróż była niezapomniana.|niezapomniana|niezapomniany|N|niezapomniany|niezapomnianym|niezapomniane
+B2|p|po powodzi|powodzi|powódź|L|powodzią|powodziami|powodziom
+B2|p|na sprzedaż|sprzedaż|sprzedaż|A|sprzedażą|sprzedażom|sprzedażami
+B2|p|grać na giełdzie|giełdzie|giełda|L|giełda|giełdą|giełdami
+B2|p|umowa z dostawcą|dostawcą|dostawca|I|dostawca|dostawcę|dostawcom
+B2|p|obóz dla uchodźców|uchodźców|uchodźca|Gp|uchodźcom|uchodźcami|uchodźcach
+B2|p|trafić na wysypisko|wysypisko|wysypisko|A|wysypiskiem|wysypisk|wysypiskom
+B2|p|siedzieć na widowni|widowni|widownia|L|widownia|widownią|widowniom
+B2|p|zapłacić za fakturę|fakturę|faktura|A|faktura|fakturze|fakturach
+B2|p|studiować na uczelni|uczelni|uczelnia|L|uczelnia|uczelnią|uczelniami
+B2|p|rozmowa z przełożonym|przełożonym|przełożony|I|przełożony|przełożonemu|przełożeni
+B2|p|zwrócić się do sędziego|sędziego|sędzia|G|sędzia|sędzię|sędzią
+B2|p|w większości przypadków|większości|większość|L|większością|większościami|większościom
+B2|p|otworzyć w przeglądarce|przeglądarce|przeglądarka|L|przeglądarka|przeglądarką|przeglądarek
+B2|p|problemy z zaopatrzeniem|zaopatrzeniem|zaopatrzenie|I|zaopatrzenie|zaopatrzeniu|zaopatrzeniach
+B2|p|nadawać się do recyklingu|recyklingu|recykling|G|recykling|recyklingiem|recyklingowi
+B2|p|Lepszy wróbel w garści niż gołąb na dachu.|garści|garść|L|garścią|garściom|garściami
+B2|v|obniżać ceny|ceny|cena|Ap|cenom|cenach|cenami
+B2|v|wziąć kredyt|kredyt|kredyt|A|kredytem|kredytowi|kredycie
+B2|v|usunąć awarię|awarię|awaria|A|awaria|awarią|awariami
+B2|v|uzyskać dostęp|dostęp|dostęp|A|dostępie|dostępem|dostępowi
+B2|v|zgłosić usterkę|usterkę|usterka|A|usterka|usterce|usterką
+B2|v|opóźniać decyzję|decyzję|decyzja|A|decyzja|decyzją|decyzjom
+B2|v|zarządzać czasem|czasem|czas|I|czas|czasowi|czasu
+B2|v|wyrządzić szkodę|szkodę|szkoda|A|szkoda|szkodą|szkodzie
+B2|v|przyjąć zlecenie|zlecenie|zlecenie|A|zleceniu|zleceniem|zleceniom
+B2|v|zauważyć różnicę|różnicę|różnica|A|różnica|różnicą|różnicami
+B2|v|zostać naukowcem|naukowcem|naukowiec|I|naukowiec|naukowca|naukowcowi
+B2|v|zatankować paliwo|paliwo|paliwo|A|paliwu|paliwie|paliwem
+B2|v|dostać stypendium|stypendium|stypendium|A|stypendiach|stypendiom|stypendiami
+B2|v|przekraczać budżet|budżet|budżet|A|budżetem|budżecie|budżetowi
+B2|v|spełniać wymagania|wymagania|wymaganie|Ap|wymaganiach|wymaganiami|wymaganiom
+B2|v|podnosić kwalifikacje|kwalifikacje|kwalifikacje|Ap|kwalifikacjom|kwalifikacjach|kwalifikacjami
+B2|n|kurs waluty|waluty|waluta|G|waluta|walutę|walutą
+B2|n|autor dzieła|dzieła|dzieło|G|dzieło|dziełem|dziele
+B2|n|brak wyobraźni|wyobraźni|wyobraźnia|G|wyobraźnia|wyobraźnię|wyobraźnią
+B2|n|z powodu suszy|suszy|susza|G|susza|suszę|suszą
+B2|n|prawa mniejszości|mniejszości|mniejszość|Gp|mniejszościom|mniejszościach|mniejszościami
+B2|n|nazwa użytkownika|użytkownika|użytkownik|G|użytkownik|użytkownikiem|użytkownikowi
+B2|n|pod opieką lekarza|lekarza|lekarz|G|lekarz|lekarzowi|lekarzem
+B2|n|zysk przedsiębiorstwa|przedsiębiorstwa|przedsiębiorstwo|G|przedsiębiorstwo|przedsiębiorstwie|przedsiębiorstwu
+B2|n|naruszenie prywatności|prywatności|prywatność|G|prywatność|prywatnością|prywatnościami
+B2|a|cenny surowiec|cenny|cenny|N|cennego|cenne|cenna
+B2|a|handel zagraniczny|zagraniczny|zagraniczny|N|zagraniczna|zagraniczne|zagraniczną
+B2|a|elektrownia atomowa|atomowa|atomowy|N|atomowy|atomowemu|atomowej
+B2|a|młody przedsiębiorca|młody|młody|N|młodego|młodej|młodemu
+B2|a|ustawodawstwo unijne|unijne|unijny|N|unijny|unijną|unijnej
+B2|a|przewlekłe schorzenie|przewlekłe|przewlekły|N|przewlekły|przewlekłego|przewlekłą
+B2|a|Nadzieja umiera ostatnia.|ostatnia|ostatni|N|ostatnie|ostatnią|ostatniemu
+B2|a|Pośpiech jest złym doradcą.|złym|zły|I|zły|złe|złą
+B2|a|Nie ma na to żadnego dowodu.|żadnego|żaden|G|żaden|żadną|żadnemu
+C1|p|bez obaw|obaw|obawa|Gp|obawom|obawach|obawami
+C1|p|bez rozgłosu|rozgłosu|rozgłos|G|rozgłos|rozgłosie|rozgłosowi
+C1|p|bez przesady|przesady|przesada|G|przesada|przesadzie|przesadą
+C1|p|na dużą skalę|skalę|skala|A|skala|skalą|skalom
+C1|p|z opanowaniem|opanowaniem|opanowanie|I|opanowanie|opanowaniu|opanowaniom
+C1|p|z rozgoryczeniem|rozgoryczeniem|rozgoryczenie|I|rozgoryczenie|rozgoryczeniu|rozgoryczeniach
+C1|p|wytrwałość w pracy|pracy|praca|L|praca|pracą|pracom
+C1|p|kredyt pod hipotekę|hipotekę|hipoteka|A|hipoteka|hipotece|hipotekom
+C1|p|odstępstwo od reguły|reguły|reguła|G|reguła|regułą|regułę
+C1|p|na mocy rozporządzenia|mocy|moc|L|mocą|mocom|mocami
+C1|p|dzięki zapobiegliwości|zapobiegliwości|zapobiegliwość|D|zapobiegliwość|zapobiegliwością|zapobiegliwościami
+C1|p|oskarżyć o wiarołomstwo|wiarołomstwo|wiarołomstwo|A|wiarołomstwu|wiarołomstwem|wiarołomstw
+C1|p|wezwać na przesłuchanie|przesłuchanie|przesłuchanie|A|przesłuchaniem|przesłuchań|przesłuchaniom
+C1|p|przyczyniać się do zmian|zmian|zmiana|Gp|zmianami|zmianach|zmianom
+C1|p|Nie wywołuj wilka z lasu.|lasu|las|G|las|lesie|lasowi
+C1|p|zgodzić się ze stwierdzeniem|stwierdzeniem|stwierdzenie|I|stwierdzenie|stwierdzeniu|stwierdzeniach
+C1|v|czuć niechęć|niechęć|niechęć|A|niechęcią|niechęciach|niechęciom
+C1|v|podjąć wątek|wątek|wątek|A|wątkowi|wątkiem|wątkach
+C1|v|mieć przeczucie|przeczucie|przeczucie|A|przeczuciem|przeczuciu|przeczuciami
+C1|v|poddawać krytyce|krytyce|krytyka|D|krytyka|krytyką|krytykach
+C1|v|świadczyć usługi|usługi|usługa|Ap|usługach|usługom|usługami
+C1|v|prognozować pogodę|pogodę|pogoda|A|pogoda|pogodą|pogodzie
+C1|v|wytknąć uchybienia|uchybienia|uchybienie|Ap|uchybieniami|uchybieniach|uchybieniom
+C1|v|omówić zagadnienie|zagadnienie|zagadnienie|A|zagadnieniem|zagadnieniu|zagadnieniom
+C1|v|przyjąć nowelizację|nowelizację|nowelizacja|A|nowelizacja|nowelizacją|nowelizacjami
+C1|v|wykazać przezorność|przezorność|przezorność|A|przezornością|przezornościami|przezornościom
+C1|v|uregulować należność|należność|należność|A|należnością|należnościom|należnościach
+C1|v|wydać rozporządzenie|rozporządzenie|rozporządzenie|A|rozporządzeniu|rozporządzeniem|rozporządzeniom
+C1|v|zdementować pogłoskę|pogłoskę|pogłoska|A|pogłoska|pogłosce|pogłoską
+C1|v|sprzeciwiać się władzy|władzy|władza|D|władza|władzę|władzą
+C1|v|Cicha woda brzegi rwie.|brzegi|brzeg|Ap|brzegom|brzegami|brzegach
+C1|v|Nie ma dzieci, są ludzie.|dzieci|dziecko|Gp|dzieciach|dziećmi|dzieciom
+C1|n|schyłek epoki|epoki|epoka|G|epoka|epoką|epokę
+C1|n|rzecznik rządu|rządu|rząd|G|rząd|rządem|rządzie
+C1|n|nadmiar podaży|podaży|podaż|G|podaż|podażą|podażach
+C1|n|skala problemu|problemu|problem|G|problem|problemowi|problemie
+C1|n|zmiana poglądów|poglądów|pogląd|Gp|poglądy|poglądami|poglądach
+C1|n|natężenie ruchu|ruchu|ruch|G|ruch|ruchowi|ruchem
+C1|n|rozbieżność zdań|zdań|zdanie|Gp|zdaniom|zdaniach|zdaniami
+C1|n|nowelizacja ustawy|ustawy|ustawa|G|ustawa|ustawie|ustawą
+C1|n|nadmiar informacji|informacji|informacja|Gp|informacjach|informacjami|informacjom
+C1|a|ugoda sądowa|sądowa|sądowy|N|sądowy|sądowej|sądowe
+C1|a|zbędny wydatek|zbędny|zbędny|N|zbędne|zbędnej|zbędna
+C1|a|jedyna poszlaka|jedyna|jedyny|N|jedyny|jedyne|jedynego
+C1|a|szeroki oddźwięk|szeroki|szeroki|N|szeroką|szerokiego|szerokiemu
+C1|a|firma windykacyjna|windykacyjna|windykacyjny|N|windykacyjny|windykacyjną|windykacyjnym
+C1|a|wysokie zadłużenie|wysokie|wysoki|N|wysoki|wysoka|wysoką
+C1|a|śmiałe stwierdzenie|śmiałe|śmiały|N|śmiały|śmiałym|śmiałą
+C1|a|obywatelska powinność|obywatelska|obywatelski|N|obywatelski|obywatelskie|obywatelskim
+C1|a|Dobra komunikacja sprzyja współpracy.|Dobra|dobry|N|Dobry|Dobremu|Dobrego
+C2|p|z dezynwolturą|dezynwolturą|dezynwoltura|I|dezynwoltura|dezynwolturę|dezynwolturze
+C2|p|zamęt w głowie|głowie|głowa|L|głowa|głową|głowom
+C2|p|bez precedensu|precedensu|precedens|G|precedens|precedensem|precedensowi
+C2|p|popaść w marazm|marazm|marazm|A|marazmu|marazmem|marazmowi
+C2|p|utyskiwać na los|los|los|A|losowi|losu|losem
+C2|p|pomstować na rząd|rząd|rząd|A|rządem|rządu|rządowi
+C2|p|obudzić z letargu|letargu|letarg|G|letarg|letargowi|letargom
+C2|p|wbrew konwenansom|konwenansom|konwenans|Dp|konwenanse|konwenansów|konwenansach
+C2|p|wyjść z tarapatów|tarapatów|tarapaty|Gp|tarapaty|tarapatach|tarapatom
+C2|p|zbrodnia w afekcie|afekcie|afekt|L|afektem|afektu|afektowi
+C2|p|w całym rozgardiaszu|rozgardiaszu|rozgardiasz|L|rozgardiaszem|rozgardiaszowi|rozgardiaszami
+C2|p|w zakamarkach pamięci|zakamarkach|zakamarek|Lp|zakamarkami|zakamarków|zakamarkom
+C2|p|uchodzić za mizantropa|mizantropa|mizantrop|A|mizantrop|mizantropie|mizantropowi
+C2|p|walka z obskurantyzmem|obskurantyzmem|obskurantyzm|I|obskurantyzm|obskurantyzmie|obskurantyzmowi
+C2|p|z obawy i asekuranctwa|obawy|obawa|G|obawa|obawie|obawę
+C2|p|reminiscencje z dzieciństwa|dzieciństwa|dzieciństwo|G|dzieciństwo|dzieciństwie|dzieciństwu
+C2|v|odzyskać rezon|rezon|rezon|A|rezonem|rezonie|rezonowi
+C2|v|dokonać syntezy|syntezy|synteza|G|synteza|syntezie|syntezą
+C2|v|wygłosić tyradę|tyradę|tyrada|A|tyrada|tyradą|tyradzie
+C2|v|budzić animozje|animozje|animozja|Ap|animozjami|animozjach|animozjom
+C2|v|napisać apologię|apologię|apologia|A|apologia|apologią|apologiom
+C2|v|nazwać hipokrytą|hipokrytą|hipokryta|I|hipokryta|hipokryty|hipokrycie
+C2|v|napisać paszkwil|paszkwil|paszkwil|A|paszkwilem|paszkwilowi|paszkwilach
+C2|v|wprowadzać zamęt|zamęt|zamęt|A|zamętem|zamęcie|zamętowi
+C2|v|schlebiać gustom|gustom|gust|Dp|gustami|gusty|gusta
+C2|v|piętnować korupcję|korupcję|korupcja|A|korupcja|korupcją|korupcjach
+C2|v|uciszyć malkontentów|malkontentów|malkontent|Ap|malkontentach|malkontentom|malkontenci
+C2|v|zdemaskować szalbierza|szalbierza|szalbierz|A|szalbierz|szalbierzowi|szalbierzu
+C2|v|kierować się imponderabiliami|imponderabiliami|imponderabilia|Ip|imponderabilia|imponderabiliach|imponderabiliom
+C2|v|Polacy nie gęsi, iż swój język mają.|język|język|A|języku|językiem|językowi
+C2|v|Nosił wilk razy kilka, ponieśli i wilka.|wilka|wilk|A|wilk|wilku|wilkiem
+C2|v|Gdyby kózka nie skakała, to by nóżki nie złamała.|nóżki|nóżka|G|nóżka|nóżce|nóżkę
+C2|n|siła perswazji|perswazji|perswazja|G|perswazja|perswazją|perswazję
+C2|n|utrata prestiżu|prestiżu|prestiż|G|prestiż|prestiżowi|prestiżem
+C2|n|opinia dyletanta|dyletanta|dyletant|G|dyletant|dyletantem|dyletantowi
+C2|n|w ferworze dyskusji|dyskusji|dyskusja|G|dyskusja|dyskusją|dyskusję
+C2|n|darowizna filantropa|filantropa|filantrop|G|filantrop|filantropem|filantropie
+C2|n|paść ofiarą kalumnii|kalumnii|kalumnia|G|kalumnia|kalumnię|kalumnią
+C2|n|skutki prokrastynacji|prokrastynacji|prokrastynacja|G|prokrastynacja|prokrastynacją|prokrastynację
+C2|n|paść ofiarą hochsztaplera|hochsztaplera|hochsztapler|G|hochsztapler|hochsztaplerem|hochsztaplerze
+C2|n|sedno sprawy|sprawy|sprawa|G|sprawa|sprawę|sprawą
+C2|a|długa perora|długa|długi|N|długi|długiej|długiego
+C2|a|ciemny zakamarek|ciemny|ciemny|N|ciemnemu|ciemne|ciemną
+C2|a|ostry antagonizm|ostry|ostry|N|ostrej|ostra|ostrego
+C2|a|wieczny malkontent|wieczny|wieczny|N|wieczną|wiecznego|wiecznej
+C2|a|wesoła krotochwila|wesoła|wesoły|N|wesoły|wesołej|wesołym
+C2|a|polityczna efemeryda|polityczna|polityczny|N|polityczny|polityczne|politycznym
+C2|a|zgorzkniały mizantrop|zgorzkniały|zgorzkniały|N|zgorzkniała|zgorzkniałemu|zgorzkniałej
+C2|a|mieszczańska kołtuneria|mieszczańska|mieszczański|N|mieszczański|mieszczańskim|mieszczańskiej
+C2|a|literackie reminiscencje|literackie|literacki|Np|literackimi|literackich|literackim
