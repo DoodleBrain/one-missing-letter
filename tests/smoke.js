@@ -92,4 +92,16 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     ok=!early&&!other&&done&&kept===1&&!errs.length;why=JSON.stringify({early,other,done,kept,errs})}
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL','polish grammar practice',ok?'':why);if(!ok)fail++}
+  {const p=await (await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));await p.route(/gc\.zgo\.at|fonts\./,r=>r.abort());
+  let ok=false,why='';
+  try{await p.goto('file://'+path.join(root,'polish/index.html'));await p.click('[data-m="g"]');
+    const empty=await (async()=>{await p.click('[data-pr="view"][data-v="t"]');const n=await p.$$eval('[data-pr="tnew"]',a=>a.length);await p.click('[data-pr="view"][data-v="q"]');return n===0})();
+    for(let i=0;i<12;i++){await p.click('.go4 button');await p.click('#gnext')}
+    const known=await p.evaluate(()=>Object.keys(JSON.parse(localStorage.getItem('wordgap-pl-en')).glog));
+    await p.click('[data-pr="view"][data-v="t"]');await p.click('[data-pr="tnew"]');let n=0,leak=0;
+    while(await p.$('.go4')){n++;await p.click('.go4 button');if(await p.$('.go4 .ok, .prac .gr, .prac .gm'))leak++;await p.click('#gnext')}
+    const rows=await p.$$eval('.tres',a=>a.length),after=await p.evaluate(()=>Object.keys(JSON.parse(localStorage.getItem('wordgap-pl-en')).glog));
+    ok=empty&&n===Math.min(10,known.length)&&rows===n&&!leak&&after.length===known.length&&!errs.length;why=JSON.stringify({empty,n,known:known.length,after:after.length,rows,leak,errs})}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','polish grammar review test',ok?'':why);if(!ok)fail++}
   await b.close();process.exit(fail?1:0)})();
