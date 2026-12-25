@@ -832,7 +832,7 @@ function finishWord(){
 function finishSent(){
   const now=Date.now(),old=S.slog[cur.w];
   const e={w:cur.w,s:true,l:cur.lv||S.lv,n:(old?.n||0)+cur.tot,ok:(old?.ok||0)+cur.ok,first:old?.first||now,last:now};
-  S.slog[cur.w]=e;judge();saveWord(e);
+  S.slog[cur.w]=e;SRS.mark?.(now);judge();saveWord(e);
 }
 $('stage').addEventListener('pointerdown',()=>{if(cur&&cur.fin&&cur.kind==='s')clearTimeout(autoT)});
 $('opts').addEventListener('click',e=>{
