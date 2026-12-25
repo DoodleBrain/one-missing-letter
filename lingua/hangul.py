@@ -101,6 +101,7 @@ def el_word(w):
             if i: p.append(nasal)
             p.append(stop); i += 2; continue
         if cl == 'γχ': p += ['ㅇ', 'ㅎ']; i += 2; continue
+        if s[i:i + 3] == 'νγκ': i += 1; continue  # πάρκινγκ: ν is absorbed into γκ
         if cl == 'τσ': p.append('ㅊ'); i += 2; continue
         if cl == 'τζ': p.append('ㅈ'); i += 2; continue
         if c == 'σ' and s[i + 1:i + 2] in tuple('βγδμ'): p.append('ㅈ'); i += 1; continue
