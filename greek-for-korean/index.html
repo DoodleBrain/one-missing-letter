@@ -152,7 +152,7 @@ function render(){
     $('sp').onclick=()=>{clearTimeout(autoT);speak(full(w))};$('b').onclick=pick;return;
   }
   const hole=cur.holes[cur.round],c=[...w.k][hole],state=cur.picked==null?'q':(cur.picked===c?'ok':'no');
-  st.innerHTML=`${textHTML(hole,state)}${cur.mode==='w'?'':`<p class="mean" style="font-size:18px">${w.m}</p>`}<p class="hint">${SRS.isDue(S.log[w.k])?SRS.tag()+' · ':''}${state==='q'?`${cur.round+1} / ${cur.holes.length}`:state==='ok'?L.ok:L.was.replace('{c}',c)}</p>`;
+  st.innerHTML=`${textHTML(hole,state)}<p class="hint">${SRS.isDue(S.log[w.k])?SRS.tag()+' · ':''}${state==='q'?`${cur.round+1} / ${cur.holes.length}`:state==='ok'?L.ok:L.was.replace('{c}',c)}</p>`;
   op.hidden=false;
   if(state==='q'){if(cur.optsFor!==cur.round){cur.opts=options(c);cur.optsFor=cur.round}op.innerHTML=cur.opts.map(x=>`<button data-c="${x}">${x}</button>`).join('')}
   else op.querySelectorAll('button').forEach(b=>b.disabled=true);

@@ -112,7 +112,7 @@ function render(){
     $('sp').onclick=()=>{clearTimeout(autoT);speak(full(w))};$('b').onclick=pick;return;
   }
   const hole=cur.rounds[cur.round],c=w.k[hole],state=cur.picked==null?'q':(cur.picked===c?'ok':'no');
-  st.innerHTML=`<div class="round">${cur.rounds.map((_,i)=>`<b class="${i<=cur.round?'on':''}"></b>`).join('')}</div>${wordHTML(hole,state)}${SRS.isDue(S.log[cur.w.k])?`<p class="hint">${SRS.tag()}</p>`:cur.again?`<p class="hint">${L.again}</p>`:''}${cur.review?`<p class="mean" style="font-size:20px">${w.m}</p>`:''}<p class="hint">${state==='q'?L.round.replace('{n}',cur.round+1):state==='ok'?(combo>=3?L.ok+' · '+L.combo.replace('{n}',combo):L.ok):L.was.replace('{c}',c)}</p>`;
+  st.innerHTML=`<div class="round">${cur.rounds.map((_,i)=>`<b class="${i<=cur.round?'on':''}"></b>`).join('')}</div>${wordHTML(hole,state)}${SRS.isDue(S.log[cur.w.k])?`<p class="hint">${SRS.tag()}</p>`:cur.again?`<p class="hint">${L.again}</p>`:''}<p class="hint">${state==='q'?L.round.replace('{n}',cur.round+1):state==='ok'?(combo>=3?L.ok+' · '+L.combo.replace('{n}',combo):L.ok):L.was.replace('{c}',c)}</p>`;
   op.hidden=false;
   if(state==='q'){if(cur.optsFor!==cur.round){cur.opts=options(c);cur.optsFor=cur.round}op.innerHTML=cur.opts.map(x=>`<button data-c="${x}">${x}</button>`).join('')}
   else op.querySelectorAll('button').forEach(b=>b.disabled=true);

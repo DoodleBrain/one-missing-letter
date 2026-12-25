@@ -545,7 +545,7 @@ function renderLog(){
   {const L=MVT[S.ui];for(const [id,k] of [['mvh','h'],['mvh1','h1'],['mvh2','h2'],['mvc','c'],['mvv','v'],['mvi','i']])$(id).textContent=L[k];$('mvt').placeholder=L.ph}
   const th=T[S.ui].th;
   const q=$('q').value.trim().toLowerCase(),f=$('f').value,o=$('o').value;
-  let rows=Object.values(S.log).filter(e=>e.done&&(!f||e.l===f)&&(!q||e.w.includes(q)||M(e.w).toLowerCase().includes(q)));
+  let rows=Object.values(S.log).filter(e=>e.done&&!(cur&&cur.kind==='w'&&!cur.fin&&e.w===cur.w)&&(!f||e.l===f)&&(!q||e.w.includes(q)||M(e.w).toLowerCase().includes(q)));
   rows.sort(o==='abc'?(a,b)=>a.w.localeCompare(b.w,'pl'):o==='miss'?(a,b)=>(b.n-b.ok)-(a.n-a.ok)||b.last-a.last:(a,b)=>b.last-a.last);
   $('rows').innerHTML=rows.map(e=>`<tr><td class="w" data-l="${th[0]}">${esc(e.w)}</td><td data-l="${th[1]}">${esc(M(e.w))}</td><td data-l="${th[2]}">${esc(e.l)}</td><td data-l="${th[3]}" class="${e.n-e.ok>e.n/3?'miss':''}">${e.ok}/${e.n}</td><td data-l="${th[4]}">${fmt(e.last)}</td></tr>`).join('')
     ||`<tr><td colspan="5">${Object.keys(S.log).length?t('none'):t('empty')}</td></tr>`;
@@ -649,7 +649,7 @@ function render(){
   const hole=cur.holes[cur.round],state=cur.picked==null?'q':(cur.picked===L[hole]?'ok':'no');
   st.innerHTML=`${!sen&&SRS.isDue(S.log[cur.w])?`<p class="hint" style="margin:0">${SRS.tag(S.ui)}</p>`:''}${sen?wise(cur.w):''}${sen?`<div class="round">${Array.from({length:S.rep},(_,i)=>`<b class="${i<=cur.pass?'on':''}"></b>`).join('')}</div>`:n>1?`<div class="round">${Array.from({length:Math.ceil(n/(cur.gs||1))},(_,i)=>`<b class="${i<=Math.floor(cur.round/(cur.gs||1))?'on':''}"></b>`).join('')}</div>`:''}
     ${sen?sentHTML(L,state):wordHTML(L,cur.round,state)}
-    ${cur.review?`<p class="mean" style="font-size:20px">${esc(M(cur.w))}</p>`:`<p class="hint">${state==='q'?t('round',{n:Math.floor(cur.round/(sen?1:(cur.gs||1)))+1}):state==='ok'?t('ok'):t('ans',{c:L[hole]})}</p>`}`;
+    <p class="hint">${state==='q'?t('round',{n:Math.floor(cur.round/(sen?1:(cur.gs||1)))+1}):state==='ok'?t('ok'):t('ans',{c:L[hole]})}</p>`;
   op.hidden=false;
   if(state==='q'){
     if(cur.optsFor!==cur.round){cur.opts=options(L[hole]);cur.optsFor=cur.round}

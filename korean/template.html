@@ -203,7 +203,7 @@ function render(){
     $('sp').onclick=()=>{clearTimeout(autoT);speak(cur.w.k)};$('b').onclick=pick;return;
   }
   const state=cur.picked==null?'q':(cur.picked===r.c?'ok':'no');
-  st.innerHTML=`<div class="round">${cur.rounds.map((_,i)=>`<b class="${i<=cur.round?'on':''}"></b>`).join('')}</div>${cellsHTML(state,r)}${SRS.isDue(S.log[cur.w.k])?`<p class="hint">${SRS.tag()}</p>`:cur.again?`<p class="hint">${L.again}</p>`:''}${cur.review?`<p class="mean" style="font-size:20px">${cur.w.e}</p>`:`<p class="hint">${state==='q'?L.round.replace('{n}',cur.round+1):state==='ok'?(combo>=3?L.ok+' · '+L.combo.replace('{n}',combo):L.ok):L.was.replace('{c}',r.c)}</p>`}`;
+  st.innerHTML=`<div class="round">${cur.rounds.map((_,i)=>`<b class="${i<=cur.round?'on':''}"></b>`).join('')}</div>${cellsHTML(state,r)}${SRS.isDue(S.log[cur.w.k])?`<p class="hint">${SRS.tag()}</p>`:cur.again?`<p class="hint">${L.again}</p>`:''}<p class="hint">${state==='q'?L.round.replace('{n}',cur.round+1):state==='ok'?(combo>=3?L.ok+' · '+L.combo.replace('{n}',combo):L.ok):L.was.replace('{c}',r.c)}</p>`;
   op.hidden=false;
   if(state==='q'){if(cur.optsFor!==cur.round){cur.opts=options(r.k,r.c);cur.optsFor=cur.round}op.innerHTML=cur.opts.map(c=>`<button data-c="${c}">${c}</button>`).join('')}
   else op.querySelectorAll('button').forEach(b=>b.disabled=true);
