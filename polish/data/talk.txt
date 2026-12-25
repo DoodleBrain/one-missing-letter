@@ -1,0 +1,59 @@
+#save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive
+M|Przepraszam, może pan mówić trochę wolniej?|죄송한데 조금만 천천히 말씀해 주시겠어요?|Sorry, could you speak a bit more slowly?|여자 상대에게는 pan 대신 pani.|To a woman say pani instead of pan.
+M|Jeszcze raz, proszę.|한 번만 더요.|Once more, please.|가장 짧고 확실해요. 긴 사과보다 이 한마디가 상대를 덜 지치게 해요.|The shortest way; easier on the other person than a long apology.
+M|Uczę się polskiego, proszę o chwilę cierpliwości.|폴란드어를 배우는 중이에요. 조금만 기다려 주세요.|I'm learning Polish, please bear with me.|처음에 말해 두면 상대가 속도를 늦추고 쉽게 포기하지 않아요.|Say it early and people slow down instead of giving up.
+M|Czyli mam przyjść w czwartek, tak?|그러니까 목요일에 가면 되는 거죠?|So I should come on Thursday, right?|"Czyli …, tak?"는 내가 이해한 것을 확인하는 만능 틀이에요. 가운데만 바꿔 쓰세요.|"Czyli …, tak?" checks what you understood; swap the middle.
+M|A co to znaczy?|그게 무슨 뜻이에요?|And what does that mean?|모르는 말을 들으면 따라 말한 뒤 이렇게 물어요. 대화가 계속돼요.|Repeat the unknown word, then ask this.
+M|Można to powiedzieć prościej?|더 쉽게 말씀해 주실 수 있나요?|Could you put it more simply?|천천히보다 "쉽게"를 부탁하면 다른 단어로 바꿔 말해 줘요.|Asking for simpler words works better than only slower.
+M|Chwileczkę, zapiszę to sobie.|잠깐만요, 적어 둘게요.|One moment, let me write that down.|시간을 버는 가장 자연스러운 말이에요.|A natural way to buy time.
+M|Może mi pan to wysłać SMS-em?|그걸 문자로 보내 주실 수 있어요?|Could you text it to me?|SMS-em은 [에스-엠-에-셈]. 전화가 막히면 글로 바꾸는 탈출구예요.|Your way out of a hard call: switch to text.
+M|Chodzi o to, że nie działa mi internet.|그러니까 문제는 인터넷이 안 된다는 거예요.|The thing is, my internet isn't working.|"Chodzi o to, że …" = "요점은 …". 말이 꼬였을 때 다시 시작하는 틀이에요.|"Chodzi o to, że…" restarts your point when you get tangled.
+M|Nie wiem, czy dobrze rozumiem.|제가 제대로 이해한 건지 모르겠어요.|I'm not sure I understand correctly.|이 뒤에 "Czyli …, tak?"를 붙이면 좋아요.|Follow it with "Czyli …, tak?".
+
+#start|전화 첫마디: 자동 안내와 상담원|Opening of a call
+Y|Informujemy, że rozmowa jest nagrywana.|통화 내용이 녹음됨을 알려 드립니다.|Please note this call is recorded.|빠르면 "예스 나그리바나"처럼 jest의 t가 거의 안 들려요. 대답할 필요 없어요.|The t in jest nearly disappears. No answer needed.
+Y|Jeśli chcesz zgłosić awarię, wybierz jeden.|고장을 신고하려면 1번을 누르세요.|To report a fault, press one.|awaria(고장)와 뒤의 숫자만 잡으면 돼요.|Catch only awaria and the number.
+Y|Proszę czekać na połączenie z konsultantem.|상담원이 연결될 때까지 기다려 주세요.|Please hold for a consultant.|proszę의 끝 ę는 흔히 "에"로 들려요: 프로셰.|The final ę of proszę usually sounds like plain e.
+Y|Dzień dobry, w czym mogę pomóc?|안녕하세요, 무엇을 도와드릴까요?|Hello, how can I help?|빠르면 "젠도브리"가 한 덩어리, w czym은 "프침"처럼 들려요.|Dzień dobry merges; w czym sounds like fchym.
+M|Dzień dobry, dzwonię w sprawie internetu.|안녕하세요, 인터넷 때문에 전화드렸어요.|Hello, I'm calling about the internet.|"Dzwonię w sprawie + 소유격" 하나면 어떤 전화든 시작할 수 있어요.|"Dzwonię w sprawie + genitive" opens any call.
+
+#net|전화: 인터넷 고장|Call: internet down
+Y|Z kim mam przyjemność?|성함이 어떻게 되세요?|Who am I speaking with?|직역은 "누구와의 기쁨인가요?"지만 이름을 묻는 말이에요. "Nazywam się …"로 답해요.|A polite way to ask your name.
+Y|Poproszę numer klienta albo PESEL.|고객번호나 PESEL을 알려 주세요.|Your customer number or PESEL, please.|poproszę = "~주세요". PESEL[페셀]은 주민번호 같은 번호예요.|PESEL is the national ID number.
+M|Nie mam numeru pod ręką. Mogę podać adres?|번호가 지금 없어요. 주소를 말해도 될까요?|I don't have the number on me. Can I give my address?|pod ręką = 손 밑에 = 지금 가지고 있는.|pod ręką: at hand.
+Y|Czy próbował pan zrestartować router?|공유기를 껐다 켜 보셨어요?|Have you tried restarting the router?|길어도 zrestartować와 router만 들으면 뜻이 보여요.|Catch zrestartować and router.
+M|Tak, już dwa razy, ale dalej nie działa.|네, 두 번 했는데 여전히 안 돼요.|Yes, twice already, but it still doesn't work.|dalej는 "더 멀리"지만 회화에서는 "여전히".|dalej here means "still".
+Y|To wyślemy technika. Będzie pan jutro w domu?|그럼 기사를 보낼게요. 내일 집에 계세요?|We'll send a technician. Will you be home tomorrow?|문장 앞의 To는 "그럼"이에요. 뜻이 없다고 흘려도 돼요.|The leading To just means "then".
+M|Tak, ale dopiero po piętnastej.|네, 그런데 오후 3시 이후에요.|Yes, but only after three.|piętnaście는 보통 "피에트나시체"처럼 ę가 "에"로 들려요. 시간은 24시간제로 말해요.|Times are given in 24-hour form.
+
+#doc|전화: 병원 예약|Call: doctor
+Y|Przychodnia, słucham.|병원입니다, 말씀하세요.|Clinic, hello.|słucham(듣고 있어요) = 전화 "여보세요".|słucham is how people answer the phone.
+M|Chciałbym umówić wizytę u internisty.|내과 진료를 예약하고 싶어요.|I'd like to book a visit with an internist.|여성은 chciałabym. "Chciałbym umówić …"는 모든 예약에 써요.|Women say chciałabym. Works for any booking.
+Y|Na NFZ czy prywatnie?|건강보험이에요, 자비예요?|Public insurance or private?|NFZ[엔-에프-젯]. 거의 항상 첫 질문인데 짧아서 놓치기 쉬워요.|Usually the first question and very short.
+M|Prywatnie. Na kiedy jest najbliższy termin?|자비요. 제일 빠른 날짜가 언제예요?|Private. When is the earliest slot?|termin = 예약 가능한 날짜.|termin: an available slot.
+Y|Mam wolne we wtorek o wpół do dziesiątej.|화요일 9시 반에 자리가 있어요.|I have a slot on Tuesday at half past nine.|wpół do dziesiątej는 10시가 아니라 **9시 30분**! "10시를 향해 절반"이에요.|wpół do dziesiątej is 9:30, not 10:30.
+M|Czyli wtorek, dziewiąta trzydzieści, tak?|그러니까 화요일 9시 30분 맞죠?|So Tuesday, nine thirty, right?|헷갈리는 시간 표현은 숫자 시각으로 바꿔 확인하세요.|Confirm tricky times in plain numbers.
+Y|Zgadza się. Proszę przyjść dziesięć minut wcześniej.|맞아요. 10분 일찍 와 주세요.|That's right. Please come ten minutes early.|zgadza się = 맞아요. dziesięć는 "지에시엥치"로 짧게 지나가요.|zgadza się means "correct".
+
+#post|전화: 택배 기사|Call: courier
+Y|Dzień dobry, kurier. Mam dla pana paczkę.|안녕하세요, 택배예요. 소포가 있어요.|Hello, courier. I have a parcel for you.|"맘-들라-파나"처럼 한 덩어리로 들려요.|mam dla pana runs together.
+Y|Będę za jakieś dwadzieścia minut.|20분쯤 뒤에 도착해요.|I'll be there in about twenty minutes.|za = ~뒤에, jakieś = 대략. 이 둘이 있으면 뒤는 시간이에요.|za = in, jakieś = about.
+M|Nie ma mnie w domu. Może pan zostawić u sąsiada?|제가 집에 없어요. 이웃에게 맡겨 주실 수 있어요?|I'm not home. Could you leave it with a neighbour?|"Nie ma mnie" = 저 없어요.|"Nie ma mnie": I'm not there.
+Y|A pod którym numerem?|몇 호예요?|At which number?|앞의 A는 "그런데/그럼". "포트-크투림"으로 붙어 들려요.|The leading A means "and/so".
+M|Pod piątką.|5호요.|At number five.|집 번호는 piątka(5번), dwójka(2번)처럼 명사로 말해요.|Flat numbers become nouns: piątka.
+Y|Dobra, to zostawię.|알겠어요, 그럼 맡길게요.|OK, I'll leave it there.|dobra = 회화의 "알겠어".|dobra: casual "OK".
+
+#bank|전화: 카드 분실|Call: lost card
+Y|W celu weryfikacji proszę podać datę urodzenia.|본인 확인을 위해 생년월일을 말씀해 주세요.|To verify, please give your date of birth.|W celu … = ~를 위해. 딱딱한 말이지만 datę urodzenia만 들으면 돼요.|Formal wording; catch datę urodzenia.
+M|Zgubiłem kartę i chcę ją zablokować.|카드를 잃어버려서 정지하고 싶어요.|I lost my card and want to block it.|여성은 zgubiłam.|Women say zgubiłam.
+Y|Czy były transakcje, których pan nie rozpoznaje?|모르는 결제 내역이 있었나요?|Were there any transactions you don't recognise?|끝의 nie rozpoznaje(모르겠는)를 놓치면 반대로 답하게 돼요.|Miss the nie and you answer the opposite.
+M|Nie, wszystko się zgadza.|아니요, 다 맞아요.|No, everything is correct.|się는 흔히 "셰"로 들려요.|się usually sounds like "she".
+Y|Nową kartę wyślemy w ciągu siedmiu dni roboczych.|새 카드는 영업일 7일 안에 보내드려요.|We'll send a new card within seven working days.|w ciągu = ~안에, robocze = 영업일.|w ciągu: within.
+M|Czy to coś kosztuje?|비용이 있나요?|Is there a charge?|coś는 여기서 "혹시 뭔가".|coś here: "anything".
+
+#home|전화: 온수 고장|Call: no hot water
+M|Od rana nie mamy ciepłej wody.|아침부터 온수가 안 나와요.|We've had no hot water since this morning.|"Od rana nie …" = 아침부터 ~가 안 돼요. 고장 신고의 기본 틀.|Basic pattern for reporting a fault.
+Y|Który to blok i mieszkanie?|몇 동 몇 호예요?|Which block and flat?|"크투리-토" 뒤의 두 단어가 묻는 내용이에요.|Listen for the two nouns.
+Y|To awaria na całej klatce.|그 라인 전체가 고장이에요.|It's a fault for the whole stairwell.|klatka는 "우리(cage)"가 아니라 계단 라인/출입구.|klatka: stairwell.
+Y|Hydraulik już jedzie, powinno być do wieczora.|배관 기사가 가는 중이고, 저녁까지는 될 거예요.|The plumber is on the way; should be fixed by evening.|powinno = 아마 ~일 것. 확답이 아니에요!|powinno: expected, not promised.
+M|A jakby dalej nie było, to gdzie mam dzwonić?|그래도 안 나오면 어디로 전화해요?|And if there's still none, where do I call?|jakby = jeśli(만약). 회화에서 아주 흔해요.|jakby: casual "if".
