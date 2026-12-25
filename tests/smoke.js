@@ -70,4 +70,17 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     await p.reload();ok=asking&&JSON.parse(rec.slice(5)).my[0].w==='reklamówka'&&/\(1\)/.test(await p.textContent('#mineh'))&&!errs.length}
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL','polish my words',ok?'':why+' '+errs.join(' | '));if(!ok)fail++}
+  // study records must survive an update: kept on the device, or only in the account (a new device or a new artifact version)
+{const fs=require('fs'),old={lv:'B1',mode:'w',rep:3,adv:0,auto:true,at:1000,slog:{},log:{}};
+  for(const w of ['woda','chleb','mleko'])old.log[w]={w,l:'A1',done:true,n:3,ok:3,first:1,last:2,m:w};
+  const open=async seed=>{const p=await (await b.newContext({serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));await p.route(/gc\.zgo\.at|fonts\./,r=>r.abort());
+    await p.addInitScript(seed,old);await p.goto('file://'+path.join(root,'polish/index.html'));return {p,errs}};
+  const state=p=>p.evaluate(()=>({lv:document.querySelector('#lvls').value,rows:document.querySelectorAll('#rows .wb').length,sent:window.__state||[]}));
+  for(const [name,seed,wait] of [
+    ['record on this device survives update',o=>{if(!localStorage.getItem('wordgap-pl-en'))localStorage.setItem('wordgap-pl-en',JSON.stringify(o))},500],
+    ['record in the account is restored',o=>{window.__state=[];const docs=[{kind:'state',at:o.at,lv:o.lv,mode:'w'},...Object.values(o.log)];
+      window.claude={use:async n=>n==='db'?{collection:()=>({get:()=>new Promise(r=>setTimeout(()=>r({docs:docs.map(d=>({data:()=>d}))}),800))}),doc:()=>({set:async v=>{if(v.kind==='state')window.__state.push(v.lv)}})}:{id:async()=>'u'}}},3500]]){
+    let ok=false,why='';
+    try{const {p,errs}=await open(seed);await p.waitForTimeout(wait);const r=await state(p);ok=r.lv==='B1'&&r.rows===3&&r.sent.every(x=>x==='B1')&&!errs.length;why=JSON.stringify({r,errs})}catch(e){why=e.message}
+    console.log(ok?'PASS':'FAIL',name,ok?'':why);if(!ok)fail++}}
   await b.close();process.exit(fail?1:0)})();

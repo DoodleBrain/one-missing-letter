@@ -90,6 +90,7 @@ td.miss{color:var(--acc);font-weight:600}
     <div class="hd"><button class="ghost sw" id="sw"></button></div>
   </header>
   <div class="modes"><nav class="tabs" id="modes"><button data-m="w"></button><button data-m="p"></button><button data-m="s"></button><button data-m="g"></button><button data-m="c"></button><button data-m="t"></button></nav><span class="setb"><select id="lvls" class="lvsel" aria-label="Level"></select><button class="ghost rep" id="bl"></button><button class="ghost rep" id="rep"></button><button class="ghost rep" id="auto"></button><button class="ghost rep" id="adv"></button></span></div>
+  <p class="note" id="acctmsg" role="status" hidden></p>
   <div class="badge" id="badge"></div>
   <section id="gram" hidden></section>
   <section id="stage" aria-live="polite"></section>
@@ -164,7 +165,7 @@ let S={lv:'A1',log:{},last:null,mode:'w',rep:3,rv:1,adv:0,auto:true,streak:0,wro
 const T={"en": {"lang": "Polish", "sw": "한국어", "learned": "Learned in {l}: <b>{k}</b> / {t}", "dev": "Saved on this device", "acct": "Saved to your account", "fail": "Account save failed; saved on this device", "log": "Study log", "q": "Search word or meaning", "all": "All levels", "last": "Most recent", "miss": "Most mistakes", "abc": "A to Z", "th": ["Word", "Meaning", "Level", "Correct", "Last"], "note": "Levels are an estimate based on CEFR, and each word shows its most common meaning only. Pronunciation needs a Polish voice on your device.", "none": "No matching words", "empty": "Nothing yet. Solve a word three times and it will appear here.", "intro": "Pick the missing letter in a {l} Polish word.<br>Solve the same word three times to see its meaning.", "start": "Start", "corr": "{a}/{b} correct", "listen": "Listen", "next": "Next word", "round": "Round {n}", "ok": "Correct", "ans": "Answer: {c}"}, "ko": {"lang": "폴란드어", "sw": "English", "learned": "{l}에서 익힌 단어 <b>{k}</b> / {t}", "dev": "이 기기에 저장 중", "acct": "계정에 저장됨", "fail": "계정 저장 실패, 이 기기에는 저장됨", "log": "공부 기록", "q": "단어나 뜻으로 찾기", "all": "모든 레벨", "last": "최근 공부한 순", "miss": "많이 틀린 순", "abc": "알파벳 순", "th": ["단어", "뜻", "레벨", "정답", "마지막"], "note": "레벨 구분은 CEFR을 참고한 추정이고, 뜻은 대표적인 것 하나만 적었어요. 발음은 기기에 폴란드어 음성이 있어야 나오고, 한글 발음은 철자를 자동 변환한 대략적인 소리예요.", "none": "찾는 단어가 없어요", "empty": "아직 기록이 없어요. 한 단어를 세 번 풀면 여기에 쌓여요.", "intro": "{l} 폴란드어 단어에서 빈 글자 하나를 고르세요.<br>같은 단어를 세 번 풀면 뜻을 알려드려요.", "start": "시작", "corr": "{a}/{b} 맞힘", "listen": "발음 듣기", "next": "다음 단어", "round": "{n}번째", "ok": "맞았어요", "ans": "정답은 {c}"}};
 Object.assign(T.en,{auto:'Level: auto',autoff:'Level: fixed',streak:'In a row: {n}/3',probe:'Challenge · {l} (one level up)',nok:'Challenge passed ({l} {n}/2)',nno:'{l} is still tough. Back to {m}.',nup:'Two challenges passed. Level up to {l}!',ndown:'Three misses in a row. Back to {l}.'});Object.assign(T.ko,{auto:'레벨 자동',autoff:'레벨 고정',streak:'연속 정답 {n}/3',probe:'도전 · {l} (한 단계 위)',nok:'도전 성공 ({l} {n}/2)',nno:'{l}은 아직 어려워요. {m}로 돌아가요.',nup:'도전 2번 통과! {l}로 올라가요.',ndown:'연속으로 틀려서 {l}로 내려가요.'});
 Object.assign(T.en,{mg:'Grammar',mp:'Phrases',plearned:'Phrases done in {l}: <b>{k}</b> / {t}',pintro:'Fill the missing letters in a {l} Polish phrase.<br>Phrases are chunks to memorize whole.',pnone:'No phrases for {l} yet. Phrases exist for A1, A2, B1 and B2 for now.'});Object.assign(T.ko,{mg:'문법',mp:'구문',plearned:'{l}에서 푼 구문 <b>{k}</b> / {t}',pintro:'{l} 폴란드어 구문의 빈 글자를 채워보세요.<br>구문은 덩어리째 외우는 게 좋아요.',pnone:'{l}에는 아직 구문이 없어요. 지금은 A1, A2, B1, B2에만 있어요.'});
-Object.assign(T.en,{adv:'Next {n}s',advm:'Next: tap',bl:'Blanks {n}'});Object.assign(T.en,{mine:'My words',mineh:'＋ My words ({n})',minew:'Polish word you heard',minem:'Meaning',minea:'Add',mines:'Practise my words',minen:'Type the spelling carefully: the quiz uses exactly what you write. Your words also turn up in the Words quiz.',minebad:'Use 2 to 24 letters.',mineknown:'{w} is already in the app: {m}',minenom:'Write the meaning too.',mineok:'Added: {w}',minedel:'Delete {w}',minesure:'Delete?'});Object.assign(T.ko,{mine:'내 단어',mineh:'＋ 내 단어 ({n})',minew:'들은 폴란드어 단어',minem:'뜻',minea:'추가',mines:'내 단어만 풀기',minen:'철자를 확인하고 적어 주세요. 적은 그대로 퀴즈에 나와요. 추가한 단어는 단어 퀴즈에도 섞여 나와요.',minebad:'글자 2~24자로 적어 주세요.',mineknown:'{w}은(는) 이미 앱에 있어요: {m}',minenom:'뜻도 적어 주세요.',mineok:'추가했어요: {w}',minedel:'{w} 삭제',minesure:'삭제?'});Object.assign(T.en,{redo:'↻ Again',redoh:'Tap a word to solve it again.'});Object.assign(T.ko,{redo:'↻ 다시',redoh:'단어를 누르면 다시 풀 수 있어요.',adv:'넘김 {n}초',advm:'넘김 수동',bl:'빈칸 {n}'});
+Object.assign(T.en,{adv:'Next {n}s',advm:'Next: tap',bl:'Blanks {n}'});Object.assign(T.en,{mine:'My words',mineh:'＋ My words ({n})',minew:'Polish word you heard',minem:'Meaning',minea:'Add',mines:'Practise my words',minen:'Type the spelling carefully: the quiz uses exactly what you write. Your words also turn up in the Words quiz.',minebad:'Use 2 to 24 letters.',mineknown:'{w} is already in the app: {m}',minenom:'Write the meaning too.',mineok:'Added: {w}',minedel:'Delete {w}',minesure:'Delete?'});Object.assign(T.ko,{mine:'내 단어',mineh:'＋ 내 단어 ({n})',minew:'들은 폴란드어 단어',minem:'뜻',minea:'추가',mines:'내 단어만 풀기',minen:'철자를 확인하고 적어 주세요. 적은 그대로 퀴즈에 나와요. 추가한 단어는 단어 퀴즈에도 섞여 나와요.',minebad:'글자 2~24자로 적어 주세요.',mineknown:'{w}은(는) 이미 앱에 있어요: {m}',minenom:'뜻도 적어 주세요.',mineok:'추가했어요: {w}',minedel:'{w} 삭제',minesure:'삭제?'});Object.assign(T.en,{loading:'Loading your saved record…',loadfail:'Could not load the record saved in your account yet. Close the app and open it again.'});Object.assign(T.ko,{loading:'저장된 공부 기록을 불러오는 중이에요…',loadfail:'계정에 저장된 기록을 아직 못 불러왔어요. 앱을 닫았다가 다시 열어 주세요.'});Object.assign(T.en,{redo:'↻ Again',redoh:'Tap a word to solve it again.'});Object.assign(T.ko,{redo:'↻ 다시',redoh:'단어를 누르면 다시 풀 수 있어요.',adv:'넘김 {n}초',advm:'넘김 수동',bl:'빈칸 {n}'});
 Object.assign(T.en,{mc:'Cases'});Object.assign(T.ko,{mc:'격변화'});Object.assign(T.en,{"mw": "Words", "mt": "Talk", "ms": "Sentences", "rep": "Rep ×{n}", "slearned": "Sentences done in {l}: <b>{k}</b> / {t}", "sintro": "Fill the missing letters in a {l} Polish sentence.<br>Then see what it means."});Object.assign(T.ko,{"mw": "단어", "mt": "회화", "ms": "문장", "rep": "반복 {n}", "slearned": "{l}에서 푼 문장 <b>{k}</b> / {t}", "sintro": "{l} 폴란드어 문장의 빈 글자를 채워보세요.<br>다 채우면 뜻을 알려드려요."});
 const t=(k,o={})=>T[S.ui][k].replace(/\{(\w)\}/g,(_,x)=>o[x]);
 const M=w=>MEAN[w]?.[S.ui]||S.log[w]?.m||'';
@@ -189,10 +190,11 @@ function mergeMine(list){
   for(const x of S.my)if(x.del&&!KNOWN.has(x.w))delete MEAN[x.w];
   regMine();
 }
+let atLoad=0,touched=false;
 function load(d){
   let s=d&&d.log?d:null;
   if(!s){try{s=JSON.parse(localStorage.getItem('wordgap-pl-en')||'null')}catch(e){}}
-  if(s&&s.log)S={...S,...s};
+  if(s&&s.log){S={...S,...s};atLoad=s.at||0}
   {const q=new URLSearchParams(location.search).get('ui');if(q==='ko'||q==='en')S.ui=q}
   if(!LV[S.lv])S.lv='A1';
   restore();
@@ -744,6 +746,7 @@ function finishSent(){
 }
 $('stage').addEventListener('pointerdown',()=>{if(cur&&cur.fin&&cur.kind==='s')clearTimeout(autoT)});
 $('opts').addEventListener('click',e=>{
+  touched=true;
   const b=e.target.closest('button');if(!b||!cur||cur.picked!=null)return;
   cur.picked=b.dataset.c;
   const right=cur.picked===[...cur.w][cur.holes[cur.round]];
@@ -760,7 +763,7 @@ addEventListener('keydown',e=>{
   const b=bs.find(x=>x.dataset.c.toLowerCase()===k)||(/^[1-4]$/.test(k)&&bs[k-1]);
   if(b)b.click();
 });
-$('modes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.m===S.mode)return;S.mode=b.dataset.m;S.last=null;cur=null;saveLocal();render()});
+$('modes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.m===S.mode)return;touched=true;S.mode=b.dataset.m;S.last=null;cur=null;saveLocal();render()});
 $('lvls').addEventListener('click',()=>clearTimeout(autoT),true);$('modes').addEventListener('click',()=>clearTimeout(autoT),true);
 const ADV=[0,1,1.5,2,3,5];$('adv').onclick=()=>{S.adv=ADV[(ADV.indexOf(S.adv)+1)%ADV.length];if(!S.adv)clearTimeout(autoT);saveLocal();render()};
 $('stage').addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(!b||String(getSelection()).trim())return;clearTimeout(autoT);speak(b.dataset.say)});
@@ -771,7 +774,7 @@ $('bl').onclick=()=>{S.bl=(S.bl||1)%3+1;saveLocal();render()};
 $('rep').onclick=()=>{S.rep=S.rep%3+1;saveLocal();render()};
 $('sw').onclick=()=>{S.ui=S.ui==='ko'?'en':'ko';saveLocal();render()};
 $('auto').onclick=()=>{S.auto=!S.auto;S.streak=S.wrong=S.pw=0;saveLocal();render()};
-$('lvls').addEventListener('change',e=>{S.lv=e.target.value;S.last=null;S.streak=S.wrong=S.pw=0;saveLocal();cur=null;render()});
+$('lvls').addEventListener('change',e=>{touched=true;S.lv=e.target.value;S.last=null;S.streak=S.wrong=S.pw=0;saveLocal();cur=null;render()});
 $('f').innerHTML+=LVS.map(l=>`<option>${l}</option>`).join('')+'<option value="my"></option>';
 for(const i of['q','f','o'])$(i).addEventListener('input',renderLog);
 
@@ -781,11 +784,13 @@ window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.ho
 
 async function connect(){
   const c=window.claude;if(!c?.use)return;
-  const t=setTimeout(()=>sync('dev'),10000);
+  const note=k=>{const el=$('acctmsg');el.hidden=!k||atLoad>0;el.textContent=k?T[S.ui][k]:''};
+  note('loading');
+  const t=setTimeout(()=>{sync('dev');note('loadfail')},10000);
   try{
     const [d,u]=await Promise.all([c.use('db'),c.use('user')]);
-    if(!d||!u){clearTimeout(t);return}
-    const id=await u.id();if(!id){clearTimeout(t);return}
+    if(!d||!u){clearTimeout(t);note('loadfail');return}
+    const id=await u.id();if(!id){clearTimeout(t);note('loadfail');return}
     const snap=await d.collection('data/users/'+id).get();
     clearTimeout(t);
     db=d;uid=id;
@@ -793,12 +798,12 @@ async function connect(){
     let rs=null;
     for(const doc of snap.docs){const v=doc.data();if(v&&v.kind==='state')rs=v;else if(v&&v.w)remote[v.w]=v}
     if(rs)mergeMine(rs.my);
-    if(rs&&(rs.at||0)>(S.at||0)){clearTimeout(autoT);Object.assign(S,{lv:rs.lv||S.lv,mode:rs.mode||S.mode,rep:rs.rep||S.rep,adv:rs.mv?rs.adv:S.adv,bl:rs.bl??S.bl,auto:rs.auto??S.auto,streak:rs.streak??S.streak,wrong:rs.wrong??S.wrong,pw:rs.pw??S.pw,ui:rs.ui||S.ui,cur:rs.cur||null});restore()}
+    if(rs&&!touched&&(rs.at||0)>atLoad){clearTimeout(autoT);Object.assign(S,{lv:rs.lv||S.lv,mode:rs.mode||S.mode,rep:rs.rep||S.rep,adv:rs.mv?rs.adv:S.adv,bl:rs.bl??S.bl,auto:rs.auto??S.auto,streak:rs.streak??S.streak,wrong:rs.wrong??S.wrong,pw:rs.pw??S.pw,ui:rs.ui||S.ui,cur:rs.cur||null});restore()}
     for(const [w,v] of Object.entries(remote)){const g=v.s?S.slog:S.log,l=g[w];if(!l||(v.last||0)>=(l.last||0))g[w]={...v}}
     // 이 기기에만 있던 기록은 계정으로 올림
     for(const [w,l] of [...Object.entries(S.log),...Object.entries(S.slog)])if((l.done||l.s)&&(!remote[w]||(l.last||0)>(remote[w].last||0)))saveWord(l);
-    saveLocal();render();sync('acct');
-  }catch(e){clearTimeout(t);sync('dev')}
+    saveLocal();render();sync('acct');note('');
+  }catch(e){clearTimeout(t);sync('dev');note('loadfail')}
 }
 }
 </script>
