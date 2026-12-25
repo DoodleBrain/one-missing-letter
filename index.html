@@ -77,6 +77,12 @@ a{color:inherit}
     <div class="go" id="contlist"></div>
   </section>
 
+  <section class="card" id="sty" aria-labelledby="styh">
+    <h2 id="styh"><span class="en">How do you like to study? (optional)</span><span class="ko">어떻게 공부하는 게 편한가요? (선택)</span></h2>
+    <div class="row" id="styles" role="group" aria-labelledby="styh"></div>
+    <div id="stymsg" aria-live="polite"></div>
+  </section>
+
   <section class="card pick" aria-labelledby="pk">
     <h2 id="pk" class="lab2"></h2>
     <div class="row" id="native" role="group" aria-labelledby="pk"></div>
@@ -169,6 +175,37 @@ function drawCont(){
   if(read('wordgap-pl-en'))add('polish/','Polish · 폴란드어','Pick up where you stopped','하던 곳에서 이어서');
   $('cont').hidden=!list.children.length;
 }
+// Study style: the visitor's own choice, compared with the study dates kept on this device (see srs.js)
+const STY=[['daily','A little every day','매일 조금'],['few','Every 2–3 days','2~3일마다'],['burst','In bursts','몰아서'],['none','Not now','안 고를래요']];
+const WHEN=[['morning','Morning','아침'],['noon','Lunch break','점심'],['evening','Evening','저녁'],['bed','Before bed','자기 전']];
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const dayNo=n=>Date.UTC(n/1e4|0,(n/100|0)%100-1,n%100)/864e5;
+let pickWhen=false;
+function drawStyle(){
+  const st=load('oml-style',null),L=(en,ko)=>ui==='ko'?ko:en,box=$('stymsg');
+  const save=v=>{keep('oml-style',JSON.stringify(v));pickWhen=false;drawStyle()};
+  const p=text=>{const x=document.createElement('p');x.className='fine';x.textContent=text;box.appendChild(x)};
+  const row=()=>{const x=document.createElement('div');x.className='row';x.id='styact';box.appendChild(x)};
+  $('styles').innerHTML='';box.innerHTML='';
+  for(const [k,en,ko] of STY)chip('styles',L(en,ko),!!st&&st.s===k,()=>{save({s:k,at:Date.now()});$('styles').querySelector('[aria-pressed=true]').focus()});
+  if(!st||st.s==='none'){p(L('Your choice stays on this device.','고른 내용은 이 기기에만 저장돼요.'));return}
+  const w=WHEN.find(x=>x[0]===st.when);
+  if(w)p(L(`Your plan: ${w[1].toLowerCase()}.`,`정한 때: ${w[2]}`));
+  if(pickWhen){p(L('When will you do it? Pick a moment you already have every day.','언제 할까요? 이미 매일 있는 때를 하나 고르세요.'));row();
+    for(const [k,en,ko] of WHEN)chip('styact',L(en,ko),st.when===k,()=>save({...st,when:k,later:Date.now()}));return}
+  const today=new Date(),now=Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())/864e5;
+  // compare only after 14 full days, and stay quiet for 14 days after an answer
+  if(st.s==='burst'||Date.now()-st.at<14*864e5||Date.now()-(st.later||0)<14*864e5)return;
+  const n=load('oml-days',[]).filter(d=>now-dayNo(d)<14).length;
+  const less=st.s==='daily'?n<8:n<3,more=st.s==='few'&&n>=12;
+  if(!less&&!more)return;
+  const to=more||n>=10?'daily':n>=3?'few':'burst',name=STY.find(x=>x[0]===to);
+  p(L(`In the last 14 days this device recorded study on ${n}. That differs from your choice. Either way is fine.`,`최근 14일 중 이 기기에 학습이 남은 날은 ${n}일이에요. 고른 방식과 달라요. 어느 쪽이든 괜찮아요.`));
+  row();
+  chip('styact',L(`Switch to “${name[1]}”`,`‘${name[2]}’(으)로 바꾸기`),false,()=>save({s:to,at:Date.now()}));
+  if(less)chip('styact',L('Keep my choice and set a time','그대로 두고 시간 정하기'),false,()=>{pickWhen=true;drawStyle()});
+  chip('styact',L('Later','나중에'),false,()=>save({...st,later:Date.now()}));
+}
 (function init(){
   drawCont();addEventListener('pageshow',drawCont);
   let n=null,t=null;try{n=localStorage.getItem('oml-home-n');t=localStorage.getItem('oml-home-t')}catch(e){}
@@ -176,7 +213,7 @@ function drawCont(){
   nat=T[n]?n:'en';if(t)tgt=t;
   let u=null;try{u=localStorage.getItem('oml-home-ui')}catch(e){}
   ui=u==='ko'||u==='en'?u:(nat==='ko'?'ko':'en');
-  draw();
+  draw();drawStyle();addEventListener('oml-ui',drawStyle);addEventListener('pageshow',drawStyle);
 })();
 </script>
 <script src="srs.js" defer></script>
