@@ -15,6 +15,9 @@ for m, x in items:
     if m != 'w' and (k.count('“') != k.count('”')): bad.append(('quote mark', x['r'], k))
 en = {m: {x['k'] for x in D[m]} for m in 'wps'}
 en['s'] |= {p['k'] for y in D['y'] for p in y['parts']}
+for m in 'wps':
+    for x in D[m]:
+        if not re.search('[가-힣]', x['vko']) or re.search('[A-Za-z]', x['vko']): bad.append(('verse ko', x['r']))
 kr = [(m, x) for m in 'wps' for x in D['kr'][m]] + [('s', p) for y in D['kr']['y'] for p in y['parts']]
 for m, x in kr:
     if any(e not in en[m] for e in x['en'].split(' / ')): bad.append(('kr english', x['r'], x['en']))

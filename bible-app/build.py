@@ -50,6 +50,13 @@ for row in rows('prayers.txt'):
 for mode, items in list(data.items()):
     keys = [x['k'] for x in items]
     bad += [f'duplicate in {mode}: {k}' for k in set(keys) if keys.count(k) > 1]
+# vko: plain Korean translation of the whole verse shown with a word, phrase or sentence
+VKO = dict(rows('verses_ko.tsv'))
+for x in data['w'] + data['p'] + data['s']:
+    if x['r'] not in VKO:
+        bad.append(f'no Korean for verse {x["r"]}')
+    x['vko'] = VKO.get(x['r'], '')
+
 # kr: the same entries the other way round, for English speakers learning Korean.
 # The Korean is this app's own plain translation (the ko column); the English is the WEB quotation.
 FIX = {'season': '계절', 'well': '우물'}

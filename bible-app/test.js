@@ -7,7 +7,7 @@ p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(m.type()==='erro
 await p.goto('file://'+path.join(__dirname,'index.html'));
 for(const [ui,m] of ['ko','en','pl'].flatMap(u=>['w','p','s','y'].map(m=>[u,m]))){
   try{
-    await p.selectOption('#ui',ui);await p.click(`#modes [data-m=${m}]`);await p.click('#b');
+    if(await p.isVisible('#home'))await p.click('#home');await p.click(`#native [data-n=${ui}]`);await p.click('#start');await p.click(`#modes [data-m=${m}]`);await p.click('#b');
     const fits=await p.evaluate(()=>document.querySelector('#opts').getBoundingClientRect().bottom<=innerHeight&&document.documentElement.scrollWidth<=360);
     for(let i=0;i<30&&!(await p.$('#sp'));i++){await p.click('#opts button:not([disabled]) >> nth=0');await p.waitForTimeout(1300)}
     const fin=!!(await p.$('#sp'));const ok=fin&&fits&&!errs.length;if(!ok)fail++;

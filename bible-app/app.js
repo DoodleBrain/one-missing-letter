@@ -4,7 +4,6 @@ const T={
  pl:{tabs:{w:'Słowa',p:'Zwroty',s:'Zdania',y:'Modlitwy'},rep:'Powtórki',src:'Źródła',from:'Źródło tekstu angielskiego:',nextTap:'Dalej: ręcznie',next:'Dalej: {n} s',intro:'Wybierz brakującą literę i ucz się angielskiego z Biblii.',start:'Start',go:'Dalej',listen:'🔊 Posłuchaj',ok:'Dobrze',was:'Poprawnie: {c}',score:'Dobrze: {a} z {b}',learned:'Przerobione: {k} / {t}',review:'🔁 Powtórka',when:'Następna powtórka za {n} dni',
   note:'Tekst angielski: World English Bible (domena publiczna). Polskie znaczenia to własne, proste tłumaczenia, nie pochodzą z żadnego wydania Biblii i nie były sprawdzone przez native speakera. Postępy są zapisywane tylko na tym urządzeniu.'}};
 const SRC='https://github.com/TehShrike/world-english-bible';
-let list=false;
 T.en={tabs:{w:'Words',p:'Phrases',s:'Sentences',y:'Prayers'},rep:'Repeat',src:'All texts',from:'Source of the English text:',nextTap:'Next: tap',next:'Next: {n} s',intro:'Pick the missing Hangul letter (jamo). A syllable box holds a consonant and a vowel, sometimes a final consonant below.',start:'Start',go:'Next',listen:'🔊 Listen',ok:'Correct',was:'Answer: {c}',score:'{a} of {b} correct',learned:'Studied {k} / {t}',review:'🔁 Review',when:'Next review in {n} days',
   note:'English: World English Bible (public domain). The Korean is a plain translation written by AI for this app, not a published Korean Bible, and has not been reviewed by a native speaker. Romanization is automatic and approximate. Progress is saved only on this device.'};
 // Hangul, same letter play as One Missing Letter: initial, vowel or final of a syllable
@@ -41,7 +40,7 @@ const GROUPS=['aeo','aei','eiy','ou','uoa','bdp','pqg','mnh','nru','ckg','cse','
 const $=id=>document.getElementById(id);
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const day=(add=0)=>{const x=new Date();return new Date(x.getFullYear(),x.getMonth(),x.getDate()+add).getTime()};
-let S={mode:'w',ui:{ko:'ko',pl:'pl'}[(navigator.language||'').slice(0,2)]||'en',rep:3,adv:0,log:{}},cur=null,autoT=null,waitT=null;
+let S={lv:1,seen:{},mode:'w',ui:{ko:'ko',pl:'pl'}[(navigator.language||'').slice(0,2)]||'en',rep:3,adv:0,log:{}},cur=null,autoT=null,waitT=null;
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const id=x=>(kr()?'kr:':'')+S.mode+':'+x.k,isDue=e=>!!e&&e.due<=Date.now(),isL=c=>/[a-z]/.test(c);
@@ -72,57 +71,94 @@ function steps(item){
   const at=[...item.k].flatMap((c,i)=>holesAt(item.k,i));let bag=[];
   return Array.from({length:S.rep},()=>{if(!bag.length)bag=shuf(at);return {...bag.pop(),text:item.k,part:item}});
 }
+// three levels per tab, by length (shortest first)
+const size=x=>x.parts?x.parts.reduce((n,p)=>n+p.k.length,0):x.k.length;
+const levelOf=all=>[...all].sort((a,b)=>size(a)-size(b)).filter((x,i)=>Math.floor(i*3/all.length)===S.lv-1);
+const X={
+ ko:{level:'{n}단계',sub:'영어 · 한국어 사용자용',today:'오늘 {n} / 10',orig:'원문',home:'⌂ 메인',nat:'1. 사용 언어',tgt:'2. 배울 언어',target:'영어',desc:'단어 · 구문 · 문장 · 기도문 · 3단계',begin:'시작 →',tag:'빠진 글자 하나씩, 성경으로 언어를 배워요.',cont:'이어하기',how:'이렇게 해요',steps:['글자 하나가 빠진 단어나 문장이 나와요.','빠진 글자를 골라요. 단어는 여러 번 연속으로 나와요.','다 풀면 뜻과 성경 원문을 보여줘요.'],know:'알아 두세요',facts:['가입 없이 쓰고, 진행 상황은 이 기기에만 저장돼요.','영어 본문은 World English Bible(퍼블릭 도메인)이에요.','한국어·폴란드어 번역은 AI가 했고 원어민 감수를 받지 않았어요.']},
+ en:{level:'Level {n}',sub:'Korean · for English speakers',today:'Today {n} / 10',orig:'Texts',home:'⌂ Home',nat:'1. I speak',tgt:'2. I want to learn',target:'Korean',desc:'Words · phrases · sentences · prayers · 3 levels',begin:'Start →',tag:'Learn a language from the Bible, one missing letter at a time.',cont:'Continue',how:'How it works',steps:['A word or sentence appears with one letter missing.','Pick the missing letter. A word comes several times in a row.','Then you see the meaning and the source verse.'],know:'Good to know',facts:['No sign-up. Progress is saved only on this device.','The English is the World English Bible (public domain).','The Korean and Polish translations are by AI and not reviewed by a native speaker.']},
+ pl:{level:'Poziom {n}',sub:'Angielski · dla mówiących po polsku',today:'Dziś {n} / 10',orig:'Źródła',home:'⌂ Home',nat:'1. Mój język',tgt:'2. Chcę się uczyć',target:'Angielski',desc:'Słowa · zwroty · zdania · modlitwy · 3 poziomy',begin:'Start →',tag:'Ucz się języka z Biblii, po jednej brakującej literze.',cont:'Kontynuuj',how:'Jak to działa',steps:['Pojawia się słowo lub zdanie bez jednej litery.','Wybierz brakującą literę. Słowo pojawia się kilka razy z rzędu.','Potem zobaczysz znaczenie i werset źródłowy.'],know:'Warto wiedzieć',facts:['Bez rejestracji. Postępy są zapisane tylko na tym urządzeniu.','Tekst angielski to World English Bible (domena publiczna).','Tłumaczenia koreańskie i polskie wykonała AI; nie sprawdził ich native speaker.']}};
+const NAT=[['en','English'],['ko','한국어'],['pl','Polski']];
+const todayKey=()=>new Date().toDateString(),todayN=()=>S.day&&S.day.d===todayKey()?S.day.n:0;
+let view='home';
+function textHTML(step,state){
+  const w=Math.min(innerWidth,560),one=S.mode==='w',n=[...step.text].length;
+  // a short Korean word is shown entirely as syllable boxes
+  if(kr()&&one&&/^[가-힣]{1,4}$/.test(step.text)){
+    const sz=Math.max(52,Math.min(110,Math.floor((w-56-(n-1)*8)/n)));
+    return `<div class="cells" style="--s:${sz}px">${[...step.text].map((c,i)=>boxHTML(c,i===step.hole?step:null,state)).join('')}</div>`;
+  }
+  const done=new Set(one?[]:cur.steps.slice(0,cur.round).map(s=>s.hole));
+  const later=new Set(one?[]:cur.steps.slice(cur.round+1).filter(s=>s.text===step.text).map(s=>s.hole));
+  let i=0;
+  const words=step.text.split(' ').map(word=>{const h=[...word].map(c=>{const k=i++;
+    if(k===step.hole)return state==='q'?`<b class="blank">${kr()?'?':'&nbsp;'}</b>`:`<b class="${state}">${c}</b>`;
+    return later.has(k)&&!done.has(k)?'<b class="later">&nbsp;</b>':`<b>${c}</b>`}).join('');i++;return `<span class="wd">${h}</span>`});
+  const fs=one?Math.max(18,Math.min(44,Math.floor((w-44-n*4)/n/(kr()?1.1:.74)))):kr()&&n>60?16:n>(kr()?45:90)?18:n>(kr()?24:45)?21:26;
+  return `<div class="it${one&&!step.text.includes(' ')?'':' sent'}" style="font-size:${fs}px">${words.join('')}</div>`+(kr()?`<div class="cells" style="--s:${n>45?52:72}px">${boxHTML(step.text[step.hole],step,state)}</div>`:'');
+}
 function pick(){
   clearTimeout(autoT);clearTimeout(waitT);
-  const all=data()[S.mode],last=cur&&cur.item,others=all.filter(x=>x!==last);
-  const due=others.filter(x=>isDue(S.log[id(x)])).sort((a,b)=>S.log[id(a)].due-S.log[id(b)].due).slice(0,5);
+  const every=data()[S.mode],last=cur&&cur.item,others=levelOf(every).filter(x=>x!==last);
+  const due=every.filter(x=>x!==last&&isDue(S.log[id(x)])).sort((a,b)=>S.log[id(a)].due-S.log[id(b)].due).slice(0,5);
   const fresh=others.filter(x=>!S.log[id(x)]);
   const from=due.length&&(!fresh.length||Math.random()<.5)?due:fresh.length?fresh:others;
   const item=from[Math.floor(Math.random()*from.length)];
   cur={item,steps:steps(item),round:0,ok:0,picked:null,opts:null,fin:false,review:isDue(S.log[id(item)])};render();
 }
-function textHTML(step,state){
-  // a short Korean word is shown entirely as syllable boxes
-  if(kr()&&S.mode==='w'&&/^[가-힣]{1,4}$/.test(step.text))
-    return `<div class="cells">${[...step.text].map((c,i)=>boxHTML(c,i===step.hole?step:null,state)).join('')}</div>`;
-  const done=new Set(S.mode==='w'?[]:cur.steps.slice(0,cur.round).map(s=>s.hole));
-  const later=new Set(S.mode==='w'?[]:cur.steps.slice(cur.round+1).filter(s=>s.text===step.text).map(s=>s.hole));
-  let i=0;
-  const words=step.text.split(' ').map(word=>{const h=[...word].map(c=>{const n=i++;
-    if(n===step.hole)return kr()?`<b class="${state==='q'?'blank':state}">${state==='q'?'?':c}</b>`:state==='q'?'<b class="blank">&nbsp;</b>':`<b class="${state}">${c}</b>`;
-    return later.has(n)&&!done.has(n)?'<b class="later">&nbsp;</b>':c}).join('');i++;return `<span class="wd">${h}</span>`});
-  const cls=S.mode==='w'?' word':step.text.length>(kr()?30:70)?' long':'';
-  return `<div class="it${cls}">${words.join(' ')}</div>`+(kr()?`<div class="cells">${boxHTML(step.text[step.hole],step,state)}</div>`:'');
+const bare=t=>t.replace(/[“”‘’ ]/g,'');
+function verseHTML(x){
+  if(!x.v||(!kr()&&bare(x.v)===bare(x.k)))return '';
+  return `<p class="verse">${x.v}</p>${S.ui==='ko'?`<p class="verse">${x.vko}</p>`:''}`;
 }
 const speak=t=>{try{const u=new SpeechSynthesisUtterance(t);u.lang=kr()?'ko-KR':'en-US';u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}catch{}};
+function drawHome(){
+  const H=X[S.ui],box=$('homev');
+  const chip=(k,label,on)=>`<button type="button" data-n="${k}" aria-pressed="${on}">${label}</button>`;
+  const seen=NAT.filter(([k])=>S.seen[k]);
+  box.innerHTML=`<div class="uil">${chip('en','English',S.ui==='en')}${chip('ko','한국어',S.ui==='ko')}</div>
+  <div class="top"><div class="logo">?</div><div><h1>${APP_NAME}</h1><p class="tag">${H.tag}</p></div></div>
+  ${seen.length?`<section class="card cont"><h2>${H.cont}</h2>${seen.map(([k])=>`<a href="#${k}" data-go="${k}">${X[k].sub}</a>`).join('')}</section>`:''}
+  <section class="card pick"><h2>${H.nat}</h2><div class="chips" id="native">${NAT.map(([k,l])=>chip(k,l,k===S.ui)).join('')}</div>
+  <h2>${H.tgt}</h2><div class="chips">${chip(S.ui,H.target,true)}</div><p class="desc">${H.desc}</p><a class="start" id="start" href="#${S.ui}" data-go="${S.ui}">${H.begin}</a></section>
+  <details class="card"><summary>${H.how}</summary><ol>${H.steps.map(t=>`<li>${t}</li>`).join('')}</ol></details>
+  <details class="card"><summary>${H.know}</summary><ul>${H.facts.map(t=>`<li>${t}</li>`).join('')}</ul></details>
+  <footer>${APP_NAME}</footer>`;
+}
 function render(){
-  const L=T[S.ui],op=$('opts'),st=$('stage');
-  document.documentElement.lang=S.ui;document.title=$('name').textContent=APP_NAME;
-  $('modes').innerHTML=Object.entries(L.tabs).map(([m,t])=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${t}</button>`).join('');
-  $('ui').value=S.ui;$('rep').textContent=L.rep+' ×'+S.rep;$('rep').hidden=S.mode!=='w';
-  $('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;$('note').textContent=L.note;
-  const all=data()[S.mode],kn=all.filter(x=>S.log[id(x)]).length;
-  $('learned').textContent=L.learned.replace('{k}',kn).replace('{t}',all.length);$('prog').style.width=kn/all.length*100+'%';
-  $('src').textContent=L.src;$('src').setAttribute('aria-pressed',list);
-  if(list){
+  const game=view==='game',L=T[S.ui],H=X[S.ui],op=$('opts'),st=$('stage');
+  document.documentElement.lang=S.ui;document.title=APP_NAME;
+  $('homev').hidden=game;$('gamev').hidden=!game;$('home').hidden=!game;$('home').textContent=H.home;
+  if(!game){drawHome();return}
+  const doc=S.mode==='o';
+  $('name').textContent=APP_NAME;$('sub').textContent=H.sub;$('today').textContent=H.today.replace('{n}',todayN());$('note').textContent=L.note;
+  $('modes').innerHTML=[...Object.entries(L.tabs),['o',H.orig]].map(([m,t])=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${t}</button>`).join('');
+  for(const e of ['setb','foot','bar'])$(e).hidden=doc;
+  st.className=doc?'doc':'';
+  if(doc){
     op.hidden=true;
-    const row=p=>`<p class="verse"><strong>${p.k}</strong>${p.rom?` <span class="ref">${p.rom}</span>`:''} · ${p[S.ui]}<br>${p.v} <span class="ref">${p.r} (WEB)</span></p>`;
-    st.innerHTML=`<p class="ref">${L.from} <a href="${SRC}" target="_blank" rel="noopener">${SRC.slice(8)}</a></p><div class="full all">${S.mode==='y'?all.map(y=>`<h2>${y.k} · ${y[S.ui]}</h2>${y.parts.map(row).join('')}`).join(''):all.map(row).join('')}</div>`;
+    const row=p=>`<p class="verse"><strong>${p.k}</strong>${p.rom?` <span class="ref">${p.rom}</span>`:''} · ${p[S.ui]}<br>${p.v} <span class="ref">${p.r} (WEB)</span>${S.ui==='ko'&&p.vko&&bare(p.v)!==bare(p.k)?`<br>${p.vko}`:''}</p>`;
+    st.innerHTML=`<p class="ref">${L.from} <a href="${SRC}" target="_blank" rel="noopener">${SRC.slice(8)}</a></p>${Object.entries(L.tabs).map(([m,t])=>`<details><summary>${t} (${data()[m].length})</summary>${m==='y'?data().y.map(y=>`<h3>${y.k} · ${y[S.ui]}</h3>${y.parts.map(row).join('')}`).join(''):data()[m].map(row).join('')}</details>`).join('')}`;
     return;
   }
+  $('lvls').innerHTML=[1,2,3].map(n=>`<option value="${n}"${n===S.lv?' selected':''}>${H.level.replace('{n}',n)}</option>`).join('');
+  $('rep').textContent=L.rep+' ×'+S.rep;$('rep').hidden=S.mode!=='w';
+  $('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;
+  const all=levelOf(data()[S.mode]),kn=all.filter(x=>S.log[id(x)]).length;
+  $('learned').textContent=H.level.replace('{n}',S.lv)+' · '+L.learned.replace('{k}',kn).replace('{t}',all.length);$('prog').style.width=kn/all.length*100+'%';
   if(!cur){op.hidden=true;st.innerHTML=`<p class="hint">${L.intro}</p><button class="go" id="b">${L.start}</button>`;$('b').onclick=pick;return}
   const x=cur.item;
   if(cur.fin){
     op.hidden=true;
     const body=S.mode==='y'
       ?`<p><strong>${x.k}</strong> · ${x[S.ui]}</p><div class="full">${x.parts.map(p=>`<p class="verse">${kr()?`<strong>${p.k}</strong><br><span class="ref">${p.rom}</span><br>`:''}${p.v} <span class="ref">${p.r} (WEB)</span>${kr()?'':'<br>'+p[S.ui]}</p>`).join('')}</div>`
-      :`<div class="it${S.mode==='w'?' word':x.k.length>(kr()?30:70)?' long':''}">${x.k}</div>${x.rom?`<p class="ref">${x.rom}</p>`:''}<p class="mean">${x[S.ui]}</p>${x.v?`<p class="verse">${x.v}</p>`:''}<p class="ref">${x.r} (WEB)</p>`;
+      :`<div class="it sent" style="font-size:${x.k.length>40?19:28}px">${x.k}</div>${x.rom?`<p class="ref">${x.rom}</p>`:''}<p class="mean">${x[S.ui]}</p>${verseHTML(x)}<p class="ref">${x.r} (WEB)</p>`;
     const e=S.log[id(x)];
-    st.innerHTML=`${body}<p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',cur.steps.length)} · ${L.when.replace('{n}',Math.max(1,Math.round((e.due-day())/864e5)))}</p><div class="set"><button id="sp">${L.listen}</button><button class="go" id="b">${L.go}</button></div>`;
+    st.innerHTML=`${body}<p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',cur.steps.length)} · ${L.when.replace('{n}',Math.max(1,Math.round((e.due-day())/864e5)))}</p><div class="row"><button class="ghost" id="sp">${L.listen}</button><button class="go" id="b">${L.go}</button></div>`;
     $('sp').onclick=()=>{clearTimeout(autoT);speak(S.mode==='y'?x.parts.map(p=>p.k).join(' '):x.k)};$('b').onclick=pick;return;
   }
   const step=cur.steps[cur.round],c=step.c,state=cur.picked==null?'q':cur.picked===c?'ok':'no';
-  st.innerHTML=`${textHTML(step,state)}<p class="mean">${step.part[S.ui]}</p>${S.mode==='w'?'':`<p class="ref">${step.part.r}</p>`}<p class="hint">${cur.review?L.review+' · ':''}${state==='q'?`${cur.round+1} / ${cur.steps.length}`:state==='ok'?L.ok:L.was.replace('{c}',c)}</p>`;
+  st.innerHTML=`<div class="round">${cur.steps.map((_,i)=>`<b class="${i<=cur.round?'on':''}"></b>`).join('')}</div>${textHTML(step,state)}<p class="mean${step.part[S.ui].length>80?' small':''}">${step.part[S.ui]}</p>${S.mode==='w'?'':`<p class="ref">${step.part.r}</p>`}<p class="hint">${cur.review?L.review+' · ':''}${state==='q'?`${cur.round+1} / ${cur.steps.length}`:state==='ok'?L.ok:L.was.replace('{c}',c)}</p>`;
   op.hidden=false;
   if(!cur.opts)cur.opts=kr()?jamoOptions(step):options(c,step.text,step.hole);
   op.innerHTML=cur.opts.map(o=>`<button data-c="${o}"${state==='q'?'':' disabled'}>${o}</button>`).join('');
@@ -133,14 +169,27 @@ $('opts').addEventListener('click',e=>{
   if(right)cur.ok++;
   render();
   waitT=setTimeout(()=>{cur.round++;cur.picked=cur.opts=null;
-    if(cur.round>=cur.steps.length){cur.fin=true;S.log[id(cur.item)]=schedule(S.log[id(cur.item)],cur.ok===cur.steps.length);save();if(S.adv)autoT=setTimeout(pick,S.adv*1000)}
+    if(cur.round>=cur.steps.length){cur.fin=true;S.log[id(cur.item)]=schedule(S.log[id(cur.item)],cur.ok===cur.steps.length);S.day={d:todayKey(),n:todayN()+1};S.seen[S.ui]=1;save();if(S.adv)autoT=setTimeout(pick,S.adv*1000)}
     render()},right?700:1200);
 });
-$('src').onclick=()=>{const v=!list;reset();list=v;render()};
-const reset=()=>{list=false;clearTimeout(autoT);clearTimeout(waitT);cur=null};
+const reset=()=>{clearTimeout(autoT);clearTimeout(waitT);cur=null};
+// main page <-> game, kept in the address as #ko / #en / #pl
+function route(h){
+  reset();
+  if(NAT.some(([k])=>k===h)){S.ui=h;view='game';save()}else view='home';
+  render();scrollTo(0,0);
+}
+const goTo=h=>{route(h);try{history.pushState(null,'','#'+h)}catch{}};
+addEventListener('popstate',()=>route(location.hash.slice(1)));
+addEventListener('hashchange',()=>route(location.hash.slice(1)));
+$('home').onclick=e=>{e.preventDefault();goTo('home')};
+$('homev').addEventListener('click',e=>{
+  const a=e.target.closest('[data-go]');if(a){e.preventDefault();goTo(a.dataset.go);return}
+  const b=e.target.closest('[data-n]');if(b){S.ui=b.dataset.n;save();render()}
+});
 $('modes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;reset();S.mode=b.dataset.m;save();render()});
-$('ui').onchange=()=>{reset();S.ui=$('ui').value;save();render()};
+$('lvls').onchange=()=>{reset();S.lv=+$('lvls').value;save();render()};
 $('rep').onclick=()=>{S.rep=S.rep%3+1;save();render()};
 $('adv').onclick=()=>{S.adv=ADV[(ADV.indexOf(S.adv)+1)%ADV.length];if(!S.adv)clearTimeout(autoT);save();render()};
 $('stage').addEventListener('pointerdown',()=>{if(cur&&cur.fin)clearTimeout(autoT)});
-render();
+route(location.hash.slice(1));

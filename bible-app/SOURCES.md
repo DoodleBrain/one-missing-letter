@@ -34,6 +34,10 @@ No text by 20th-21st century popes or cardinals is used.
 All meanings and titles are plain translations written by AI for this app, not from any published Bible
 or prayer book. **Not reviewed by a native speaker.** They may differ from familiar church wording.
 
+## Korean verse translations (KO→EN)
+`verses_ko.tsv`: AI-written plain translations of the 93 verses shown with words, phrases and sentences.
+Not a published Korean Bible; not reviewed by a native speaker.
+
 ## Learning Korean (EN→KO)
 - Target text is the app's own AI-written Korean (the `ko` column), **not a published Korean Bible**; the English
   shown with it is the WEB quotation. Not reviewed by a native speaker. 157 words (same Korean merged).
