@@ -1,6 +1,6 @@
 // Offline support: pages are fetched from the network when possible, otherwise from this device's copy.
 const V='oml-v1';
-const FILES=['./','srs.js','voc.js','favicon.svg','favicon-32.png','apple-touch-icon.png','icon-192.png','icon-512.png','manifest.webmanifest','polish/','polish/manifest.webmanifest','hanja/',
+const FILES=['./','srs.js','voc.js','favicon.svg','favicon-32.png','apple-touch-icon.png','icon-192.png','icon-512.png','icon-maskable-512.png','privacy/','manifest.webmanifest','polish/','polish/manifest.webmanifest','hanja/',
   ...['english','russian','polish','french'].map(x=>`korean-for-${x}/`),...['korean','polish','english'].map(x=>`italian-for-${x}/`),'spanish-for-korean/','spanish-for-english/','greek-for-korean/'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));

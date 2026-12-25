@@ -8,6 +8,10 @@
    Never put personal e-mail addresses in this file. */
 (()=>{
 const site=(document.currentScript&&document.currentScript.dataset.site)||'unknown';
+// touch targets of at least 48px on every page; the game card shrinks a little so the choices stay on the first screen
+const base=document.createElement('style');
+base.textContent=`button,select{min-height:48px!important}#home{display:flex!important;align-items:center;min-height:48px}#stage{min-height:min(46vh,460px)!important}.play #stage{min-height:0!important}.play{min-height:calc(100svh - 70px)!important}`;
+document.head.appendChild(base);
 const mount=()=>{
 // the home page has its own language switch; game pages follow the browser or ?ui=ko
 const KO=site==='home'?document.documentElement.dataset.l==='ko':/^ko/i.test(navigator.language||'')||new URLSearchParams(location.search).get('ui')==='ko';
@@ -16,13 +20,13 @@ const L=(ko,en)=>KO?ko:en;
 const KEY='';
 const CONFIG={endpoint:KEY?'https://api.web3forms.com/submit':'',accessKey:KEY,repo:'doodlebrain/one-missing-letter'};
 const TYPES=[['praise','Praise'],['suggestion','Suggestion'],['complaint','Complaint'],['bug','Bug / error'],['content','Wrong word / meaning'],['other','Other']];
-const css=`#voc-b{position:fixed;right:12px;bottom:12px;z-index:50;background:var(--ink,#111);color:var(--bg,#fff);border:0;border-radius:999px;padding:10px 16px;font:600 14px system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 8px #0004}
+const css=`#voc-b{position:absolute;${site==='home'?'left':'right'}:12px;top:${site==='home'?14:6}px;z-index:5;background:var(--ink,#111);color:var(--bg,#fff);border:0;border-radius:999px;padding:10px 16px;font:600 14px system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 8px #0004}
 #voc-d{border:0;border-radius:16px;padding:16px;width:min(92vw,420px);background:var(--bg,#fff);color:var(--ink,#111)}#voc-d::backdrop{background:#0006}
 #voc-d form{display:flex;flex-direction:column;gap:10px;font:15px system-ui,sans-serif}#voc-d label{display:flex;flex-direction:column;gap:4px;font-size:13px}
 #voc-d select,#voc-d textarea,#voc-d input[type=text]{font:inherit;padding:8px;border-radius:10px;border:2px solid var(--soft,#ddd);background:var(--key,#fff);color:inherit}
-#voc-d .r{display:flex;gap:6px}#voc-d .r button{flex:1;min-height:40px;border-radius:10px;border:2px solid var(--soft,#ddd);background:transparent;color:inherit;cursor:pointer;font:600 15px system-ui}
+#voc-d .r{display:flex;gap:6px}#voc-d .r button{flex:1;min-height:48px;border-radius:10px;border:2px solid var(--soft,#ddd);background:transparent;color:inherit;cursor:pointer;font:600 15px system-ui}
 #voc-d .r button[aria-pressed=true]{border-color:var(--acc,#dc143c);color:var(--acc,#dc143c)}
-#voc-d .a{display:flex;gap:8px;justify-content:flex-end}#voc-d .a button{min-height:40px;padding:0 16px;border-radius:10px;border:0;font:600 15px system-ui;cursor:pointer}
+#voc-d .a{display:flex;gap:8px;justify-content:flex-end}#voc-d .a button{min-height:48px;padding:0 16px;border-radius:10px;border:0;font:600 15px system-ui;cursor:pointer}
 #voc-d [hidden]{display:none!important}#voc-d a{color:inherit;font-size:13px}#voc-d .hp{position:absolute;left:-9999px}#voc-m{font-size:13px;min-height:1.2em}`;
 const st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 const b=document.createElement('button');b.id='voc-b';b.type='button';b.textContent=L('✎ 고치기 · 의견','✎ Fix · Feedback');document.body.appendChild(b);
