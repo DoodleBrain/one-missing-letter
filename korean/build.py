@@ -24,7 +24,7 @@ LINKS = ('<a href="../korean-for-english/">English</a> · <a href="../korean-for
 T = {}
 T['en'] = dict(
  lang='en', site='en-ko', folder='korean-for-english',
- title='Learn Korean words · One Missing Letter (Hangul game for English speakers)',
+ title='Learn Korean words · Your Vocabulary: One Missing Letter (Hangul game for English speakers)',
  desc='Free Hangul vocabulary game for English speakers: pick the one missing letter (jamo) in a Korean word. 6 levels, romanization, meanings and tips on the sounds English speakers confuse.',
  sub='한글 · Korean for English speakers', saved='Saved on this device',
  note='Levels 1–6 go roughly from beginner to advanced (about TOPIK 1–6; not an official word list). Meanings and tips have not been reviewed by a native speaker yet.',
@@ -50,7 +50,7 @@ T['en'] = dict(
   f4='Final ㄹ: a light "l"; do not add a vowel after it.'))
 T['ru'] = dict(
  lang='ru', site='ru-ko', folder='korean-for-russian',
- title='Учим корейские слова · One Missing Letter (игра на хангыле для русскоговорящих)',
+ title='Учим корейские слова · Your Vocabulary: One Missing Letter (игра на хангыле для русскоговорящих)',
  desc='Бесплатная игра для изучения корейских слов: выберите пропущенную букву хангыля. 6 уровней, романизация, значения и подсказки о звуках, которые путают русскоговорящие.',
  sub='한글 · Корейский для русскоговорящих', saved='Сохранено на этом устройстве',
  note='Уровни 1–6 — примерно от начального до продвинутого (≈ TOPIK 1–6; это не официальный список). Значения и подсказки ещё не проверены носителем языка.',
@@ -76,7 +76,7 @@ T['ru'] = dict(
   f4='Конечный ㄹ: лёгкое «л», без гласного после него.'))
 T['pl'] = dict(
  lang='pl', site='pl-ko', folder='korean-for-polish',
- title='Ucz się koreańskich słów · One Missing Letter (gra z hangulem dla Polaków)',
+ title='Ucz się koreańskich słów · Your Vocabulary: One Missing Letter (gra z hangulem dla Polaków)',
  desc='Darmowa gra do nauki koreańskich słów: wybierz brakującą literę hangul. 6 poziomów, latynizacja, znaczenia i wskazówki o dźwiękach, które mylą Polakom.',
  sub='한글 · Koreański dla Polaków', saved='Zapisano na tym urządzeniu',
  note='Poziomy 1–6 to mniej więcej od początkującego do zaawansowanego (ok. TOPIK 1–6; nie jest to oficjalna lista). Znaczenia i wskazówki nie zostały jeszcze sprawdzone przez rodzimego użytkownika.',
@@ -102,7 +102,7 @@ T['pl'] = dict(
   f4='Końcowe ㄹ: lekkie „l”, bez samogłoski po nim.'))
 T['fr'] = dict(
  lang='fr', site='fr-ko', folder='korean-for-french',
- title='Apprendre des mots coréens · One Missing Letter (jeu de hangul pour francophones)',
+ title='Apprendre des mots coréens · Your Vocabulary: One Missing Letter (jeu de hangul pour francophones)',
  desc='Jeu gratuit pour apprendre des mots coréens : trouvez la lettre hangul manquante. 6 niveaux, romanisation, traductions et conseils sur les sons que les francophones confondent.',
  sub='한글 · Le coréen pour francophones', saved='Enregistré sur cet appareil',
  note='Les niveaux 1 à 6 vont à peu près de débutant à avancé (≈ TOPIK 1–6 ; ce n’est pas une liste officielle). Les traductions et conseils n’ont pas encore été relus par un locuteur natif.',
@@ -181,7 +181,7 @@ PAGES = [('en', 'korean-for-english'), ('ru', 'korean-for-russian'), ('pl', 'kor
 def seo(code, L):
     url = BASE + L['folder'] + '/'
     alt = '\n'.join(f'<link rel="alternate" hreflang="{c}" href="{BASE}{f}/">' for c, f in PAGES)
-    ld = json.dumps({'@context': 'https://schema.org', '@type': 'WebApplication', 'name': 'One Missing Letter',
+    ld = json.dumps({'@context': 'https://schema.org', '@type': 'WebApplication', 'name': 'Your Vocabulary: One Missing Letter',
         'url': url, 'description': L['desc'], 'inLanguage': code, 'applicationCategory': 'EducationalApplication',
         'operatingSystem': 'Any', 'browserRequirements': 'Requires JavaScript',
         'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}}, ensure_ascii=False)
