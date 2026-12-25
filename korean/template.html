@@ -114,9 +114,11 @@ function options(k,c){
 }
 const TIPS=L.tips;
 const KEY='omlk-'+L.lang;
-let S={lv:'1',rep:3,adv:0,log:{},cur:null,last:null};
+let S={lv:'1',rep:1,adv:0,log:{},cur:null,last:null};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
 if(!S.mv){S.adv=0;S.mv=1}
+// one blank per word is the default (applied once to saved settings; the button still gives 2 or 3)
+if(!S.r1){S.rep=1;S.r1=1}
 if(!W[S.lv])S.lv='1';
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 let cur=S.cur,autoT=null;
