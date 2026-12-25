@@ -63,4 +63,11 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
 {const fs=require('fs'),want=fs.readdirSync(root,{withFileTypes:true}).filter(d=>d.isDirectory()&&fs.existsSync(path.join(root,d.name,'index.html'))).map(d=>d.name+'/').concat('').sort();
   const got=[...fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').matchAll(/<loc>https:\/\/[^/]+\/one-missing-letter\/(.*?)<\/loc>/g)].map(m=>m[1]).sort();
   const ok=JSON.stringify(want)===JSON.stringify(got);console.log(ok?'PASS':'FAIL','sitemap lists every page',ok?'':JSON.stringify({want,got}));if(!ok)fail++}
+  {const p=await (await b.newContext({serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));await p.route(/gc\.zgo\.at|fonts\./,r=>r.abort());
+  let ok=false,why='';
+  try{await p.goto('file://'+path.join(root,'polish/index.html'));await p.click('#mineh');await p.fill('#minew','reklamówka');await p.fill('#minem','bag');await p.click('#minea');await p.click('#mines');
+    const asking=await p.isVisible('#opts button'),rec=await p.evaluate(()=>{document.querySelector('#mvc').click();return document.querySelector('#mvt').value});
+    await p.reload();ok=asking&&JSON.parse(rec.slice(5)).my[0].w==='reklamówka'&&/\(1\)/.test(await p.textContent('#mineh'))&&!errs.length}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','polish my words',ok?'':why+' '+errs.join(' | '));if(!ok)fail++}
   await b.close();process.exit(fail?1:0)})();

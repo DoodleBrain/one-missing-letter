@@ -65,6 +65,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--soft);vertic
 th{font-size:13px;font-weight:600;opacity:.7}
 td.w{font:700 17px 'Space Grotesk',sans-serif}.wb{font:inherit;background:var(--key);border:2px solid var(--soft);padding:0 14px;min-height:48px}
 td.miss{color:var(--acc);font-weight:600}
+#mine>summary{min-height:48px;line-height:48px;font-weight:600;cursor:pointer}#mine>.tools,#minepl{margin-bottom:8px}#minepl{display:flex;gap:3px}#minepl button{flex:1;padding:0;background:var(--key);border:2px solid var(--soft);font-size:18px}#minel{list-style:none;padding:0;margin:8px 0}#minel li{display:flex;gap:8px;align-items:center;padding:4px 0}#minel li span{flex:1;min-width:0;overflow-wrap:anywhere}#minel li .ghost{padding:0 14px}#minel li .wb{max-width:58%;overflow-wrap:anywhere;text-align:left}#minel li span{min-width:4em}
 .note{font-size:13px;opacity:.65;margin:0}
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;opacity:.65;font:400 13px Inter,sans-serif}}
 .about{font-size:13px;line-height:1.55;opacity:.85;border-top:1px solid color-mix(in srgb,var(--ink) 20%,transparent);padding-top:10px;margin-top:6px}.about h2{font:700 15px 'Space Grotesk',sans-serif;margin:0 0 4px}.about p{margin:0 0 6px}
@@ -98,6 +99,14 @@ td.miss{color:var(--acc);font-weight:600}
     <div id="sync" class="note"></div>
   </div>
   <div class="bar"><i id="prog" style="width:0"></i></div>
+  <details id="mine"><summary id="mineh"></summary>
+    <div class="tools"><input id="minew" maxlength="24" autocomplete="off" autocapitalize="off" spellcheck="false" lang="pl" aria-label="Polish word"><input id="minem" maxlength="60" autocomplete="off" aria-label="Meaning"></div>
+    <div id="minepl"><button type="button">ą</button><button type="button">ć</button><button type="button">ę</button><button type="button">ł</button><button type="button">ń</button><button type="button">ó</button><button type="button">ś</button><button type="button">ź</button><button type="button">ż</button></div>
+    <div class="row"><button class="go" id="minea"></button><button class="ghost" id="mines"></button></div>
+    <p class="note" id="minemsg" role="status"></p>
+    <ul id="minel"></ul>
+    <p class="note" id="minen"></p>
+  </details>
 
   <h2 id="log"></h2>
   <div class="tools">
@@ -153,9 +162,9 @@ const fmt=t=>t?new Date(t).toLocaleDateString(S.ui,{month:'short',day:'numeric'}
 // log: { 단어: {w,m,l,done,n,ok,first,last} }
 let S={lv:'A1',log:{},last:null,mode:'w',rep:3,rv:1,adv:0,auto:true,streak:0,wrong:0,pw:0,slog:{},ui:/^ko/i.test(navigator.language||'')?'ko':'en'};
 const T={"en": {"lang": "Polish", "sw": "한국어", "learned": "Learned in {l}: <b>{k}</b> / {t}", "dev": "Saved on this device", "acct": "Saved to your account", "fail": "Account save failed; saved on this device", "log": "Study log", "q": "Search word or meaning", "all": "All levels", "last": "Most recent", "miss": "Most mistakes", "abc": "A to Z", "th": ["Word", "Meaning", "Level", "Correct", "Last"], "note": "Levels are an estimate based on CEFR, and each word shows its most common meaning only. Pronunciation needs a Polish voice on your device.", "none": "No matching words", "empty": "Nothing yet. Solve a word three times and it will appear here.", "intro": "Pick the missing letter in a {l} Polish word.<br>Solve the same word three times to see its meaning.", "start": "Start", "corr": "{a}/{b} correct", "listen": "Listen", "next": "Next word", "round": "Round {n}", "ok": "Correct", "ans": "Answer: {c}"}, "ko": {"lang": "폴란드어", "sw": "English", "learned": "{l}에서 익힌 단어 <b>{k}</b> / {t}", "dev": "이 기기에 저장 중", "acct": "계정에 저장됨", "fail": "계정 저장 실패, 이 기기에는 저장됨", "log": "공부 기록", "q": "단어나 뜻으로 찾기", "all": "모든 레벨", "last": "최근 공부한 순", "miss": "많이 틀린 순", "abc": "알파벳 순", "th": ["단어", "뜻", "레벨", "정답", "마지막"], "note": "레벨 구분은 CEFR을 참고한 추정이고, 뜻은 대표적인 것 하나만 적었어요. 발음은 기기에 폴란드어 음성이 있어야 나오고, 한글 발음은 철자를 자동 변환한 대략적인 소리예요.", "none": "찾는 단어가 없어요", "empty": "아직 기록이 없어요. 한 단어를 세 번 풀면 여기에 쌓여요.", "intro": "{l} 폴란드어 단어에서 빈 글자 하나를 고르세요.<br>같은 단어를 세 번 풀면 뜻을 알려드려요.", "start": "시작", "corr": "{a}/{b} 맞힘", "listen": "발음 듣기", "next": "다음 단어", "round": "{n}번째", "ok": "맞았어요", "ans": "정답은 {c}"}};
-Object.assign(T.en,{auto:'Auto: on',autoff:'Auto: off',streak:'In a row: {n}/3',probe:'Challenge · {l} (one level up)',nok:'Challenge passed ({l} {n}/2)',nno:'{l} is still tough. Back to {m}.',nup:'Two challenges passed. Level up to {l}!',ndown:'Three misses in a row. Back to {l}.'});Object.assign(T.ko,{auto:'자동 켬',autoff:'자동 끔',streak:'연속 정답 {n}/3',probe:'도전 · {l} (한 단계 위)',nok:'도전 성공 ({l} {n}/2)',nno:'{l}은 아직 어려워요. {m}로 돌아가요.',nup:'도전 2번 통과! {l}로 올라가요.',ndown:'연속으로 틀려서 {l}로 내려가요.'});
+Object.assign(T.en,{auto:'Level: auto',autoff:'Level: fixed',streak:'In a row: {n}/3',probe:'Challenge · {l} (one level up)',nok:'Challenge passed ({l} {n}/2)',nno:'{l} is still tough. Back to {m}.',nup:'Two challenges passed. Level up to {l}!',ndown:'Three misses in a row. Back to {l}.'});Object.assign(T.ko,{auto:'레벨 자동',autoff:'레벨 고정',streak:'연속 정답 {n}/3',probe:'도전 · {l} (한 단계 위)',nok:'도전 성공 ({l} {n}/2)',nno:'{l}은 아직 어려워요. {m}로 돌아가요.',nup:'도전 2번 통과! {l}로 올라가요.',ndown:'연속으로 틀려서 {l}로 내려가요.'});
 Object.assign(T.en,{mg:'Grammar',mp:'Phrases',plearned:'Phrases done in {l}: <b>{k}</b> / {t}',pintro:'Fill the missing letters in a {l} Polish phrase.<br>Phrases are chunks to memorize whole.',pnone:'No phrases for {l} yet. Phrases exist for A1, A2, B1 and B2 for now.'});Object.assign(T.ko,{mg:'문법',mp:'구문',plearned:'{l}에서 푼 구문 <b>{k}</b> / {t}',pintro:'{l} 폴란드어 구문의 빈 글자를 채워보세요.<br>구문은 덩어리째 외우는 게 좋아요.',pnone:'{l}에는 아직 구문이 없어요. 지금은 A1, A2, B1, B2에만 있어요.'});
-Object.assign(T.en,{adv:'Next {n}s',advm:'Next: tap',bl:'Blanks {n}'});Object.assign(T.en,{redo:'↻ Again',redoh:'Tap a word to solve it again.'});Object.assign(T.ko,{redo:'↻ 다시',redoh:'단어를 누르면 다시 풀 수 있어요.',adv:'넘김 {n}초',advm:'넘김 수동',bl:'빈칸 {n}'});
+Object.assign(T.en,{adv:'Next {n}s',advm:'Next: tap',bl:'Blanks {n}'});Object.assign(T.en,{mine:'My words',mineh:'＋ My words ({n})',minew:'Polish word you heard',minem:'Meaning',minea:'Add',mines:'Practise my words',minen:'Type the spelling carefully: the quiz uses exactly what you write. Your words also turn up in the Words quiz.',minebad:'Use 2 to 24 letters.',mineknown:'{w} is already in the app: {m}',minenom:'Write the meaning too.',mineok:'Added: {w}',minedel:'Delete {w}',minesure:'Delete?'});Object.assign(T.ko,{mine:'내 단어',mineh:'＋ 내 단어 ({n})',minew:'들은 폴란드어 단어',minem:'뜻',minea:'추가',mines:'내 단어만 풀기',minen:'철자를 확인하고 적어 주세요. 적은 그대로 퀴즈에 나와요. 추가한 단어는 단어 퀴즈에도 섞여 나와요.',minebad:'글자 2~24자로 적어 주세요.',mineknown:'{w}은(는) 이미 앱에 있어요: {m}',minenom:'뜻도 적어 주세요.',mineok:'추가했어요: {w}',minedel:'{w} 삭제',minesure:'삭제?'});Object.assign(T.en,{redo:'↻ Again',redoh:'Tap a word to solve it again.'});Object.assign(T.ko,{redo:'↻ 다시',redoh:'단어를 누르면 다시 풀 수 있어요.',adv:'넘김 {n}초',advm:'넘김 수동',bl:'빈칸 {n}'});
 Object.assign(T.en,{mc:'Cases'});Object.assign(T.ko,{mc:'격변화'});Object.assign(T.en,{"mw": "Words", "mt": "Talk", "ms": "Sentences", "rep": "Rep ×{n}", "slearned": "Sentences done in {l}: <b>{k}</b> / {t}", "sintro": "Fill the missing letters in a {l} Polish sentence.<br>Then see what it means."});Object.assign(T.ko,{"mw": "단어", "mt": "회화", "ms": "문장", "rep": "반복 {n}", "slearned": "{l}에서 푼 문장 <b>{k}</b> / {t}", "sintro": "{l} 폴란드어 문장의 빈 글자를 채워보세요.<br>다 채우면 뜻을 알려드려요."});
 const t=(k,o={})=>T[S.ui][k].replace(/\{(\w)\}/g,(_,x)=>o[x]);
 const M=w=>MEAN[w]?.[S.ui]||S.log[w]?.m||'';
@@ -163,6 +172,23 @@ let syncKey='dev',autoT=0;
 const auto=ms=>{clearTimeout(autoT);autoT=setTimeout(pickNext,ms)};
 let cur=null,db=null,uid=null,queue=Promise.resolve();
 
+// ---- words the learner adds (kept in S.my; a deleted one stays as a marker so it is not brought back)
+const KNOWN=new Set(Object.keys(MEAN)),lvOf=w=>LVS.find(l=>LV[l].some(x=>x[0]===w))||'my';
+const okWord=w=>typeof w==='string'&&w.length<=24&&/^\p{L}[\p{L} '\-.,?!]*$/u.test(w)&&(w.match(/\p{L}/gu)||[]).length>=2&&!(w in {});
+const myList=()=>(S.my||[]).filter(x=>!x.del);
+function regMine(){for(const x of myList())if(!KNOWN.has(x.w))MEAN[x.w]={en:x.m,ko:x.m}}
+function mergeMine(list){
+  if(!Array.isArray(list))return;
+  const by=new Map((S.my||[]).map(x=>[x.w,x]));
+  for(const v of list){
+    if(!v||!okWord(v.w)||!Number.isFinite(+v.t))continue;
+    const o=by.get(v.w);
+    if(!o||+v.t>o.t)by.set(v.w,{w:v.w,m:String(v.m||'').slice(0,60),t:+v.t,...(v.del?{del:1}:{})});
+  }
+  S.my=[...by.values()];
+  for(const x of S.my)if(x.del&&!KNOWN.has(x.w))delete MEAN[x.w];
+  regMine();
+}
 function load(d){
   let s=d&&d.log?d:null;
   if(!s){try{s=JSON.parse(localStorage.getItem('wordgap-pl-en')||'null')}catch(e){}}
@@ -170,13 +196,14 @@ function load(d){
   {const q=new URLSearchParams(location.search).get('ui');if(q==='ko'||q==='en')S.ui=q}
   if(!LV[S.lv])S.lv='A1';
   restore();
+  S.my=S.my||[];regMine();
   S.slog=S.slog||{};if(!S.rv){S.rep=3;S.rv=1}S.rep=S.rep||3;if(!S.mv){S.adv=0;S.mv=1}if(S.adv==null)S.adv=0;S.mode=S.mode||'w';
 }
 let stT=0;
 function saveLocal(){
   S.cur=cur;S.at=Date.now();
   try{localStorage.setItem('wordgap-pl-en',JSON.stringify(S))}catch(e){}
-  if(db&&uid){clearTimeout(stT);stT=setTimeout(()=>{const st={kind:'state',at:S.at,lv:S.lv,mode:S.mode,rep:S.rep,adv:S.adv,mv:S.mv,bl:S.bl,auto:S.auto,streak:S.streak,wrong:S.wrong,pw:S.pw,ui:S.ui,cur:S.cur};queue=queue.then(()=>db.doc('data/users/'+uid+'/state').set(JSON.parse(JSON.stringify(st)))).catch(()=>{})},1500)}
+  if(db&&uid){clearTimeout(stT);stT=setTimeout(()=>{const st={kind:'state',at:S.at,lv:S.lv,mode:S.mode,rep:S.rep,adv:S.adv,mv:S.mv,bl:S.bl,auto:S.auto,streak:S.streak,wrong:S.wrong,pw:S.pw,ui:S.ui,cur:S.cur,my:S.my||[]};queue=queue.then(()=>db.doc('data/users/'+uid+'/state').set(JSON.parse(JSON.stringify(st)))).catch(()=>{})},1500)}
 }
 function restore(){cur=S.cur||null;if(cur){cur.picked=null;if(cur.round>=cur.holes.length&&!cur.fin)cur=null}}
 function saveWord(e){
@@ -190,10 +217,44 @@ const doneIn=l=>S.mode==='g'||S.mode==='c'||S.mode==='t'?[]:SL()?SP()[l].filter(
 const total=l=>(SL()?SP():LV)[l].length;
 let pickLvl='A1';
 const nextLv=()=>LVS[LVS.indexOf(S.lv)+1];
-const pickNext=()=>{const n=nextLv();pickLvl=S.auto&&(S.streak||0)>=3&&n&&(S.mode!=='p'||PHRL[n].length)?n:S.lv;SL()?pickSent():pickWord()};
-function redo(){const c=cur;c.kind==='s'?startSent(c.w,c.lv||S.lv,c.ph,{again:true}):startWord(c.w,c.lv||S.lv,{again:true})}
+const pickNext=()=>{if(cur?.mine&&myList().length)return pickMine();const n=nextLv();pickLvl=S.auto&&(S.streak||0)>=3&&n&&(S.mode!=='p'||PHRL[n].length)?n:S.lv;SL()?pickSent():pickWord()};
+function redo(){const c=cur;c.kind==='s'?startSent(c.w,c.lv||S.lv,c.ph,{again:true}):startWord(c.w,c.lv||S.lv,{again:true,mine:c.mine})}
 // a word picked in the study log starts its quiz
 $('rows').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(!b||!MEAN[b.dataset.w])return;const x=S.log[b.dataset.w];S.mode='w';startWord(b.dataset.w,x?.l||S.lv,{again:true});$('stage').scrollIntoView({block:'center'})});
+// own words only: new ones first, then the ones due for review, then the longest unseen
+function pickMine(){
+  let l=myList().filter(x=>x.w!==S.last);if(!l.length)l=myList();if(!l.length){cur=null;render();return}
+  const e=x=>S.log[x.w];
+  const x=l.find(x=>!e(x)?.done)||SRS.choose(l,e)||[...l].sort((a,b)=>(e(a).last||0)-(e(b).last||0))[0];
+  S.mode='w';startWord(x.w,lvOf(x.w),{mine:true});
+}
+function renderMine(){
+  const l=myList(),busy=cur&&cur.kind==='w'&&!cur.fin?cur.w:null;
+  $('mineh').textContent=t('mineh',{n:l.length});$('minew').placeholder=t('minew');$('minem').placeholder=t('minem');
+  $('minea').textContent=t('minea');$('mines').textContent=t('mines');$('mines').hidden=!l.length;$('minen').textContent=t('minen');
+  $('minel').innerHTML=[...l].reverse().filter(x=>x.w!==busy).map(x=>`<li><button class="wb" data-w="${esc(x.w)}">${esc(x.w)} ↻</button><span>${esc(x.m)}</span><button class="ghost" data-del="${esc(x.w)}" aria-label="${esc(t('minedel',{w:x.w}))}">✕</button></li>`).join('');
+}
+const show=()=>$('stage').scrollIntoView({block:'center'});
+function addMine(){
+  const w=$('minew').value.trim().replace(/\s+/g,' '),m=$('minem').value.trim().slice(0,60),say=k=>$('minemsg').textContent=k;
+  if(!okWord(w))return say(t('minebad'));
+  const k=KNOWN.has(w)?w:KNOWN.has(w.toLowerCase())?w.toLowerCase():null;
+  if(k)return say(t('mineknown',{w:k,m:M(k)}));
+  if(!m)return say(t('minenom'));
+  mergeMine([{w,m,t:Date.now()}]);if(S.log[w])S.log[w].m=m;
+  $('minew').value=$('minem').value='';say(t('mineok',{w}));saveLocal();renderMine();
+}
+$('minea').onclick=addMine;
+$('mines').onclick=()=>{$('mine').open=false;pickMine();show()};
+for(const i of ['minew','minem'])$(i).addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing)addMine()});
+$('minepl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=$('minew');x.setRangeText(b.textContent,x.selectionStart,x.selectionEnd,'end');x.focus()});
+$('minel').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.w){const w=b.dataset.w;$('mine').open=false;S.mode='w';startWord(w,lvOf(w),{again:true});show();return}
+  // the first tap asks, the second deletes
+  if(!b.dataset.sure){b.dataset.sure=1;b.textContent=t('minesure');return}
+  const w=b.dataset.del;mergeMine([{w,m:'',t:Date.now(),del:1}]);if(S.log[w]?.l==='my')delete S.log[w];if(cur&&cur.w===w)cur=null;saveLocal();render();
+});
 function judge(){
   if(!S.auto||cur.again)return;
   if(!cur.probe&&cur.lv&&cur.lv!==S.lv)return; // a review from another level does not move the level
@@ -213,7 +274,9 @@ function pickWord(){
   const lv=pickLvl,probe=lv!==S.lv;
   const pool=LV[lv],fresh=pool.filter(([w])=>!S.log[w]?.done&&w!==S.last);
   // 40% of turns review a studied word (any level), overdue ones first
-  const studied=probe?[]:LVS.flatMap(l=>LV[l].map(x=>[x[0],l])).filter(([w])=>w!==S.last&&S.log[w]?.done);
+  const studied=probe?[]:LVS.flatMap(l=>LV[l].map(x=>[x[0],l])).concat(myList().filter(x=>!KNOWN.has(x.w)).map(x=>[x.w,'my'])).filter(([w])=>w!==S.last&&S.log[w]?.done);
+  const pending=probe?[]:myList().filter(x=>!S.log[x.w]?.done&&x.w!==S.last);
+  if(pending.length&&Math.random()<.3){startWord(pending[0].w,lvOf(pending[0].w),{});return}
   const review=studied.length>=3&&(Math.random()<REVIEW||!fresh.length);
   let w,wl=lv;
   if(review)[w,wl]=SRS.choose(studied,([x])=>S.log[x])||studied[Math.floor(Math.random()*studied.length)];
@@ -223,9 +286,9 @@ function pickWord(){
 function startWord(w,wl,more){
   clearTimeout(autoT);
   S.last=w;
-  const n=[...w].length;
-  const gs=Math.max(1,Math.min(S.bl||1,n-2));let bag=[];const holes=[];
-  for(let g=0;g<S.rep;g++){if(bag.length<gs)bag=shuf([...Array(n).keys()]);holes.push(...bag.splice(0,gs).sort((a,b)=>a-b))}
+  const idx=[...w].map((c,i)=>/\p{L}/u.test(c)?i:-1).filter(i=>i>=0);
+  const gs=Math.max(1,Math.min(S.bl||1,idx.length-2));let bag=[];const holes=[];
+  for(let g=0;g<S.rep;g++){if(bag.length<gs)bag=shuf([...idx]);holes.push(...bag.splice(0,gs).sort((a,b)=>a-b))}
   cur={kind:'w',lv:wl,w,...more,holes,gs,res:[],round:0,picked:null,ok:0};
   saveLocal();render();
 }
@@ -521,7 +584,7 @@ function texts(){
   document.documentElement.lang=S.ui;
   $('sw').textContent=t('sw');$('sync').textContent=t(syncKey);
   $('log').textContent=t('log');$('q').placeholder=t('q');$('note').textContent=t('note');
-  for(const o of $('f').options)if(!o.value)o.textContent=t('all');
+  for(const o of $('f').options)if(!o.value)o.textContent=t('all');else if(o.value==='my')o.textContent=t('mine');
   for(const o of $('o').options)o.textContent=t(o.value);
   document.querySelectorAll('thead th').forEach((h,i)=>h.textContent=T[S.ui].th[i]);
 }
@@ -529,14 +592,15 @@ function texts(){
 const MVT={ko:{h:'공부 기록 옮기기 · 백업',h1:'지금 기기에서 (보내는 쪽)',h2:'새 기기에서 (받는 쪽)',c:'① 내보내기 (복사)',v:'② 붙여넣기',i:'③ 적용',ph:'기록이 여기에 보여요',ok:'복사했어요 (단어 {n}개). 새 기기에서 ②, ③을 누르세요.',sel:'칸의 글자를 모두 선택해서 복사하세요 (단어 {n}개).',pasted:'붙여넣었어요. ③ 적용을 누르세요.',hold:'칸을 길게 눌러 "붙여넣기"를 한 뒤 ③ 적용을 누르세요.',got:'적용했어요: {n}개',bad:'기록이 아니거나 일부가 잘렸어요. ①부터 다시 해 주세요.'},
   en:{h:'Move or back up your record',h1:'On this device (sending)',h2:'On the new device (receiving)',c:'1. Export (copy)',v:'2. Paste',i:'3. Apply',ph:'Your record appears here',ok:'Copied ({n} words). On the new device press 2 and 3.',sel:'Select all the text in the box and copy it ({n} words).',pasted:'Pasted. Now press 3, Apply.',hold:'Press and hold the box, choose "Paste", then press 3, Apply.',got:'Applied: {n}',bad:'This is not a record, or part of it is missing. Start again from 1.'}};
 const mvt=(k,n)=>MVT[S.ui][k].replace('{n}',n);
-function exportRecord(){return 'OML1:'+JSON.stringify({lv:S.lv,rep:S.rep,bl:S.bl,auto:S.auto,log:S.log,slog:S.slog})}
+function exportRecord(){return 'OML1:'+JSON.stringify({lv:S.lv,rep:S.rep,bl:S.bl,auto:S.auto,log:S.log,slog:S.slog,my:S.my||[]})}
 // pasted text is not trusted: rebuild every entry from known fields with fixed types
 function importRecord(text){
   const d=JSON.parse(text.trim().replace(/^OML1:/,''));
   if(!d||typeof d.log!=='object'||!d.log)throw 0;
   let n=0;
+  mergeMine(d.my);
   for(const [src,dst,sent] of [[d.log,S.log,false],[d.slog||{},S.slog,true]])for(const [w,v] of Object.entries(src)){
-    if(!v||w==='__proto__'||!LVS.includes(v.l))continue;
+    if(!v||w==='__proto__'||!(LVS.includes(v.l)||v.l==='my'))continue;
     const num=k=>Number.isFinite(+v[k])?+v[k]:0;
     const e={w,l:v.l,n:num('n'),ok:num('ok'),first:num('first'),last:num('last')};
     if(sent)e.s=true;else{e.done=!!v.done;e.m=String(v.m||'');if(v.due!=null){e.box=num('box');e.due=num('due')}}
@@ -557,9 +621,9 @@ function renderLog(){
   {const L=MVT[S.ui];for(const [id,k] of [['mvh','h'],['mvh1','h1'],['mvh2','h2'],['mvc','c'],['mvv','v'],['mvi','i']])$(id).textContent=L[k];$('mvt').placeholder=L.ph}
   const th=T[S.ui].th;$('redoh').textContent=t('redoh');
   const q=$('q').value.trim().toLowerCase(),f=$('f').value,o=$('o').value;
-  let rows=Object.values(S.log).filter(e=>e.done&&!(cur&&cur.kind==='w'&&!cur.fin&&e.w===cur.w)&&(!f||e.l===f)&&(!q||e.w.includes(q)||M(e.w).toLowerCase().includes(q)));
+  let rows=Object.values(S.log).filter(e=>e.done&&!(cur&&cur.kind==='w'&&!cur.fin&&e.w===cur.w)&&(e.l!=='my'||MEAN[e.w])&&(!f||e.l===f)&&(!q||e.w.includes(q)||M(e.w).toLowerCase().includes(q)));
   rows.sort(o==='abc'?(a,b)=>a.w.localeCompare(b.w,'pl'):o==='miss'?(a,b)=>(b.n-b.ok)-(a.n-a.ok)||b.last-a.last:(a,b)=>b.last-a.last);
-  $('rows').innerHTML=rows.map(e=>`<tr><td class="w" data-l="${th[0]}"><button class="wb" data-w="${esc(e.w)}">${esc(e.w)} ↻</button></td><td data-l="${th[1]}">${esc(M(e.w))}</td><td data-l="${th[2]}">${esc(e.l)}</td><td data-l="${th[3]}" class="${e.n-e.ok>e.n/3?'miss':''}">${e.ok}/${e.n}</td><td data-l="${th[4]}">${fmt(e.last)}</td></tr>`).join('')
+  $('rows').innerHTML=rows.map(e=>`<tr><td class="w" data-l="${th[0]}"><button class="wb" data-w="${esc(e.w)}">${esc(e.w)} ↻</button></td><td data-l="${th[1]}">${esc(M(e.w))}</td><td data-l="${th[2]}">${esc(e.l==='my'?t('mine'):e.l)}</td><td data-l="${th[3]}" class="${e.n-e.ok>e.n/3?'miss':''}">${e.ok}/${e.n}</td><td data-l="${th[4]}">${fmt(e.last)}</td></tr>`).join('')
     ||`<tr><td colspan="5">${Object.keys(S.log).length?t('none'):t('empty')}</td></tr>`;
 }
 // ---- grammar notes under phrases and sentences: which case, and why the ending changed
@@ -644,8 +708,8 @@ function render(){
   $('modes').querySelectorAll('button').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.m===S.mode);b.textContent=t('m'+b.dataset.m)});
   $('bl').textContent=t('bl',{n:S.bl||1});$('rep').hidden=false;$('rep').textContent=t('rep',{n:S.rep});$('adv').textContent=S.adv?t('adv',{n:S.adv}):t('advm');$('prog').style.width=(tot?kn/tot*100:0)+'%';$('auto').textContent=t(S.auto?'auto':'autoff');
   $('lvls').innerHTML=LVS.map(l=>`<option value="${l}"${l===S.lv?' selected':''}>${l}</option>`).join('');
-  texts();renderLog();saveLocal();badge();
-  const gm=S.mode==='g'||S.mode==='c'||S.mode==='t';$('gram').hidden=!gm;for(const el of [$('lvls'),$('stage'),document.querySelector('.foot'),document.querySelector('.bar'),document.querySelector('.setb')])el.hidden=gm;
+  texts();renderLog();renderMine();saveLocal();badge();
+  const gm=S.mode==='g'||S.mode==='c'||S.mode==='t';$('gram').hidden=!gm;for(const el of [$('lvls'),$('stage'),document.querySelector('.foot'),document.querySelector('.bar'),document.querySelector('.setb'),$('mine')])el.hidden=gm;
   if(gm){$('opts').hidden=true;$('gram').innerHTML=S.mode==='c'?casesHTML():S.mode==='t'?talkHTML():gramHTML();return}
   const st=$('stage'),op=$('opts');
   if(!cur){op.hidden=true;st.innerHTML=`<p class="hint">${S.mode==='p'&&!PHRL[S.lv].length?t('pnone',{l:S.lv}):t(S.mode==='p'?'pintro':S.mode==='s'?'sintro':'intro',{l:S.lv})}</p>${S.mode==='p'&&!PHRL[S.lv].length?'':`<button class="go" id="b">${t('start')}</button>`}`;if($('b'))$('b').onclick=pickNext;return}
@@ -708,7 +772,7 @@ $('rep').onclick=()=>{S.rep=S.rep%3+1;saveLocal();render()};
 $('sw').onclick=()=>{S.ui=S.ui==='ko'?'en':'ko';saveLocal();render()};
 $('auto').onclick=()=>{S.auto=!S.auto;S.streak=S.wrong=S.pw=0;saveLocal();render()};
 $('lvls').addEventListener('change',e=>{S.lv=e.target.value;S.last=null;S.streak=S.wrong=S.pw=0;saveLocal();cur=null;render()});
-$('f').innerHTML+=LVS.map(l=>`<option>${l}</option>`).join('');
+$('f').innerHTML+=LVS.map(l=>`<option>${l}</option>`).join('')+'<option value="my"></option>';
 for(const i of['q','f','o'])$(i).addEventListener('input',renderLog);
 
 window.claude?.hot?.snapshot?.(()=>S);
@@ -728,6 +792,7 @@ async function connect(){
     const remote={};
     let rs=null;
     for(const doc of snap.docs){const v=doc.data();if(v&&v.kind==='state')rs=v;else if(v&&v.w)remote[v.w]=v}
+    if(rs)mergeMine(rs.my);
     if(rs&&(rs.at||0)>(S.at||0)){clearTimeout(autoT);Object.assign(S,{lv:rs.lv||S.lv,mode:rs.mode||S.mode,rep:rs.rep||S.rep,adv:rs.mv?rs.adv:S.adv,bl:rs.bl??S.bl,auto:rs.auto??S.auto,streak:rs.streak??S.streak,wrong:rs.wrong??S.wrong,pw:rs.pw??S.pw,ui:rs.ui||S.ui,cur:rs.cur||null});restore()}
     for(const [w,v] of Object.entries(remote)){const g=v.s?S.slog:S.log,l=g[w];if(!l||(v.last||0)>=(l.last||0))g[w]={...v}}
     // 이 기기에만 있던 기록은 계정으로 올림
