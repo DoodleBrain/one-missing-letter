@@ -33,7 +33,7 @@ d.innerHTML=`<form method="dialog" id="voc-f">
 <label>${L('지금 화면 (틀린 부분만 남기세요)','On screen now (keep only the wrong part)')}<textarea name="now" rows="3" maxlength="400"></textarea></label>
 <label>${L('이렇게 고쳐야 해요','It should be')}<textarea name="fix" rows="2" maxlength="600"></textarea></label>
 <label>${L('이유 (선택)','Why (optional)')}<input type="text" name="why" maxlength="200"></label>
-<a href="https://github.com/${CONFIG.repo}/issues?q=is%3Aissue+in%3Atitle+FIX" target="_blank" rel="noopener">${L('다른 사람들의 수정 제안 보기','See suggestions from others')}</a></div>
+${CONFIG.endpoint?'':`<a href="https://github.com/${CONFIG.repo}/issues?q=is%3Aissue+in%3Atitle+FIX" target="_blank" rel="noopener">${L('다른 사람들의 수정 제안 보기','See suggestions from others')}</a>`}</div>
 <div id="voc-fb" hidden style="display:flex;flex-direction:column;gap:10px"><label>Type<select name="type">${TYPES.map(([v,l])=>`<option value="${v}">${l}</option>`).join('')}</select></label>
 <div><div style="font-size:13px;margin-bottom:4px">Rating (optional)</div><div class="r" id="voc-r">${[1,2,3,4,5].map(n=>`<button type="button" data-n="${n}" aria-pressed="false">${n}</button>`).join('')}</div></div>
 <label>Message<textarea name="message" rows="5" maxlength="1500"></textarea></label></div>
@@ -47,7 +47,7 @@ let tab='fix';
 const setTab=x=>{tab=x;$('#voc-fx').hidden=x!=='fix';$('#voc-fb').hidden=x!=='fb';[...$('#voc-tabs').children].forEach(k=>k.setAttribute('aria-pressed',String(k.dataset.tab===x)));$('[name=fix]').required=x==='fix';$('[name=message]').required=x==='fb'};
 $('#voc-tabs').onclick=e=>{const k=e.target.closest('button');if(k)setTab(k.dataset.tab)};setTab('fix');
 const onScreen=()=>{const el=['#stage','#gram','.play','main'].map(q=>document.querySelector(q)).find(x=>x&&x.offsetParent!==null);return (el?el.innerText:'').replace(/\n{2,}/g,'\n').trim().slice(0,400)};
-b.onclick=()=>{$('[name=now]').value=onScreen();$('#voc-m').textContent=CONFIG.endpoint?'':L('보내기를 누르면 GitHub 이슈 화면이 열려요 (GitHub 계정 필요).','Sending opens a pre-filled GitHub issue (GitHub account needed).');d.showModal()};
+b.onclick=()=>{$('[name=now]').value=onScreen();$('#voc-m').textContent=CONFIG.endpoint?L('보낸 내용은 Web3Forms를 거쳐 운영자 메일로 전달돼요.','Your message is sent to the owner by e-mail through Web3Forms.'):L('보내기를 누르면 GitHub 이슈 화면이 열려요 (GitHub 계정 필요).','Sending opens a pre-filled GitHub issue (GitHub account needed).');d.showModal()};
 $('#voc-x').onclick=()=>d.close();
 $('#voc-r').onclick=e=>{const t=e.target.closest('button');if(!t)return;rating=+t.dataset.n;[...$('#voc-r').children].forEach(x=>x.setAttribute('aria-pressed',String(+x.dataset.n===rating)))};
 $('#voc-f').addEventListener('submit',async e=>{

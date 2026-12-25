@@ -108,9 +108,11 @@ td.miss{color:var(--acc);font-weight:600}
   <table class="stack"><thead><tr><th></th><th></th><th></th><th></th><th></th></tr></thead><tbody id="rows"></tbody></table>
   <p class="note" id="note"></p>
   <details id="mv"><summary id="mvh"></summary>
-    <p class="note" id="mvp"></p>
-    <textarea id="mvt" rows="4" style="width:100%;box-sizing:border-box;font-size:12px"></textarea>
-    <div class="row"><button class="ghost" id="mvc"></button><button class="ghost" id="mvi"></button></div>
+    <p class="note" id="mvh1"></p>
+    <div class="row"><button class="ghost" id="mvc"></button></div>
+    <p class="note" id="mvh2"></p>
+    <div class="row"><button class="ghost" id="mvv"></button><button class="ghost" id="mvi"></button></div>
+    <textarea id="mvt" rows="3" style="width:100%;box-sizing:border-box;font-size:12px;margin-top:8px"></textarea>
     <p class="note" id="mvm" role="status"></p>
   </details>
 <p class="note" style="text-align:center"><a href="../" style="color:inherit">← All languages</a> · Learn Korean · 한국어 배우기: <a href="../korean-for-english/" style="color:inherit">English</a> · <a href="../korean-for-russian/" style="color:inherit">Русский</a> · <a href="../korean-for-polish/" style="color:inherit">Polski</a> · <a href="../korean-for-french/" style="color:inherit">Français</a></p>
@@ -500,8 +502,8 @@ function texts(){
   document.querySelectorAll('thead th').forEach((h,i)=>h.textContent=T[S.ui].th[i]);
 }
 // ---- move the study record between devices (or from the artifact copy to the website)
-const MVT={ko:{h:'기록 옮기기 · 백업',p:'다른 기기나 앱으로 옮기는 방법: ① 기록이 있는 곳에서 "기록 복사" ② 옮길 곳의 칸에 붙여넣고 "가져오기". 같은 단어는 더 최근 기록을 남겨요.',c:'기록 복사',i:'가져오기',ok:'복사했어요 (단어 {n}개). 옮길 곳에 붙여넣으세요.',sel:'칸의 글자를 모두 선택해서 복사하세요 (단어 {n}개).',got:'가져왔어요: {n}개',bad:'기록 글자가 아니거나 일부가 잘렸어요.'},
-  en:{h:'Move or back up your record',p:'1) Press "Copy record" where your record is. 2) Paste it into this box on the other device and press "Import". For the same word the newer record wins.',c:'Copy record',i:'Import',ok:'Copied ({n} words). Paste it on the other device.',sel:'Select all the text in the box and copy it ({n} words).',got:'Imported: {n}',bad:'This is not a record, or part of it is missing.'}};
+const MVT={ko:{h:'공부 기록 옮기기 · 백업',h1:'지금 기기에서 (보내는 쪽)',h2:'새 기기에서 (받는 쪽)',c:'① 내보내기 (복사)',v:'② 붙여넣기',i:'③ 적용',ph:'기록이 여기에 보여요',ok:'복사했어요 (단어 {n}개). 새 기기에서 ②, ③을 누르세요.',sel:'칸의 글자를 모두 선택해서 복사하세요 (단어 {n}개).',pasted:'붙여넣었어요. ③ 적용을 누르세요.',hold:'칸을 길게 눌러 "붙여넣기"를 한 뒤 ③ 적용을 누르세요.',got:'적용했어요: {n}개',bad:'기록이 아니거나 일부가 잘렸어요. ①부터 다시 해 주세요.'},
+  en:{h:'Move or back up your record',h1:'On this device (sending)',h2:'On the new device (receiving)',c:'1. Export (copy)',v:'2. Paste',i:'3. Apply',ph:'Your record appears here',ok:'Copied ({n} words). On the new device press 2 and 3.',sel:'Select all the text in the box and copy it ({n} words).',pasted:'Pasted. Now press 3, Apply.',hold:'Press and hold the box, choose "Paste", then press 3, Apply.',got:'Applied: {n}',bad:'This is not a record, or part of it is missing. Start again from 1.'}};
 const mvt=(k,n)=>MVT[S.ui][k].replace('{n}',n);
 function exportRecord(){return 'OML1:'+JSON.stringify({lv:S.lv,rep:S.rep,bl:S.bl,auto:S.auto,log:S.log,slog:S.slog})}
 // pasted text is not trusted: rebuild every entry from known fields with fixed types
@@ -523,9 +525,12 @@ function importRecord(text){
 }
 $('mvc').onclick=async()=>{const box=$('mvt'),n=Object.keys(S.log).length;box.value=exportRecord();box.focus();box.select();
   try{await navigator.clipboard.writeText(box.value);$('mvm').textContent=mvt('ok',n)}catch(e){$('mvm').textContent=mvt('sel',n)}};
+$('mvv').onclick=async()=>{const box=$('mvt');
+  try{const t=await navigator.clipboard.readText();if(!t.trim().startsWith('OML1:')){$('mvm').textContent=mvt('bad',0);return}box.value=t;$('mvm').textContent=mvt('pasted',0)}
+  catch(e){box.value='';box.focus();$('mvm').textContent=mvt('hold',0)}};
 $('mvi').onclick=()=>{try{const n=importRecord($('mvt').value);$('mvt').value='';cur=null;clearTimeout(autoT);saveLocal();render();$('mvm').textContent=mvt('got',n)}catch(e){$('mvm').textContent=mvt('bad',0)}};
 function renderLog(){
-  {const L=MVT[S.ui];$('mvh').textContent=L.h;$('mvp').textContent=L.p;$('mvc').textContent=L.c;$('mvi').textContent=L.i}
+  {const L=MVT[S.ui];for(const [id,k] of [['mvh','h'],['mvh1','h1'],['mvh2','h2'],['mvc','c'],['mvv','v'],['mvi','i']])$(id).textContent=L[k];$('mvt').placeholder=L.ph}
   const th=T[S.ui].th;
   const q=$('q').value.trim().toLowerCase(),f=$('f').value,o=$('o').value;
   let rows=Object.values(S.log).filter(e=>e.done&&(!f||e.l===f)&&(!q||e.w.includes(q)||M(e.w).toLowerCase().includes(q)));
