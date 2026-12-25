@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Your Vocabulary: Mock Test · 폴란드어 모의고사</title>
 <meta name="description" content="Polish mock tests A1–C2: words, phrases, sentences, cases and listening, linked with your One Missing Letter study record.">
+<link rel="canonical" href="https://doodlebrain.github.io/one-missing-letter/mock-test/">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <style>
 :root{--ink:#1b1417;--bg:#fff;--soft:#f4eded;--red:#dc143c;--ok:#157347;--line:#bbb}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
 main{max-width:520px;margin:0 auto;padding:64px 14px 40px}
-h1{font-size:22px;margin:0 0 10px}h1 small{display:block;font-size:13px;color:#555}
+h1{font-size:22px;margin:0 0 10px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}h1 small{display:block;font-size:13px;color:#555}
 h2{font-size:17px;margin:18px 0 8px}
 button,select{font:inherit;min-height:48px;border-radius:12px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);padding:0 14px;cursor:pointer}
 button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -134,7 +135,7 @@ function home(){
 }
 function ask(){
   const t=test,q=t.qs[t.i];
-  app.innerHTML=`<div class="top"><button data-home>✕ ${tr('그만','Quit')}</button><span>${t.i+1} / ${t.qs.length} · ${sname(q.k)}</span></div><div class="bar"><i style="width:${t.i/t.qs.length*100}%"></i></div>
+  app.innerHTML=`<h1 class="sr">Mock Test</h1><div class="top"><button data-home>✕ ${tr('그만','Quit')}</button><span>${t.i+1} / ${t.qs.length} · ${sname(q.k)}</span></div><div class="bar"><i style="width:${t.i/t.qs.length*100}%"></i></div>
   <p class="note">${q.hint}</p><p class="q">${q.q}</p>${q.say?`<button data-play>🔊 ${tr('다시 듣기','Play again')}</button>`:''}
   <div class="opts">${q.o.map((o,j)=>`<button data-opt="${j}" aria-pressed="${t.pick===j}">${esc(o)}</button>`).join('')}</div>
   <button class="go" data-next${t.pick==null?' disabled style="opacity:.4"':''}>${t.i+1<t.qs.length?tr('다음','Next'):tr('채점하기','Finish')}</button>`;

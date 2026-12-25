@@ -60,4 +60,7 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
   const ok=!bad.length&&!errs.length;console.log(ok?'PASS':'FAIL','mock-test',ok?'':JSON.stringify({bad,errs}));if(!ok)fail++}
  catch(e){fail++;console.log('FAIL mock-test',e.message,errs.join(' | '))}
  srv.close()}
-await b.close();process.exit(fail?1:0)})();
+{const fs=require('fs'),want=fs.readdirSync(root,{withFileTypes:true}).filter(d=>d.isDirectory()&&fs.existsSync(path.join(root,d.name,'index.html'))).map(d=>d.name+'/').concat('').sort();
+  const got=[...fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').matchAll(/<loc>https:\/\/[^/]+\/one-missing-letter\/(.*?)<\/loc>/g)].map(m=>m[1]).sort();
+  const ok=JSON.stringify(want)===JSON.stringify(got);console.log(ok?'PASS':'FAIL','sitemap lists every page',ok?'':JSON.stringify({want,got}));if(!ok)fail++}
+  await b.close();process.exit(fail?1:0)})();

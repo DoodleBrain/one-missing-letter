@@ -25,6 +25,8 @@ const SRS=(()=>{
   const when=(e,l)=>e&&e.due?txt(l)[1].replace('{n}',Math.max(1,Math.round((e.due-day(Date.now()))/864e5))):'';
   return {DAYS,dueAt,isDue,next,choose,tag,when};
 })();
+// a visible keyboard focus ring and less motion for people who ask for it
+(()=>{const st=document.createElement('style');st.textContent=':focus-visible{outline:3px solid #2563eb;outline-offset:2px}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}';document.head.append(st)})();
 // offline support on the website; skipped where this file is inlined (no script address)
 (()=>{const s=document.currentScript&&document.currentScript.src;
   if(s&&'serviceWorker' in navigator&&/^https?:/.test(s))navigator.serviceWorker.register(new URL('sw.js',s)).catch(()=>{});})();
@@ -32,7 +34,7 @@ const SRS=(()=>{
 (()=>{const s=document.currentScript&&document.currentScript.src;if(!s)return;
   const home=new URL('index.html',s);if(location.href.split(/[?#]/)[0].replace(/index\.html$/,'')===home.href.replace(/index\.html$/,''))return;
   addEventListener('DOMContentLoaded',()=>{const a=document.createElement('a');a.id='home';a.href=home.href;
-    const label=()=>{const ko=(document.documentElement.lang||'').startsWith('ko');a.textContent=ko?'⌂ 메인':'⌂ Home';a.setAttribute('aria-label',ko?'메인 화면으로':'Back to the main page')};
+    const label=()=>{const ko=(document.documentElement.lang||'').startsWith('ko');a.innerHTML='<span aria-hidden="true">⌂ </span>'+(ko?'메인':'Home')};
     a.style.cssText='display:block;width:max-content;margin:6px 0 0 10px;padding:6px 14px;border:1px solid #8886;border-radius:999px;font:600 14px system-ui,sans-serif;color:inherit;text-decoration:none';
-    label();new MutationObserver(label).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});document.body.prepend(a)});
+    label();new MutationObserver(label).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});const n=document.createElement('nav');n.setAttribute('aria-label','Home');n.append(a);document.body.prepend(n)});
 })();
