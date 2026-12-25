@@ -13,6 +13,15 @@ for m, x in items:
     if not re.search('[가-힣]', x['ko']) or re.search('[A-Za-z]', x['ko']): bad.append(('ko', k, x['ko']))
     if not x['pl'].strip() or re.search('[가-힣]', x['pl']): bad.append(('pl', k, x['pl']))
     if m != 'w' and (k.count('“') != k.count('”')): bad.append(('quote mark', x['r'], k))
+en = {m: {x['k'] for x in D[m]} for m in 'wps'}
+en['s'] |= {p['k'] for y in D['y'] for p in y['parts']}
+kr = [(m, x) for m in 'wps' for x in D['kr'][m]] + [('s', p) for y in D['kr']['y'] for p in y['parts']]
+for m, x in kr:
+    if any(e not in en[m] for e in x['en'].split(' / ')): bad.append(('kr english', x['r'], x['en']))
+    if x['v'] != web.text(x['r'], cache): bad.append(('kr verse', x['r']))
+    if not re.search('[가-힣]', x['k']) or re.search('[A-Za-z]', x['k']): bad.append(('kr korean', x['k']))
+    if re.search('[가-힣]', x['rom']) or not x['rom']: bad.append(('kr rom', x['k']))
+items += kr
 print(len(items), 'entries checked,', len(bad), 'problems')
 for b in bad: print(*b)
 sys.exit(1 if bad else 0)

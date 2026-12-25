@@ -34,9 +34,16 @@ No text by 20th-21st century popes or cardinals is used.
 All meanings and titles are plain translations written by AI for this app, not from any published Bible
 or prayer book. **Not reviewed by a native speaker.** They may differ from familiar church wording.
 
+## Learning Korean (EN→KO)
+- Target text is the app's own AI-written Korean (the `ko` column), **not a published Korean Bible**; the English
+  shown with it is the WEB quotation. Not reviewed by a native speaker. 157 words (same Korean merged).
+- Play follows One Missing Letter's Korean games: one jamo missing from a syllable.
+- Romanization (`rom.py`) is automatic Revised Romanization with the main sound changes; it matched all
+  181 entries of the repository's `korean/words.tsv`, which does not cover every case.
+
 ## Checks
-- `python3 verify.py`: every entry (321) is compared with the cited verse again; also quote marks and ko/pl fields.
-- `node test.js`: plays all four tabs. In the app, "원문 전체 / Źródła" lists every entry with its full verse.
+- `python3 verify.py`: every entry (638, both directions) is compared with the cited verse again; also quote marks and ko/pl fields.
+- `node test.js`: plays all four tabs in all three language directions. In the app, "원문 전체 / Źródła" lists every entry with its full verse.
 - Not checked: the JSON copy against the eBible.org original; translations by a native speaker.
 - Wrong-letter choices that would spell another word found in the downloaded WEB books are not offered;
   a letter that spells a word outside those books can still appear (the meaning is shown as a hint).

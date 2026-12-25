@@ -2,7 +2,7 @@
 """Builds data.js from the *.tsv / prayers.txt lists. All English verse text comes from the downloaded
 World English Bible; a quotation that is not found word for word stops the build.
 usage: python3 build.py [cache-dir]   (--check: only verify that data.js is up to date)"""
-import json, os, re, sys, web
+import json, os, re, sys, rom, web
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 args = [a for a in sys.argv[1:] if a != '--check']
@@ -50,6 +50,22 @@ for row in rows('prayers.txt'):
 for mode, items in list(data.items()):
     keys = [x['k'] for x in items]
     bad += [f'duplicate in {mode}: {k}' for k in set(keys) if keys.count(k) > 1]
+# kr: the same entries the other way round, for English speakers learning Korean.
+# The Korean is this app's own plain translation (the ko column); the English is the WEB quotation.
+FIX = {'season': '계절', 'well': '우물'}
+
+def korean(mode, items):
+    out = {}
+    for x in items:
+        k = FIX.get(x['k'], x['ko'].split(',')[0].strip() if mode == 'w' else x['ko'])
+        if k in out:
+            out[k]['en'] += ' / ' + x['k']
+        else:
+            out[k] = dict(k=k, en=x['k'], rom=rom.text(k), r=x['r'], v=x['v'])
+    return list(out.values())
+
+data['kr'] = {m: korean(m, data[m]) for m in 'wps'}
+data['kr']['y'] = [dict(k=y['ko'], en=y['k'], parts=korean('s', y['parts'])) for y in data['y']]
 # x[word] = per letter position, other letters that give another Bible word (never offered as wrong choices)
 vocab = set()
 for name in web.BOOKS:
@@ -74,4 +90,4 @@ if '--check' in sys.argv:
 else:
     with open(path, 'w', encoding='utf-8') as f:
         f.write(out)
-print('OK', {m: len(data[m]) for m in 'wpsy'})
+print('OK', {m: len(data[m]) for m in 'wpsy'}, 'Korean', {m: len(data['kr'][m]) for m in 'wpsy'})
