@@ -9,6 +9,9 @@
    Never put personal e-mail addresses in this file. */
 (()=>{
 const site=(document.currentScript&&document.currentScript.dataset.site)||'unknown';
+// link from each language game to the numbers practice for its target language
+const NUMS={'en-ko':'ko','ru-ko':'ko','pl-ko':'ko','fr-ko':'ko','pl-ko-en':'pl','it-en':'it','it-ko':'it','it-pl':'it','es-en':'es','es-ko':'es','el-ko':'el'}[site];
+const numURL=NUMS&&new URL('numbers/',document.currentScript.src).href+'?l='+NUMS+(['es-ko','el-ko','it-ko'].includes(site)?'&ui=ko':'');
 // touch targets of at least 48px on every page; the game card shrinks a little so the choices stay on the first screen
 const base=document.createElement('style');
 base.textContent=`button,select{min-height:48px!important}#home{display:flex!important;align-items:center;min-height:48px}#stage{min-height:min(46vh,460px)!important}.play #stage{min-height:0!important}.play{min-height:calc(100svh - 70px)!important}`;
@@ -85,7 +88,10 @@ $('#voc-f').addEventListener('submit',async e=>{
     $('#voc-m').textContent=L('GitHub 화면이 열렸어요. 거기서 "Submit new issue"를 눌러야 전송돼요.','A GitHub issue page opened. Press "Submit new issue" there to send.');
   }
 });
-return()=>{st.remove();b.remove();d.remove()};
+const n=numURL&&document.createElement('a');
+if(n){n.id='num-b';n.href=numURL;n.textContent='123';n.setAttribute('aria-label',L('숫자 공부','Numbers practice'));
+  n.style.cssText='position:absolute;left:96px;top:6px;z-index:5;min-width:52px;min-height:48px;display:flex;align-items:center;justify-content:center;border:2px solid #8886;border-radius:999px;color:inherit;text-decoration:none;font:700 14px system-ui,sans-serif';document.body.appendChild(n)}
+return()=>{st.remove();b.remove();d.remove();if(n)n.remove()};
 };
 let off=mount();
 addEventListener('oml-ui',()=>{off();off=mount()});

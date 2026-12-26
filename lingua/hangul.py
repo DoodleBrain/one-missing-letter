@@ -96,16 +96,17 @@ def el_word(w):
             p.append('a' if c == 'α' else 'e')
             p.append('ㅍ' if s[i + 2:i + 3] and s[i + 2] in 'πτκφθχσξψ' else 'ㅂ'); i += 2; continue
         cl = s[i:i + 2]
-        if cl in ('μπ', 'ντ', 'γκ', 'γγ'):
+        if cl in ('μπ', 'ντ', 'γκ', 'γγ') and s[i:i + 3] != 'μπτ':  # σύμπτωμα keeps μ + π
             nasal, stop = {'μπ': ('ㅁ', 'ㅂ'), 'ντ': ('ㄴ', 'ㄷ'), 'γκ': ('ㅇ', 'ㄱ'), 'γγ': ('ㅇ', 'ㄱ')}[cl]
             if i: p.append(nasal)
             p.append(stop); i += 2; continue
         if cl == 'γχ': p += ['ㅇ', 'ㅎ']; i += 2; continue
+        if s[i:i + 3] == 'νγκ': i += 1; continue  # πάρκινγκ: ν is absorbed into γκ
         if cl == 'τσ': p.append('ㅊ'); i += 2; continue
         if cl == 'τζ': p.append('ㅈ'); i += 2; continue
         if c == 'σ' and s[i + 1:i + 2] in tuple('βγδμ'): p.append('ㅈ'); i += 1; continue
         if c == 'γ':  # για, γιο, γεια: unaccented i-sound before a vowel is only a glide
-            n = 2 if pair(i + 1) == 'ει' else 1 if s[i + 1:i + 2] == 'ι' and not L[i + 1][1] else 0
+            n = 2 if pair(i + 1) in ('ει', 'οι') and not L[i + 2][1] else 1 if s[i + 1:i + 2] in ('ι', 'η', 'υ') and not L[i + 1][1] else 0
             if n and s[i + 1 + n:i + 2 + n] in tuple('αεηιουω'): p.append('Y'); i += 1 + n; continue
         if c == 'γ' and front(i + 1): p.append('Y')
         elif c == 'ξ': p += ['ㄱ', 'ㅅ']

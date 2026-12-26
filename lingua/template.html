@@ -16,6 +16,7 @@
 /*STYLE*/
 <style>.tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;margin:4px 0}.tabs button{min-height:36px;border:0;border-radius:10px;background:var(--soft);color:inherit;font:600 14px system-ui,sans-serif}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .it.sent{flex-wrap:wrap;gap:.2em .4em;display:flex;justify-content:center}.it .wd{display:inline-flex}.it.sent{font-weight:600}.it.sent b{min-width:0}.it.sent .wd{gap:0}.it.sent b.blank,.it.sent b.later{min-width:.6em}.it b.later{border-bottom:3px dashed currentColor;opacity:.35;min-width:.6em;margin:0 1px}
+.more{width:100%;text-align:left;margin:6px 0}.more h3{font-size:14px;margin:4px 0;opacity:.7}.more button{display:block;width:100%;text-align:left;background:var(--soft);color:inherit;border:0;border-radius:10px;padding:6px 10px;margin:4px 0;font:15px/1.4 system-ui,sans-serif}.more small{display:block;font-size:11px;opacity:.65}.more b{display:block}
 #gram,#pron{text-align:left;font-size:15px}#gram h2,#pron h2{font-size:18px;margin:14px 0 6px}#gram table,#pron table{width:100%;border-collapse:collapse;font-size:14px}#gram td,#gram th,#pron td,#pron th{padding:4px 3px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);text-align:left}#gram[hidden],#pron[hidden],.tabs[hidden],#setb[hidden],#stage[hidden],#foot[hidden],#bar[hidden]{display:none}</style>
 </head>
 <body>
@@ -83,6 +84,7 @@ function textHTML(hole,state){
   return `<div class="it${many?' sent':''}" style="font-size:${fs}px">${words.join('')}</div>`;
 }
 const speak=t=>{try{const u=new SpeechSynthesisUtterance(t);u.lang=L.tts;u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch{}};
+const more=w=>w.x&&w.x.length?`<div class="more"><h3>${L.more}</h3>${w.x.map(([l,t,m])=>`<button type="button"><small>${l}</small><b lang="${L.tts}">${t}</b><span>${m}</span></button>`).join('')}</div>`:'';
 function render(){
   const op=$('opts'),st=$('stage'),pr=!!$('pron').innerHTML.trim(),rm=pr&&S.mode==='r',gm=S.mode==='g'||rm;
   $('modes').innerHTML=(pr?['w','p','s','g','r']:['w','p','s','g']).map(m=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${L.tabs[m]}</button>`).join('');
@@ -96,8 +98,9 @@ function render(){
   const w=cur.w;
   if(cur.fin){
     op.hidden=true;
-    st.innerHTML=`${cur.mode==='w'?`<div class="it big">${full(w)}</div>`:textHTML(-1)}<p class="rom">${w.i?`<span lang="el-fonipa">/${w.i}/</span><br><small>${w.h}</small>`:w.h}</p><p class="mean">${w.m}</p><p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',cur.holes.length)} · ${SRS.when(S.log[w.k])}</p><div class="row"><button class="ghost" id="sp">${L.listen}</button><button class="go" id="b">${L.nextWord}</button></div>`;
-    $('sp').onclick=()=>{clearTimeout(autoT);speak(full(w))};$('b').onclick=pick;return;
+    st.innerHTML=`${cur.mode==='w'?`<div class="it big">${full(w)}</div>`:textHTML(-1)}<p class="rom">${w.i?`<span lang="el-fonipa">/${w.i}/</span><br><small>${w.h}</small>`:w.h}</p><p class="mean">${w.m}</p>${more(w)}<p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',cur.holes.length)} · ${SRS.when(S.log[w.k])}</p><div class="row"><button class="ghost" id="sp">${L.listen}</button><button class="go" id="b">${L.nextWord}</button></div>`;
+    $('sp').onclick=()=>{clearTimeout(autoT);speak(full(w))};$('b').onclick=pick;
+    st.querySelectorAll('.more button').forEach((x,k)=>x.onclick=()=>{clearTimeout(autoT);speak(w.x[k][1])});return;
   }
   const hole=cur.holes[cur.round],c=[...w.k][hole],state=cur.picked==null?'q':(cur.picked===c?'ok':'no');
   st.innerHTML=`${textHTML(hole,state)}<p class="hint">${SRS.isDue(S.log[w.k])?SRS.tag()+' · ':''}${state==='q'?`${cur.round+1} / ${cur.holes.length}`:state==='ok'?L.ok:L.was.replace('{c}',c)}</p>`;

@@ -1,0 +1,699 @@
+# word|example|ko|en|goes-with|ko|en   (every word in es.tsv needs one line)
+agua|Bebo mucha agua.|물을 많이 마셔요.|I drink a lot of water.|agua fría|차가운 물|cold water
+pan|Compro pan fresco.|갓 구운 빵을 사요.|I buy fresh bread.|una barra de pan|바게트 빵 한 개|a loaf of bread
+leche|El niño bebe leche.|아이가 우유를 마셔요.|The child drinks milk.|café con leche|우유 넣은 커피|coffee with milk
+café|Tomo café por la mañana.|아침에 커피를 마셔요.|I have coffee in the morning.|café solo|블랙커피|black coffee
+té|Ella quiere un té.|그녀는 차를 원해요.|She wants a tea.|té verde|녹차|green tea
+vino|Este vino es muy bueno.|이 와인은 아주 좋아요.|This wine is very good.|vino tinto|적포도주|red wine
+carne|No como carne.|저는 고기를 안 먹어요.|I don't eat meat.|carne de cerdo|돼지고기|pork
+pescado|Hoy comemos pescado.|오늘은 생선을 먹어요.|Today we are eating fish.|pescado frito|생선 튀김|fried fish
+arroz|Me gusta el arroz.|저는 밥을 좋아해요.|I like rice.|arroz con pollo|닭고기 밥|chicken with rice
+huevo|Como un huevo cada día.|매일 달걀 하나를 먹어요.|I eat an egg every day.|huevo frito|달걀 프라이|fried egg
+fruta|La fruta está dulce.|과일이 달아요.|The fruit is sweet.|fruta fresca|신선한 과일|fresh fruit
+manzana|Quiero una manzana roja.|빨간 사과 하나 주세요.|I want a red apple.|zumo de manzana|사과 주스|apple juice
+naranja|Esta naranja está rica.|이 오렌지는 맛있어요.|This orange is tasty.|zumo de naranja|오렌지 주스|orange juice
+verdura|Como verdura todos los días.|매일 채소를 먹어요.|I eat vegetables every day.|sopa de verdura|채소 수프|vegetable soup
+queso|El queso está en la mesa.|치즈는 탁자 위에 있어요.|The cheese is on the table.|pan con queso|치즈 곁들인 빵|bread with cheese
+azúcar|No quiero azúcar.|설탕은 필요 없어요.|I don't want sugar.|sin azúcar|무설탕|without sugar
+sal|La sopa necesita sal.|수프에 소금이 필요해요.|The soup needs salt.|sal y pimienta|소금과 후추|salt and pepper
+casa|Mi casa es pequeña.|우리 집은 작아요.|My house is small.|en casa|집에서|at home
+puerta|Abre la puerta, por favor.|문 좀 열어 줘.|Open the door, please.|cerrar la puerta|문을 닫다|to close the door
+ventana|La ventana está abierta.|창문이 열려 있어요.|The window is open.|abrir la ventana|창문을 열다|to open the window
+mesa|El libro está en la mesa.|책은 탁자 위에 있어요.|The book is on the table.|poner la mesa|상을 차리다|to set the table
+silla|Esta silla es cómoda.|이 의자는 편해요.|This chair is comfortable.|sentarse en una silla|의자에 앉다|to sit on a chair
+cama|Estoy en la cama.|침대에 있어요.|I am in bed.|hacer la cama|침대를 정리하다|to make the bed
+cocina|Mi padre está en la cocina.|아버지는 부엌에 계세요.|My father is in the kitchen.|cocina coreana|한국 요리|Korean cuisine
+baño|El baño está allí.|화장실은 저기에 있어요.|The bathroom is over there.|cuarto de baño|욕실|bathroom
+calle|Vivo en esta calle.|이 거리에 살아요.|I live on this street.|en la calle|거리에서|in the street
+ciudad|Seúl es una ciudad grande.|서울은 큰 도시예요.|Seoul is a big city.|el centro de la ciudad|시내 중심|the city centre
+país|Corea es mi país.|한국은 제 나라예요.|Korea is my country.|otro país|다른 나라|another country
+escuela|Los niños van a la escuela.|아이들이 학교에 가요.|The children go to school.|ir a la escuela|학교에 가다|to go to school
+trabajo|Tengo mucho trabajo.|일이 많아요.|I have a lot of work.|ir al trabajo|출근하다|to go to work
+tienda|La tienda abre a las diez.|가게는 10시에 열어요.|The shop opens at ten.|tienda de ropa|옷 가게|clothes shop
+banco|El banco está cerrado.|은행이 닫혔어요.|The bank is closed.|ir al banco|은행에 가다|to go to the bank
+hospital|Mi tío trabaja en un hospital.|삼촌은 병원에서 일해요.|My uncle works in a hospital.|ir al hospital|병원에 가다|to go to hospital
+farmacia|¿Hay una farmacia cerca?|근처에 약국 있어요?|Is there a pharmacy nearby?|farmacia de guardia|당번 약국|duty pharmacy
+estación|La estación está lejos.|역은 멀어요.|The station is far.|estación de tren|기차역|train station
+aeropuerto|Vamos al aeropuerto.|공항에 가요.|We are going to the airport.|en el aeropuerto|공항에서|at the airport
+tren|El tren sale a las nueve.|기차는 9시에 출발해요.|The train leaves at nine.|en tren|기차로|by train
+coche|Tenemos un coche nuevo.|새 차가 있어요.|We have a new car.|en coche|차로|by car
+autobús|Espero el autobús.|버스를 기다려요.|I am waiting for the bus.|parada de autobús|버스 정류장|bus stop
+avión|El avión llega tarde.|비행기가 늦게 도착해요.|The plane arrives late.|en avión|비행기로|by plane
+libro|Leo un libro interesante.|재미있는 책을 읽어요.|I am reading an interesting book.|leer un libro|책을 읽다|to read a book
+papel|Necesito papel.|종이가 필요해요.|I need paper.|una hoja de papel|종이 한 장|a sheet of paper
+teléfono|¿Cuál es tu teléfono?|전화번호가 뭐야?|What is your phone number?|hablar por teléfono|전화 통화하다|to talk on the phone
+dinero|No tengo dinero.|돈이 없어요.|I have no money.|ganar dinero|돈을 벌다|to earn money
+llave|No encuentro mi llave.|열쇠를 못 찾겠어요.|I can't find my key.|la llave de casa|집 열쇠|the house key
+ropa|Lavo la ropa.|옷을 빨아요.|I wash the clothes.|ropa nueva|새 옷|new clothes
+zapato|Mi zapato está roto.|신발이 망가졌어요.|My shoe is broken.|un par de zapatos|신발 한 켤레|a pair of shoes
+familia|Mi familia es grande.|우리 가족은 대가족이에요.|My family is big.|en familia|가족끼리|as a family
+padre|Mi padre es médico.|아버지는 의사예요.|My father is a doctor.|mis padres|부모님|my parents
+madre|Mi madre cocina muy bien.|어머니는 요리를 아주 잘하세요.|My mother cooks very well.|el día de la madre|어머니날|Mother's Day
+hijo|Su hijo tiene cinco años.|그분 아들은 다섯 살이에요.|Their son is five.|hijo único|외아들|only son
+hija|Mi hija va a la escuela.|딸은 학교에 다녀요.|My daughter goes to school.|hija mayor|큰딸|eldest daughter
+hermano|Tengo un hermano.|남자 형제가 하나 있어요.|I have a brother.|hermano menor|남동생|younger brother
+hermana|Mi hermana vive en Madrid.|언니는 마드리드에 살아요.|My sister lives in Madrid.|hermana mayor|언니, 누나|older sister
+amigo|Juan es mi amigo.|후안은 제 친구예요.|Juan is my friend.|mejor amigo|가장 친한 친구|best friend
+niño|El niño juega en el parque.|아이가 공원에서 놀아요.|The child plays in the park.|de niño|어렸을 때|as a child
+hombre|Ese hombre es mi profesor.|저 남자는 제 선생님이에요.|That man is my teacher.|hombre de negocios|사업가|businessman
+mujer|La mujer lee un libro.|여자가 책을 읽어요.|The woman is reading a book.|marido y mujer|부부|husband and wife
+nombre|Mi nombre es Ana.|제 이름은 아나예요.|My name is Ana.|nombre y apellido|이름과 성|name and surname
+día|Hoy es un buen día.|오늘은 좋은 날이에요.|Today is a good day.|todos los días|매일|every day
+noche|La noche es larga.|밤이 길어요.|The night is long.|buenas noches|안녕히 주무세요|good night
+mañana|Mañana no trabajo.|내일은 일 안 해요.|I don't work tomorrow.|por la mañana|아침에|in the morning
+tarde|Por la tarde estudio.|오후에 공부해요.|In the afternoon I study.|buenas tardes|안녕하세요 (오후)|good afternoon
+semana|La semana tiene siete días.|일주일은 7일이에요.|A week has seven days.|la semana que viene|다음 주|next week
+mes|Este mes tengo vacaciones.|이번 달에 휴가가 있어요.|I have a holiday this month.|el mes pasado|지난달|last month
+año|El año tiene doce meses.|1년은 12개월이에요.|A year has twelve months.|Feliz año nuevo|새해 복 많이 받으세요|Happy New Year
+hora|¿Qué hora es?|지금 몇 시예요?|What time is it?|media hora|30분|half an hour
+tiempo|No tengo tiempo.|시간이 없어요.|I don't have time.|hace buen tiempo|날씨가 좋다|the weather is good
+sol|El sol brilla.|해가 빛나요.|The sun is shining.|hace sol|날이 맑다|it is sunny
+lluvia|No me gusta la lluvia.|비를 안 좋아해요.|I don't like rain.|bajo la lluvia|비를 맞으며|in the rain
+mar|Nado en el mar.|바다에서 수영해요.|I swim in the sea.|a orillas del mar|바닷가에서|by the sea
+montaña|La montaña es alta.|그 산은 높아요.|The mountain is high.|subir a la montaña|산에 오르다|to climb the mountain
+perro|Mi perro corre mucho.|우리 개는 많이 뛰어요.|My dog runs a lot.|pasear al perro|개를 산책시키다|to walk the dog
+gato|El gato duerme en el sofá.|고양이가 소파에서 자요.|The cat sleeps on the sofa.|gato negro|검은 고양이|black cat
+cabeza|Me duele la cabeza.|머리가 아파요.|I have a headache.|dolor de cabeza|두통|headache
+mano|Tengo las manos frías.|손이 차가워요.|My hands are cold.|lavarse las manos|손을 씻다|to wash one's hands
+ojo|Tiene los ojos azules.|그 사람은 눈이 파래요.|They have blue eyes.|abrir los ojos|눈을 뜨다|to open one's eyes
+boca|Abre la boca.|입을 벌려.|Open your mouth.|boca abajo|엎드려|face down
+corazón|Tiene un gran corazón.|마음이 넓은 사람이에요.|They have a big heart.|de todo corazón|진심으로|with all one's heart
+ser|Soy coreano.|저는 한국인이에요.|I am Korean.|ser feliz|행복하다|to be happy
+estar|Estoy cansado.|피곤해요.|I am tired.|estar en casa|집에 있다|to be at home
+tener|Tengo veinte años.|저는 스무 살이에요.|I am twenty.|tener que + 원형|~해야 하다|to have to
+ir|Voy al mercado.|시장에 가요.|I am going to the market.|ir de compras|장 보러 가다|to go shopping
+venir|¿Vienes mañana?|내일 올래?|Are you coming tomorrow?|venir de Corea|한국에서 오다|to come from Korea
+comer|Comemos a las dos.|2시에 점심을 먹어요.|We eat at two.|para comer|먹을 것|to eat
+beber|¿Qué quieres beber?|뭐 마실래?|What would you like to drink?|beber agua|물을 마시다|to drink water
+dormir|Duermo ocho horas.|8시간 자요.|I sleep eight hours.|irse a dormir|자러 가다|to go to sleep
+hablar|Hablo un poco de español.|스페인어를 조금 해요.|I speak a little Spanish.|hablar con un amigo|친구와 이야기하다|to talk with a friend
+ver|Veo una película.|영화를 봐요.|I am watching a film.|a ver|어디 보자|let's see
+hacer|¿Qué haces?|뭐 해?|What are you doing?|hacer la comida|식사를 준비하다|to make a meal
+querer|Te quiero mucho.|너를 많이 사랑해.|I love you very much.|querer decir|~을 뜻하다|to mean
+vivir|Vivo en Seúl.|서울에 살아요.|I live in Seoul.|vivir solo|혼자 살다|to live alone
+grande|Es una casa grande.|큰 집이에요.|It is a big house.|una ciudad grande|큰 도시|a big city
+pequeño|El perro es pequeño.|그 개는 작아요.|The dog is small.|un pequeño problema|작은 문제|a small problem
+nuevo|Tengo un teléfono nuevo.|새 전화기가 있어요.|I have a new phone.|de nuevo|다시|again
+viejo|Este libro es muy viejo.|이 책은 아주 낡았어요.|This book is very old.|un viejo amigo|오랜 친구|an old friend
+bueno|El café está muy bueno.|커피가 아주 맛있어요.|The coffee is very good.|buenos días|좋은 아침이에요|good morning
+malo|Hoy hace mal tiempo.|오늘은 날씨가 나빠요.|The weather is bad today.|mala suerte|불운|bad luck
+cuchara|Necesito una cuchara.|숟가락이 필요해요.|I need a spoon.|cuchara de madera|나무 숟가락|wooden spoon
+tenedor|El tenedor está sucio.|포크가 더러워요.|The fork is dirty.|cuchillo y tenedor|나이프와 포크|knife and fork
+cuchillo|Este cuchillo no corta.|이 칼은 안 들어요.|This knife doesn't cut.|cuchillo de cocina|식칼|kitchen knife
+plato|El plato está limpio.|접시가 깨끗해요.|The plate is clean.|lavar los platos|설거지하다|to wash the dishes
+vaso|Quiero un vaso de agua.|물 한 잔 주세요.|I want a glass of water.|un vaso de leche|우유 한 잔|a glass of milk
+taza|La taza está caliente.|잔이 뜨거워요.|The cup is hot.|una taza de té|차 한 잔|a cup of tea
+botella|Compro una botella de agua.|물 한 병을 사요.|I buy a bottle of water.|una botella de vino|와인 한 병|a bottle of wine
+sopa|La sopa está muy caliente.|수프가 아주 뜨거워요.|The soup is very hot.|sopa de pollo|닭고기 수프|chicken soup
+ensalada|Preparo una ensalada.|샐러드를 만들어요.|I am making a salad.|ensalada de fruta|과일 샐러드|fruit salad
+pollo|El pollo está rico.|닭고기가 맛있어요.|The chicken is tasty.|pollo asado|구운 닭|roast chicken
+patata|Pelo las patatas.|감자 껍질을 벗겨요.|I peel the potatoes.|patatas fritas|감자튀김|chips
+tomate|El tomate es rojo.|토마토는 빨개요.|The tomato is red.|salsa de tomate|토마토소스|tomato sauce
+cebolla|Corto la cebolla.|양파를 썰어요.|I chop the onion.|sopa de cebolla|양파 수프|onion soup
+plátano|El mono come un plátano.|원숭이가 바나나를 먹어요.|The monkey eats a banana.|un plátano maduro|익은 바나나|a ripe banana
+uva|Las uvas son dulces.|포도가 달아요.|The grapes are sweet.|las doce uvas|새해의 열두 포도알|the twelve New Year grapes
+fresa|Me gustan las fresas.|딸기를 좋아해요.|I like strawberries.|helado de fresa|딸기 아이스크림|strawberry ice cream
+limón|El limón es ácido.|레몬은 셔요.|Lemon is sour.|zumo de limón|레몬 주스|lemon juice
+mantequilla|Pongo mantequilla en el pan.|빵에 버터를 발라요.|I put butter on the bread.|pan con mantequilla|버터 바른 빵|bread and butter
+aceite|El aceite está en la cocina.|기름은 부엌에 있어요.|The oil is in the kitchen.|aceite de oliva|올리브유|olive oil
+zumo|Bebo zumo por la mañana.|아침에 주스를 마셔요.|I drink juice in the morning.|zumo natural|생과일 주스|fresh juice
+habitación|Mi habitación es blanca.|제 방은 하얘요.|My room is white.|habitación doble|2인실|double room
+jardín|Hay flores en el jardín.|정원에 꽃이 있어요.|There are flowers in the garden.|jardín de infancia|유치원|kindergarten
+sofá|Leo en el sofá.|소파에서 책을 읽어요.|I read on the sofa.|sofá cama|소파 침대|sofa bed
+espejo|Me miro en el espejo.|거울을 봐요.|I look at myself in the mirror.|delante del espejo|거울 앞에서|in front of the mirror
+lámpara|La lámpara está encendida.|전등이 켜져 있어요.|The lamp is on.|apagar la lámpara|전등을 끄다|to turn off the lamp
+reloj|Mi reloj va mal.|제 시계가 안 맞아요.|My watch is wrong.|reloj de pared|벽시계|wall clock
+bolso|La llave está en el bolso.|열쇠는 가방 안에 있어요.|The key is in the bag.|bolso de mano|손가방|handbag
+camisa|Llevo una camisa blanca.|흰 셔츠를 입고 있어요.|I am wearing a white shirt.|camisa de manga corta|반팔 셔츠|short-sleeved shirt
+pantalón|Este pantalón es largo.|이 바지는 길어요.|These trousers are long.|pantalón corto|반바지|shorts
+vestido|Lleva un vestido azul.|파란 원피스를 입고 있어요.|She is wearing a blue dress.|vestido de novia|웨딩드레스|wedding dress
+abrigo|Ponte el abrigo.|외투 입어.|Put your coat on.|abrigo de invierno|겨울 외투|winter coat
+sombrero|Él lleva un sombrero.|그는 모자를 쓰고 있어요.|He is wearing a hat.|sombrero de paja|밀짚모자|straw hat
+abuelo|Mi abuelo tiene ochenta años.|할아버지는 여든 살이세요.|My grandfather is eighty.|los abuelos|조부모님|grandparents
+abuela|Visito a mi abuela.|할머니를 뵈러 가요.|I visit my grandmother.|la casa de la abuela|할머니 댁|grandma's house
+médico|El médico es muy amable.|의사 선생님이 아주 친절해요.|The doctor is very kind.|ir al médico|병원에 가다|to see the doctor
+profesor|El profesor habla despacio.|선생님이 천천히 말해요.|The teacher speaks slowly.|profesor de español|스페인어 선생님|Spanish teacher
+estudiante|Soy estudiante.|저는 학생이에요.|I am a student.|estudiante de medicina|의대생|medical student
+parque|Paseo por el parque.|공원을 산책해요.|I walk in the park.|parque infantil|놀이터|playground
+museo|El museo cierra los lunes.|박물관은 월요일에 닫아요.|The museum closes on Mondays.|visitar un museo|박물관을 방문하다|to visit a museum
+iglesia|La iglesia es muy antigua.|그 성당은 아주 오래됐어요.|The church is very old.|ir a la iglesia|교회에 가다|to go to church
+hotel|El hotel está en el centro.|호텔은 시내에 있어요.|The hotel is in the centre.|reservar un hotel|호텔을 예약하다|to book a hotel
+restaurante|Cenamos en un restaurante.|식당에서 저녁을 먹어요.|We have dinner at a restaurant.|restaurante coreano|한식당|Korean restaurant
+playa|Vamos a la playa en verano.|여름에 해변에 가요.|We go to the beach in summer.|toalla de playa|비치 타월|beach towel
+río|El río es muy largo.|그 강은 아주 길어요.|The river is very long.|a orillas del río|강가에서|by the river
+árbol|Hay un árbol delante de casa.|집 앞에 나무가 있어요.|There is a tree in front of the house.|árbol de Navidad|크리스마스트리|Christmas tree
+flor|Esta flor huele bien.|이 꽃은 향이 좋아요.|This flower smells nice.|un ramo de flores|꽃다발|a bunch of flowers
+cielo|El cielo está azul.|하늘이 파래요.|The sky is blue.|cielo despejado|맑은 하늘|clear sky
+nieve|La nieve es blanca.|눈은 하얘요.|Snow is white.|muñeco de nieve|눈사람|snowman
+viento|Hoy hay mucho viento.|오늘 바람이 많이 불어요.|It is very windy today.|hace viento|바람이 불다|it is windy
+pájaro|El pájaro canta.|새가 노래해요.|The bird sings.|nido de pájaro|새 둥지|bird's nest
+cuello|Me duele el cuello.|목이 아파요.|My neck hurts.|cuello de camisa|셔츠 깃|shirt collar
+pierna|Se rompió una pierna.|다리가 부러졌어요.|They broke a leg.|cruzar las piernas|다리를 꼬다|to cross one's legs
+brazo|Me duele el brazo.|팔이 아파요.|My arm hurts.|con los brazos abiertos|두 팔 벌려|with open arms
+pie|Voy a pie.|걸어서 가요.|I go on foot.|de pie|서서|standing
+dedo|Me corté el dedo.|손가락을 베였어요.|I cut my finger.|dedo del pie|발가락|toe
+diente|Me lavo los dientes.|이를 닦아요.|I brush my teeth.|cepillo de dientes|칫솔|toothbrush
+nariz|Tengo la nariz roja.|코가 빨개요.|My nose is red.|sonarse la nariz|코를 풀다|to blow one's nose
+oreja|El conejo tiene orejas largas.|토끼는 귀가 길어요.|The rabbit has long ears.|de oreja a oreja|입이 귀에 걸리게|from ear to ear
+pelo|Tiene el pelo negro.|머리가 검은색이에요.|They have black hair.|cortarse el pelo|머리를 자르다|to get a haircut
+espalda|Me duele la espalda.|등이 아파요.|My back hurts.|de espaldas|등을 돌리고|with one's back turned
+estómago|Tengo el estómago vacío.|속이 비었어요.|My stomach is empty.|dolor de estómago|복통|stomach ache
+enfermo|Mi hijo está enfermo.|아들이 아파요.|My son is ill.|ponerse enfermo|병이 나다|to fall ill
+sano|Quiero llevar una vida sana.|건강하게 살고 싶어요.|I want to live healthily.|sano y salvo|무사히|safe and sound
+medicina|Tomo la medicina después de comer.|식후에 약을 먹어요.|I take the medicine after eating.|estudiar medicina|의학을 공부하다|to study medicine
+dolor|Tengo un dolor fuerte.|통증이 심해요.|I have a strong pain.|dolor de muelas|치통|toothache
+fiebre|El niño tiene fiebre.|아이가 열이 있어요.|The child has a fever.|fiebre alta|고열|high fever
+rojo|El coche es rojo.|그 차는 빨간색이에요.|The car is red.|ponerse rojo|얼굴이 빨개지다|to blush
+azul|El mar es azul.|바다는 파래요.|The sea is blue.|azul claro|연파랑|light blue
+verde|El árbol es verde.|나무는 초록색이에요.|The tree is green.|té verde|녹차|green tea
+amarillo|El limón es amarillo.|레몬은 노래요.|The lemon is yellow.|páginas amarillas|업종별 전화번호부|yellow pages
+blanco|La leche es blanca.|우유는 하얘요.|Milk is white.|vino blanco|백포도주|white wine
+negro|Mi gato es negro.|우리 고양이는 검은색이에요.|My cat is black.|en blanco y negro|흑백으로|in black and white
+gris|El cielo está gris.|하늘이 흐려요.|The sky is grey.|gris oscuro|진회색|dark grey
+marrón|Llevo zapatos marrones.|갈색 신발을 신었어요.|I am wearing brown shoes.|ojos marrones|갈색 눈|brown eyes
+lunes|El lunes empiezo a trabajar.|월요일에 일을 시작해요.|On Monday I start work.|los lunes|월요일마다|on Mondays
+martes|El martes tengo clase.|화요일에 수업이 있어요.|I have class on Tuesday.|martes y trece|13일의 화요일 (불길한 날)|Tuesday the 13th
+miércoles|Nos vemos el miércoles.|수요일에 봐.|See you on Wednesday.|el miércoles que viene|다음 수요일|next Wednesday
+jueves|El jueves voy al médico.|목요일에 병원에 가요.|On Thursday I see the doctor.|el jueves pasado|지난 목요일|last Thursday
+viernes|Hoy es viernes.|오늘은 금요일이에요.|Today is Friday.|el viernes por la noche|금요일 밤|Friday night
+sábado|El sábado no trabajo.|토요일에는 일 안 해요.|I don't work on Saturday.|el sábado por la tarde|토요일 오후|Saturday afternoon
+domingo|El domingo descanso.|일요일에는 쉬어요.|On Sunday I rest.|los domingos|일요일마다|on Sundays
+primavera|En primavera hay flores.|봄에는 꽃이 피어요.|There are flowers in spring.|rollito de primavera|춘권|spring roll
+verano|En verano hace calor.|여름은 더워요.|It is hot in summer.|vacaciones de verano|여름휴가|summer holidays
+otoño|En otoño caen las hojas.|가을에는 낙엽이 져요.|Leaves fall in autumn.|a principios de otoño|초가을에|in early autumn
+invierno|En invierno hace frío.|겨울은 추워요.|It is cold in winter.|ropa de invierno|겨울옷|winter clothes
+plaza|Nos vemos en la plaza.|광장에서 만나.|See you in the square.|plaza mayor|중앙 광장|main square
+puente|Cruzamos el puente.|다리를 건너요.|We cross the bridge.|hacer puente|징검다리 휴일을 쉬다|to take a long weekend
+mercado|Compro fruta en el mercado.|시장에서 과일을 사요.|I buy fruit at the market.|mercado de Navidad|크리스마스 시장|Christmas market
+supermercado|El supermercado está cerca.|슈퍼마켓은 가까워요.|The supermarket is near.|ir al supermercado|슈퍼에 가다|to go to the supermarket
+panadería|Hay una panadería en mi calle.|우리 거리에 빵집이 있어요.|There is a bakery on my street.|panadería y pastelería|제과제빵점|bakery and cake shop
+oficina|Trabajo en una oficina.|사무실에서 일해요.|I work in an office.|oficina de correos|우체국|post office
+cine|Vamos al cine esta noche.|오늘 밤 영화 보러 가요.|We are going to the cinema tonight.|cine coreano|한국 영화|Korean cinema
+teatro|Voy al teatro con mi madre.|어머니와 극장에 가요.|I go to the theatre with my mother.|obra de teatro|연극|play
+biblioteca|Estudio en la biblioteca.|도서관에서 공부해요.|I study in the library.|carné de biblioteca|도서 대출증|library card
+uno|Solo quiero uno.|하나만 주세요.|I only want one.|uno por uno|하나씩|one by one
+dos|Tengo dos hermanos.|형제가 둘 있어요.|I have two brothers.|los dos|둘 다|both
+tres|Son las tres.|3시예요.|It is three o'clock.|tres veces|세 번|three times
+cuatro|La mesa tiene cuatro sillas.|탁자에 의자가 넷 있어요.|The table has four chairs.|cuatro estaciones|사계절|four seasons
+cinco|Trabajo cinco días.|닷새 일해요.|I work five days.|cinco minutos|5분|five minutes
+diez|El niño tiene diez años.|아이는 열 살이에요.|The child is ten.|de diez|최고의|top marks
+leer|Leo el periódico.|신문을 읽어요.|I read the newspaper.|leer en voz alta|소리 내어 읽다|to read aloud
+escribir|Escribo una carta.|편지를 써요.|I am writing a letter.|escribir a mano|손으로 쓰다|to write by hand
+comprar|Quiero comprar pan.|빵을 사고 싶어요.|I want to buy bread.|ir a comprar|사러 가다|to go and buy
+abrir|Abro la ventana.|창문을 열어요.|I open the window.|abrir una cuenta|계좌를 만들다|to open an account
+cerrar|Cierran a las ocho.|8시에 닫아요.|They close at eight.|cerrar con llave|열쇠로 잠그다|to lock
+trabajar|Trabajo en un banco.|은행에서 일해요.|I work in a bank.|trabajar en casa|집에서 일하다|to work from home
+estudiar|Estudio español.|스페인어를 공부해요.|I study Spanish.|estudiar para un examen|시험공부를 하다|to study for an exam
+caminar|Camino por el parque.|공원을 걸어요.|I walk in the park.|caminar despacio|천천히 걷다|to walk slowly
+correr|Corro cada mañana.|매일 아침 달려요.|I run every morning.|salir a correr|조깅하러 나가다|to go for a run
+cocinar|Mi padre cocina hoy.|오늘은 아버지가 요리해요.|My father is cooking today.|aprender a cocinar|요리를 배우다|to learn to cook
+escuchar|Escucho la radio.|라디오를 들어요.|I listen to the radio.|escuchar música|음악을 듣다|to listen to music
+mirar|Miro el mapa.|지도를 봐요.|I look at the map.|mirar por la ventana|창밖을 보다|to look out of the window
+jugar|Los niños juegan.|아이들이 놀아요.|The children are playing.|jugar al fútbol|축구를 하다|to play football
+saber|No sé.|몰라요.|I don't know.|saber nadar|수영할 줄 알다|to know how to swim
+poder|¿Puedo entrar?|들어가도 돼요?|May I come in?|poder + 원형|~할 수 있다|can do
+largo|El viaje es largo.|여행이 길어요.|The journey is long.|a lo largo del río|강을 따라|along the river
+corto|Tiene el pelo corto.|머리가 짧아요.|They have short hair.|a corto plazo|단기적으로|in the short term
+alto|Mi hermano es alto.|남동생은 키가 커요.|My brother is tall.|en voz alta|큰 소리로|out loud
+bajo|La mesa es baja.|탁자가 낮아요.|The table is low.|en voz baja|작은 소리로|in a low voice
+caliente|El té está caliente.|차가 뜨거워요.|The tea is hot.|agua caliente|뜨거운 물|hot water
+frío|El agua está fría.|물이 차가워요.|The water is cold.|hace frío|날씨가 춥다|it is cold
+fácil|El examen es fácil.|시험이 쉬워요.|The exam is easy.|fácil de hacer|하기 쉬운|easy to do
+difícil|El chino es difícil.|중국어는 어려워요.|Chinese is difficult.|difícil de entender|이해하기 어려운|hard to understand
+bonito|¡Qué vestido tan bonito!|원피스가 정말 예쁘다!|What a pretty dress!|una ciudad bonita|아름다운 도시|a pretty city
+feo|El edificio es feo.|그 건물은 흉해요.|The building is ugly.|patito feo|미운 오리 새끼|ugly duckling
+feliz|Estoy muy feliz.|아주 행복해요.|I am very happy.|Feliz cumpleaños|생일 축하해요|Happy birthday
+triste|¿Por qué estás triste?|왜 슬퍼?|Why are you sad?|una historia triste|슬픈 이야기|a sad story
+caro|Este hotel es caro.|이 호텔은 비싸요.|This hotel is expensive.|demasiado caro|너무 비싼|too expensive
+barato|La fruta es barata aquí.|여기는 과일이 싸요.|Fruit is cheap here.|un billete barato|싼 표|a cheap ticket
+limpio|La habitación está limpia.|방이 깨끗해요.|The room is clean.|ropa limpia|깨끗한 옷|clean clothes
+sucio|Mis zapatos están sucios.|신발이 더러워요.|My shoes are dirty.|ropa sucia|빨랫감|dirty laundry
+tío|Mi tío vive en México.|삼촌은 멕시코에 살아요.|My uncle lives in Mexico.|mis tíos|삼촌과 숙모|my uncle and aunt
+tía|Visito a mi tía.|이모를 뵈러 가요.|I visit my aunt.|la casa de mi tía|이모 댁|my aunt's house
+primo|Mi primo es estudiante.|사촌은 학생이에요.|My cousin is a student.|primo hermano|친사촌|first cousin
+vecino|Mi vecino es muy amable.|이웃이 아주 친절해요.|My neighbour is very kind.|el país vecino|이웃 나라|the neighbouring country
+clase|Tengo clase a las nueve.|9시에 수업이 있어요.|I have class at nine.|clase de español|스페인어 수업|Spanish class
+lápiz|¿Tienes un lápiz?|연필 있어?|Do you have a pencil?|lápiz de color|색연필|coloured pencil
+mochila|El libro está en la mochila.|책은 배낭에 있어요.|The book is in the backpack.|mochila escolar|책가방|school bag
+ordenador|Trabajo con el ordenador.|컴퓨터로 일해요.|I work on the computer.|ordenador portátil|노트북|laptop
+película|La película es buena.|영화가 좋아요.|The film is good.|ver una película|영화를 보다|to watch a film
+música|Me gusta la música.|음악을 좋아해요.|I like music.|música clásica|클래식 음악|classical music
+fiesta|La fiesta es el sábado.|파티는 토요일이에요.|The party is on Saturday.|fiesta de cumpleaños|생일 파티|birthday party
+regalo|Este regalo es para ti.|이 선물은 네 거야.|This present is for you.|hacer un regalo|선물하다|to give a present
+carta|Recibo una carta.|편지를 받아요.|I receive a letter.|la carta, por favor|메뉴판 주세요|the menu, please
+foto|Es una foto de mi familia.|우리 가족 사진이에요.|It is a photo of my family.|hacer una foto|사진을 찍다|to take a photo
+cumpleaños|Hoy es mi cumpleaños.|오늘은 제 생일이에요.|Today is my birthday.|tarta de cumpleaños|생일 케이크|birthday cake
+viaje|El viaje dura dos horas.|가는 데 두 시간 걸려요.|The trip takes two hours.|¡Buen viaje!|좋은 여행 되세요|Have a good trip
+maleta|Mi maleta es azul.|제 여행 가방은 파란색이에요.|My suitcase is blue.|hacer la maleta|짐을 싸다|to pack
+mapa|Necesito un mapa de la ciudad.|시내 지도가 필요해요.|I need a map of the city.|mapa del metro|지하철 노선도|metro map
+billete|Quiero un billete de tren.|기차표 한 장 주세요.|I want a train ticket.|billete de ida y vuelta|왕복표|return ticket
+hoy|Hoy es lunes.|오늘은 월요일이에요.|Today is Monday.|hoy en día|요즘|nowadays
+ayer|Ayer llovió.|어제 비가 왔어요.|It rained yesterday.|ayer por la noche|어젯밤|last night
+aduana|Pasamos por la aduana.|세관을 통과해요.|We go through customs.|control de aduana|세관 검사|customs check
+equipaje|Mi equipaje es pequeño.|제 짐은 작아요.|My luggage is small.|equipaje de mano|기내 수하물|hand luggage
+pasaporte|¿Me enseña su pasaporte?|여권 좀 보여 주시겠어요?|May I see your passport?|renovar el pasaporte|여권을 갱신하다|to renew a passport
+reserva|Tengo una reserva.|예약했어요.|I have a booking.|hacer una reserva|예약하다|to make a booking
+recepción|Pregunte en la recepción.|프런트에 물어보세요.|Ask at reception.|la recepción del hotel|호텔 프런트|hotel reception
+llegada|La llegada es a las seis.|도착은 6시예요.|Arrival is at six.|hora de llegada|도착 시각|arrival time
+salida|¿Dónde está la salida?|출구가 어디예요?|Where is the exit?|salida de emergencia|비상구|emergency exit
+esquina|La tienda está en la esquina.|가게는 모퉁이에 있어요.|The shop is on the corner.|a la vuelta de la esquina|바로 근처에|just around the corner
+semáforo|Gire en el semáforo.|신호등에서 도세요.|Turn at the traffic light.|semáforo en rojo|빨간불|red light
+acera|Camina por la acera.|인도로 걸어.|Walk on the pavement.|en la acera|인도에서|on the pavement
+empleo|Busco empleo.|일자리를 찾고 있어요.|I am looking for a job.|oferta de empleo|구인 공고|job offer
+sueldo|El sueldo es bajo.|월급이 적어요.|The salary is low.|subida de sueldo|급여 인상|pay rise
+jefe|Mi jefe está ocupado.|상사는 바빠요.|My boss is busy.|jefe de cocina|주방장|head chef
+reunión|Tengo una reunión a las diez.|10시에 회의가 있어요.|I have a meeting at ten.|sala de reuniones|회의실|meeting room
+empresa|Trabajo en una empresa coreana.|한국 회사에서 일해요.|I work for a Korean company.|una empresa pequeña|작은 회사|a small company
+compañero|Mi compañero es amable.|동료가 친절해요.|My colleague is kind.|compañero de clase|반 친구|classmate
+salud|La salud es importante.|건강은 중요해요.|Health is important.|¡Salud!|건배|cheers
+receta|Necesito una receta.|처방전이 필요해요.|I need a prescription.|receta de cocina|요리법|cooking recipe
+pastilla|Tomo una pastilla.|알약 하나를 먹어요.|I take a pill.|pastilla para dormir|수면제|sleeping pill
+herida|La herida no es grave.|상처는 심하지 않아요.|The wound is not serious.|curar una herida|상처를 치료하다|to treat a wound
+resfriado|Tengo un resfriado.|감기에 걸렸어요.|I have a cold.|coger un resfriado|감기에 걸리다|to catch a cold
+tos|Tengo mucha tos.|기침이 심해요.|I have a bad cough.|jarabe para la tos|기침 시럽|cough syrup
+cuenta|La cuenta, por favor.|계산서 주세요.|The bill, please.|cuenta bancaria|은행 계좌|bank account
+propina|Dejamos una propina.|팁을 남겨요.|We leave a tip.|dar propina|팁을 주다|to give a tip
+precio|El precio es muy alto.|가격이 너무 높아요.|The price is very high.|precio fijo|정가|fixed price
+rebaja|Hay rebajas en enero.|1월에 세일이 있어요.|There are sales in January.|de rebajas|세일 중|on sale
+talla|¿Qué talla usa?|치수가 어떻게 되세요?|What size do you take?|talla grande|큰 치수|large size
+probador|¿Dónde está el probador?|탈의실이 어디예요?|Where is the fitting room?|en el probador|탈의실에서|in the fitting room
+viajar|Me gusta viajar.|여행을 좋아해요.|I like travelling.|viajar en tren|기차로 여행하다|to travel by train
+reservar|Quiero reservar una mesa.|자리를 예약하고 싶어요.|I want to book a table.|reservar un billete|표를 예약하다|to book a ticket
+pagar|¿Puedo pagar con tarjeta?|카드로 계산할 수 있어요?|Can I pay by card?|pagar en efectivo|현금으로 내다|to pay in cash
+ganar|Quiero ganar el partido.|경기에서 이기고 싶어요.|I want to win the match.|ganar tiempo|시간을 벌다|to gain time
+perder|No quiero perder el tren.|기차를 놓치고 싶지 않아요.|I don't want to miss the train.|perder el tiempo|시간을 낭비하다|to waste time
+encontrar|No encuentro mi bolso.|가방을 못 찾겠어요.|I can't find my bag.|encontrar trabajo|일자리를 구하다|to find a job
+buscar|Busco la estación.|역을 찾고 있어요.|I am looking for the station.|ir a buscar|데리러 가다|to go and get
+pedir|Voy a pedir una sopa.|수프를 주문할게요.|I am going to order a soup.|pedir ayuda|도움을 청하다|to ask for help
+volver|Vuelvo a las cinco.|5시에 돌아와요.|I will be back at five.|volver a casa|집에 돌아가다|to go back home
+salir|Salgo de casa a las ocho.|8시에 집을 나서요.|I leave home at eight.|salir con amigos|친구들과 놀러 나가다|to go out with friends
+llegar|Llego tarde.|늦게 도착해요.|I am arriving late.|llegar a tiempo|제시간에 도착하다|to arrive on time
+empezar|La clase empieza a las nueve.|수업은 9시에 시작해요.|The class begins at nine.|empezar de nuevo|다시 시작하다|to start again
+ocupado|Hoy estoy ocupado.|오늘은 바빠요.|I am busy today.|la línea está ocupada|통화 중이다|the line is busy
+libre|¿Está libre esta silla?|이 자리 비었어요?|Is this chair free?|tiempo libre|여가 시간|free time
+cansado|Estoy muy cansado.|너무 피곤해요.|I am very tired.|cansado de esperar|기다리기에 지친|tired of waiting
+peligroso|Es un camino peligroso.|위험한 길이에요.|It is a dangerous road.|un perro peligroso|위험한 개|a dangerous dog
+seguro|¿Estás seguro?|확실해?|Are you sure?|un lugar seguro|안전한 곳|a safe place
+tranquilo|Es un barrio tranquilo.|조용한 동네예요.|It is a quiet neighbourhood.|¡Tranquilo!|진정해|take it easy
+ruidoso|La calle es muy ruidosa.|거리가 아주 시끄러워요.|The street is very noisy.|un vecino ruidoso|시끄러운 이웃|a noisy neighbour
+lleno|El autobús está lleno.|버스가 꽉 찼어요.|The bus is full.|lleno de gente|사람으로 가득한|full of people
+nevera|La leche está en la nevera.|우유는 냉장고에 있어요.|The milk is in the fridge.|meter en la nevera|냉장고에 넣다|to put in the fridge
+horno|El pan está en el horno.|빵이 오븐에 있어요.|The bread is in the oven.|al horno|오븐에 구운|baked
+lavadora|La lavadora no funciona.|세탁기가 고장 났어요.|The washing machine doesn't work.|poner la lavadora|세탁기를 돌리다|to do the washing
+sartén|Caliento la sartén.|프라이팬을 달궈요.|I heat the pan.|en la sartén|프라이팬에|in the pan
+olla|La sopa está en la olla.|수프는 냄비에 있어요.|The soup is in the pot.|una olla grande|큰 냄비|a big pot
+escalera|Subo por la escalera.|계단으로 올라가요.|I go up the stairs.|escalera mecánica|에스컬레이터|escalator
+ascensor|El ascensor no funciona.|엘리베이터가 고장 났어요.|The lift is out of order.|en el ascensor|엘리베이터에서|in the lift
+techo|El techo es muy alto.|천장이 아주 높아요.|The ceiling is very high.|sin techo|노숙인|homeless
+suelo|El suelo está mojado.|바닥이 젖었어요.|The floor is wet.|en el suelo|바닥에|on the floor
+pared|Hay un mapa en la pared.|벽에 지도가 있어요.|There is a map on the wall.|pintar la pared|벽을 칠하다|to paint the wall
+alquiler|El alquiler es caro.|집세가 비싸요.|The rent is expensive.|coche de alquiler|렌터카|hire car
+barrio|Mi barrio es tranquilo.|우리 동네는 조용해요.|My neighbourhood is quiet.|en mi barrio|우리 동네에|in my neighbourhood
+pueblo|Mis abuelos viven en un pueblo.|조부모님은 마을에 사세요.|My grandparents live in a village.|un pueblo pequeño|작은 마을|a small village
+bosque|Caminamos por el bosque.|숲길을 걸어요.|We walk in the forest.|en el bosque|숲에서|in the forest
+lago|Hay un lago cerca.|근처에 호수가 있어요.|There is a lake nearby.|a orillas del lago|호숫가에서|by the lake
+isla|Jeju es una isla bonita.|제주는 아름다운 섬이에요.|Jeju is a pretty island.|en una isla|섬에서|on an island
+campo|Me gusta el campo.|시골을 좋아해요.|I like the countryside.|campo de fútbol|축구장|football pitch
+piedra|La casa es de piedra.|그 집은 돌로 지었어요.|The house is made of stone.|puente de piedra|돌다리|stone bridge
+arena|La arena está caliente.|모래가 뜨거워요.|The sand is hot.|castillo de arena|모래성|sandcastle
+nube|Hay una nube blanca.|흰 구름이 있어요.|There is a white cloud.|en las nubes|딴생각에 빠진|daydreaming
+tormenta|Viene una tormenta.|폭풍이 오고 있어요.|A storm is coming.|tormenta de nieve|눈보라|snowstorm
+niebla|Hoy hay niebla.|오늘은 안개가 꼈어요.|It is foggy today.|niebla espesa|짙은 안개|thick fog
+calor|Hace mucho calor.|너무 더워요.|It is very hot.|tener calor|덥다|to feel hot
+correo|Te mando un correo.|메일 보낼게.|I'll send you an email.|correo electrónico|이메일|email
+mensaje|Tienes un mensaje.|메시지가 왔어.|You have a message.|dejar un mensaje|메시지를 남기다|to leave a message
+contraseña|He olvidado la contraseña.|비밀번호를 잊었어요.|I have forgotten the password.|cambiar la contraseña|비밀번호를 바꾸다|to change the password
+pantalla|La pantalla es pequeña.|화면이 작아요.|The screen is small.|pantalla táctil|터치스크린|touch screen
+cargador|¿Tienes un cargador?|충전기 있어?|Do you have a charger?|cargador del móvil|휴대폰 충전기|phone charger
+noticia|Tengo una buena noticia.|좋은 소식이 있어요.|I have good news.|ver las noticias|뉴스를 보다|to watch the news
+periódico|Mi abuelo lee el periódico.|할아버지는 신문을 읽으세요.|My grandfather reads the newspaper.|en el periódico|신문에|in the newspaper
+idioma|Hablo dos idiomas.|두 가지 언어를 해요.|I speak two languages.|aprender un idioma|언어를 배우다|to learn a language
+pregunta|Tengo una pregunta.|질문이 있어요.|I have a question.|hacer una pregunta|질문하다|to ask a question
+respuesta|No sé la respuesta.|답을 몰라요.|I don't know the answer.|respuesta correcta|정답|right answer
+examen|Mañana tengo un examen.|내일 시험이 있어요.|I have an exam tomorrow.|aprobar un examen|시험에 합격하다|to pass an exam
+deberes|Hago los deberes.|숙제를 해요.|I do my homework.|poner deberes|숙제를 내다|to set homework
+error|Es un error pequeño.|작은 실수예요.|It is a small mistake.|cometer un error|실수하다|to make a mistake
+limpiar|Limpio la casa el sábado.|토요일에 집을 청소해요.|I clean the house on Saturday.|limpiar la mesa|탁자를 닦다|to wipe the table
+lavar|Lavo los platos.|설거지를 해요.|I wash the dishes.|lavar la ropa|빨래하다|to do the laundry
+preguntar|Quiero preguntar algo.|뭐 좀 물어보고 싶어요.|I want to ask something.|preguntar por|~의 안부를 묻다|to ask after
+contestar|No contesta el teléfono.|전화를 안 받아요.|They don't answer the phone.|contestar a una pregunta|질문에 답하다|to answer a question
+recordar|No recuerdo su nombre.|그 이름이 기억 안 나요.|I don't remember the name.|te recuerdo que|다시 말하지만|I remind you that
+olvidar|No quiero olvidar esto.|이건 잊고 싶지 않아요.|I don't want to forget this.|olvidar las llaves|열쇠를 깜빡하다|to forget the keys
+enviar|Envío una foto.|사진을 보내요.|I send a photo.|enviar un mensaje|메시지를 보내다|to send a message
+aprender|Aprendo español.|스페인어를 배워요.|I am learning Spanish.|aprender de memoria|외우다|to learn by heart
+enseñar|Ella enseña inglés.|그녀는 영어를 가르쳐요.|She teaches English.|enseñar una foto|사진을 보여 주다|to show a photo
+siempre|Siempre tomo café.|항상 커피를 마셔요.|I always have coffee.|como siempre|늘 그렇듯|as always
+nunca|Nunca como carne.|고기는 절대 안 먹어요.|I never eat meat.|casi nunca|거의 ~않다|hardly ever
+pronto|Hasta pronto.|곧 만나요.|See you soon.|muy pronto|아주 곧|very soon
+temprano|Me levanto temprano.|일찍 일어나요.|I get up early.|por la mañana temprano|아침 일찍|early in the morning
+cerca|Vivo cerca.|가까이 살아요.|I live nearby.|cerca de aquí|여기 근처에|near here
+deporte|Hago deporte los sábados.|토요일마다 운동해요.|I do sport on Saturdays.|hacer deporte|운동하다|to do sport
+fútbol|Me gusta el fútbol.|축구를 좋아해요.|I like football.|partido de fútbol|축구 경기|football match
+natación|La natación es buena para la salud.|수영은 건강에 좋아요.|Swimming is good for your health.|clase de natación|수영 수업|swimming lesson
+piscina|La piscina está llena.|수영장이 붐벼요.|The pool is full.|ir a la piscina|수영장에 가다|to go to the pool
+gimnasio|Voy al gimnasio por la tarde.|오후에 헬스장에 가요.|I go to the gym in the afternoon.|apuntarse al gimnasio|헬스장에 등록하다|to join a gym
+equipo|Mi equipo gana.|우리 팀이 이기고 있어요.|My team is winning.|trabajo en equipo|팀워크|teamwork
+partido|El partido empieza a las ocho.|경기는 8시에 시작해요.|The match starts at eight.|ver un partido|경기를 보다|to watch a match
+pelota|El perro busca la pelota.|개가 공을 찾아요.|The dog is looking for the ball.|jugar a la pelota|공놀이하다|to play ball
+bicicleta|Voy al trabajo en bicicleta.|자전거로 출근해요.|I cycle to work.|montar en bicicleta|자전거를 타다|to ride a bicycle
+entrada|La entrada cuesta diez euros.|입장료는 10유로예요.|The ticket costs ten euros.|entrada libre|무료입장|free admission
+caballo|El caballo corre rápido.|말이 빨리 달려요.|The horse runs fast.|montar a caballo|말을 타다|to ride a horse
+vaca|La vaca da leche.|소는 우유를 줘요.|The cow gives milk.|carne de vaca|소고기|beef
+cerdo|No como cerdo.|돼지고기는 안 먹어요.|I don't eat pork.|chuleta de cerdo|돼지갈비살|pork chop
+oveja|Hay ovejas en el campo.|들에 양들이 있어요.|There are sheep in the field.|la oveja negra|집안의 말썽꾼|the black sheep
+pez|El pez nada en el río.|물고기가 강에서 헤엄쳐요.|The fish swims in the river.|como pez en el agua|물 만난 고기처럼|in one's element
+ratón|El gato mira al ratón.|고양이가 쥐를 봐요.|The cat watches the mouse.|ratón inalámbrico|무선 마우스|wireless mouse
+conejo|El conejo come verdura.|토끼가 채소를 먹어요.|The rabbit eats vegetables.|conejo blanco|흰 토끼|white rabbit
+oso|El oso duerme en invierno.|곰은 겨울에 자요.|The bear sleeps in winter.|oso de peluche|곰 인형|teddy bear
+león|El león es muy grande.|사자는 아주 커요.|The lion is very big.|león marino|바다사자|sea lion
+pato|Los patos están en el lago.|오리들이 호수에 있어요.|The ducks are on the lake.|pato asado|오리구이|roast duck
+enfermera|La enfermera es muy amable.|간호사가 아주 친절해요.|The nurse is very kind.|enfermera de noche|야간 간호사|night nurse
+policía|Pregunto a un policía.|경찰관에게 물어봐요.|I ask a police officer.|llamar a la policía|경찰에 신고하다|to call the police
+bombero|Los bomberos llegan pronto.|소방관들이 곧 도착해요.|The firefighters arrive soon.|camión de bomberos|소방차|fire engine
+cocinero|El cocinero prepara la cena.|요리사가 저녁을 준비해요.|The cook is preparing dinner.|buen cocinero|요리를 잘하는 사람|good cook
+camarero|El camarero trae la cuenta.|종업원이 계산서를 가져와요.|The waiter brings the bill.|llamar al camarero|종업원을 부르다|to call the waiter
+ingeniero|Mi padre es ingeniero.|아버지는 엔지니어예요.|My father is an engineer.|ingeniero civil|토목 기사|civil engineer
+abogado|Necesito un abogado.|변호사가 필요해요.|I need a lawyer.|hablar con un abogado|변호사와 상담하다|to speak to a lawyer
+dependiente|El dependiente busca mi talla.|점원이 제 치수를 찾아요.|The assistant looks for my size.|trabajar de dependiente|점원으로 일하다|to work as a shop assistant
+peluquero|El peluquero me corta el pelo.|미용사가 머리를 잘라 줘요.|The hairdresser cuts my hair.|ir al peluquero|미용실에 가다|to go to the hairdresser's
+agricultor|El agricultor trabaja en el campo.|농부가 밭에서 일해요.|The farmer works in the field.|agricultor ecológico|유기농 농부|organic farmer
+miel|Tomo té con miel.|꿀을 넣은 차를 마셔요.|I drink tea with honey.|luna de miel|신혼여행|honeymoon
+harina|El pan lleva harina.|빵에는 밀가루가 들어가요.|Bread contains flour.|harina de trigo|밀가루|wheat flour
+pimienta|Pongo pimienta en la sopa.|수프에 후추를 넣어요.|I put pepper in the soup.|pimienta negra|흑후추|black pepper
+postre|¿Qué hay de postre?|후식은 뭐예요?|What is for dessert?|de postre|후식으로|for dessert
+helado|Quiero un helado.|아이스크림 먹고 싶어요.|I want an ice cream.|helado de chocolate|초콜릿 아이스크림|chocolate ice cream
+galleta|El niño come una galleta.|아이가 과자를 먹어요.|The child eats a biscuit.|galletas de chocolate|초콜릿 과자|chocolate biscuits
+desayuno|El desayuno está listo.|아침 식사가 준비됐어요.|Breakfast is ready.|desayuno incluido|조식 포함|breakfast included
+almuerzo|El almuerzo es a las dos.|점심은 2시예요.|Lunch is at two.|la hora del almuerzo|점심시간|lunchtime
+cena|Preparo la cena.|저녁을 준비해요.|I am preparing dinner.|cena de Navidad|크리스마스 만찬|Christmas dinner
+nadar|Nado en la piscina.|수영장에서 수영해요.|I swim in the pool.|ir a nadar|수영하러 가다|to go swimming
+bailar|Me gusta bailar.|춤추는 걸 좋아해요.|I like dancing.|sacar a bailar|춤을 청하다|to ask someone to dance
+cantar|Mi hermana canta muy bien.|언니는 노래를 아주 잘해요.|My sister sings very well.|cantar una canción|노래를 부르다|to sing a song
+dibujar|El niño dibuja un árbol.|아이가 나무를 그려요.|The child is drawing a tree.|dibujar a lápiz|연필로 그리다|to draw in pencil
+descansar|Quiero descansar un poco.|좀 쉬고 싶어요.|I want to rest a little.|¡Que descanses!|푹 쉬어|sleep well
+desayunar|Desayuno a las siete.|7시에 아침을 먹어요.|I have breakfast at seven.|desayunar fuera|밖에서 아침을 먹다|to have breakfast out
+cenar|Cenamos en casa.|집에서 저녁을 먹어요.|We have dinner at home.|salir a cenar|저녁 외식하다|to go out for dinner
+preparar|Preparo el examen.|시험을 준비해요.|I am preparing for the exam.|preparar la comida|식사를 준비하다|to make a meal
+elegir|Puedes elegir un postre.|후식을 하나 고를 수 있어.|You can choose a dessert.|a elegir|선택 가능|your choice of
+probar|¿Puedo probar la sopa?|수프 맛 좀 봐도 돼요?|May I try the soup?|probarse ropa|옷을 입어 보다|to try on clothes
+afición|Mi afición es cocinar.|제 취미는 요리예요.|My hobby is cooking.|por afición|취미로|as a hobby
+enero|Enero es el primer mes.|1월은 첫 번째 달이에요.|January is the first month.|la cuesta de enero|연초의 빠듯한 살림|the post-Christmas money squeeze
+febrero|Febrero es un mes corto.|2월은 짧은 달이에요.|February is a short month.|en febrero|2월에|in February
+marzo|En marzo empieza la primavera.|3월에 봄이 시작돼요.|Spring begins in March.|a principios de marzo|3월 초에|in early March
+abril|En abril llueve mucho.|4월에는 비가 많이 와요.|It rains a lot in April.|a mediados de abril|4월 중순에|in mid April
+mayo|Mi cumpleaños es en mayo.|제 생일은 5월이에요.|My birthday is in May.|el uno de mayo|5월 1일|the first of May
+junio|Los exámenes son en junio.|시험은 6월이에요.|The exams are in June.|a finales de junio|6월 말에|at the end of June
+julio|En julio hace mucho calor.|7월은 아주 더워요.|It is very hot in July.|en julio|7월에|in July
+agosto|Tengo vacaciones en agosto.|8월에 휴가예요.|I am on holiday in August.|en pleno agosto|한여름 8월에|in the middle of August
+septiembre|La escuela empieza en septiembre.|학교는 9월에 시작해요.|School starts in September.|en septiembre|9월에|in September
+octubre|En octubre hace fresco.|10월은 선선해요.|It is cool in October.|el doce de octubre|10월 12일|the twelfth of October
+noviembre|Noviembre es un mes tranquilo.|11월은 조용한 달이에요.|November is a quiet month.|en noviembre|11월에|in November
+diciembre|La Navidad es en diciembre.|크리스마스는 12월에 있어요.|Christmas is in December.|el veinticinco de diciembre|12월 25일|the twenty-fifth of December
+falda|Lleva una falda larga.|긴 치마를 입고 있어요.|She is wearing a long skirt.|falda corta|짧은 치마|short skirt
+chaqueta|Esta chaqueta es nueva.|이 재킷은 새것이에요.|This jacket is new.|chaqueta de cuero|가죽 재킷|leather jacket
+calcetín|No encuentro mi calcetín.|양말 한 짝이 안 보여요.|I can't find my sock.|un par de calcetines|양말 한 켤레|a pair of socks
+guante|He perdido un guante.|장갑 한 짝을 잃어버렸어요.|I have lost a glove.|guantes de lana|털장갑|woollen gloves
+bufanda|Ponte la bufanda.|목도리 해.|Put your scarf on.|bufanda de lana|털목도리|woollen scarf
+gafas|Mi abuelo lleva gafas.|할아버지는 안경을 쓰세요.|My grandfather wears glasses.|gafas de sol|선글라스|sunglasses
+cinturón|Este cinturón es de cuero.|이 벨트는 가죽이에요.|This belt is leather.|cinturón de seguridad|안전벨트|seat belt
+bolsillo|Las llaves están en mi bolsillo.|열쇠는 주머니에 있어요.|The keys are in my pocket.|libro de bolsillo|문고본|paperback
+izquierda|El banco está a la izquierda.|은행은 왼쪽에 있어요.|The bank is on the left.|girar a la izquierda|왼쪽으로 돌다|to turn left
+derecha|Gire a la derecha.|오른쪽으로 도세요.|Turn right.|a la derecha|오른쪽에|on the right
+recto|Siga todo recto.|쭉 직진하세요.|Go straight on.|todo recto|쭉 직진|straight ahead
+lejos|El aeropuerto está lejos.|공항은 멀어요.|The airport is far.|lejos de aquí|여기서 먼|far from here
+arriba|El baño está arriba.|화장실은 위층에 있어요.|The bathroom is upstairs.|boca arriba|똑바로 누워|face up
+abajo|Te espero abajo.|아래에서 기다릴게.|I'll wait for you downstairs.|calle abajo|길 아래쪽으로|down the street
+delante|El coche está delante.|차는 앞에 있어요.|The car is in front.|delante de la casa|집 앞에|in front of the house
+detrás|El jardín está detrás.|정원은 뒤에 있어요.|The garden is at the back.|detrás de la puerta|문 뒤에|behind the door
+dentro|El gato está dentro.|고양이는 안에 있어요.|The cat is inside.|dentro de una hora|한 시간 뒤에|in an hour
+fuera|Los niños juegan fuera.|아이들이 밖에서 놀아요.|The children are playing outside.|comer fuera|외식하다|to eat out
+minuto|Espera un minuto.|잠깐만 기다려.|Wait a minute.|en cinco minutos|5분 뒤에|in five minutes
+segundo|Un minuto tiene sesenta segundos.|1분은 60초예요.|A minute has sixty seconds.|un segundo|잠깐만|just a second
+siglo|Vivimos en el siglo veintiuno.|우리는 21세기에 살아요.|We live in the twenty-first century.|hace un siglo|100년 전에|a century ago
+fecha|¿Qué fecha es hoy?|오늘 며칠이에요?|What is the date today?|fecha de nacimiento|생년월일|date of birth
+calendario|El calendario está en la pared.|달력은 벽에 있어요.|The calendar is on the wall.|calendario escolar|학사 일정|school calendar
+momento|Un momento, por favor.|잠시만요.|One moment, please.|en este momento|지금 이 순간|at this moment
+alegre|Es una chica alegre.|명랑한 여자아이예요.|She is a cheerful girl.|música alegre|경쾌한 음악|cheerful music
+enfadado|Mi padre está enfadado.|아버지가 화나셨어요.|My father is angry.|enfadado con|~에게 화난|angry with
+nervioso|Estoy nervioso por el examen.|시험 때문에 긴장돼요.|I am nervous about the exam.|ponerse nervioso|긴장하다|to get nervous
+preocupado|Mi madre está preocupada.|어머니가 걱정하세요.|My mother is worried.|preocupado por|~을 걱정하는|worried about
+contento|Estoy contento con mi trabajo.|제 일에 만족해요.|I am happy with my job.|ponerse contento|기뻐하다|to be delighted
+aburrido|La película es aburrida.|영화가 지루해요.|The film is boring.|estar aburrido|심심하다|to be bored
+divertido|El juego es muy divertido.|게임이 아주 재미있어요.|The game is great fun.|una fiesta divertida|즐거운 파티|a fun party
+interesante|Es un libro interesante.|흥미로운 책이에요.|It is an interesting book.|¡Qué interesante!|흥미롭네요|How interesting
+cambiar|Quiero cambiar dinero.|환전하고 싶어요.|I want to change money.|cambiar de ropa|옷을 갈아입다|to change clothes
+ayudar|¿Me puedes ayudar?|나 좀 도와줄 수 있어?|Can you help me?|ayudar en casa|집안일을 돕다|to help at home
+esperar|Espero el tren.|기차를 기다려요.|I am waiting for the train.|sala de espera|대기실|waiting room
+usar|Uso el ordenador cada día.|매일 컴퓨터를 써요.|I use the computer every day.|usar y tirar|일회용|disposable
+necesitar|Necesito ayuda.|도움이 필요해요.|I need help.|necesitar dinero|돈이 필요하다|to need money
+conocer|Conozco a tu hermano.|네 형을 알아.|I know your brother.|conocer gente|사람들을 사귀다|to meet people
+mundo|Quiero viajar por el mundo.|세계를 여행하고 싶어요.|I want to travel the world.|todo el mundo|모두|everyone
+naturaleza|Me encanta la naturaleza.|자연을 아주 좋아해요.|I love nature.|en plena naturaleza|자연 속에서|in the heart of nature
+tierra|La Tierra es redonda.|지구는 둥글어요.|The Earth is round.|tierra firme|육지|dry land
+aire|El aire está limpio.|공기가 깨끗해요.|The air is clean.|al aire libre|야외에서|outdoors
+fuego|El fuego está encendido.|불이 켜져 있어요.|The fire is lit.|fuegos artificiales|불꽃놀이|fireworks
+estrella|Hay muchas estrellas.|별이 많아요.|There are many stars.|estrella de cine|영화 스타|film star
+luna|La luna está llena.|보름달이에요.|The moon is full.|luna llena|보름달|full moon
+hoja|La hoja es verde.|잎은 초록색이에요.|The leaf is green.|hoja de papel|종이 한 장|sheet of paper
+hierba|El caballo come hierba.|말이 풀을 먹어요.|The horse eats grass.|hierbas aromáticas|허브|herbs
+selva|El mono vive en la selva.|원숭이는 밀림에 살아요.|The monkey lives in the jungle.|la selva tropical|열대 우림|tropical rainforest
+desierto|En el desierto hace calor.|사막은 더워요.|It is hot in the desert.|en el desierto|사막에서|in the desert
+valle|El pueblo está en un valle.|마을은 계곡에 있어요.|The village is in a valley.|un valle verde|푸른 계곡|a green valley
+costa|Vivo cerca de la costa.|해안 근처에 살아요.|I live near the coast.|en la costa|해안에서|on the coast
+ola|Las olas son grandes.|파도가 커요.|The waves are big.|ola de calor|폭염|heatwave
+temperatura|La temperatura es agradable.|기온이 쾌적해요.|The temperature is pleasant.|temperatura máxima|최고 기온|maximum temperature
+ayuntamiento|El ayuntamiento está en la plaza.|시청은 광장에 있어요.|The town hall is in the square.|ir al ayuntamiento|시청에 가다|to go to the town hall
+fuente|Hay una fuente en el parque.|공원에 분수가 있어요.|There is a fountain in the park.|fuente de energía|에너지원|energy source
+carretera|La carretera es larga.|도로가 길어요.|The road is long.|por carretera|육로로|by road
+autopista|Vamos por la autopista.|고속도로로 가요.|We take the motorway.|autopista de peaje|유료 고속도로|toll motorway
+gasolina|El coche no tiene gasolina.|차에 기름이 없어요.|The car has no petrol.|poner gasolina|주유하다|to fill up
+aparcamiento|El aparcamiento está lleno.|주차장이 꽉 찼어요.|The car park is full.|aparcamiento gratis|무료 주차|free parking
+rueda|La bicicleta tiene dos ruedas.|자전거는 바퀴가 둘이에요.|A bicycle has two wheels.|rueda de repuesto|예비 타이어|spare wheel
+motor|El motor hace ruido.|엔진에서 소리가 나요.|The engine is making a noise.|arrancar el motor|시동을 걸다|to start the engine
+conductor|El conductor es prudente.|운전자가 조심스러워요.|The driver is careful.|carné de conductor|운전면허증|driving licence
+peatón|El peatón cruza la calle.|보행자가 길을 건너요.|The pedestrian crosses the street.|paso de peatones|횡단보도|pedestrian crossing
+cartera|He perdido la cartera.|지갑을 잃어버렸어요.|I have lost my wallet.|cartera de cuero|가죽 지갑|leather wallet
+llavero|Este llavero es bonito.|이 열쇠고리 예뻐요.|This key ring is pretty.|un llavero de recuerdo|기념품 열쇠고리|a souvenir key ring
+paraguas|Lleva el paraguas.|우산 챙겨.|Take the umbrella.|abrir el paraguas|우산을 펴다|to open the umbrella
+toalla|Necesito una toalla limpia.|깨끗한 수건이 필요해요.|I need a clean towel.|toalla de baño|목욕 수건|bath towel
+jabón|Me lavo las manos con jabón.|비누로 손을 씻어요.|I wash my hands with soap.|una pastilla de jabón|비누 한 개|a bar of soap
+champú|No queda champú.|샴푸가 다 떨어졌어요.|There is no shampoo left.|champú para niños|어린이 샴푸|children's shampoo
+peine|¿Dónde está mi peine?|내 빗 어디 있지?|Where is my comb?|pasarse el peine|빗질하다|to run a comb through one's hair
+cepillo|Este cepillo es nuevo.|이 솔은 새것이에요.|This brush is new.|cepillo de dientes|칫솔|toothbrush
+almohada|La almohada es blanda.|베개가 푹신해요.|The pillow is soft.|consultar con la almohada|하룻밤 생각해 보다|to sleep on it
+manta|Dame una manta, por favor.|담요 좀 주세요.|Give me a blanket, please.|manta de lana|모직 담요|wool blanket
+sábana|Las sábanas están limpias.|시트가 깨끗해요.|The sheets are clean.|cambiar las sábanas|시트를 갈다|to change the sheets
+cubo|El cubo está lleno de agua.|양동이에 물이 가득해요.|The bucket is full of water.|cubo de basura|쓰레기통|rubbish bin
+basura|Saco la basura por la noche.|밤에 쓰레기를 내놔요.|I take the rubbish out at night.|tirar la basura|쓰레기를 버리다|to throw out the rubbish
+escoba|La escoba está en la cocina.|빗자루는 부엌에 있어요.|The broom is in the kitchen.|pasar la escoba|비질하다|to sweep up
+aparcar|No puedo aparcar aquí.|여기에는 주차할 수 없어요.|I can't park here.|prohibido aparcar|주차 금지|no parking
+conducir|Mi madre conduce bien.|어머니는 운전을 잘하세요.|My mother drives well.|carné de conducir|운전면허증|driving licence
+barrer|Barro el suelo.|바닥을 쓸어요.|I sweep the floor.|barrer la casa|집을 쓸다|to sweep the house
+ducharse|Me ducho por la mañana.|아침에 샤워해요.|I shower in the morning.|ducharse con agua fría|찬물로 샤워하다|to take a cold shower
+levantarse|Me levanto a las siete.|7시에 일어나요.|I get up at seven.|levantarse temprano|일찍 일어나다|to get up early
+acostarse|Me acuesto a las once.|11시에 자요.|I go to bed at eleven.|acostarse tarde|늦게 자다|to go to bed late
+tirar|No tires el papel.|종이를 버리지 마.|Don't throw the paper away.|tirar de la puerta|문을 당기다|to pull the door
+recoger|Recojo a mi hijo a las cinco.|5시에 아들을 데리러 가요.|I pick up my son at five.|recoger la mesa|식탁을 치우다|to clear the table
+apagar|Apaga la luz, por favor.|불 좀 꺼 줘.|Turn off the light, please.|apagar el móvil|휴대폰을 끄다|to switch off the phone
+vela|La vela está encendida.|초가 켜져 있어요.|The candle is lit.|apagar las velas|촛불을 끄다|to blow out the candles
+encender|Voy a encender la televisión.|텔레비전을 켤게요.|I am going to turn on the television.|encender una vela|초를 켜다|to light a candle
+gente|Hay mucha gente.|사람이 많아요.|There are a lot of people.|la gente joven|젊은 사람들|young people
+cosa|Tengo muchas cosas que hacer.|할 일이 많아요.|I have a lot of things to do.|otra cosa|다른 것|something else
+sociedad|Vivimos en una sociedad moderna.|우리는 현대 사회에 살아요.|We live in a modern society.|en la sociedad|사회에서|in society
+gobierno|El gobierno anuncia una reforma.|정부가 개혁을 발표해요.|The government announces a reform.|el gobierno local|지방 정부|local government
+ley|La ley es igual para todos.|법은 모두에게 평등해요.|The law is the same for everyone.|cumplir la ley|법을 지키다|to obey the law
+derecho|Todos tenemos derecho a la educación.|누구나 교육받을 권리가 있어요.|We all have a right to education.|derechos humanos|인권|human rights
+libertad|La libertad es muy importante.|자유는 아주 중요해요.|Freedom is very important.|libertad de expresión|표현의 자유|freedom of speech
+paz|Todos queremos la paz.|우리 모두 평화를 원해요.|We all want peace.|en paz|평화롭게|in peace
+guerra|La guerra terminó hace años.|전쟁은 몇 년 전에 끝났어요.|The war ended years ago.|guerra mundial|세계 대전|world war
+economía|La economía crece poco.|경제가 조금 성장해요.|The economy is growing slowly.|estudiar economía|경제학을 공부하다|to study economics
+cultura|Me interesa la cultura coreana.|한국 문화에 관심이 있어요.|I am interested in Korean culture.|cultura general|일반 상식|general knowledge
+educación|La educación es gratuita.|교육은 무료예요.|Education is free.|mala educación|버릇없음|bad manners
+universidad|Estudia en la universidad.|대학에 다녀요.|They study at university.|ir a la universidad|대학에 가다|to go to university
+carrera|Estudio la carrera de Derecho.|법학을 전공해요.|I am doing a law degree.|hacer carrera|출세하다|to make a career
+beca|Tengo una beca.|장학금을 받고 있어요.|I have a scholarship.|pedir una beca|장학금을 신청하다|to apply for a scholarship
+conocimiento|Tiene muchos conocimientos.|아는 것이 많아요.|They know a great deal.|perder el conocimiento|의식을 잃다|to lose consciousness
+experiencia|No tengo experiencia.|경험이 없어요.|I have no experience.|años de experiencia|수년의 경력|years of experience
+entrevista|Mañana tengo una entrevista.|내일 면접이 있어요.|I have an interview tomorrow.|entrevista de trabajo|취업 면접|job interview
+contrato|Firmo el contrato.|계약서에 서명해요.|I sign the contract.|firmar un contrato|계약을 맺다|to sign a contract
+huelga|Hoy hay huelga de trenes.|오늘은 기차 파업이에요.|There is a train strike today.|estar en huelga|파업 중이다|to be on strike
+paro|Está en paro.|실업 상태예요.|They are unemployed.|cobrar el paro|실업 급여를 받다|to get unemployment benefit
+ahorro|Gasta todos sus ahorros.|저축한 돈을 다 써요.|They spend all their savings.|caja de ahorros|저축 은행|savings bank
+préstamo|Pido un préstamo al banco.|은행에 대출을 신청해요.|I ask the bank for a loan.|devolver un préstamo|대출을 갚다|to repay a loan
+deuda|No quiero tener deudas.|빚을 지고 싶지 않아요.|I don't want to have debts.|pagar una deuda|빚을 갚다|to pay off a debt
+impuesto|Pagamos muchos impuestos.|우리는 세금을 많이 내요.|We pay a lot of tax.|libre de impuestos|면세|tax-free
+hipoteca|Todavía pago la hipoteca.|아직 주택 대출을 갚고 있어요.|I am still paying the mortgage.|pedir una hipoteca|주택 대출을 신청하다|to apply for a mortgage
+contaminación|La contaminación es un problema.|오염은 문제예요.|Pollution is a problem.|contaminación del aire|대기 오염|air pollution
+reciclaje|El reciclaje es necesario.|재활용은 필요해요.|Recycling is necessary.|contenedor de reciclaje|재활용 수거함|recycling bin
+sequía|Este año hay sequía.|올해는 가뭄이에요.|There is a drought this year.|una larga sequía|긴 가뭄|a long drought
+inundación|La lluvia causa inundaciones.|비 때문에 홍수가 나요.|The rain causes floods.|zona de inundación|침수 지역|flood area
+incendio|Hay un incendio en el bosque.|숲에 불이 났어요.|There is a fire in the forest.|apagar un incendio|불을 끄다|to put out a fire
+terremoto|El terremoto fue muy fuerte.|지진이 아주 강했어요.|The earthquake was very strong.|sentir un terremoto|지진을 느끼다|to feel an earthquake
+costumbre|Tengo la costumbre de leer.|책 읽는 습관이 있어요.|I have the habit of reading.|como de costumbre|평소처럼|as usual
+meta|Mi meta es hablar español.|제 목표는 스페인어를 하는 거예요.|My goal is to speak Spanish.|llegar a la meta|결승선에 도착하다|to reach the finish line
+éxito|La película tiene mucho éxito.|영화가 크게 성공했어요.|The film is very successful.|con éxito|성공적으로|successfully
+fracaso|El fracaso enseña mucho.|실패는 많은 것을 가르쳐요.|Failure teaches a lot.|un fracaso total|완전한 실패|a complete failure
+esfuerzo|Gracias por tu esfuerzo.|수고해 줘서 고마워.|Thank you for your effort.|hacer un esfuerzo|노력하다|to make an effort
+ventaja|Vivir aquí tiene ventajas.|여기 살면 장점이 있어요.|Living here has advantages.|sacar ventaja|앞서 나가다|to get ahead
+desventaja|El precio es una desventaja.|가격이 단점이에요.|The price is a disadvantage.|estar en desventaja|불리하다|to be at a disadvantage
+conseguir|Quiero conseguir una beca.|장학금을 받고 싶어요.|I want to get a scholarship.|conseguir trabajo|일자리를 얻다|to get a job
+lograr|Logró su meta.|목표를 이뤘어요.|They achieved their goal.|lograr un acuerdo|합의를 이루다|to reach an agreement
+intentar|Voy a intentar dormir.|자 보려고 해요.|I am going to try to sleep.|intentar de nuevo|다시 시도하다|to try again
+decidir|No puedo decidir.|결정을 못 하겠어요.|I can't decide.|decidir juntos|함께 정하다|to decide together
+explicar|¿Me lo puedes explicar?|설명해 줄 수 있어?|Can you explain it to me?|explicar una regla|규칙을 설명하다|to explain a rule
+mejorar|Quiero mejorar mi español.|스페인어 실력을 늘리고 싶어요.|I want to improve my Spanish.|¡Que te mejores!|빨리 나아|get well soon
+ahorrar|Ahorro para viajar.|여행 가려고 저축해요.|I am saving to travel.|ahorrar energía|에너지를 아끼다|to save energy
+reciclar|Reciclamos el papel.|우리는 종이를 재활용해요.|We recycle paper.|reciclar vidrio|유리를 재활용하다|to recycle glass
+proteger|Hay que proteger los bosques.|숲을 보호해야 해요.|We must protect the forests.|proteger del sol|햇빛을 막다|to protect from the sun
+compartir|Comparto piso con un amigo.|친구와 한집에 살아요.|I share a flat with a friend.|compartir gastos|비용을 나누다|to share costs
+discutir|No quiero discutir.|다투고 싶지 않아요.|I don't want to argue.|discutir un tema|주제를 토론하다|to discuss a topic
+investigación|La investigación dura dos años.|연구는 2년 걸려요.|The research takes two years.|investigación científica|과학 연구|scientific research
+ciencia|Me gusta la ciencia.|과학을 좋아해요.|I like science.|ciencia ficción|공상 과학|science fiction
+tecnología|La tecnología cambia rápido.|기술은 빨리 변해요.|Technology changes quickly.|nuevas tecnologías|신기술|new technologies
+desarrollo|Es un país en desarrollo.|개발도상국이에요.|It is a developing country.|desarrollo sostenible|지속 가능한 발전|sustainable development
+invento|El teléfono es un gran invento.|전화는 위대한 발명품이에요.|The telephone is a great invention.|un invento útil|유용한 발명품|a useful invention
+científico|El científico explica su trabajo.|과학자가 자기 연구를 설명해요.|The scientist explains the work.|un equipo de científicos|과학자 팀|a team of scientists
+energía|Hay que ahorrar energía.|에너지를 아껴야 해요.|We must save energy.|energía solar|태양 에너지|solar energy
+recurso|El agua es un recurso limitado.|물은 한정된 자원이에요.|Water is a limited resource.|recursos naturales|천연자원|natural resources
+residuo|Separamos los residuos.|우리는 쓰레기를 분리해요.|We separate the waste.|residuos orgánicos|음식물 쓰레기|organic waste
+medida|El gobierno toma medidas.|정부가 조치를 취해요.|The government takes measures.|a medida|맞춤으로|made to measure
+opinión|¿Cuál es tu opinión?|네 의견은 뭐야?|What is your opinion?|en mi opinión|내 생각에는|in my opinion
+consejo|Gracias por el consejo.|조언 고마워.|Thanks for the advice.|pedir consejo|조언을 구하다|to ask for advice
+duda|Tengo una duda.|궁금한 게 있어요.|I have a question.|sin duda|의심할 바 없이|without a doubt
+razón|No sé la razón.|이유를 몰라요.|I don't know the reason.|tener razón|말이 맞다|to be right
+motivo|¿Cuál es el motivo?|이유가 뭐예요?|What is the reason?|con motivo de|~을 맞아|on the occasion of
+solución|Buscamos una solución.|해결책을 찾고 있어요.|We are looking for a solution.|encontrar una solución|해결책을 찾다|to find a solution
+problema|Tenemos un problema.|문제가 있어요.|We have a problem.|No hay problema|문제없어요|No problem
+consecuencia|Todo tiene consecuencias.|모든 일에는 결과가 있어요.|Everything has consequences.|como consecuencia|그 결과로|as a result
+acuerdo|Llegamos a un acuerdo.|합의에 이르렀어요.|We reach an agreement.|estar de acuerdo|동의하다|to agree
+discusión|Tuvieron una discusión.|두 사람은 말다툼을 했어요.|They had an argument.|sin discusión|논란의 여지 없이|without argument
+prensa|La prensa habla del tema.|언론이 그 문제를 다뤄요.|The press is talking about it.|rueda de prensa|기자 회견|press conference
+revista|Leo una revista de viajes.|여행 잡지를 읽어요.|I am reading a travel magazine.|revista semanal|주간지|weekly magazine
+anuncio|He visto un anuncio.|광고를 봤어요.|I have seen an advert.|poner un anuncio|광고를 내다|to place an advert
+publicidad|Hay mucha publicidad.|광고가 너무 많아요.|There is a lot of advertising.|publicidad engañosa|과장 광고|misleading advertising
+público|El público aplaude.|관객이 박수를 쳐요.|The audience applauds.|en público|사람들 앞에서|in public
+programa|Es mi programa favorito.|제가 제일 좋아하는 프로그램이에요.|It is my favourite programme.|programa de televisión|텔레비전 프로그램|television programme
+canal|Cambia de canal.|채널 바꿔.|Change the channel.|canal de televisión|텔레비전 채널|television channel
+red|Lo busco en la red.|인터넷에서 찾아요.|I look for it online.|redes sociales|소셜 미디어|social media
+archivo|Guardo el archivo.|파일을 저장해요.|I save the file.|adjuntar un archivo|파일을 첨부하다|to attach a file
+enlace|Te envío el enlace.|링크 보낼게.|I'll send you the link.|hacer clic en el enlace|링크를 클릭하다|to click the link
+sentimiento|No oculta sus sentimientos.|감정을 숨기지 않아요.|They don't hide their feelings.|sin sentimientos|감정 없는|without feelings
+miedo|Tengo miedo de los perros.|개가 무서워요.|I am afraid of dogs.|dar miedo|무섭게 하다|to be scary
+alegría|¡Qué alegría verte!|만나서 정말 반가워!|How lovely to see you!|llorar de alegría|기뻐서 울다|to cry with joy
+tristeza|Siento una gran tristeza.|큰 슬픔을 느껴요.|I feel great sadness.|con tristeza|슬프게|sadly
+vergüenza|Me da vergüenza.|부끄러워요.|I am embarrassed.|¡Qué vergüenza!|창피해라|How embarrassing
+orgullo|Hablan de su hijo con orgullo.|아들 이야기를 자랑스럽게 해요.|They talk about their son with pride.|orgullo nacional|국가적 자부심|national pride
+esperanza|No pierdo la esperanza.|희망을 잃지 않아요.|I don't lose hope.|esperanza de vida|기대 수명|life expectancy
+confianza|Tengo confianza en ti.|너를 믿어.|I trust you.|confianza en uno mismo|자신감|self-confidence
+opinar|¿Qué opinas?|어떻게 생각해?|What do you think?|opinar sobre|~에 대해 의견을 말하다|to give a view on
+recomendar|¿Qué me recomienda?|뭘 추천하세요?|What do you recommend?|recomendar un libro|책을 추천하다|to recommend a book
+aconsejar|Te aconsejo descansar.|쉬는 게 좋겠어.|I advise you to rest.|aconsejar bien|좋은 조언을 하다|to advise well
+dudar|Lo dudo.|글쎄, 아닐걸.|I doubt it.|sin dudar|망설임 없이|without hesitating
+creer|Creo que sí.|그런 것 같아요.|I think so.|creer en|~을 믿다|to believe in
+pensar|Pienso en mi familia.|가족을 생각해요.|I think about my family.|pensar en|~을 생각하다|to think about
+sentir|Lo siento mucho.|정말 미안해요.|I am very sorry.|sentirse bien|기분이 좋다|to feel good
+descubrir|Quiero descubrir lugares nuevos.|새로운 곳을 발견하고 싶어요.|I want to discover new places.|descubrir la verdad|진실을 알아내다|to find out the truth
+inventar|No inventes excusas.|핑계 대지 마.|Don't invent excuses.|inventar una historia|이야기를 지어내다|to make up a story
+desarrollar|La empresa desarrolla programas.|그 회사는 프로그램을 개발해요.|The company develops software.|desarrollar una idea|아이디어를 발전시키다|to develop an idea
+descargar|Voy a descargar la aplicación.|앱을 내려받을게요.|I am going to download the app.|descargar un archivo|파일을 내려받다|to download a file
+publicar|Publica fotos en la red.|인터넷에 사진을 올려요.|They post photos online.|publicar un libro|책을 출판하다|to publish a book
+solicitud|He enviado la solicitud.|신청서를 보냈어요.|I have sent the application.|solicitud de empleo|입사 지원서|job application
+currículum|Envío mi currículum.|이력서를 보내요.|I send my CV.|actualizar el currículum|이력서를 새로 고치다|to update one's CV
+puesto|Es un puesto interesante.|흥미로운 자리예요.|It is an interesting position.|puesto de trabajo|일자리|job
+horario|Tengo un horario flexible.|근무 시간이 유연해요.|I have flexible hours.|horario de apertura|영업시간|opening hours
+vacaciones|Estoy de vacaciones.|휴가 중이에요.|I am on holiday.|irse de vacaciones|휴가를 떠나다|to go on holiday
+jubilación|Mi padre espera la jubilación.|아버지는 퇴직을 기다리세요.|My father is looking forward to retirement.|plan de jubilación|퇴직 연금 제도|pension plan
+sucursal|La sucursal está cerrada.|지점이 닫혔어요.|The branch is closed.|director de sucursal|지점장|branch manager
+cliente|El cliente quiere pagar.|손님이 계산하려고 해요.|The customer wants to pay.|atención al cliente|고객 서비스|customer service
+factura|Ha llegado la factura de la luz.|전기 요금 청구서가 왔어요.|The electricity bill has arrived.|pagar una factura|청구서를 납부하다|to pay a bill
+presupuesto|No tenemos presupuesto.|예산이 없어요.|We have no budget.|pedir un presupuesto|견적을 요청하다|to ask for a quote
+alojamiento|Busco alojamiento barato.|싼 숙소를 찾고 있어요.|I am looking for cheap accommodation.|alojamiento incluido|숙박 포함|accommodation included
+itinerario|Este es nuestro itinerario.|이게 우리 일정이에요.|This is our itinerary.|cambiar el itinerario|일정을 바꾸다|to change the itinerary
+destino|Nuestro destino es Sevilla.|우리 목적지는 세비야예요.|Our destination is Seville.|con destino a|~행|bound for
+excursión|Mañana hacemos una excursión.|내일 소풍을 가요.|We are going on a trip tomorrow.|ir de excursión|소풍 가다|to go on an outing
+guía|El guía habla coreano.|가이드는 한국말을 해요.|The guide speaks Korean.|visita con guía|가이드 투어|guided tour
+folleto|Cojo un folleto del museo.|박물관 안내 책자를 집어요.|I take a museum leaflet.|folleto turístico|관광 안내서|tourist brochure
+frontera|Cruzamos la frontera.|국경을 넘어요.|We cross the border.|cerca de la frontera|국경 근처에|near the border
+vuelo|El vuelo sale a las diez.|항공편은 10시에 출발해요.|The flight leaves at ten.|vuelo directo|직항편|direct flight
+retraso|El tren tiene retraso.|기차가 지연됐어요.|The train is delayed.|con retraso|늦게|late
+multa|Me han puesto una multa.|벌금을 물게 됐어요.|I have been fined.|multa de aparcamiento|주차 위반 벌금|parking fine
+mueble|Este mueble es antiguo.|이 가구는 오래됐어요.|This piece of furniture is old.|tienda de muebles|가구점|furniture shop
+calefacción|La calefacción no funciona.|난방이 안 돼요.|The heating doesn't work.|poner la calefacción|난방을 켜다|to put the heating on
+grifo|El grifo gotea.|수도꼭지에서 물이 새요.|The tap is dripping.|agua del grifo|수돗물|tap water
+enchufe|¿Dónde hay un enchufe?|콘센트가 어디 있어요?|Where is there a socket?|tener enchufe|연줄이 있다|to have connections
+mudanza|La mudanza es el lunes.|이사는 월요일이에요.|The move is on Monday.|camión de mudanzas|이삿짐 트럭|removal van
+inquilino|El inquilino paga a tiempo.|세입자는 제때 돈을 내요.|The tenant pays on time.|nuevo inquilino|새 세입자|new tenant
+propietario|El propietario vive arriba.|집주인은 위층에 살아요.|The landlord lives upstairs.|propietario de un bar|술집 주인|bar owner
+ingrediente|Necesito tres ingredientes.|재료가 세 가지 필요해요.|I need three ingredients.|ingrediente principal|주재료|main ingredient
+sabor|Tiene un sabor dulce.|단맛이 나요.|It has a sweet taste.|con sabor a fresa|딸기 맛의|strawberry-flavoured
+olor|Hay un olor raro.|이상한 냄새가 나요.|There is a strange smell.|olor a café|커피 냄새|smell of coffee
+dieta|Estoy a dieta.|다이어트 중이에요.|I am on a diet.|dieta equilibrada|균형 잡힌 식단|balanced diet
+amable|Eres muy amable.|정말 친절하시네요.|You are very kind.|amable con todos|모두에게 친절한|kind to everyone
+simpático|Tu hermano es muy simpático.|네 형은 정말 상냥해.|Your brother is very nice.|caer simpático|호감을 주다|to come across as nice
+tímido|De niño era muy tímido.|어렸을 때 아주 수줍었어요.|As a child I was very shy.|una sonrisa tímida|수줍은 미소|a shy smile
+generoso|Es una persona generosa.|너그러운 사람이에요.|They are a generous person.|generoso con sus amigos|친구에게 후한|generous to friends
+tacaño|No seas tacaño.|구두쇠처럼 굴지 마.|Don't be stingy.|un jefe tacaño|인색한 상사|a stingy boss
+perezoso|Los domingos estoy perezoso.|일요일에는 게을러져요.|On Sundays I feel lazy.|oso perezoso|나무늘보|sloth
+trabajador|Mi madre es muy trabajadora.|어머니는 아주 부지런하세요.|My mother is very hard-working.|un alumno trabajador|성실한 학생|a hard-working pupil
+sincero|Quiero una respuesta sincera.|솔직한 대답을 원해요.|I want an honest answer.|para ser sincero|솔직히 말하면|to be honest
+educado|Es un niño muy educado.|예의 바른 아이예요.|He is a very polite child.|mal educado|버릇없는|rude
+alquilar|Queremos alquilar un piso.|아파트를 빌리려고 해요.|We want to rent a flat.|alquilar un coche|차를 빌리다|to hire a car
+mudarse|Me mudo a Busan.|부산으로 이사해요.|I am moving to Busan.|mudarse de casa|이사하다|to move house
+solicitar|Voy a solicitar la beca.|장학금을 신청할 거예요.|I am going to apply for the scholarship.|solicitar información|정보를 요청하다|to request information
+contratar|La empresa contrata gente.|회사가 사람을 뽑아요.|The company is hiring.|contratar un seguro|보험에 가입하다|to take out insurance
+despedir|Vamos a despedir a mi amigo.|친구를 배웅하러 가요.|We are going to see my friend off.|despedirse de|~와 작별하다|to say goodbye to
+cancelar|Quiero cancelar la reserva.|예약을 취소하고 싶어요.|I want to cancel the booking.|cancelar un vuelo|항공편을 취소하다|to cancel a flight
+confirmar|Llamo para confirmar la cita.|약속을 확인하려고 전화해요.|I am calling to confirm the appointment.|confirmar una reserva|예약을 확인하다|to confirm a booking
+devolver|Quiero devolver esta camisa.|이 셔츠를 반품하고 싶어요.|I want to return this shirt.|devolver el dinero|환불하다|to refund the money
+arreglar|¿Puedes arreglar el grifo?|수도꼭지 고쳐 줄 수 있어?|Can you fix the tap?|arreglarse para salir|외출 준비를 하다|to get ready to go out
+gastar|No quiero gastar mucho.|많이 쓰고 싶지 않아요.|I don't want to spend much.|gastar una broma|장난치다|to play a joke
+síntoma|La fiebre es un síntoma.|열은 증상이에요.|Fever is a symptom.|sin síntomas|증상 없는|without symptoms
+tratamiento|El tratamiento dura un mes.|치료는 한 달 걸려요.|The treatment lasts a month.|seguir un tratamiento|치료를 받다|to follow a treatment
+vacuna|La vacuna es gratuita.|백신은 무료예요.|The vaccine is free.|ponerse la vacuna|백신을 맞다|to get vaccinated
+operación|La operación fue bien.|수술은 잘됐어요.|The operation went well.|sala de operaciones|수술실|operating theatre
+paciente|El paciente está mejor.|환자는 나아졌어요.|The patient is better.|ser paciente|참을성이 있다|to be patient
+urgencias|Lo llevan a urgencias.|그를 응급실로 데려가요.|They take him to the emergency room.|servicio de urgencias|응급 진료|emergency service
+ambulancia|La ambulancia llega pronto.|구급차가 곧 도착해요.|The ambulance arrives soon.|llamar una ambulancia|구급차를 부르다|to call an ambulance
+consulta|Tengo consulta a las diez.|10시에 진료가 있어요.|I have an appointment at ten.|horario de consulta|진료 시간|surgery hours
+obra|Es una obra famosa.|유명한 작품이에요.|It is a famous work.|obra de arte|예술 작품|work of art
+cuadro|El cuadro está en el museo.|그 그림은 박물관에 있어요.|The painting is in the museum.|pintar un cuadro|그림을 그리다|to paint a picture
+escultura|Hay una escultura en la plaza.|광장에 조각상이 있어요.|There is a sculpture in the square.|escultura de piedra|석조 조각|stone sculpture
+exposición|La exposición es gratis.|전시회는 무료예요.|The exhibition is free.|sala de exposiciones|전시실|exhibition hall
+concierto|Vamos a un concierto.|콘서트에 가요.|We are going to a concert.|concierto de piano|피아노 연주회|piano concert
+escenario|El cantante sale al escenario.|가수가 무대에 나와요.|The singer comes on stage.|en el escenario|무대에서|on stage
+actor|Es un actor muy bueno.|아주 훌륭한 배우예요.|He is a very good actor.|actor principal|주연 배우|leading actor
+actriz|La actriz vive en Madrid.|그 여배우는 마드리드에 살아요.|The actress lives in Madrid.|mejor actriz|여우주연상|best actress
+novela|Leo una novela larga.|긴 소설을 읽어요.|I am reading a long novel.|novela policíaca|추리 소설|detective novel
+poema|Escribe un poema.|시를 써요.|They write a poem.|recitar un poema|시를 낭송하다|to recite a poem
+cuento|Mi madre me contaba cuentos.|어머니가 이야기를 들려주셨어요.|My mother used to tell me stories.|cuento de hadas|동화|fairy tale
+personaje|Es mi personaje favorito.|제가 제일 좋아하는 인물이에요.|It is my favourite character.|personaje principal|주인공|main character
+autor|El autor es español.|저자는 스페인 사람이에요.|The author is Spanish.|derechos de autor|저작권|copyright
+pintor|El pintor usa muchos colores.|화가는 색을 많이 써요.|The painter uses many colours.|un pintor famoso|유명한 화가|a famous painter
+cantante|Mi cantante favorito es coreano.|제가 좋아하는 가수는 한국인이에요.|My favourite singer is Korean.|cantante de ópera|오페라 가수|opera singer
+canción|Esta canción es muy bonita.|이 노래 정말 좋아요.|This song is very pretty.|canción de cuna|자장가|lullaby
+instrumento|¿Tocas algún instrumento?|악기 다룰 줄 알아?|Do you play an instrument?|instrumento musical|악기|musical instrument
+guitarra|Toco la guitarra.|기타를 쳐요.|I play the guitar.|tocar la guitarra|기타를 치다|to play the guitar
+ciudadano|Los ciudadanos quieren paz.|시민들은 평화를 원해요.|The citizens want peace.|ciudadano de a pie|평범한 시민|ordinary citizen
+elección|Las elecciones son en mayo.|선거는 5월이에요.|The elections are in May.|no tener elección|선택의 여지가 없다|to have no choice
+voto|Cada voto es importante.|한 표 한 표가 중요해요.|Every vote matters.|derecho al voto|투표권|right to vote
+alcalde|El alcalde abre la fiesta.|시장이 축제를 열어요.|The mayor opens the festival.|elegir alcalde|시장을 뽑다|to elect a mayor
+importante|Es muy importante.|아주 중요해요.|It is very important.|lo importante|중요한 것|the important thing
+necesario|No es necesario.|그럴 필요 없어요.|It is not necessary.|si es necesario|필요하면|if necessary
+posible|¿Es posible pagar mañana?|내일 내도 될까요?|Is it possible to pay tomorrow?|lo antes posible|되도록 빨리|as soon as possible
+imposible|Es imposible dormir con ruido.|시끄러워서 잠을 못 자요.|It is impossible to sleep with noise.|casi imposible|거의 불가능한|almost impossible
+útil|Este mapa es muy útil.|이 지도는 아주 유용해요.|This map is very useful.|información útil|유용한 정보|useful information
+inútil|Es inútil discutir.|다퉈 봐야 소용없어요.|It is useless to argue.|un esfuerzo inútil|헛수고|a wasted effort
+moderno|El edificio es muy moderno.|그 건물은 아주 현대적이에요.|The building is very modern.|arte moderno|현대 미술|modern art
+antiguo|Es un reloj antiguo.|오래된 시계예요.|It is an antique clock.|la antigua Grecia|고대 그리스|ancient Greece
+curar|El médico cura la herida.|의사가 상처를 치료해요.|The doctor treats the wound.|curarse pronto|빨리 낫다|to heal quickly
+doler|Me duelen los pies.|발이 아파요.|My feet hurt.|doler mucho|많이 아프다|to hurt a lot
+toser|El niño tose mucho.|아이가 기침을 많이 해요.|The child coughs a lot.|toser por la noche|밤에 기침하다|to cough at night
+pintar|Pintamos la casa de blanco.|집을 하얗게 칠해요.|We paint the house white.|pintar al óleo|유화를 그리다|to paint in oils
+actuar|Actúa en una película.|영화에 출연해요.|They act in a film.|actuar rápido|빨리 행동하다|to act quickly
+componer|Compone canciones.|노래를 작곡해요.|They write songs.|componer música|작곡하다|to compose music
+votar|Voy a votar el domingo.|일요일에 투표할 거예요.|I am going to vote on Sunday.|votar por|~에게 투표하다|to vote for
+celebrar|Celebramos su cumpleaños.|그의 생일을 축하해요.|We celebrate his birthday.|celebrar una reunión|회의를 열다|to hold a meeting
+invitar|Te invito a un café.|커피 살게.|I'll buy you a coffee.|invitar a una fiesta|파티에 초대하다|to invite to a party
+felicitar|Quiero felicitar a Ana.|아나에게 축하를 전하고 싶어요.|I want to congratulate Ana.|felicitar por el éxito|성공을 축하하다|to congratulate on the success
+agradecer|Te agradezco la ayuda.|도와줘서 고마워.|I am grateful for your help.|agradecer mucho|깊이 감사하다|to be very grateful
+prometer|Te lo prometo.|약속할게.|I promise you.|prometer volver|돌아오겠다고 약속하다|to promise to return
