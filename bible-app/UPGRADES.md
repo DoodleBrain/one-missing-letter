@@ -3,7 +3,8 @@
 Every round: look for problems first (screens, texts, play), fix the most useful ones, then
 `build.py`, `verify.py`, `node test.js`, every puzzle on a 360x640 screen, commit to `new/bible`, update the shared page.
 Keep "하나님" and three rounds per word (반복 ×3) as the default (owner's decisions). No main, no pull request, no trackers, payment or donation code.
-Saved study records must keep working (keys `w:` `p:` `s:` `y:` and `kr:...` in `lumen-words`).
+Saved study records must keep working (keys `w:` `p:` `s:` `y:` and `kr:...` in `lumen-words`): the text is the key,
+so every changed English phrase or Korean text needs a line `old key|new key` in `renamed.tsv`.
 
 ## 2026-12-25
 - Polish lines resembling the copyrighted Biblia Tysiąclecia reworded (from memory; needs a real comparison before sale).
@@ -12,7 +13,13 @@ Saved study records must keep working (keys `w:` `p:` `s:` `y:` and `kr:...` in 
 - Keys 1-4 and Enter work.
 - Unpaired quotation marks, Korean line breaks and three Korean verse lines fixed.
 
+## 2026-12-26 (1/3)
+- Polish translation of all 93 verses, shown on the result screen and in Źródła.
+- 24 Polish meanings corrected (door, understanding, face, land and others).
+- Study records survive changed texts (`renamed.tsv`); all 578 records of the 12-25 version were found again in a test.
+- data.js halved: each verse is stored once.
+
 ## Plan (change it when something more important turns up)
-1. 12-26: Polish translation of the 93 verses; reread all Polish meanings.
+1. 12-26: done.
 2. 12-27: Hangul guide and sound tips for English speakers; reread all Korean lines, also for likeness to published Bibles.
-3. 12-28: study records: move to another device (export/import), list of missed items, resume after reload; full final check.
+3. 12-28: study records: move to another device (export/import), delete my data, list of missed items, resume after reload; full final check.

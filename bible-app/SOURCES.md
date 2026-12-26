@@ -36,9 +36,9 @@ or prayer book. **Not reviewed by a native speaker.** They may differ from famil
 On 2026-12-25 Polish lines that resembled the copyrighted Biblia Tysiąclecia were reworded. That check was made
 from memory, not against the book; do a proper comparison (Polish and Korean) before selling the app.
 
-## Korean verse translations (KO→EN)
-`verses_ko.tsv`: AI-written plain translations of the 93 verses shown with words, phrases and sentences.
-Not a published Korean Bible; not reviewed by a native speaker.
+## Verse translations
+`verses_ko.tsv`, `verses_pl.tsv`: AI-written plain translations of the 93 verses shown with words, phrases and sentences.
+Not from a published Bible; not reviewed by a native speaker.
 
 ## Learning Korean (EN→KO)
 - Target text is the app's own AI-written Korean (the `ko` column), **not a published Korean Bible**; the English

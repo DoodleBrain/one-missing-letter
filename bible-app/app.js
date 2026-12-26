@@ -42,6 +42,8 @@ const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.ra
 const day=(add=0)=>{const x=new Date();return new Date(x.getFullYear(),x.getMonth(),x.getDate()+add).getTime()};
 let S={lv:1,seen:{},mode:'w',ui:{ko:'ko',pl:'pl'}[(navigator.language||'').slice(0,2)]||'en',rep:3,adv:0,log:{}},cur=null,autoT=null,waitT=null;
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
+// a record saved under an older text moves to today's text; nothing is deleted
+for(const [a,b] of Object.entries(DATA.renamed))if(S.log[a]&&!S.log[b])S.log[b]=S.log[a];
 // three rounds per word is the default (owner's decision; applied once to saved settings)
 if(!S.r3){S.rep=3;S.r3=1}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
@@ -113,7 +115,7 @@ const mark=(text,k)=>{const i=text.search(new RegExp(/^[a-z]+$/i.test(k)?`\\b${k
 function verseHTML(x){
   if(!x.v||bare(x.v)===bare(kr()?x.en:x.k))return '';
   const en=`<p class="verse">${mark(x.v,kr()?x.en.split(' / ')[0]:x.k)}</p>`;
-  return kr()?`<p class="verse">${mark(x.vko,x.k)}</p>${en}`:en+(S.ui==='ko'?`<p class="verse">${x.vko}</p>`:'');
+  return kr()?`<p class="verse">${mark(x.vko,x.k)}</p>${en}`:`${en}<p class="verse">${x['v'+S.ui]}</p>`;
 }
 const speak=t=>{try{const u=new SpeechSynthesisUtterance(t);u.lang=kr()?'ko-KR':'en-US';u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}catch{}};
 function drawHome(){
@@ -141,7 +143,7 @@ function render(){
   st.className=doc?'doc':'';
   if(doc){
     op.hidden=true;
-    const row=p=>`<p class="verse"><strong>${p.k}</strong>${p.rom?` <span class="ref">${p.rom}</span>`:''} · ${p[S.ui]}<br>${p.v} <span class="ref">${p.r} (WEB)</span>${S.ui!=='pl'&&p.vko&&bare(p.v)!==bare(kr()?p.en:p.k)?`<br>${p.vko}`:''}</p>`;
+    const row=p=>`<p class="verse"><strong>${p.k}</strong>${p.rom?` <span class="ref">${p.rom}</span>`:''} · ${p[S.ui]}<br>${p.v} <span class="ref">${p.r} (WEB)</span>${p.vko&&bare(p.v)!==bare(kr()?p.en:p.k)?`<br>${kr()?p.vko:p['v'+S.ui]}`:''}</p>`;
     st.innerHTML=`<p class="ref">${L.from} <a href="${SRC}" target="_blank" rel="noopener">${SRC.slice(8)}</a></p>${Object.entries(L.tabs).map(([m,t])=>`<details><summary>${t} (${data()[m].length})</summary>${m==='y'?data().y.map(y=>`<h3>${y.k} · ${y[S.ui]}</h3>${y.parts.map(row).join('')}`).join(''):data()[m].map(row).join('')}</details>`).join('')}`;
     return;
   }
