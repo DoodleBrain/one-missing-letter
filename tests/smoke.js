@@ -104,4 +104,17 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     ok=empty&&n===Math.min(10,known.length)&&rows===n&&!leak&&after.length===known.length&&!errs.length;why=JSON.stringify({empty,n,known:known.length,after:after.length,rows,leak,errs})}
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL','polish grammar review test',ok?'':why);if(!ok)fail++}
+  for(const l of ['ko','pl','it','es','el']){const p=await (await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));await p.route(/gc\.zgo\.at|fonts\./,r=>r.abort());
+  let ok=false,why='';
+  try{await p.goto('file://'+path.join(root,'numbers/index.html')+'?l='+l+'&ui=en');const bad=[];
+    for(const c of ['card','ord','time','date','money']){await p.goto('file://'+path.join(root,'numbers/index.html')+'?l='+l+'&ui=en&c='+c);
+      const n=await p.$$eval('#lv option',a=>a.length);
+      for(let lv=0;lv<n;lv++){await p.selectOption('#lv',String(lv));if(await p.$('#go'))await p.click('#go');
+        const o=await p.$$eval('#opts button',a=>a.map(x=>x.textContent));await p.click('#opts button >> nth=0');
+        const good=await p.$$eval('#opts .good',a=>a.length),fb=await p.textContent('#fb'),y=await p.$eval('#next',x=>x.getBoundingClientRect().bottom);
+        if(o.length!==4||new Set(o).size!==4||good!==1||/undefined|NaN/.test(o.join()+fb)||y>640)bad.push([c,lv,o,good,y])}}
+    const before=await p.evaluate(()=>localStorage.getItem('oml-num'));await p.reload();const after=await p.evaluate(()=>localStorage.getItem('oml-num'));
+    ok=!bad.length&&!!before&&before===after&&!errs.length;why=JSON.stringify({bad:bad.slice(0,2),kept:before===after,errs})}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','numbers '+l,ok?'':why);if(!ok)fail++}
   await b.close();process.exit(fail?1:0)})();

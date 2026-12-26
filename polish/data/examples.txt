@@ -1563,7 +1563,7 @@ dotacja z Unii|Tę drogę zbudowano dzięki dotacji z Unii.|이 길은 유럽연
 roczny przychód|Jaki jest roczny przychód firmy?|회사의 연 매출이 얼마예요?|What is the company's annual revenue?
 wzrost przychodów|W tym kwartale widać wzrost przychodów.|이번 분기에는 매출이 늘었어요.|This quarter shows a rise in revenue.
 zbędny wydatek|Dla mnie to zbędny wydatek.|저한테는 불필요한 지출이에요.|For me it's an unnecessary expense.
-ograniczać wydatki|Musimy ograniczyć wydatki.|지출을 줄여야 해요.|We have to cut our spending.
+ograniczać wydatki|Musimy ograniczać wydatki.|지출을 줄여야 해요.|We have to cut our spending.
 popyt na mieszkania|Popyt na mieszkania jest ogromny, więc ceny rosną.|집을 찾는 사람이 너무 많아서 값이 올라요.|Demand for flats is huge, so prices are rising.
 wzrost popytu|Przed świętami zawsze jest wzrost popytu.|명절 전에는 늘 수요가 늘어요.|Demand always rises before the holidays.
 popyt i podaż|Cena zależy od popytu i podaży.|가격은 수요와 공급에 달려 있어요.|The price depends on supply and demand.
@@ -1587,7 +1587,7 @@ wnioskować z danych|Co można wnioskować z tych danych?|이 자료에서 무�
 rozpatrywać wniosek|Jak długo rozpatrują taki wniosek?|이런 신청은 심사가 얼마나 걸려요?|How long do they take to process such an application?
 rozpatrywać skargę|Bank wciąż rozpatruje moją skargę.|은행이 아직 제 민원을 검토하고 있어요.|The bank is still considering my complaint.
 przyczyniać się do rozwoju|Turystyka przyczynia się do rozwoju miasta.|관광은 도시 발전에 도움이 돼요.|Tourism contributes to the city's development.
-przyczyniać się do zmian|Każdy z nas może się przyczynić do zmian.|우리 모두가 변화를 만들 수 있어요.|Each of us can contribute to change.
+przyczyniać się do zmian|Każdy z nas może się przyczyniać do zmian.|우리 모두가 변화를 만들 수 있어요.|Each of us can contribute to change.
 wynikać z błędu|Ta różnica wynika z błędu w systemie.|이 차이는 시스템 오류 때문이에요.|This difference results from a system error.
 wynikać z badań|Z badań wynika, że krew jest w normie.|검사 결과 혈액은 정상이에요.|The tests show that your blood is normal.
 polegać na zaufaniu|Przyjaźń polega na zaufaniu.|우정은 믿음이 바탕이에요.|Friendship is based on trust.
