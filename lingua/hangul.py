@@ -96,7 +96,7 @@ def el_word(w):
             p.append('a' if c == 'α' else 'e')
             p.append('ㅍ' if s[i + 2:i + 3] and s[i + 2] in 'πτκφθχσξψ' else 'ㅂ'); i += 2; continue
         cl = s[i:i + 2]
-        if cl in ('μπ', 'ντ', 'γκ', 'γγ'):
+        if cl in ('μπ', 'ντ', 'γκ', 'γγ') and s[i:i + 3] != 'μπτ':  # σύμπτωμα keeps μ + π
             nasal, stop = {'μπ': ('ㅁ', 'ㅂ'), 'ντ': ('ㄴ', 'ㄷ'), 'γκ': ('ㅇ', 'ㄱ'), 'γγ': ('ㅇ', 'ㄱ')}[cl]
             if i: p.append(nasal)
             p.append(stop); i += 2; continue
