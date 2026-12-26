@@ -150,6 +150,106 @@
 χιόνι|το|눈 (내리는)|snow
 άνεμος|ο|바람|wind
 πουλί|το|새|bird
+λαιμός|ο|목|neck
+πόδι|το|다리, 발|leg, foot
+μπράτσο|το|팔|arm
+δάχτυλο|το|손가락|finger
+δόντι|το|이, 치아|tooth
+μύτη|η|코|nose
+αυτί|το|귀|ear
+μαλλιά|τα|머리카락|hair
+πλάτη|η|등|back
+στομάχι|το|위, 배|stomach
+άρρωστος||아픈|sick
+υγιής||건강한|healthy
+φάρμακο|το|약|medicine
+πόνος|ο|통증|pain
+πυρετός|ο|열|fever
+κόκκινος||빨간|red
+μπλε||파란|blue
+πράσινος||초록색의|green
+κίτρινος||노란|yellow
+άσπρος||흰|white
+μαύρος||검은|black
+γκρίζος||회색의|grey
+καφέ||갈색의|brown
+Δευτέρα|η|월요일|Monday
+Τρίτη|η|화요일|Tuesday
+Τετάρτη|η|수요일|Wednesday
+Πέμπτη|η|목요일|Thursday
+Παρασκευή|η|금요일|Friday
+Σάββατο|το|토요일|Saturday
+Κυριακή|η|일요일|Sunday
+άνοιξη|η|봄|spring
+καλοκαίρι|το|여름|summer
+φθινόπωρο|το|가을|autumn
+χειμώνας|ο|겨울|winter
+πλατεία|η|광장|square
+γέφυρα|η|다리 (건너는)|bridge
+αγορά|η|시장|market
+περίπτερο|το|가판점|kiosk
+φούρνος|ο|빵집, 오븐|bakery, oven
+γραφείο|το|사무실, 책상|office, desk
+σινεμά|το|영화관|cinema
+θέατρο|το|극장|theatre
+βιβλιοθήκη|η|도서관|library
+ένα||하나|one
+δύο||둘|two
+τρία||셋|three
+τέσσερα||넷|four
+πέντε||다섯|five
+έξι||여섯|six
+δέκα||열|ten
+διαβάζω||읽다|to read
+γράφω||쓰다|to write
+αγοράζω||사다|to buy
+ανοίγω||열다|to open
+κλείνω||닫다|to close
+δουλεύω||일하다|to work
+σπουδάζω||공부하다|to study
+περπατάω||걷다|to walk
+τρέχω||달리다|to run
+μαγειρεύω||요리하다|to cook
+ακούω||듣다|to listen
+κοιτάζω||보다, 바라보다|to look at
+παίζω||놀다, (경기를) 하다|to play
+μπορώ||~할 수 있다|can
+καταλαβαίνω||이해하다|to understand
+ψηλός||높은, 키 큰|tall, high
+κοντός||짧은, 키 작은|short
+μακρύς||긴|long
+κρύος||차가운|cold
+εύκολος||쉬운|easy
+δύσκολος||어려운|difficult
+όμορφος||예쁜, 잘생긴|beautiful
+άσχημος||못생긴, 흉한|ugly
+χαρούμενος||기쁜|happy
+λυπημένος||슬픈|sad
+ακριβός||비싼|expensive
+φτηνός||싼|cheap
+καθαρός||깨끗한|clean
+βρόμικος||더러운|dirty
+γρήγορος||빠른|fast
+αργός||느린|slow
+θείος|ο|삼촌|uncle
+θεία|η|이모, 고모|aunt
+ξάδελφος|ο|사촌|cousin
+γείτονας|ο|이웃|neighbour
+μάθημα|το|수업|lesson
+μολύβι|το|연필|pencil
+σακίδιο|το|배낭|backpack
+υπολογιστής|ο|컴퓨터|computer
+ταινία|η|영화|film
+μουσική|η|음악|music
+γιορτή|η|축제, 기념일|celebration
+δώρο|το|선물|present
+γράμμα|το|편지|letter
+φωτογραφία|η|사진|photo
+γενέθλια|τα|생일|birthday
+ταξίδι|το|여행|trip
+βαλίτσα|η|여행 가방|suitcase
+χάρτης|ο|지도|map
+εισιτήριο|το|표|ticket
 #P A1
 ένα ποτήρι νερό||물 한 잔|a glass of water
 ένας καφές με γάλα||우유 넣은 커피 한 잔|a coffee with milk
@@ -176,6 +276,16 @@
 χυμός λεμόνι||레몬 주스|lemon juice
 στον κήπο||정원에서|in the garden
 στην παραλία||해변에서|on the beach
+πονοκέφαλος και πυρετός||두통과 열|headache and fever
+έχω πυρετό||열이 나요|I have a fever
+τη Δευτέρα το πρωί||월요일 아침에|on Monday morning
+το καλοκαίρι||여름에|in summer
+πάω σινεμά||영화 보러 가요|I go to the cinema
+διαβάζω ένα βιβλίο||책을 읽어요|I read a book
+ακούω μουσική||음악을 들어요|I listen to music
+ένα εισιτήριο για το τρένο||기차표 한 장|a train ticket
+πάρτι γενεθλίων||생일 파티|a birthday party
+καλό ταξίδι||좋은 여행 되세요|have a good trip
 #S A1
 Πώς σε λένε;||이름이 뭐야?|What is your name?
 Τι κάνεις;||어떻게 지내?|How are you?
@@ -195,3 +305,537 @@
 Η γιαγιά μου κάνει σούπα με κοτόπουλο.||할머니가 닭고기 수프를 만드세요.|My grandmother makes chicken soup.
 Υπάρχει ένα πουλί στο δέντρο.||나무에 새 한 마리가 있어요.|There is a bird in the tree.
 Το δωμάτιο του ξενοδοχείου είναι μικρό.||호텔 방은 작아요.|The hotel room is small.
+Με πονάει το στομάχι.||배가 아파요.|My stomach hurts.
+Το Σάββατο πάω στην αγορά.||토요일에 시장에 가요.|On Saturday I go to the market.
+Το φθινόπωρο φυσάει.||가을에는 바람이 불어요.|It is windy in autumn.
+Ο ξάδελφός μου σπουδάζει στη βιβλιοθήκη.||사촌은 도서관에서 공부해요.|My cousin studies in the library.
+Θέλω να αγοράσω ένα δώρο.||선물을 사고 싶어요.|I want to buy a present.
+Δεν καταλαβαίνω.||이해가 안 돼요.|I don't understand.
+#W A2
+τελωνείο|το|세관|customs
+αποσκευή|η|짐|luggage
+διαβατήριο|το|여권|passport
+κράτηση|η|예약|booking
+ρεσεψιόν|η|접수처, 프런트|reception
+άφιξη|η|도착|arrival
+αναχώρηση|η|출발|departure
+γωνία|η|모퉁이|corner
+φανάρι|το|신호등|traffic light
+πεζοδρόμιο|το|인도|pavement
+μισθός|ο|월급|salary
+αφεντικό|το|상사|boss
+συνάντηση|η|회의, 만남|meeting
+εταιρεία|η|회사|company
+συνάδελφος|ο|동료|colleague
+υγεία|η|건강|health
+συνταγή|η|처방전, 조리법|prescription, recipe
+χάπι|το|알약|pill
+πληγή|η|상처|wound
+κρυολόγημα|το|감기|cold
+βήχας|ο|기침|cough
+λογαριασμός|ο|계산서, 계좌|bill, account
+φιλοδώρημα|το|팁|tip
+τιμή|η|가격|price
+έκπτωση|η|할인|discount
+μέγεθος|το|치수, 크기|size
+δοκιμαστήριο|το|탈의실|fitting room
+ταξιδεύω||여행하다|to travel
+πληρώνω||지불하다|to pay
+κερδίζω||벌다, 이기다|to earn, win
+χάνω||잃다, 놓치다|to lose, miss
+βρίσκω||찾아내다|to find
+ψάχνω||찾다|to look for
+ζητάω||부탁하다, 요청하다|to ask for
+γυρίζω||돌아오다|to return
+βγαίνω||나가다|to go out
+φτάνω||도착하다|to arrive
+αρχίζω||시작하다|to begin
+τελειώνω||끝내다, 끝나다|to finish
+απασχολημένος||바쁜|busy
+ελεύθερος||자유로운, 비어 있는|free
+κουρασμένος||피곤한|tired
+επικίνδυνος||위험한|dangerous
+ασφαλής||안전한|safe
+ήσυχος||조용한|quiet
+θορυβώδης||시끄러운|noisy
+γεμάτος||가득 찬|full
+άδειος||빈|empty
+σήμερα||오늘|today
+χθες||어제|yesterday
+ψυγείο|το|냉장고|fridge
+πλυντήριο|το|세탁기|washing machine
+τηγάνι|το|프라이팬|frying pan
+κατσαρόλα|η|냄비|pot
+σκάλα|η|계단|stairs
+ασανσέρ|το|엘리베이터|lift
+οροφή|η|천장|ceiling
+πάτωμα|το|바닥|floor
+τοίχος|ο|벽|wall
+ενοίκιο|το|집세|rent
+γειτονιά|η|동네|neighbourhood
+χωριό|το|마을|village
+δάσος|το|숲|forest
+λίμνη|η|호수|lake
+νησί|το|섬|island
+χωράφι|το|밭, 들|field
+πέτρα|η|돌|stone
+άμμος|η|모래|sand
+σύννεφο|το|구름|cloud
+καταιγίδα|η|폭풍우|storm
+ομίχλη|η|안개|fog
+ζέστη|η|더위|heat
+ταχυδρομείο|το|우체국|post office
+μήνυμα|το|메시지|message
+κωδικός|ο|비밀번호|password, code
+οθόνη|η|화면|screen
+φορτιστής|ο|충전기|charger
+είδηση|η|소식, 뉴스|news
+εφημερίδα|η|신문|newspaper
+γλώσσα|η|언어, 혀|language, tongue
+ερώτηση|η|질문|question
+απάντηση|η|대답|answer
+εξέταση|η|시험, 검사|exam
+λάθος|το|실수|mistake
+καθαρίζω||청소하다|to clean
+πλένω||씻다, 빨다|to wash
+ρωτάω||묻다|to ask
+απαντάω||대답하다|to answer
+θυμάμαι||기억하다|to remember
+ξεχνάω||잊다|to forget
+στέλνω||보내다|to send
+μαθαίνω||배우다|to learn
+διδάσκω||가르치다|to teach
+πάντα||항상|always
+ποτέ||절대, 한 번도|never
+σύντομα||곧|soon
+νωρίς||일찍|early
+κοντά||가까이|near
+μακριά||멀리|far
+αργά||늦게, 천천히|late, slowly
+άθλημα|το|스포츠|sport
+ποδόσφαιρο|το|축구|football
+κολύμβηση|η|수영|swimming
+πισίνα|η|수영장|swimming pool
+γυμναστήριο|το|헬스장|gym
+ομάδα|η|팀|team
+αγώνας|ο|경기|match
+μπάλα|η|공|ball
+ποδήλατο|το|자전거|bicycle
+χόμπι|το|취미|hobby
+άλογο|το|말|horse
+αγελάδα|η|암소|cow
+γουρούνι|το|돼지|pig
+πρόβατο|το|양|sheep
+κουνέλι|το|토끼|rabbit
+ποντίκι|το|쥐, 마우스|mouse
+αρκούδα|η|곰|bear
+λιοντάρι|το|사자|lion
+πάπια|η|오리|duck
+ζώο|το|동물|animal
+νοσοκόμα|η|간호사|nurse
+αστυνομικός|ο|경찰관|police officer
+πυροσβέστης|ο|소방관|firefighter
+μάγειρας|ο|요리사|cook
+σερβιτόρος|ο|종업원|waiter
+μηχανικός|ο|엔지니어, 정비사|engineer, mechanic
+δικηγόρος|ο|변호사|lawyer
+πωλητής|ο|판매원|salesperson
+κομμωτής|ο|미용사|hairdresser
+αγρότης|ο|농부|farmer
+μέλι|το|꿀|honey
+αλεύρι|το|밀가루|flour
+πιπέρι|το|후추|pepper
+γλυκό|το|단것, 후식|sweet, dessert
+παγωτό|το|아이스크림|ice cream
+μπισκότο|το|과자|biscuit
+πρωινό|το|아침 식사|breakfast
+μεσημεριανό|το|점심 식사|lunch
+βραδινό|το|저녁 식사|dinner
+κολυμπάω||수영하다|to swim
+χορεύω||춤추다|to dance
+τραγουδάω||노래하다|to sing
+ζωγραφίζω||그림을 그리다|to draw, paint
+ξεκουράζομαι||쉬다|to rest
+ετοιμάζω||준비하다|to prepare
+διαλέγω||고르다|to choose
+δοκιμάζω||맛보다, 입어 보다|to try
+οδηγώ||운전하다|to drive
+περιμένω||기다리다|to wait
+βοηθάω||돕다|to help
+Ιανουάριος|ο|1월|January
+Φεβρουάριος|ο|2월|February
+Μάρτιος|ο|3월|March
+Απρίλιος|ο|4월|April
+Μάιος|ο|5월|May
+Ιούνιος|ο|6월|June
+Ιούλιος|ο|7월|July
+Αύγουστος|ο|8월|August
+Σεπτέμβριος|ο|9월|September
+Οκτώβριος|ο|10월|October
+Νοέμβριος|ο|11월|November
+Δεκέμβριος|ο|12월|December
+φούστα|η|치마|skirt
+σακάκι|το|재킷|jacket
+κάλτσα|η|양말|sock
+γάντι|το|장갑|glove
+κασκόλ|το|목도리|scarf
+γυαλιά|τα|안경|glasses
+ζώνη|η|벨트|belt
+τσέπη|η|주머니|pocket
+αριστερά||왼쪽으로|left
+δεξιά||오른쪽으로|right
+ευθεία||똑바로|straight on
+πάνω||위에|up, above
+κάτω||아래에|down, below
+μπροστά||앞에|in front
+πίσω||뒤에|behind
+μέσα||안에|inside
+έξω||밖에|outside
+εδώ||여기|here
+λεπτό|το|분|minute
+δευτερόλεπτο|το|초|second
+αιώνας|ο|세기|century
+ημερομηνία|η|날짜|date
+ημερολόγιο|το|달력, 일기장|calendar, diary
+στιγμή|η|순간|moment
+θυμωμένος||화난|angry
+νευρικός||긴장한, 예민한|nervous
+ανήσυχος||걱정하는|worried
+ευχαριστημένος||만족한|pleased
+βαρετός||지루한|boring
+διασκεδαστικός||재미있는|fun
+ενδιαφέρων||흥미로운|interesting
+ήρεμος||차분한|calm
+αλλάζω||바꾸다|to change
+χρησιμοποιώ||사용하다|to use
+χρειάζομαι||필요하다|to need
+γνωρίζω||알다 (사람)|to know, meet
+φοράω||입다, 착용하다|to wear
+νιώθω||느끼다|to feel
+κόσμος|ο|세계, 사람들|world, people
+φύση|η|자연|nature
+γη|η|땅, 지구|earth, land
+αέρας|ο|공기, 바람|air, wind
+φωτιά|η|불|fire
+αστέρι|το|별|star
+φεγγάρι|το|달|moon
+φύλλο|το|잎|leaf
+χορτάρι|το|풀|grass
+ζούγκλα|η|밀림|jungle
+έρημος|η|사막|desert
+κοιλάδα|η|계곡|valley
+ακτή|η|해안|coast
+κύμα|το|파도|wave
+θερμοκρασία|η|온도, 기온|temperature
+δημαρχείο|το|시청|town hall
+σιντριβάνι|το|분수|fountain
+λεωφόρος|η|대로|avenue
+αυτοκινητόδρομος|ο|고속도로|motorway
+βενζίνη|η|휘발유|petrol
+πάρκινγκ|το|주차장|car park
+ρόδα|η|바퀴|wheel
+μηχανή|η|기계, 엔진|machine, engine
+οδηγός|ο|운전자|driver
+πεζός|ο|보행자|pedestrian
+πορτοφόλι|το|지갑|wallet
+μπρελόκ|το|열쇠고리|key ring
+ομπρέλα|η|우산|umbrella
+πετσέτα|η|수건|towel
+σαπούνι|το|비누|soap
+σαμπουάν|το|샴푸|shampoo
+χτένα|η|빗|comb
+βούρτσα|η|솔|brush
+μαξιλάρι|το|베개|pillow
+κουβέρτα|η|담요|blanket
+σεντόνι|το|침대 시트|sheet
+κουβάς|ο|양동이|bucket
+σκουπίδια|τα|쓰레기|rubbish
+σκούπα|η|빗자루|broom
+οδοντόβουρτσα|η|칫솔|toothbrush
+παρκάρω||주차하다|to park
+σκουπίζω||쓸다, 닦다|to sweep, wipe
+πετάω||버리다, 던지다, 날다|to throw, fly
+μαζεύω||줍다, 모으다|to pick up, collect
+ανάβω||켜다|to turn on
+σβήνω||끄다|to turn off
+ξυπνάω||잠에서 깨다|to wake up
+σηκώνομαι||일어나다|to get up
+ντύνομαι||옷을 입다|to get dressed
+πλένομαι||씻다|to wash oneself
+άνθρωπος|ο|사람|person, human
+πράγμα|το|것, 물건|thing
+#P A2
+κάνω κράτηση||예약해요|I make a booking
+έλεγχος διαβατηρίων||여권 검사|passport control
+πληρώνω τον λογαριασμό||계산해요|I pay the bill
+ψάχνω δουλειά||일자리를 찾아요|I am looking for a job
+σχολάω από τη δουλειά||퇴근해요|I get off work
+στέλνω μήνυμα||메시지를 보내요|I send a message
+κάνω μια ερώτηση||질문해요|I ask a question
+βάζω πλυντήριο||세탁기를 돌려요|I do the washing
+στο χωριό||마을에서|in the village
+κάνει ζέστη||날씨가 더워요|it is hot
+παίζω ποδόσφαιρο||축구를 해요|I play football
+πάω με το ποδήλατο||자전거로 가요|I go by bicycle
+για γλυκό||후식으로|for dessert
+χοιρινό κρέας||돼지고기|pork
+πάω για κολύμπι||수영하러 가요|I go swimming
+γυαλιά ηλίου||선글라스|sunglasses
+στα δεξιά||오른쪽에|on the right
+ημερομηνία γέννησης||생년월일|date of birth
+ένα ζευγάρι κάλτσες||양말 한 켤레|a pair of socks
+αυτή τη στιγμή||지금 이 순간|at this moment
+στην εξοχή||시골에서|in the countryside
+διάβαση πεζών||횡단보도|pedestrian crossing
+βγάζω τα σκουπίδια||쓰레기를 내놔요|I take out the rubbish
+σβήνω το φως||불을 꺼요|I turn off the light
+πλένω τα δόντια μου||이를 닦아요|I brush my teeth
+#S A2
+Θέλω να κλείσω ένα ήσυχο δωμάτιο.||조용한 방을 예약하고 싶어요.|I want to book a quiet room.
+Η συνάντηση αρχίζει στις δέκα.||회의는 10시에 시작해요.|The meeting begins at ten.
+Μπορώ να πληρώσω εδώ;||여기서 계산할 수 있어요?|Can I pay here?
+Ξέχασα τον κωδικό μου.||비밀번호를 잊었어요.|I forgot my password.
+Πάντα καθαρίζω την κουζίνα το βράδυ.||저는 항상 저녁에 부엌을 청소해요.|I always clean the kitchen in the evening.
+Μπορώ να κάνω μια ερώτηση;||질문해도 될까요?|May I ask a question?
+Το Σάββατο παίζω ποδόσφαιρο με την ομάδα μου.||토요일에 팀과 축구를 해요.|On Saturday I play football with my team.
+Μετά το βραδινό ξεκουράζομαι στον καναπέ.||저녁을 먹은 뒤 소파에서 쉬어요.|After dinner I rest on the sofa.
+Η νοσοκόμα δουλεύει στο νοσοκομείο.||간호사는 병원에서 일해요.|The nurse works in the hospital.
+Τα γενέθλιά μου είναι τον Οκτώβριο.||제 생일은 10월이에요.|My birthday is in October.
+Το φαρμακείο είναι αριστερά, πίσω από την τράπεζα.||약국은 왼쪽, 은행 뒤에 있어요.|The pharmacy is on the left, behind the bank.
+Χρειάζομαι βοήθεια.||도움이 필요해요.|I need help.
+Ξυπνάω νωρίς και πλένομαι.||일찍 일어나서 씻어요.|I wake up early and wash.
+Απαγορεύεται το πάρκινγκ εδώ.||여기 주차 금지예요.|No parking here.
+Πάρε την ομπρέλα, θα βρέξει.||우산 챙겨, 비가 올 거야.|Take the umbrella, it is going to rain.
+#W B1
+κοινωνία|η|사회|society
+κυβέρνηση|η|정부|government
+νόμος|ο|법|law
+δικαίωμα|το|권리|right
+ελευθερία|η|자유|freedom
+ειρήνη|η|평화|peace
+πόλεμος|ο|전쟁|war
+οικονομία|η|경제|economy
+πολιτισμός|ο|문화, 문명|culture, civilisation
+εκπαίδευση|η|교육|education
+πανεπιστήμιο|το|대학교|university
+καριέρα|η|경력|career
+υποτροφία|η|장학금|scholarship
+γνώση|η|지식|knowledge
+εμπειρία|η|경험|experience
+συνέντευξη|η|면접, 인터뷰|interview
+συμβόλαιο|το|계약|contract
+απεργία|η|파업|strike
+ανεργία|η|실업|unemployment
+αποταμίευση|η|저축|saving
+δάνειο|το|대출|loan
+χρέος|το|빚|debt
+φόρος|ο|세금|tax
+υποθήκη|η|저당, 담보 대출|mortgage
+περιβάλλον|το|환경|environment
+ρύπανση|η|오염|pollution
+ανακύκλωση|η|재활용|recycling
+ξηρασία|η|가뭄|drought
+πλημμύρα|η|홍수|flood
+πυρκαγιά|η|화재|fire
+σεισμός|ο|지진|earthquake
+συνήθεια|η|습관|habit
+στόχος|ο|목표|goal
+επιτυχία|η|성공|success
+αποτυχία|η|실패|failure
+προσπάθεια|η|노력|effort
+πλεονέκτημα|το|장점|advantage
+μειονέκτημα|το|단점|disadvantage
+καταφέρνω||해내다|to manage, achieve
+προσπαθώ||노력하다, 시도하다|to try
+αποφασίζω||결정하다|to decide
+εξηγώ||설명하다|to explain
+βελτιώνω||개선하다|to improve
+αποταμιεύω||저축하다|to save money
+ανακυκλώνω||재활용하다|to recycle
+προστατεύω||보호하다|to protect
+μοιράζομαι||나누다, 함께 쓰다|to share
+συζητάω||토론하다, 이야기 나누다|to discuss
+έρευνα|η|연구, 조사|research
+επιστήμη|η|과학|science
+τεχνολογία|η|기술|technology
+ανάπτυξη|η|발전, 개발|development
+εφεύρεση|η|발명|invention
+επιστήμονας|ο|과학자|scientist
+ενέργεια|η|에너지|energy
+πόρος|ο|자원|resource
+απόβλητο|το|폐기물|waste
+μέτρο|το|조치; 미터|measure, metre
+γνώμη|η|의견|opinion
+συμβουλή|η|조언|advice
+αμφιβολία|η|의심|doubt
+λόγος|ο|이유; 말, 연설|reason, speech
+αιτία|η|원인|cause
+λύση|η|해결책|solution
+πρόβλημα|το|문제|problem
+συνέπεια|η|결과|consequence
+συμφωνία|η|합의|agreement
+διαφωνία|η|의견 차이|disagreement
+τύπος|ο|언론; 유형|press, type
+περιοδικό|το|잡지|magazine
+αγγελία|η|광고, 공고|classified ad
+διαφήμιση|η|광고|advertisement
+κοινό|το|관객, 대중|audience, public
+πρόγραμμα|το|프로그램|programme
+κανάλι|το|채널; 운하|channel, canal
+δίκτυο|το|망, 네트워크|network
+αρχείο|το|파일; 기록 보관소|file, archive
+σύνδεσμος|ο|링크, 연결|link
+συναίσθημα|το|감정|feeling
+φόβος|ο|두려움|fear
+χαρά|η|기쁨|joy
+θλίψη|η|슬픔|sadness
+ντροπή|η|부끄러움|shame
+περηφάνια|η|자부심|pride
+ελπίδα|η|희망|hope
+εμπιστοσύνη|η|신뢰|trust
+πιστεύω||믿다, ~라고 생각하다|to believe
+σκέφτομαι||생각하다|to think
+προτείνω||추천하다, 제안하다|to suggest
+συμβουλεύω||조언하다|to advise
+αμφιβάλλω||의심하다|to doubt
+αισθάνομαι||느끼다|to feel
+ανακαλύπτω||발견하다|to discover
+εφευρίσκω||발명하다|to invent
+αναπτύσσω||발전시키다, 개발하다|to develop
+κατεβάζω||내려받다, 내리다|to download, lower
+δημοσιεύω||게시하다, 출판하다|to publish
+συμφωνώ||동의하다|to agree
+αίτηση|η|신청서|application
+βιογραφικό|το|이력서|CV
+θέση|η|자리, 직책|position, seat
+ωράριο|το|근무 시간|working hours
+διακοπές|οι|휴가, 방학|holidays
+σύνταξη|η|연금, 퇴직|pension, retirement
+υποκατάστημα|το|지점|branch
+πελάτης|ο|고객|customer
+τιμολόγιο|το|청구서|invoice
+προϋπολογισμός|ο|예산|budget
+διαμονή|η|숙박|accommodation, stay
+διαδρομή|η|경로, 여정|route
+προορισμός|ο|목적지|destination
+εκδρομή|η|소풍|excursion
+ξεναγός|ο|관광 안내원|tour guide
+φυλλάδιο|το|안내 책자|leaflet
+σύνορα|τα|국경|border
+πτήση|η|항공편, 비행|flight
+καθυστέρηση|η|지연|delay
+πρόστιμο|το|벌금|fine
+έπιπλο|το|가구|piece of furniture
+συσκευή|η|기기|appliance, device
+θέρμανση|η|난방|heating
+βρύση|η|수도꼭지|tap
+πρίζα|η|콘센트|socket
+μετακόμιση|η|이사|move
+ενοικιαστής|ο|세입자|tenant
+ιδιοκτήτης|ο|주인, 소유자|owner
+συστατικό|το|재료, 성분|ingredient
+γεύση|η|맛|taste
+μυρωδιά|η|냄새|smell
+δίαιτα|η|다이어트|diet
+ευγενικός||친절한, 예의 바른|kind, polite
+συμπαθητικός||호감 가는|likeable
+ντροπαλός||수줍은|shy
+γενναιόδωρος||너그러운|generous
+τσιγκούνης||인색한|stingy
+τεμπέλης||게으른|lazy
+εργατικός||부지런한|hard-working
+ειλικρινής||솔직한|honest
+νοικιάζω||빌리다, 세놓다|to rent
+μετακομίζω||이사하다|to move house
+προσλαμβάνω||고용하다|to hire
+απολύω||해고하다|to dismiss
+ακυρώνω||취소하다|to cancel
+επιβεβαιώνω||확인하다|to confirm
+επιστρέφω||돌아오다, 돌려주다|to return
+επισκευάζω||수리하다|to repair
+ξοδεύω||쓰다, 소비하다|to spend
+υποβάλλω||제출하다|to submit
+σύμπτωμα|το|증상|symptom
+θεραπεία|η|치료|treatment
+εμβόλιο|το|백신|vaccine
+εγχείρηση|η|수술|operation
+ασθενής|ο|환자|patient
+επείγοντα|τα|응급실|emergency room
+ασθενοφόρο|το|구급차|ambulance
+ιατρείο|το|진료실|doctor's surgery
+έργο|το|작품; 공사|work, project
+πίνακας|ο|그림; 칠판|painting, board
+γλυπτό|το|조각|sculpture
+έκθεση|η|전시회|exhibition
+συναυλία|η|콘서트|concert
+σκηνή|η|무대; 텐트|stage, tent
+ηθοποιός|ο|배우|actor
+μυθιστόρημα|το|소설|novel
+ποίημα|το|시|poem
+παραμύθι|το|동화|fairy tale
+χαρακτήρας|ο|성격; 등장인물|character
+συγγραφέας|ο|작가|author
+ζωγράφος|ο|화가|painter
+τραγουδιστής|ο|가수|singer
+τραγούδι|το|노래|song
+όργανο|το|악기; 기관|instrument, organ
+κιθάρα|η|기타|guitar
+πολίτης|ο|시민|citizen
+εκλογές|οι|선거|elections
+ψήφος|η|표, 투표|vote
+δήμαρχος|ο|시장 (도시의)|mayor
+θεατής|ο|관객|spectator
+σημαντικός||중요한|important
+απαραίτητος||필요한|necessary
+πιθανός||가능성 있는|likely
+αδύνατος||불가능한; 마른|impossible, thin
+χρήσιμος||유용한|useful
+άχρηστος||쓸모없는|useless
+σύγχρονος||현대적인|modern
+αρχαίος||고대의|ancient
+θεραπεύω||치료하다|to cure
+πονάω||아프다|to hurt
+βήχω||기침하다|to cough
+χειροκροτάω||박수 치다|to applaud
+συνθέτω||작곡하다, 구성하다|to compose
+ψηφίζω||투표하다|to vote
+γιορτάζω||축하하다|to celebrate
+προσκαλώ||초대하다|to invite
+συγχαίρω||축하 인사를 하다|to congratulate
+ευχαριστώ||감사하다|to thank
+υπόσχομαι||약속하다|to promise
+συστήνω||소개하다, 추천하다|to introduce, recommend
+#P B1
+ανθρώπινα δικαιώματα||인권|human rights
+προστασία του περιβάλλοντος||환경 보호|environmental protection
+συνέντευξη για δουλειά||취업 면접|a job interview
+όπως συνήθως||평소처럼|as usual
+κάνω μια προσπάθεια||노력해요|I make an effort
+κατά τη γνώμη μου||내 생각에는|in my opinion
+μέσα κοινωνικής δικτύωσης||소셜 미디어|social media
+έχεις δίκιο||네 말이 맞아|you are right
+χωρίς αμφιβολία||의심할 바 없이|without a doubt
+φοβάμαι τους σκύλους||개가 무서워요|I am afraid of dogs
+είμαι σε διακοπές||휴가 중이에요|I am on holiday
+εξυπηρέτηση πελατών||고객 서비스|customer service
+νερό της βρύσης||수돗물|tap water
+πάω εκδρομή||소풍을 가요|I go on an outing
+κάνω δίαιτα||다이어트해요|I am on a diet
+έργο τέχνης||예술 작품|work of art
+παίζω κιθάρα||기타를 쳐요|I play the guitar
+το συντομότερο δυνατόν||되도록 빨리|as soon as possible
+καλώ ασθενοφόρο||구급차를 불러요|I call an ambulance
+χρόνια σου πολλά||생일 축하해|happy birthday
+#S B1
+Πρέπει να προστατεύουμε το περιβάλλον.||환경을 보호해야 해요.|We must protect the environment.
+Αύριο έχω συνέντευξη για δουλειά.||내일 취업 면접이 있어요.|I have a job interview tomorrow.
+Αποταμιεύω για το πανεπιστήμιο.||대학에 가려고 저축해요.|I am saving for university.
+Κατά τη γνώμη μου, έχεις δίκιο.||내 생각에는 네 말이 맞아.|In my opinion, you are right.
+Πρέπει να βρούμε μια λύση.||우리는 해결책을 찾아야 해요.|We have to find a solution.
+Ποια ταινία μου προτείνεις;||어떤 영화를 추천해?|Which film do you recommend?
+Θέλω να ακυρώσω την πτήση μου.||항공편을 취소하고 싶어요.|I want to cancel my flight.
+Η θέρμανση δεν δουλεύει, μπορείτε να την επισκευάσετε;||난방이 안 돼요, 고쳐 주시겠어요?|The heating doesn't work, can you fix it?
+Μετακομίζουμε τον άλλο μήνα.||우리는 다음 달에 이사해요.|We are moving next month.
+Με πονάει πολύ το κεφάλι από χθες.||어제부터 머리가 많이 아파요.|My head has been hurting a lot since yesterday.
+Σε προσκαλώ στη συναυλία του Σαββάτου.||토요일 콘서트에 초대할게.|I invite you to Saturday's concert.
+Είναι σημαντικό να ψηφίζουμε στις εκλογές.||선거에서 투표하는 것은 중요해요.|It is important to vote in elections.

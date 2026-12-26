@@ -148,6 +148,108 @@ cielo|el|하늘|sky
 nieve|la|눈 (내리는)|snow
 viento|el|바람|wind
 pájaro|el|새|bird
+cuello|el|목|neck
+pierna|la|다리|leg
+brazo|el|팔|arm
+pie|el|발|foot
+dedo|el|손가락|finger
+diente|el|이, 치아|tooth
+nariz|la|코|nose
+oreja|la|귀|ear
+pelo|el|머리카락|hair
+espalda|la|등|back
+estómago|el|위, 배|stomach
+enfermo||아픈|sick
+sano||건강한|healthy
+medicina|la|약|medicine
+dolor|el|통증|pain
+fiebre|la|열|fever
+rojo||빨간|red
+azul||파란|blue
+verde||초록색의|green
+amarillo||노란|yellow
+blanco||흰|white
+negro||검은|black
+gris||회색의|grey
+marrón||갈색의|brown
+lunes|el|월요일|Monday
+martes|el|화요일|Tuesday
+miércoles|el|수요일|Wednesday
+jueves|el|목요일|Thursday
+viernes|el|금요일|Friday
+sábado|el|토요일|Saturday
+domingo|el|일요일|Sunday
+primavera|la|봄|spring
+verano|el|여름|summer
+otoño|el|가을|autumn
+invierno|el|겨울|winter
+plaza|la|광장|square
+puente|el|다리 (건너는)|bridge
+mercado|el|시장|market
+supermercado|el|슈퍼마켓|supermarket
+panadería|la|빵집|bakery
+oficina|la|사무실|office
+cine|el|영화관|cinema
+teatro|el|극장|theatre
+biblioteca|la|도서관|library
+uno||하나|one
+dos||둘|two
+tres||셋|three
+cuatro||넷|four
+cinco||다섯|five
+diez||열|ten
+leer||읽다|to read
+escribir||쓰다|to write
+comprar||사다|to buy
+abrir||열다|to open
+cerrar||닫다|to close
+trabajar||일하다|to work
+estudiar||공부하다|to study
+caminar||걷다|to walk
+correr||달리다|to run
+cocinar||요리하다|to cook
+escuchar||듣다|to listen
+mirar||보다, 바라보다|to look at
+jugar||놀다, (경기를) 하다|to play
+saber||알다|to know
+poder||~할 수 있다|can
+largo||긴|long
+corto||짧은|short
+alto||높은, 키 큰|tall, high
+bajo||낮은, 키 작은|low, short
+caliente||뜨거운|hot
+frío||차가운|cold
+fácil||쉬운|easy
+difícil||어려운|difficult
+bonito||예쁜|pretty
+feo||못생긴, 흉한|ugly
+feliz||행복한|happy
+triste||슬픈|sad
+caro||비싼|expensive
+barato||싼|cheap
+limpio||깨끗한|clean
+sucio||더러운|dirty
+tío|el|삼촌|uncle
+tía|la|이모, 고모|aunt
+primo|el|사촌|cousin
+vecino|el|이웃|neighbour
+clase|la|수업, 교실|class
+lápiz|el|연필|pencil
+mochila|la|배낭|backpack
+ordenador|el|컴퓨터|computer
+película|la|영화|film
+música|la|음악|music
+fiesta|la|파티, 축제|party
+regalo|el|선물|present
+carta|la|편지|letter
+foto|la|사진|photo
+cumpleaños|el|생일|birthday
+viaje|el|여행|trip
+maleta|la|여행 가방|suitcase
+mapa|el|지도|map
+billete|el|표, 지폐|ticket, note
+hoy||오늘|today
+ayer||어제|yesterday
 #P A1
 un vaso de agua||물 한 잔|a glass of water
 una taza de café||커피 한 잔|a cup of coffee
@@ -174,6 +276,16 @@ sopa de pollo||닭고기 수프|chicken soup
 zumo de limón||레몬 주스|lemon juice
 en el jardín||정원에서|in the garden
 en la playa||해변에서|on the beach
+dolor de cabeza||두통|a headache
+tener fiebre||열이 나다|to have a fever
+el lunes por la mañana||월요일 아침에|on Monday morning
+en verano||여름에|in summer
+ir al cine||영화 보러 가다|to go to the cinema
+leer un libro||책을 읽다|to read a book
+escuchar música||음악을 듣다|to listen to music
+hacer la maleta||짐을 싸다|to pack a suitcase
+un billete de tren||기차표 한 장|a train ticket
+una fiesta de cumpleaños||생일 파티|a birthday party
 #S A1
 Me llamo Ana.||제 이름은 아나예요.|My name is Ana.
 ¿Cómo estás?||어떻게 지내?|How are you?
@@ -193,3 +305,535 @@ Gracias por tu ayuda.||도와줘서 고마워.|Thank you for your help.
 Mi abuela hace sopa de pollo.||할머니가 닭고기 수프를 만드세요.|My grandmother makes chicken soup.
 Hay un pájaro en el árbol.||나무에 새 한 마리가 있어요.|There is a bird in the tree.
 La habitación del hotel es pequeña.||호텔 방은 작아요.|The hotel room is small.
+Me duele el estómago.||배가 아파요.|My stomach hurts.
+El sábado voy al mercado.||토요일에 시장에 가요.|On Saturday I am going to the market.
+En otoño hace viento.||가을에는 바람이 불어요.|It is windy in autumn.
+Mi primo estudia en la biblioteca.||사촌은 도서관에서 공부해요.|My cousin studies in the library.
+Quiero comprar un regalo para mi tía.||이모께 드릴 선물을 사고 싶어요.|I want to buy a present for my aunt.
+El billete de avión es caro.||비행기표는 비싸요.|The plane ticket is expensive.
+#W A2
+aduana|la|세관|customs
+equipaje|el|짐|luggage
+pasaporte|el|여권|passport
+reserva|la|예약|booking
+recepción|la|접수처, 프런트|reception
+llegada|la|도착|arrival
+salida|la|출구; 출발|exit, departure
+esquina|la|모퉁이|corner
+semáforo|el|신호등|traffic light
+acera|la|인도|pavement
+empleo|el|일자리|job
+sueldo|el|월급|salary
+jefe|el|상사|boss
+reunión|la|회의|meeting
+empresa|la|회사|company
+compañero|el|동료|colleague
+salud|la|건강|health
+receta|la|처방전; 조리법|prescription, recipe
+pastilla|la|알약|pill
+herida|la|상처|wound
+resfriado|el|감기|cold
+tos|la|기침|cough
+cuenta|la|계산서; 계좌|bill, account
+propina|la|팁|tip
+precio|el|가격|price
+rebaja|la|할인|discount
+talla|la|치수|size
+probador|el|탈의실|fitting room
+viajar||여행하다|to travel
+reservar||예약하다|to book
+pagar||지불하다|to pay
+ganar||벌다; 이기다|to earn, win
+perder||잃다; 놓치다|to lose, miss
+encontrar||찾아내다|to find
+buscar||찾다|to look for
+pedir||주문하다, 부탁하다|to order, ask for
+volver||돌아오다|to return
+salir||나가다|to go out
+llegar||도착하다|to arrive
+empezar||시작하다|to begin
+ocupado||바쁜, 사용 중인|busy
+libre||자유로운, 비어 있는|free
+cansado||피곤한|tired
+peligroso||위험한|dangerous
+seguro||안전한; 확실한|safe, sure
+tranquilo||조용한, 평온한|calm, quiet
+ruidoso||시끄러운|noisy
+lleno||가득 찬|full
+nevera|la|냉장고|fridge
+horno|el|오븐|oven
+lavadora|la|세탁기|washing machine
+sartén|la|프라이팬|frying pan
+olla|la|냄비|pot
+escalera|la|계단|stairs
+ascensor|el|엘리베이터|lift
+techo|el|천장, 지붕|ceiling, roof
+suelo|el|바닥|floor
+pared|la|벽|wall
+alquiler|el|집세, 임대|rent
+barrio|el|동네|neighbourhood
+pueblo|el|마을|village
+bosque|el|숲|forest
+lago|el|호수|lake
+isla|la|섬|island
+campo|el|시골, 들|countryside, field
+piedra|la|돌|stone
+arena|la|모래|sand
+nube|la|구름|cloud
+tormenta|la|폭풍우|storm
+niebla|la|안개|fog
+calor|el|더위, 열|heat
+correo|el|우편, 이메일|mail
+mensaje|el|메시지|message
+contraseña|la|비밀번호|password
+pantalla|la|화면|screen
+cargador|el|충전기|charger
+noticia|la|소식|news
+periódico|el|신문|newspaper
+idioma|el|언어|language
+pregunta|la|질문|question
+respuesta|la|대답|answer
+examen|el|시험|exam
+deberes|los|숙제|homework
+error|el|실수, 오류|mistake
+limpiar||청소하다|to clean
+lavar||씻다, 빨다|to wash
+preguntar||묻다|to ask
+contestar||대답하다|to answer
+recordar||기억하다|to remember
+olvidar||잊다|to forget
+enviar||보내다|to send
+aprender||배우다|to learn
+enseñar||가르치다; 보여 주다|to teach, show
+siempre||항상|always
+nunca||절대, 한 번도|never
+pronto||곧|soon
+temprano||일찍|early
+cerca||가까이|near
+deporte|el|운동, 스포츠|sport
+fútbol|el|축구|football
+natación|la|수영|swimming
+piscina|la|수영장|swimming pool
+gimnasio|el|체육관, 헬스장|gym
+equipo|el|팀; 장비|team, equipment
+partido|el|경기|match
+pelota|la|공|ball
+bicicleta|la|자전거|bicycle
+entrada|la|입구; 입장권|entrance, ticket
+caballo|el|말|horse
+vaca|la|암소|cow
+cerdo|el|돼지|pig
+oveja|la|양|sheep
+pez|el|물고기|fish
+ratón|el|쥐; 마우스|mouse
+conejo|el|토끼|rabbit
+oso|el|곰|bear
+león|el|사자|lion
+pato|el|오리|duck
+enfermera|la|간호사|nurse
+policía|el|경찰관|police officer
+bombero|el|소방관|firefighter
+cocinero|el|요리사|cook
+camarero|el|종업원|waiter
+ingeniero|el|엔지니어|engineer
+abogado|el|변호사|lawyer
+dependiente|el|점원|shop assistant
+peluquero|el|미용사|hairdresser
+agricultor|el|농부|farmer
+miel|la|꿀|honey
+harina|la|밀가루|flour
+pimienta|la|후추|pepper
+postre|el|후식|dessert
+helado|el|아이스크림|ice cream
+galleta|la|과자, 비스킷|biscuit
+desayuno|el|아침 식사|breakfast
+almuerzo|el|점심 식사|lunch
+cena|la|저녁 식사|dinner
+nadar||수영하다|to swim
+bailar||춤추다|to dance
+cantar||노래하다|to sing
+dibujar||그리다|to draw
+descansar||쉬다|to rest
+desayunar||아침을 먹다|to have breakfast
+cenar||저녁을 먹다|to have dinner
+preparar||준비하다|to prepare
+elegir||고르다|to choose
+probar||맛보다; 입어 보다|to try
+afición|la|취미|hobby
+enero||1월|January
+febrero||2월|February
+marzo||3월|March
+abril||4월|April
+mayo||5월|May
+junio||6월|June
+julio||7월|July
+agosto||8월|August
+septiembre||9월|September
+octubre||10월|October
+noviembre||11월|November
+diciembre||12월|December
+falda|la|치마|skirt
+chaqueta|la|재킷|jacket
+calcetín|el|양말|sock
+guante|el|장갑|glove
+bufanda|la|목도리|scarf
+gafas|las|안경|glasses
+cinturón|el|벨트|belt
+bolsillo|el|주머니|pocket
+izquierda|la|왼쪽|left
+derecha|la|오른쪽|right
+recto||똑바로, 곧게|straight
+lejos||멀리|far
+arriba||위에|up, above
+abajo||아래에|down, below
+delante||앞에|in front
+detrás||뒤에|behind
+dentro||안에|inside
+fuera||밖에|outside
+minuto|el|분|minute
+segundo|el|초|second
+siglo|el|세기|century
+fecha|la|날짜|date
+calendario|el|달력|calendar
+momento|el|순간, 때|moment
+alegre||명랑한|cheerful
+enfadado||화난|angry
+nervioso||긴장한|nervous
+preocupado||걱정하는|worried
+contento||기쁜, 만족한|pleased, happy
+aburrido||지루한, 심심한|boring, bored
+divertido||재미있는|fun
+interesante||흥미로운|interesting
+cambiar||바꾸다|to change
+ayudar||돕다|to help
+esperar||기다리다; 바라다|to wait, hope
+usar||사용하다|to use
+necesitar||필요하다|to need
+conocer||알다 (사람·장소)|to know, meet
+mundo|el|세계|world
+naturaleza|la|자연|nature
+tierra|la|땅, 지구|earth, land
+aire|el|공기|air
+fuego|el|불|fire
+estrella|la|별|star
+luna|la|달|moon
+hoja|la|잎; 종이 한 장|leaf, sheet
+hierba|la|풀|grass
+selva|la|밀림|jungle
+desierto|el|사막|desert
+valle|el|계곡|valley
+costa|la|해안|coast
+ola|la|파도|wave
+temperatura|la|온도, 기온|temperature
+ayuntamiento|el|시청|town hall
+fuente|la|분수, 샘|fountain
+carretera|la|도로|road
+autopista|la|고속도로|motorway
+gasolina|la|휘발유|petrol
+aparcamiento|el|주차장|car park
+rueda|la|바퀴|wheel
+motor|el|엔진|engine
+conductor|el|운전자|driver
+peatón|el|보행자|pedestrian
+cartera|la|지갑|wallet
+llavero|el|열쇠고리|key ring
+paraguas|el|우산|umbrella
+toalla|la|수건|towel
+jabón|el|비누|soap
+champú|el|샴푸|shampoo
+peine|el|빗|comb
+cepillo|el|솔, 빗|brush
+almohada|la|베개|pillow
+manta|la|담요|blanket
+sábana|la|침대 시트|sheet
+cubo|el|양동이|bucket
+basura|la|쓰레기|rubbish
+escoba|la|빗자루|broom
+aparcar||주차하다|to park
+conducir||운전하다|to drive
+barrer||쓸다|to sweep
+ducharse||샤워하다|to shower
+levantarse||일어나다|to get up
+acostarse||잠자리에 들다|to go to bed
+tirar||버리다; 던지다|to throw, throw away
+recoger||줍다, 치우다; 데리러 가다|to pick up
+apagar||끄다|to turn off
+vela|la|초, 양초|candle
+encender||켜다|to turn on
+gente|la|사람들|people
+cosa|la|것, 물건|thing
+#P A2
+hacer una reserva||예약하다|to make a booking
+el control de pasaportes||여권 검사|passport control
+pagar la cuenta||계산하다|to pay the bill
+buscar empleo||일자리를 찾다|to look for a job
+salir del trabajo||퇴근하다|to leave work
+correo electrónico||이메일|email
+hacer una pregunta||질문하다|to ask a question
+poner la lavadora||세탁기를 돌리다|to do the washing
+en el campo||시골에서|in the countryside
+hace calor||날씨가 덥다|it is hot
+hacer deporte||운동하다|to do sport
+montar en bicicleta||자전거를 타다|to ride a bicycle
+de postre||후식으로|for dessert
+carne de cerdo||돼지고기|pork
+ir a nadar||수영하러 가다|to go swimming
+gafas de sol||선글라스|sunglasses
+a la derecha||오른쪽에|on the right
+fecha de nacimiento||생년월일|date of birth
+un par de calcetines||양말 한 켤레|a pair of socks
+en este momento||지금 이 순간|at this moment
+al aire libre||야외에서|outdoors
+luna llena||보름달|full moon
+paso de peatones||횡단보도|pedestrian crossing
+sacar la basura||쓰레기를 내놓다|to take out the rubbish
+apagar la luz||불을 끄다|to turn off the light
+#S A2
+Quiero reservar una habitación tranquila.||조용한 방을 예약하고 싶어요.|I want to book a quiet room.
+La reunión empieza a las diez.||회의는 10시에 시작해요.|The meeting begins at ten.
+¿Puedo pagar la cuenta aquí?||여기서 계산할 수 있어요?|Can I pay the bill here?
+He olvidado mi contraseña.||비밀번호를 잊었어요.|I have forgotten my password.
+Siempre limpio la cocina por la noche.||저는 항상 밤에 부엌을 청소해요.|I always clean the kitchen at night.
+¿Puedo hacer una pregunta?||질문해도 될까요?|May I ask a question?
+Los sábados juego al fútbol con mi equipo.||토요일마다 팀과 축구를 해요.|On Saturdays I play football with my team.
+Después de cenar, descanso en el sofá.||저녁을 먹은 뒤 소파에서 쉬어요.|After dinner I rest on the sofa.
+La enfermera trabaja en el hospital.||간호사는 병원에서 일해요.|The nurse works in the hospital.
+Mi cumpleaños es en octubre.||제 생일은 10월이에요.|My birthday is in October.
+La farmacia está a la izquierda, detrás del banco.||약국은 왼쪽, 은행 뒤에 있어요.|The pharmacy is on the left, behind the bank.
+Necesito cambiar dinero.||환전해야 해요.|I need to change money.
+Me levanto temprano y me ducho.||일찍 일어나서 샤워해요.|I get up early and shower.
+Prohibido aparcar aquí.||여기 주차 금지예요.|No parking here.
+Lleva el paraguas, va a llover.||우산 챙겨, 비가 올 거야.|Take the umbrella, it is going to rain.
+#W B1
+sociedad|la|사회|society
+gobierno|el|정부|government
+ley|la|법|law
+derecho|el|권리; 법학|right, law
+libertad|la|자유|freedom
+paz|la|평화|peace
+guerra|la|전쟁|war
+economía|la|경제|economy
+cultura|la|문화|culture
+educación|la|교육; 예절|education, manners
+universidad|la|대학교|university
+carrera|la|전공, 경력; 경주|degree, career, race
+beca|la|장학금|scholarship
+conocimiento|el|지식|knowledge
+experiencia|la|경험|experience
+entrevista|la|면접, 인터뷰|interview
+contrato|el|계약|contract
+huelga|la|파업|strike
+paro|el|실업|unemployment
+ahorro|el|저축|saving
+préstamo|el|대출|loan
+deuda|la|빚|debt
+impuesto|el|세금|tax
+hipoteca|la|주택 담보 대출|mortgage
+contaminación|la|오염|pollution
+reciclaje|el|재활용|recycling
+sequía|la|가뭄|drought
+inundación|la|홍수|flood
+incendio|el|화재|fire
+terremoto|el|지진|earthquake
+costumbre|la|습관, 관습|habit, custom
+meta|la|목표|goal
+éxito|el|성공|success
+fracaso|el|실패|failure
+esfuerzo|el|노력|effort
+ventaja|la|장점|advantage
+desventaja|la|단점|disadvantage
+conseguir||얻어내다|to get, manage
+lograr||이루다|to achieve
+intentar||시도하다|to try
+decidir||결정하다|to decide
+explicar||설명하다|to explain
+mejorar||나아지다, 개선하다|to improve
+ahorrar||저축하다, 아끼다|to save
+reciclar||재활용하다|to recycle
+proteger||보호하다|to protect
+compartir||나누다, 함께 쓰다|to share
+discutir||다투다, 토론하다|to argue, discuss
+investigación|la|연구, 조사|research
+ciencia|la|과학|science
+tecnología|la|기술|technology
+desarrollo|el|발전, 개발|development
+invento|el|발명품|invention
+científico|el|과학자|scientist
+energía|la|에너지|energy
+recurso|el|자원; 수단|resource
+residuo|el|폐기물|waste
+medida|la|조치; 치수|measure
+opinión|la|의견|opinion
+consejo|el|조언|advice
+duda|la|의문, 의심|doubt
+razón|la|이유; 이성|reason
+motivo|el|동기, 이유|motive, reason
+solución|la|해결책|solution
+problema|el|문제|problem
+consecuencia|la|결과|consequence
+acuerdo|el|합의|agreement
+discusión|la|논쟁, 토론|argument, discussion
+prensa|la|언론, 신문|press
+revista|la|잡지|magazine
+anuncio|el|광고, 공지|advert, announcement
+publicidad|la|광고, 홍보|advertising
+público|el|관객, 대중|audience, public
+programa|el|프로그램|programme
+canal|el|채널; 운하|channel, canal
+red|la|망, 인터넷|net, network
+archivo|el|파일; 기록 보관소|file, archive
+enlace|el|링크, 연결|link
+sentimiento|el|감정|feeling
+miedo|el|두려움|fear
+alegría|la|기쁨|joy
+tristeza|la|슬픔|sadness
+vergüenza|la|부끄러움|shame, embarrassment
+orgullo|el|자부심|pride
+esperanza|la|희망|hope
+confianza|la|신뢰, 자신감|trust, confidence
+opinar||의견을 말하다|to think, give an opinion
+recomendar||추천하다|to recommend
+aconsejar||조언하다|to advise
+dudar||의심하다, 망설이다|to doubt
+creer||믿다, ~라고 생각하다|to believe, think
+pensar||생각하다|to think
+sentir||느끼다; 유감이다|to feel, be sorry
+descubrir||발견하다|to discover
+inventar||발명하다, 지어내다|to invent
+desarrollar||발전시키다, 개발하다|to develop
+descargar||내려받다|to download
+publicar||게시하다, 출판하다|to publish
+solicitud|la|신청서|application
+currículum|el|이력서|CV
+puesto|el|직책, 일자리|post, position
+horario|el|시간표, 근무 시간|timetable, hours
+vacaciones|las|휴가, 방학|holidays
+jubilación|la|퇴직, 연금|retirement
+sucursal|la|지점|branch
+cliente|el|고객|customer
+factura|la|청구서, 영수증|invoice, bill
+presupuesto|el|예산, 견적|budget, estimate
+alojamiento|el|숙소|accommodation
+itinerario|el|일정, 여정|itinerary
+destino|el|목적지; 운명|destination, fate
+excursión|la|소풍, 당일 여행|excursion, trip
+guía|el|가이드, 안내자|guide
+folleto|el|안내 책자|brochure, leaflet
+frontera|la|국경|border
+vuelo|el|항공편, 비행|flight
+retraso|el|지연|delay
+multa|la|벌금|fine
+mueble|el|가구|piece of furniture
+calefacción|la|난방|heating
+grifo|el|수도꼭지|tap
+enchufe|el|콘센트, 플러그|socket, plug
+mudanza|la|이사|move
+inquilino|el|세입자|tenant
+propietario|el|주인, 소유자|owner, landlord
+ingrediente|el|재료|ingredient
+sabor|el|맛|taste, flavour
+olor|el|냄새|smell
+dieta|la|식단, 다이어트|diet
+amable||친절한|kind
+simpático||상냥한, 호감 가는|nice, friendly
+tímido||수줍은|shy
+generoso||너그러운, 후한|generous
+tacaño||인색한|stingy
+perezoso||게으른|lazy
+trabajador||부지런한|hard-working
+sincero||솔직한|sincere, honest
+educado||예의 바른|polite
+alquilar||빌리다, 세놓다|to rent
+mudarse||이사하다|to move house
+solicitar||신청하다|to apply for
+contratar||고용하다, 계약하다|to hire
+despedir||해고하다; 배웅하다|to dismiss, see off
+cancelar||취소하다|to cancel
+confirmar||확인하다|to confirm
+devolver||돌려주다, 반품하다|to return, give back
+arreglar||고치다, 정리하다|to fix, tidy
+gastar||쓰다, 소비하다|to spend
+síntoma|el|증상|symptom
+tratamiento|el|치료|treatment
+vacuna|la|백신|vaccine
+operación|la|수술; 작전|operation
+paciente|el|환자|patient
+urgencias|las|응급실|emergency room
+ambulancia|la|구급차|ambulance
+consulta|la|진료; 상담|appointment, consultation
+obra|la|작품; 공사|work, building works
+cuadro|el|그림, 액자|painting
+escultura|la|조각|sculpture
+exposición|la|전시회|exhibition
+concierto|el|콘서트, 연주회|concert
+escenario|el|무대|stage
+actor|el|배우|actor
+actriz|la|여배우|actress
+novela|la|소설|novel
+poema|el|시|poem
+cuento|el|이야기, 동화|story, tale
+personaje|el|등장인물|character
+autor|el|작가, 저자|author
+pintor|el|화가|painter
+cantante|el|가수|singer
+canción|la|노래|song
+instrumento|el|악기; 도구|instrument
+guitarra|la|기타|guitar
+ciudadano|el|시민|citizen
+elección|la|선거; 선택|election, choice
+voto|el|표, 투표|vote
+alcalde|el|시장 (도시의)|mayor
+importante||중요한|important
+necesario||필요한|necessary
+posible||가능한|possible
+imposible||불가능한|impossible
+útil||유용한|useful
+inútil||쓸모없는|useless
+moderno||현대적인|modern
+antiguo||오래된, 옛|old, ancient
+curar||치료하다|to cure, heal
+doler||아프다|to hurt
+toser||기침하다|to cough
+pintar||칠하다, 그리다|to paint
+actuar||연기하다, 행동하다|to act
+componer||작곡하다, 구성하다|to compose
+votar||투표하다|to vote
+celebrar||축하하다, 기념하다|to celebrate
+invitar||초대하다; 대접하다|to invite, treat
+felicitar||축하 인사를 하다|to congratulate
+agradecer||감사하다|to thank
+prometer||약속하다|to promise
+#P B1
+derechos humanos||인권|human rights
+el medio ambiente||환경|the environment
+una entrevista de trabajo||취업 면접|a job interview
+como de costumbre||평소처럼|as usual
+hacer un esfuerzo||노력하다|to make an effort
+en mi opinión||내 생각에는|in my opinion
+estar de acuerdo||동의하다|to agree
+tener razón||말이 맞다|to be right
+redes sociales||소셜 미디어|social media
+tener miedo||무섭다|to be afraid
+estar de vacaciones||휴가 중이다|to be on holiday
+atención al cliente||고객 서비스|customer service
+agua del grifo||수돗물|tap water
+ir de excursión||소풍 가다|to go on an outing
+estar a dieta||다이어트 중이다|to be on a diet
+obra de arte||예술 작품|work of art
+tocar la guitarra||기타를 치다|to play the guitar
+lo antes posible||되도록 빨리|as soon as possible
+cuento de hadas||동화|fairy tale
+llamar una ambulancia||구급차를 부르다|to call an ambulance
+#S B1
+Hay que proteger el medio ambiente.||환경을 보호해야 해요.|We must protect the environment.
+Mañana tengo una entrevista de trabajo.||내일 취업 면접이 있어요.|I have a job interview tomorrow.
+Estoy ahorrando para ir a la universidad.||대학에 가려고 저축하고 있어요.|I am saving to go to university.
+En mi opinión, tienes razón.||내 생각에는 네 말이 맞아.|In my opinion, you are right.
+Tenemos que encontrar una solución.||우리는 해결책을 찾아야 해요.|We have to find a solution.
+¿Qué película me recomiendas?||어떤 영화를 추천해?|Which film do you recommend?
+Quiero cancelar mi vuelo.||항공편을 취소하고 싶어요.|I want to cancel my flight.
+La calefacción no funciona, ¿puede arreglarla?||난방이 안 돼요, 고쳐 주시겠어요?|The heating doesn't work, can you fix it?
+Nos mudamos el mes que viene.||우리는 다음 달에 이사해요.|We are moving next month.
+Me duele mucho la cabeza desde ayer.||어제부터 머리가 많이 아파요.|My head has been hurting a lot since yesterday.
+Te invito al concierto del sábado.||토요일 콘서트에 초대할게.|I invite you to Saturday's concert.
+Es importante votar en las elecciones.||선거에서 투표하는 것은 중요해요.|It is important to vote in elections.
