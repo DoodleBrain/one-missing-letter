@@ -6,50 +6,83 @@ let saved=null;try{saved=localStorage.getItem('oml-home-ui')}catch(e){}
 const ui=['ko','en'].includes(qs.get('ui'))?qs.get('ui'):saved||(/^ko/i.test(navigator.language)?'ko':'en');
 const L=(en,ko)=>ui==='ko'?ko:en;document.documentElement.lang=ui;
 const CATS=[['card','Cardinal','기수'],['ord','Ordinal','서수'],['time','Time','시간'],['date','Date','날짜'],['money','Money','돈']];
-let cat=CATS.some(c=>c[0]===qs.get('c'))?qs.get('c'):'card',cur,streak=0;
+let cat=CATS.some(c=>c[0]===qs.get('c'))?qs.get('c'):'card',cur;
 const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),pick=a=>a[R(0,a.length-1)];
 const MONTHS='January February March April May June July August September October November December'.split(' ');
 const fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,lang==='ko'?',':' ');
-// one value of a category: [key, figure shown, reading]
-function make(c,near){
-  const N=NUM[lang];
+// levels go from small and simple to large: [min, max] or the parts used at each step
+const LV={card:[[0,10],[11,20],[21,100],[101,999],[1000,9999]],
+  ord:{ko:[[1,5],[6,10],[11,20],[21,100]],pl:[[1,5],[6,10],[11,20],[21,100]],it:[[1,5],[6,10],[11,20],[21,100]],es:[[1,5],[6,10],[11,20]],el:[[1,5],[6,10],[11,20],[21,31]]},
+  time:[[0],[15,30],[0,15,30,45],[0,5,10,15,20,25,30,35,40,45,50,55]],
+  date:[[10,4],[20,8],[28,12]],
+  money:[[1,10],[11,100],[1,100],[101,999]]};
+const levels=()=>cat==='ord'?LV.ord[lang]:LV[cat];
+const HINT={card:['0–10','11–20','21–100','101–999','1000–9999'],time:['on the hour|정각','quarter and half past|15분·30분','quarters|15분 단위','every 5 minutes|5분 단위'],
+  date:['1–10, Jan–Apr|1~10일, 1~4월','1–20, Jan–Aug|1~20일, 1~8월','any date|모든 날짜'],money:['1–10|작은 금액','11–100|11~100','with cents|소수점 금액','101–999|큰 금액']};
+const hint=i=>{if(cat==='ord')return levels()[i].join('–');if(cat==='money'&&lang==='ko')return ['₩100–900','₩1,000–9,000','₩1,100–99,900','₩10,000–3,000,000'][i];const [en,ko]=(HINT[cat][i]).split('|');return ko&&ui==='ko'?ko:en};
+// one value: [key, figure shown, reading]
+function make(c,lv,unit){
+  const N=NUM[lang],r=levels()[lv];
   if(c==='card'){
-    if(lang==='ko'&&(near?near.cnt:Math.random()<.5)){const u=near?near.u:pick(['개','명','살','마리','권']),n=near?Math.max(1,near.n+pick([-10,-2,-1,1,2,10])):R(1,40);
-      return {k:'c'+n,fig:n+u,read:N.counter(n)+' '+u,cnt:true,u,n}}
-    let n=near?Math.abs(near.n+pick([-100,-10,-1,1,10,100,9,-9])):pick([R(0,20),R(21,100),R(101,999),R(1000,9999)]);
-    return {k:n,fig:fmt(n),read:N.card(n),n}}
-  if(c==='ord'){const max=lang==='es'?20:lang==='el'?31:100,n=near?Math.min(max,Math.max(1,near.n+pick([-10,-2,-1,1,2,10]))):R(1,max===100&&Math.random()<.7?31:max);
-    return {k:n,fig:(lang==='ko'?'#':'')+n+(lang==='ko'?'':lang==='pl'||lang==='el'?'.':'º'),read:N.ord(n),n}}
-  if(c==='time'){const max=lang==='pl'?23:lang==='ko'?12:10;let h=R(1,max),m=5*R(0,11);
-    if(near){h=near.h;m=near.m;if(Math.random()<.5)h=(h-1+pick([1,max-1]))%max+1;else m=(m+pick([5,10,15,30,45,50,55]))%60}
-    return {k:h*100+m,fig:h+':'+String(m).padStart(2,'0'),read:N.time(h,m),h,m}}
-  if(c==='date'){let d=R(1,28),mo=R(1,12);
-    if(near){d=near.d;mo=near.mo;if(Math.random()<.5)d=(d-1+pick([1,2,10,26,27]))%28+1;else mo=(mo-1+pick([1,2,10,11]))%12+1}
-    return {k:mo*100+d,fig:lang!=='ko'&&ui==='ko'?mo+'월 '+d+'일':d+' '+MONTHS[mo-1],read:N.date(d,mo),d,mo}}
-  if(lang==='ko'){const n=near?Math.max(100,near.n+pick([-10000,-1000,-100,100,1000,10000])):pick([100*R(1,99),100*R(100,999),10000*R(1,300)]);
-    return {k:n,fig:'₩'+fmt(n),read:N.money(n),n}}
-  let n=near?Math.max(1,near.n+pick([-10,-2,-1,0,1,2,10])):R(1,Math.random()<.8?100:999),ct=near?pick([near.c,(near.c+pick([5,10,50,95]))%100]):pick([0,0,50,5*R(1,19)]);
+    if(lang==='ko'&&lv<4&&(unit!==undefined?unit:Math.random()<.5)){const u=typeof unit==='string'?unit:pick(['개','명','살','마리','권']),[a,b]=[[1,5],[6,10],[11,20],[21,40]][lv],n=R(a,b);
+      return {k:n,fig:n+u,read:N.counter(n)+' '+u,u,n}}
+    const n=R(r[0],r[1]);return {k:n,fig:fmt(n),read:N.card(n),n}}
+  if(c==='ord'){const n=R(r[0],r[1]);return {k:n,fig:(lang==='ko'?'#':'')+n+(lang==='ko'?'':lang==='pl'||lang==='el'?'.':'º'),read:N.ord(n),n}}
+  if(c==='time'){const max=lang==='pl'?(lv<3?12:23):lang==='ko'?12:10,h=R(1,max),m=pick(r);return {k:h*60+m,fig:h+':'+String(m).padStart(2,'0'),read:N.time(h,m),h,m}}
+  if(c==='date'){const d=R(1,r[0]),mo=R(1,r[1]);return {k:mo*31+d,fig:lang!=='ko'&&ui==='ko'?mo+'월 '+d+'일':d+' '+MONTHS[mo-1],read:N.date(d,mo),d,mo}}
+  if(lang==='ko'){const n=[()=>100*R(1,9),()=>1000*R(1,9),()=>100*R(11,999),()=>10000*R(1,300)][lv]();return {k:n,fig:'₩'+fmt(n),read:N.money(n),n}}
+  let n=R(r[0],r[1]),ct=lv<2?0:pick([50,5*R(1,19)]);
   if(lang==='it'&&n!==1&&n%10===1&&n%100!==11)n++;
   if((lang==='it'||lang==='es'||lang==='el')&&ct%10===1)ct+=4;
   const amount=fmt(n)+(ct?','+String(ct).padStart(2,'0'):'');
   return {k:n*100+ct,fig:lang==='pl'?amount+' zł':'€'+amount,read:N.money(n,ct),n,c:ct};
 }
+// level, streak toward the next one and whether the basics were read, kept per language and category
+let prog={};try{prog=JSON.parse(localStorage.getItem('oml-num'))||{}}catch(e){}
+const P=()=>{const k=lang+':'+cat,p=prog[k]||(prog[k]={lv:0,run:0,seen:false});p.lv=Math.min(p.lv,levels().length-1);return p};
+const keepP=()=>{try{localStorage.setItem('oml-num',JSON.stringify(prog))}catch(e){}};
+const NEED=5;
+function basics(){
+  const N=NUM[lang],o=(n)=>(lang==='ko'?'#':'')+n+(lang==='ko'?'':lang==='pl'||lang==='el'?'.':'º'),money=(n,c)=>lang==='ko'?['₩'+fmt(n),N.money(n)]:[(lang==='pl'?'':'€')+n+(c?','+c:'')+(lang==='pl'?' zł':''),N.money(n,c)];
+  if(cat==='card'){const a=[...Array(11).keys()].map(n=>[n,N.card(n)]);return lang==='ko'?a.map(([n,s])=>[n,n&&n<=10?s+' / '+N.native(n):s]):a}
+  if(cat==='ord')return [...Array(10).keys()].map(i=>[o(i+1),N.ord(i+1)]);
+  if(cat==='time')return [[1,0],[2,0],[3,15],[4,30],[5,45],[6,5]].map(([h,m])=>[h+':'+String(m).padStart(2,'0'),N.time(h,m)]);
+  if(cat==='date')return [...Array(12).keys()].map(i=>[i+1+' / '+MONTHS[i],N.date(2,i+1)]);
+  return lang==='ko'?[100,500,1000,5000,10000].map(n=>money(n)):[money(1),money(2),money(5),money(10),money(3,50)];
+}
+function quiet(){$('opts').innerHTML='';$('fb').textContent='';$('say').hidden=$('next').hidden=true}
+function intro(){
+  quiet();cur=null;$('q').textContent='';$('q').className='none';$('bar').textContent=L('Basics first','먼저 기본부터');
+  const t=document.createElement('table');for(const [a,b] of basics()){const tr=t.insertRow();tr.insertCell().textContent=a;const c=tr.insertCell();c.lang=lang;c.textContent=b;if(lang==='el'){const d=document.createElement('div');d.className='r';d.textContent=NUM.roman(b);c.appendChild(d)}}
+  const go=document.createElement('button');go.type='button';go.id='go';go.textContent=L('Start level '+(P().lv+1),(P().lv+1)+'단계 시작');go.onclick=()=>{P().seen=true;keepP();ask()};
+  $('opts').append(go,t);
+}
+function status(){
+  const p=P(),last=p.lv===levels().length-1;
+  $('bar').textContent=L(`Level ${p.lv+1}`,`${p.lv+1}단계`)+' · '+hint(p.lv)+(last?'':` · ${Math.min(p.run,NEED)}/${NEED}`);
+  $('lv').value=p.lv;
+}
 function ask(){
-  const right=make(cat),set=[right];
-  for(let i=0;set.length<4&&i<200;i++){const x=make(cat,right);if(x.fig!==right.fig&&x.read&&!set.some(y=>y.read===x.read||y.fig===x.fig))set.push(x)}
+  const lv=P().lv,right=make(cat,lv),unit=lang==='ko'&&cat==='card'?(right.u||false):undefined,set=[right],pool=[];
+  for(let i=0;i<80;i++){const x=make(cat,lv,unit);if(x.fig!==right.fig&&x.read!==right.read&&!pool.some(y=>y.read===x.read||y.fig===x.fig))pool.push(x)}
+  // the closest values of the same level make the choices worth reading
+  pool.sort((a,b)=>Math.abs(a.k-right.k)-Math.abs(b.k-right.k));
+  const near=pool.slice(0,6).sort(()=>Math.random()-.5);set.push(...near.slice(0,3));
   set.sort(()=>Math.random()-.5);
-  const rev=Math.random()<.5;cur={right,set,rev,done:false};
+  const rev=lv>0&&Math.random()<.5;cur={right,set,rev,done:false};
+  quiet();status();
   const q=$('q');q.textContent=rev?right.read:right.fig;q.className=rev?'long':'';q.lang=rev?lang:ui;
-  $('opts').innerHTML='';$('fb').textContent='';$('say').hidden=$('next').hidden=true;
   for(const o of set){const b=document.createElement('button');b.type='button';b.textContent=rev?o.fig:o.read;if(!rev)b.lang=lang;b.onclick=()=>answer(o,b);$('opts').appendChild(b)}
 }
 function answer(o,b){
   if(cur.done)return;cur.done=true;
-  const {right,set,rev}=cur,ok=o===right;streak=ok?streak+1:0;
-  SRS.mark?.(Date.now(),ok);
+  const {right,set}=cur,ok=o===right,p=P();let up=false;p.run=ok?p.run+1:0;
+  if(p.run>=NEED&&p.lv<levels().length-1){p.lv++;p.run=0;up=true}
+  keepP();SRS.mark?.(Date.now(),ok);
   [...$('opts').children].forEach((x,i)=>{if(set[i]===right)x.className='good'});if(!ok)b.className='bad';
-  const fb=$('fb');fb.textContent=(ok?L('Right','맞았어요'):L('Not quite','아쉬워요'))+' · '+right.fig+' = '+right.read+(streak>2?` · ${streak}🔥`:'');
-  if(lang==='el'){const p=document.createElement('div');p.className='r';p.textContent=NUM.roman(right.read);fb.appendChild(p)}
+  const fb=$('fb');fb.textContent=(ok?L('Right','맞았어요'):L('Not quite','아쉬워요'))+' · '+right.fig+' = '+right.read;
+  if(lang==='el'){const d=document.createElement('div');d.className='r';d.textContent=NUM.roman(right.read);fb.appendChild(d)}
+  status();if(up){const d=document.createElement('div');d.textContent=L(`Level ${p.lv+1} unlocked`,`${p.lv+1}단계로 올라갔어요`);fb.appendChild(d)}
   $('say').hidden=!window.speechSynthesis;$('next').hidden=false;
 }
 const RULES={
@@ -62,11 +95,15 @@ function draw(){
   document.title=L('Numbers · One Missing Letter','숫자 공부 · One Missing Letter');
   $('title').textContent=L('Numbers','숫자 공부');$('next').textContent=L('Next →','다음 →');$('rs').textContent=L('How it works (not yet checked by native speakers)','읽는 법 (원어민 검수 전)');
   $('cats').innerHTML='';for(const [k,en,ko] of CATS){const b=document.createElement('button');b.type='button';b.textContent=L(en,ko);b.setAttribute('aria-pressed',k===cat);b.onclick=()=>{cat=k;draw()};$('cats').appendChild(b)}
-  $('rule').textContent=RULES[lang][cat][ui==='ko'?1:0];ask();
+  $('rule').textContent=RULES[lang][cat][ui==='ko'?1:0];
+  $('lv').innerHTML='';levels().forEach((x,i)=>$('lv').add(new Option(L('Level '+(i+1),(i+1)+'단계'),i)));$('lv').value=P().lv;
+  $('help').textContent=L('Basics','기본 설명');P().seen?ask():intro();
 }
 for(const [k,[n]] of Object.entries(LANGS))$('lang').add(new Option(n,k,false,k===lang));
-$('lang').onchange=e=>{lang=e.target.value;streak=0;history.replaceState(null,'','?l='+lang+'&ui='+ui);draw()};
+$('lang').onchange=e=>{lang=e.target.value;history.replaceState(null,'','?l='+lang+'&ui='+ui);draw()};
 $('next').onclick=ask;
+$('help').onclick=intro;
+$('lv').onchange=e=>{const p=P();p.lv=+e.target.value;p.run=0;keepP();p.seen?ask():intro()};
 $('say').onclick=()=>{const u=new SpeechSynthesisUtterance(cur.right.read);u.lang=LANGS[lang][1];u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)};
 draw();
 })();
