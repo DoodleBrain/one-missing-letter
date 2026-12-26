@@ -7,8 +7,8 @@
 
 ## 순서
 1. **개발자 계정**: play.google.com/console, 개인 계정, 등록비 US$25(1회) ?, 신원 확인 필요. Android 기기 확인을 요구할 수 있음 ?
-2. **의견 버튼 결정**: 지금은 공개 GitHub 이슈로 가고 GitHub 계정이 필요합니다. 일반 테스터에게는 불편합니다. voc.js의 Web3Forms 키(KEY)를 넣을지 정하세요(넣으면 방침·설문 수정).
-3. **웹 반영**: auto/store 내용을 검토해 main에 반영. 반영 전에는 개인정보처리방침 URL이 열리지 않습니다.
+2. **의견 버튼 확인**: 구글 설문지로 연결됩니다(계정 불필요). 앱에서 한 번 보내 보고 응답이 들어오는지 확인하세요.
+3. **웹 반영**: 개인정보처리방침 URL이 실제로 열리는지 확인하세요.
 4. **패키징** (TWA): PWABuilder(pwabuilder.com)에 https://doodlebrain.github.io/one-missing-letter/ 입력 → Android 패키지. 또는 Bubblewrap CLI.
    - 패키지 이름 예: `io.github.doodlebrain.omletter` (출시 후 변경 불가)
    - 앱 이름 `Your Vocab: One Missing Letter`, 홈 화면 이름 `Missing Letter`
@@ -34,4 +34,3 @@
 ## 남은 위험
 - 웹을 감싼 앱은 "최소 기능" 정책으로 거절될 수 있습니다 ?
 - 단어·뜻은 원어민 검수 전입니다.
-- 폴란드어 화면은 360px에서 탭 글자(Sentences/Grammar)가 겹칩니다(이번 변경 전부터).
