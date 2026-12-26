@@ -42,6 +42,12 @@ let prog={};try{prog=JSON.parse(localStorage.getItem('oml-num'))||{}}catch(e){}
 const P=()=>{const k=lang+':'+cat,p=prog[k]||(prog[k]={lv:0,run:0,seen:false});p.lv=Math.min(p.lv,levels().length-1);return p};
 const keepP=()=>{try{localStorage.setItem('oml-num',JSON.stringify(prog))}catch(e){}};
 const NEED=5;
+// listening uses the device's own voice; hidden when the device has none for this language
+const voices=()=>window.speechSynthesis?speechSynthesis.getVoices():[];
+const voiceOf=()=>voices().find(v=>v.lang.replace('_','-').toLowerCase().startsWith(lang));
+const canHear=()=>!!window.speechSynthesis&&(!voices().length||!!voiceOf());
+function speak(text,queue){const u=new SpeechSynthesisUtterance(text.replace(' / ',', '));u.lang=LANGS[lang][1];u.rate=.85;const v=voiceOf();if(v)u.voice=v;if(!queue)speechSynthesis.cancel();speechSynthesis.speak(u)}
+let turn=0;
 function basics(){
   const N=NUM[lang],o=(n)=>(lang==='ko'?'#':'')+n+(lang==='ko'?'':lang==='pl'||lang==='el'?'.':'º'),money=(n,c)=>lang==='ko'?['₩'+fmt(n),N.money(n)]:[(lang==='pl'?'':'€')+n+(c?','+c:'')+(lang==='pl'?' zł':''),N.money(n,c)];
   if(cat==='card'){const a=[...Array(11).keys()].map(n=>[n,N.card(n)]);return lang==='ko'?a.map(([n,s])=>[n,n&&n<=10?s+' / '+N.native(n):s]):a}
@@ -53,9 +59,12 @@ function basics(){
 function quiet(){$('opts').innerHTML='';$('fb').textContent='';$('say').hidden=$('next').hidden=true}
 function intro(){
   quiet();cur=null;$('q').textContent='';$('q').className='none';$('bar').textContent=L('Basics first','먼저 기본부터');
-  const t=document.createElement('table');for(const [a,b] of basics()){const tr=t.insertRow();tr.insertCell().textContent=a;const c=tr.insertCell();c.lang=lang;c.textContent=b;if(lang==='el'){const d=document.createElement('div');d.className='r';d.textContent=NUM.roman(b);c.appendChild(d)}}
-  const go=document.createElement('button');go.type='button';go.id='go';go.textContent=L('Start level '+(P().lv+1),(P().lv+1)+'단계 시작');go.onclick=()=>{P().seen=true;keepP();ask()};
-  $('opts').append(go,t);
+  const hear=canHear(),rows=basics(),t=document.createElement('table');for(const [a,b] of rows){const tr=t.insertRow();tr.insertCell().textContent=a;const c=tr.insertCell();c.lang=lang;c.textContent=b;if(lang==='el'){const d=document.createElement('div');d.className='r';d.textContent=NUM.roman(b);c.appendChild(d)}
+    if(hear){tr.insertCell().textContent='🔊';tr.tabIndex=0;tr.setAttribute('role','button');tr.onclick=()=>speak(b);tr.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();speak(b)}}}}
+  const all=document.createElement('button');all.type='button';all.id='all';all.textContent=hear?L('▶ Listen to all, then repeat','▶ 모두 듣고 따라 하기'):L('No voice for this language on this device','이 기기에는 이 언어의 음성이 없어요');all.disabled=!hear;
+  all.onclick=()=>{speechSynthesis.cancel();rows.forEach(r=>speak(r[1],true))};
+  const go=document.createElement('button');go.type='button';go.id='go';go.textContent=L('Start level '+(P().lv+1),(P().lv+1)+'단계 시작');go.onclick=()=>{window.speechSynthesis?.cancel();turn=0;P().seen=true;keepP();ask()};
+  $('opts').append(go,all,t);
 }
 function status(){
   const p=P(),last=p.lv===levels().length-1;
@@ -69,9 +78,11 @@ function ask(){
   pool.sort((a,b)=>Math.abs(a.k-right.k)-Math.abs(b.k-right.k));
   const near=pool.slice(0,6).sort(()=>Math.random()-.5);set.push(...near.slice(0,3));
   set.sort(()=>Math.random()-.5);
-  const rev=lv>0&&Math.random()<.5;cur={right,set,rev,done:false};
+  // on the first two levels every other question is by ear
+  const ear=lv<2&&canHear()&&turn++%2===1,rev=ear||(lv>0&&Math.random()<.5);cur={right,set,rev,done:false};
   quiet();status();
   const q=$('q');q.textContent=rev?right.read:right.fig;q.className=rev?'long':'';q.lang=rev?lang:ui;
+  if(ear){q.textContent='';q.className='';const h=document.createElement('button');h.type='button';h.id='ear';h.textContent=L('🔊 Listen','🔊 듣기');h.onclick=()=>speak(right.read);q.appendChild(h);speak(right.read)}
   for(const o of set){const b=document.createElement('button');b.type='button';b.textContent=rev?o.fig:o.read;if(!rev)b.lang=lang;b.onclick=()=>answer(o,b);$('opts').appendChild(b)}
 }
 function answer(o,b){
@@ -104,6 +115,6 @@ $('lang').onchange=e=>{lang=e.target.value;history.replaceState(null,'','?l='+la
 $('next').onclick=ask;
 $('help').onclick=intro;
 $('lv').onchange=e=>{const p=P();p.lv=+e.target.value;p.run=0;keepP();p.seen?ask():intro()};
-$('say').onclick=()=>{const u=new SpeechSynthesisUtterance(cur.right.read);u.lang=LANGS[lang][1];u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)};
+$('say').onclick=()=>speak(cur.right.read);
 draw();
 })();
