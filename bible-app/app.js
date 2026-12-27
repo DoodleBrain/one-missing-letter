@@ -34,6 +34,36 @@ function boxHTML(ch,step,state){
   const cells=['i','v',...(t?['f']:[])].map(k=>{const hit=step&&step.kind===k,q=hit&&state==='q';return `<span class="cell${hit?' '+(q?'blank':state):''}${k==='v'&&down&&!q?' hv':''}" style="grid-area:${k}">${q?'?':val[k]}</span>`}).join('');
   return `<div class="box" style="grid-template-areas:${areas};grid-template-columns:${cols};grid-template-rows:${rows};--k:${size}">${cells}</div>`;
 }
+// sound tips, one per group in GRPS
+const TIPS={
+ "i0": "ㄱ / ㅋ / ㄲ: Korean has three \"k\" sounds, English two. The puffed ㅋ is the easy one (like English \"k\"). The hard part is plain ㄱ vs tense ㄲ (tight, no puff): English speakers tend to hear them as the same sound. Clue: the vowel after plain ㄱ starts lower in pitch.",
+ "i1": "ㄷ / ㅌ / ㄸ: ㅌ (puffed) is close to English \"t\". The hard contrast is plain ㄷ vs tense ㄸ. 달 (moon), 탈 (mask) and 딸 (daughter) differ only here.",
+ "i2": "ㅂ / ㅍ / ㅃ: ㅍ (puffed) is close to English \"p\". The hard contrast is plain ㅂ vs tense ㅃ; English speakers often hear both as \"b\".",
+ "i3": "ㅈ / ㅊ / ㅉ: ㅊ (puffed) is the easy one. Practise hearing plain ㅈ vs tense ㅉ (tight, no puff).",
+ "i4": "ㅅ / ㅆ: ㅆ is a tighter, slightly longer \"s\". Before ㅣ both sound closer to \"sh\".",
+ "v0": "ㅗ / ㅜ / ㅓ: ㅗ and ㅜ are close in modern speech (some speakers nearly merge them), so learn the spelling word by word. ㅓ is an open \"uh\" with the jaw lower.",
+ "v1": "ㅡ / ㅣ / ㅏ: ㅡ is made with flat, unrounded lips (like \"oo\" without rounding), ㅣ is \"ee\", ㅏ is \"ah\".",
+ "v2": "ㅐ / ㅔ: for most speakers these have merged into one sound, so the spelling has to be memorised word by word.",
+ "v3": "ㅑ / ㅕ / ㅛ / ㅠ: the \"y\" vowels. Find the base vowel (ㅏ ㅓ ㅗ ㅜ), then check for the extra stroke that adds \"y\".",
+ "v4": "Compound vowels (ㅘ ㅝ ㅙ ㅞ ㅚ ㅟ ㅢ) are quick glides. ㅙ, ㅞ and ㅚ sound almost the same, so learn them by word.",
+ "f0": "Final ㄱ / ㅋ / ㄲ: at the end of a syllable all three are the same unreleased \"k\". Only the spelling tells them apart.",
+ "f1": "Final ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ: all sound like the same unreleased \"t\" (the tongue closes but does not pop open). The spelling shows up again when a vowel follows (옷이 → 오시).",
+ "f2": "Final ㅂ / ㅍ: both are the same unreleased \"p\".",
+ "f3": "Final ㄴ / ㅇ / ㅁ: ㄴ = \"n\", ㅁ = \"m\", ㅇ = \"ng\" as in \"sing\". Easy to mix up at the end of a syllable.",
+ "f4": "Final ㄹ: a light \"l\"; do not add a vowel after it."
+};
+const tipKey=s=>{const g=GRPS[s.kind].findIndex(x=>x.includes(s.c));return g<0?null:s.kind+g};
+// tips for the letters that were missed; after a word without mistakes, the one for its last letter
+function tipsHTML(){
+  if(!kr())return '';
+  const keys=[...new Set((cur.miss.length?cur.miss:S.mode==='w'?cur.steps.slice(-1):[]).map(tipKey))].filter(Boolean).slice(0,2);
+  return keys.length?`<div class="tips"><strong>Sound tips</strong>${keys.map(k=>`<p>${TIPS[k]}</p>`).join('')}</div>`:'';
+}
+function guideHTML(){
+  const fig=(ch,s,cap)=>`<figure>${boxHTML(ch,s,'q')}<figcaption>${cap}</figcaption></figure>`;
+  return `<details class="tips"><summary>How to read the boxes</summary><div class="gx">${fig('자',null,'ㅈ + ㅏ<br>ja')}${fig('실',null,'ㅅ + ㅣ + ㄹ<br>sil')}${fig('꽃',null,'ㄲ + ㅗ + ㅊ<br>kkot')}${fig('밥',{kind:'v',c:'ㅏ'},'ㅏ is missing<br>bap')}</div>
+  <p>One box is one syllable: a consonant, a vowel, and sometimes a final consonant at the bottom.</p><p>ㅇ is silent at the start of a syllable and sounds like “ng” at the end.</p></details>`;
+}
 const kr=()=>S.ui==='en',data=()=>kr()?DATA.kr:DATA;
 const KEY='lumen-words',ADV=[0,1,1.5,2,3,5],DAYS=[2,3,7,14,30,60];
 const GROUPS=['aeo','aei','eiy','ou','uoa','bdp','pqg','mnh','nru','ckg','cse','fvw','vw','sz','lit','tfl','hk','rv','jg','xz'];
@@ -107,7 +137,7 @@ function pick(){
   const fresh=others.filter(x=>!S.log[id(x)]);
   const from=due.length&&(!fresh.length||Math.random()<.5)?due:fresh.length?fresh:others;
   const item=from[Math.floor(Math.random()*from.length)];
-  cur={item,steps:steps(item),round:0,ok:0,picked:null,opts:null,fin:false,review:isDue(S.log[id(item)])};render();
+  cur={item,steps:steps(item),round:0,ok:0,miss:[],picked:null,opts:null,fin:false,review:isDue(S.log[id(item)])};render();
 }
 const bare=t=>t.replace(/[“”‘’ ]/g,'');
 const mark=(text,k)=>{const i=text.search(new RegExp(/^[a-z]+$/i.test(k)?`\\b${k}\\b`:k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'i'));return i<0?text:text.slice(0,i)+'<mark>'+text.slice(i,i+k.length)+'</mark>'+text.slice(i+k.length)};
@@ -152,7 +182,7 @@ function render(){
   $('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;
   const all=levelOf(data()[S.mode]),kn=all.filter(x=>S.log[id(x)]).length;
   $('learned').textContent=H.level.replace('{n}',S.lv)+' · '+L.learned.replace('{k}',kn).replace('{t}',all.length);$('prog').style.width=kn/all.length*100+'%';
-  if(!cur){op.hidden=true;st.innerHTML=`<p class="hint">${L.intro}</p><button class="go" id="b">${L.start}</button>`;$('b').onclick=pick;return}
+  if(!cur){op.hidden=true;st.innerHTML=`<p class="hint">${L.intro}</p><button class="go" id="b">${L.start}</button>${kr()?guideHTML():''}`;$('b').onclick=pick;return}
   const x=cur.item;
   if(cur.fin){
     op.hidden=true;
@@ -160,7 +190,7 @@ function render(){
       ?`<p><strong>${x.k}</strong> · ${x[S.ui]}</p><div class="full">${x.parts.map(p=>`<p class="verse">${kr()?`<strong>${p.k}</strong><br><span class="ref">${p.rom}</span><br>`:''}${p.v} <span class="ref">${p.r} (WEB)</span>${kr()?'':'<br>'+p[S.ui]}</p>`).join('')}</div>`
       :`<div class="it sent" style="font-size:${x.k.length>40?19:28}px">${x.k}</div>${x.rom?`<p class="ref">${x.rom}</p>`:''}<p class="mean">${x[S.ui]}</p>${verseHTML(x)}<p class="ref">${x.r} (WEB)</p>`;
     const e=S.log[id(x)];
-    st.innerHTML=`${body}<p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',cur.steps.length)} · ${L.when.replace('{n}',Math.max(1,Math.round((e.due-day())/864e5)))}</p><div class="row"><button class="ghost" id="sp">${L.listen}</button><button class="go" id="b">${L.go}</button></div>`;
+    st.innerHTML=`${body}<p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',cur.steps.length)} · ${L.when.replace('{n}',Math.max(1,Math.round((e.due-day())/864e5)))}</p><div class="row"><button class="ghost" id="sp">${L.listen}</button><button class="go" id="b">${L.go}</button></div>${tipsHTML()}`;
     $('sp').onclick=()=>{clearTimeout(autoT);speak(S.mode==='y'?x.parts.map(p=>p.k).join(' '):x.k)};$('b').onclick=pick;return;
   }
   const step=cur.steps[cur.round],c=step.c,state=cur.picked==null?'q':cur.picked===c?'ok':'no';
@@ -172,7 +202,7 @@ function render(){
 $('opts').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||!cur||cur.picked!=null||cur.fin)return;
   const step=cur.steps[cur.round];cur.picked=b.dataset.c;const right=cur.picked===step.c;
-  if(right)cur.ok++;
+  if(right)cur.ok++;else cur.miss.push(step);
   render();
   waitT=setTimeout(()=>{cur.round++;cur.picked=cur.opts=null;
     if(cur.round>=cur.steps.length){cur.fin=true;S.log[id(cur.item)]=schedule(S.log[id(cur.item)],cur.ok===cur.steps.length);S.day={d:todayKey(),n:todayN()+1};S.seen[S.ui]=1;save();if(S.adv)autoT=setTimeout(pick,S.adv*1000)}

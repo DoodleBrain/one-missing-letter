@@ -4,7 +4,7 @@ Every round: look for problems first (screens, texts, play), fix the most useful
 `build.py`, `verify.py`, `node test.js`, every puzzle on a 360x640 screen, commit to `new/bible`, update the shared page.
 Keep "하나님" and three rounds per word (반복 ×3) as the default (owner's decisions). No main, no pull request, no trackers, payment or donation code.
 Saved study records must keep working (keys `w:` `p:` `s:` `y:` and `kr:...` in `lumen-words`): the text is the key,
-so every changed English phrase or Korean text needs a line `old key|new key` in `renamed.tsv`.
+so after changing English phrases or Korean texts run `build.py`, `renames.py`, `build.py` (fills `renamed.tsv`).
 
 ## 2026-12-25
 - Polish lines resembling the copyrighted Biblia Tysiąclecia reworded (from memory; needs a real comparison before sale).
@@ -15,11 +15,18 @@ so every changed English phrase or Korean text needs a line `old key|new key` in
 
 ## 2026-12-26 (1/3)
 - Polish translation of all 93 verses, shown on the result screen and in Źródła.
-- 24 Polish meanings corrected (door, understanding, face, land and others).
+- 23 Polish meanings corrected (door, understanding, face, land and others).
 - Study records survive changed texts (`renamed.tsv`); all 578 records of the 12-25 version were found again in a test.
 - data.js halved: each verse is stored once.
 
+## 2026-12-27 (2/3)
+- All Korean lines reread: about 60 rewritten. Some were close to the copyrighted Catholic Bible (from memory; needs a real
+  comparison before sale), "당신" for God became "주님", one meaning was wrong ("Seek, and you will find").
+- English to Korean: "How to read the boxes" on the start screen, and sound tips for missed letters
+  (texts from the owner's korean-for-english game).
+- `renames.py` keeps study records when texts change; tested with records of two older versions.
+
 ## Plan (change it when something more important turns up)
 1. 12-26: done.
-2. 12-27: Hangul guide and sound tips for English speakers; reread all Korean lines, also for likeness to published Bibles.
+2. 12-27: done.
 3. 12-28: study records: move to another device (export/import), delete my data, list of missed items, resume after reload; full final check.
