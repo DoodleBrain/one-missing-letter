@@ -1,0 +1,251 @@
+# level|topic|sentence (___)|answer|wrong|wrong|wrong|ko|en|ko note|en note
+A1|ser/estar|Yo ___ estudiante.|soy|estoy|es|eres|저는 학생이에요.|I am a student.|신분·직업은 ser. 1인칭은 soy.|Identity takes ser: soy.
+A1|ser/estar|Madrid ___ en España.|está|es|son|estoy|마드리드는 스페인에 있어요.|Madrid is in Spain.|위치는 estar.|Location takes estar.
+A1|ser/estar|¿Cómo ___ tú hoy?|estás|eres|está|estoy|너 오늘 어때?|How are you today?|오늘의 상태는 estar, tú는 estás.|A state today takes estar; tú: estás.
+A1|ser/estar|Mis padres ___ de Corea.|son|están|es|sois|부모님은 한국 출신이에요.|My parents are from Korea.|출신은 ser de. 3인칭 복수 son.|Origin takes ser de; they: son.
+A1|ser/estar|El café ___ muy caliente.|está|son|estás|estamos|커피가 아주 뜨거워요.|The coffee is very hot.|지금의 상태는 estar.|A current state takes estar.
+A1|관사|___ casa es grande.|La|El|Los|Un|그 집은 커요.|The house is big.|casa는 여성 단수라 la.|Casa is feminine singular: la.
+A1|관사|___ libros son nuevos.|Los|Las|El|Un|그 책들은 새것이에요.|The books are new.|남성 복수 관사는 los.|Masculine plural: los.
+A1|관사|Tengo ___ hermana.|una|un|unos|el|저는 여자 형제가 한 명 있어요.|I have a sister.|여성 단수 부정관사 una.|Feminine singular: una.
+A1|관사|___ agua está fría.|El|La|Los|Una|물이 차가워요.|The water is cold.|agua는 여성이지만 강세 있는 a-로 시작해 el.|Agua is feminine but takes el before stressed a-.
+A1|관사|___ día es muy largo.|El|La|Las|Una|그날은 아주 길어요.|The day is very long.|día는 -a로 끝나도 남성.|Día is masculine.
+A1|형용사 일치|La puerta es ___.|blanca|blanco|blancos|blancas|문은 흰색이에요.|The door is white.|puerta(여성 단수)에 맞춰 blanca.|Agrees with feminine singular puerta.
+A1|형용사 일치|Los niños están ___.|cansados|cansado|cansada|cansadas|아이들은 피곤해요.|The children are tired.|남성(혼성) 복수는 -os.|Masculine or mixed plural: -os.
+A1|형용사 일치|Tengo dos gatos ___.|negros|negro|negra|negras|검은 고양이 두 마리가 있어요.|I have two black cats.|gatos에 맞춰 남성 복수.|Agrees with gatos.
+A1|형용사 일치|Es una chica muy ___.|simpática|simpático|simpáticos|simpáticas|아주 상냥한 여자아이예요.|She is a very nice girl.|chica(여성 단수)에 일치.|Agrees with chica.
+A1|복수형|Hay tres ___ en la mesa.|limones|limóns|limón|limónes|탁자에 레몬 세 개가 있어요.|There are three lemons on the table.|자음 뒤에는 -es. limones는 강세 부호가 없어져요.|Add -es; the accent disappears.
+A1|현재형|Yo ___ en Seúl.|vivo|vive|vives|viven|저는 서울에 살아요.|I live in Seoul.|-ir 동사 1인칭은 -o.|-ir verbs: yo ends in -o.
+A1|현재형|Tú ___ muy bien español.|hablas|habla|hablo|hablan|너는 스페인어를 아주 잘해.|You speak Spanish very well.|tú는 -as(-ar 동사).|Tú takes -as for -ar verbs.
+A1|현재형|Nosotros ___ a las dos.|comemos|comen|coméis|como|우리는 2시에 밥을 먹어요.|We eat at two.|nosotros는 -emos(-er).|Nosotros: -emos.
+A1|현재형|Ellos ___ en un banco.|trabajan|trabaja|trabajamos|trabajas|그들은 은행에서 일해요.|They work at a bank.|ellos는 -an.|Ellos: -an.
+A1|현재형|Mi madre ___ café por la mañana.|bebe|bebo|bebes|beben|어머니는 아침에 커피를 마셔요.|My mother drinks coffee in the morning.|3인칭 단수 -e.|Third person singular: -e.
+A1|불규칙 현재|Yo ___ un coche.|tengo|teno|tiene|tienes|저는 차가 있어요.|I have a car.|tener 1인칭은 tengo.|Tener: yo tengo.
+A1|불규칙 현재|¿Adónde ___ tú?|vas|va|voy|vais|너 어디 가?|Where are you going?|ir의 tú는 vas.|Ir: tú vas.
+A1|불규칙 현재|Yo ___ la cama cada día.|hago|haco|hace|haces|저는 매일 침대를 정리해요.|I make the bed every day.|hacer 1인칭은 hago.|Hacer: yo hago.
+A1|불규칙 현재|Ella ___ un café.|quiere|quere|quiero|quieren|그녀는 커피를 원해요.|She wants a coffee.|querer는 e→ie, 3인칭 quiere.|Querer: e to ie.
+A1|불규칙 현재|Los niños ___ mucho.|duermen|dormen|duerme|dormimos|아이들은 많이 자요.|The children sleep a lot.|dormir o→ue, ellos duermen.|Dormir: o to ue.
+A1|hay|En mi barrio ___ un parque.|hay|está|es|son|우리 동네에 공원이 있어요.|There is a park in my neighbourhood.|존재(부정관사)는 hay.|Existence with un takes hay.
+A1|hay|El museo ___ en la plaza.|está|hay|son|tiene|박물관은 광장에 있어요.|The museum is in the square.|정해진 것의 위치는 estar.|A known thing's location takes estar.
+A1|gustar|Me ___ la fruta.|gusta|gusto|gustan|gustas|저는 과일을 좋아해요.|I like fruit.|주어가 단수 fruta라 gusta.|Singular subject: gusta.
+A1|gustar|Me ___ los perros.|gustan|gusta|gusto|gustamos|저는 개를 좋아해요.|I like dogs.|주어가 복수라 gustan.|Plural subject: gustan.
+A1|gustar|A mi hermano ___ gusta el fútbol.|le|me|te|les|형은 축구를 좋아해요.|My brother likes football.|a mi hermano를 le로 받아요.|A mi hermano is picked up by le.
+A1|전치사|Voy ___ la escuela.|a|en|de|con|학교에 가요.|I am going to school.|방향은 a.|Direction takes a.
+A1|전치사|Café ___ leche, por favor.|con|a|en|por|우유 넣은 커피 주세요.|Coffee with milk, please.|곁들임은 con.|With: con.
+A1|전치사|El libro está ___ la mesa.|en|a|de|con|책은 탁자 위에 있어요.|The book is on the table.|위치는 en.|Location: en.
+A1|al/del|Vamos ___ cine.|al|a el|del|en el|영화관에 가요.|We are going to the cinema.|a + el = al.|A + el = al.
+A1|al/del|Vengo ___ mercado.|del|de el|al|a el|시장에서 오는 길이에요.|I am coming from the market.|de + el = del.|De + el = del.
+A1|소유사|Yo vivo con ___ padres.|mis|mi|mío|mía|저는 부모님과 살아요.|I live with my parents.|명사가 복수라 mis.|Plural noun: mis.
+A1|소유사|Ana busca ___ llaves.|sus|su|suyas|suya|아나는 자기 열쇠를 찾아요.|Ana is looking for her keys.|Ana의 것, 복수라 sus.|Her, plural: sus.
+A1|지시사|___ manzana está rica.|Esta|Este|Esto|Estos|이 사과는 맛있어요.|This apple is tasty.|manzana는 여성 단수라 esta.|Feminine singular: esta.
+A1|의문사|¿___ está el baño?|Dónde|Quién|Cuándo|Cuánto|화장실이 어디예요?|Where is the bathroom?|장소는 dónde.|Place: dónde.
+A1|의문사|¿___ cuesta el billete?|Cuánto|Cuándo|Dónde|Quién|표가 얼마예요?|How much is the ticket?|값은 cuánto.|Price: cuánto.
+A1|부정|___ hablo francés.|No|Sin|Nada|Nunca no|저는 프랑스어를 못해요.|I don't speak French.|부정은 동사 앞에 no.|No precedes the verb.
+A1|tener 표현|Tengo ___ hambre.|mucha|mucho|muy|muchas|배가 많이 고파요.|I am very hungry.|hambre는 여성 명사라 mucha.|Hambre is feminine: mucha.
+A1|tener 표현|Mi hija ___ cinco años.|tiene|es|está|hay|딸은 다섯 살이에요.|My daughter is five.|나이는 tener.|Age takes tener.
+A1|날씨|Hoy ___ calor.|hace|es|está|son|오늘은 더워요.|It is hot today.|날씨는 hace.|Weather: hace.
+A1|muy/mucho|La película es ___ larga.|muy|mucho|mucha|muchos|영화가 아주 길어요.|The film is very long.|형용사 앞에는 muy.|Muy before adjectives.
+A1|muy/mucho|Leo ___ libros.|muchos|muy|mucho|muchas|저는 책을 많이 읽어요.|I read a lot of books.|libros에 맞춰 muchos.|Muchos agrees with libros.
+A1|재귀|Yo ___ levanto a las siete.|me|te|se|nos|저는 7시에 일어나요.|I get up at seven.|1인칭 단수 재귀대명사 me.|Reflexive yo: me.
+A1|재귀|¿Cómo ___ llamas?|te|me|se|os|이름이 뭐야?|What is your name?|tú의 재귀대명사 te.|Reflexive tú: te.
+A1|시각|Son ___ tres.|las|los|la|el|세 시예요.|It is three o'clock.|시각은 여성(horas) 복수 las.|Hours are feminine: las.
+A1|수·시각|La clase empieza ___ las nueve.|a|en|por|de|수업은 9시에 시작해요.|The class starts at nine.|시각 앞에는 a.|Clock times take a.
+A2|현재완료|Hoy ___ mucho.|he trabajado|ha trabajado|he trabajar|soy trabajado|오늘 일을 많이 했어요.|I have worked a lot today.|현재완료는 haber + 과거분사.|Present perfect: haber + participle.
+A2|현재완료|¿___ visto esta película?|Has|Ha|Eres|Tienes|너 이 영화 본 적 있어?|Have you seen this film?|tú는 has.|Tú: has.
+A2|현재완료|Nosotros ya ___ comido.|hemos|habéis|somos|tenemos|우리는 이미 먹었어요.|We have already eaten.|nosotros는 hemos.|Nosotros: hemos.
+A2|불규칙 분사|He ___ la ventana.|abierto|abrido|abriendo|abrir|창문을 열었어요.|I have opened the window.|abrir의 분사는 abierto.|Participle of abrir: abierto.
+A2|불규칙 분사|¿Qué has ___?|hecho|hacido|hacer|haciendo|너 뭐 했어?|What have you done?|hacer의 분사는 hecho.|Participle of hacer: hecho.
+A2|불규칙 분사|¿Dónde has ___ las llaves?|puesto|ponido|poner|poniendo|열쇠를 어디에 뒀어?|Where have you put the keys?|poner의 분사는 puesto.|Participle of poner: puesto.
+A2|단순과거|Ayer ___ al cine.|fui|voy|iré|vas|어제 영화관에 갔어요.|Yesterday I went to the cinema.|어제처럼 끝난 때는 단순과거. ir 1인칭 fui.|Finished time takes the preterite: fui.
+A2|단순과거|Anoche ___ pizza.|comí|como|comeré|comerás|어젯밤에 피자를 먹었어요.|Last night I ate pizza.|끝난 한 번의 일: comí.|A single finished event: comí.
+A2|단순과거|El año pasado ___ en Chile.|viví|vivo|viviré|vive|작년에 칠레에서 살았어요.|Last year I lived in Chile.|el año pasado는 단순과거.|El año pasado takes the preterite.
+A2|단순과거|Ella ___ una carta ayer.|escribió|escribe|escribí|escribirá|그녀는 어제 편지를 썼어요.|She wrote a letter yesterday.|3인칭 단수 -ió.|Third person: -ió.
+A2|단순과거|Mis amigos ___ a las diez.|llegaron|llegó|llegamos|llegasteis|친구들은 10시에 도착했어요.|My friends arrived at ten.|ellos는 -aron.|Ellos: -aron.
+A2|단순과거|¿A qué hora ___ tú?|volviste|volvisteis|volvió|volví|너 몇 시에 돌아왔어?|What time did you get back?|tú는 -iste.|Tú: -iste.
+A2|불규칙 과거|El sábado ___ una fiesta en casa.|hice|hací|haré|hago|토요일에 집에서 파티를 했어요.|On Saturday I had a party at home.|hacer 1인칭 과거 hice.|Hacer preterite: hice.
+A2|불규칙 과거|No ___ venir porque estaba enfermo.|pude|podí|puedí|puedo|아파서 올 수 없었어요.|I couldn't come because I was ill.|poder 과거 pude.|Poder preterite: pude.
+A2|불규칙 과거|Ayer ___ mucho frío.|hizo|hació|hice|fue|어제는 아주 추웠어요.|It was very cold yesterday.|날씨 hacer의 3인칭 과거는 hizo.|Weather: hizo.
+A2|불완료과거|De niño ___ al fútbol todos los días.|jugaba|juego|jugaré|juegue|어렸을 때는 매일 축구를 했어요.|As a child I used to play football every day.|과거의 습관은 불완료과거.|Past habits take the imperfect.
+A2|불완료과거|Antes mi abuelo ___ en una fábrica.|trabajaba|trabaja|trabajará|trabaje|할아버지는 예전에 공장에서 일하셨어요.|My grandfather used to work in a factory.|antes + 오래 이어진 일: -aba.|Antes + ongoing past: -aba.
+A2|불완료과거|Cuando ___ pequeña, vivía en Busan.|era|fui|soy|seré|어렸을 때 부산에 살았어요.|When I was little I lived in Busan.|과거의 상태 묘사는 era.|Describing a past state: era.
+A2|불완료과거|___ las ocho cuando llegué.|Eran|Fueron|Son|Serán|도착했을 때 8시였어요.|It was eight when I arrived.|과거의 시각은 불완료과거 eran.|Past clock time: eran.
+A2|진행형|Ahora estoy ___ un libro.|leyendo|leiendo|leído|leer|지금 책을 읽고 있어요.|I am reading a book now.|leer의 현재분사는 leyendo.|Gerund of leer: leyendo.
+A2|진행형|Silencio, los niños están ___.|durmiendo|dormiendo|dormido ahora mismo|dormir|아이들은 자고 있어요.|The children are sleeping.|dormir는 분사에서 o→u.|Dormir: o to u in the gerund.
+A2|ir a|Mañana ___ a visitar a mi tía.|voy|soy|estoy|he|내일 이모를 뵈러 갈 거예요.|Tomorrow I am going to visit my aunt.|가까운 미래: ir a + 동사원형.|Near future: ir a + infinitive.
+A2|tener que|Tengo ___ estudiar.|que|de|a|para|공부해야 해요.|I have to study.|의무는 tener que.|Obligation: tener que.
+A2|hay que|___ que reservar antes.|Hay|Es|Está|Tiene|미리 예약해야 해요.|You have to book in advance.|일반적 의무는 hay que.|General obligation: hay que.
+A2|직접목적대명사|¿Tienes las llaves? Sí, ___ tengo.|las|los|la|les|열쇠 있어? 응, 있어.|Do you have the keys? Yes, I have them.|las llaves(여성 복수)는 las.|Feminine plural object: las.
+A2|직접목적대명사|El pan está fresco. ___ compro cada día.|Lo|La|Le|Los|빵이 신선해요. 매일 사요.|The bread is fresh. I buy it every day.|pan(남성 단수)은 lo.|Masculine singular: lo.
+A2|간접목적대명사|A mis padres ___ escribo cada semana.|les|los|las|le|부모님께는 매주 편지를 써요.|I write to my parents every week.|받는 사람(복수)은 les.|Indirect plural: les.
+A2|간접목적대명사|¿___ puedo ayudar en algo, señora?|La|Te|Les|Os|부인, 뭐 도와드릴까요?|Can I help you, madam?|ayudar는 직접목적어라 여성 usted에 la(일부 지역은 le).|Ayudar takes a direct object: la for a woman.
+A2|대명사 순서|¿El libro? ___ doy mañana.|Te lo|Lo te|Te le|Le te|그 책? 내일 줄게.|The book? I'll give it to you tomorrow.|간접(te) + 직접(lo) 순서.|Indirect then direct: te lo.
+A2|대명사 위치|Quiero ___.|comprarlo|lo comprar|comprar le|comprarle lo|그것을 사고 싶어요.|I want to buy it.|동사원형 뒤에 붙여 써요.|Attach to the infinitive.
+A2|gustar 과거|No me ___ las películas de miedo.|gustaban|gustaba|gusté|gustábamos|나는 공포 영화를 좋아하지 않았어요.|I didn't use to like horror films.|주어가 복수라 gustaban.|Plural subject: gustaban.
+A2|doler|Me ___ los pies.|duelen|duele|dolen|duelo|발이 아파요.|My feet hurt.|주어 pies(복수) → duelen.|Plural subject: duelen.
+A2|비교급|Madrid es más grande ___ Toledo.|que|de|como|a|마드리드는 톨레도보다 커요.|Madrid is bigger than Toledo.|비교는 más … que.|Comparison: más ... que.
+A2|비교급|Ana es tan alta ___ su madre.|como|que|de|cual|아나는 엄마만큼 키가 커요.|Ana is as tall as her mother.|동등 비교 tan … como.|Equality: tan ... como.
+A2|비교급|Este hotel es ___ que ese.|mejor|más bueno de|más mejor|muy mejor|이 호텔이 그 호텔보다 나아요.|This hotel is better than that one.|bueno의 비교급은 mejor.|Comparative of bueno: mejor.
+A2|최상급|Es la ciudad más bonita ___ país.|del|que el|en el que|al|그 나라에서 가장 예쁜 도시예요.|It is the prettiest city in the country.|최상급의 범위는 de.|Superlative range takes de.
+A2|por/para|Este regalo es ___ ti.|para|por|a|en|이 선물은 네 거야.|This present is for you.|받는 사람은 para.|Recipient: para.
+A2|por/para|Gracias ___ venir.|por|para|de que|a|와 줘서 고마워.|Thanks for coming.|이유·감사는 por.|Thanks take por.
+A2|por/para|Estudio ___ ser médico.|para|por|de|en|의사가 되려고 공부해요.|I study to become a doctor.|목적은 para + 동사원형.|Purpose: para.
+A2|por/para|Paseamos ___ el parque.|por|para|a|de|우리는 공원을 거닐어요.|We stroll through the park.|'~를 돌아다니며'는 por.|Movement around: por.
+A2|전치사|Vivo aquí ___ hace dos años.|desde|de|por|hasta|여기에 산 지 2년 됐어요.|I have lived here for two years.|desde hace + 기간.|Desde hace + period.
+A2|hace…que|___ tres años que estudio español.|Hace|Desde|Es|Hay|스페인어를 공부한 지 3년 됐어요.|I have studied Spanish for three years.|hace + 기간 + que.|Hace + period + que.
+A2|전치사|La farmacia está al lado ___ banco.|del|al|en el|con el|약국은 은행 옆에 있어요.|The chemist is next to the bank.|al lado de + el = del.|Al lado de + el = del.
+A2|전치사|Juego ___ tenis los lunes.|al|el al|en el|con el|월요일마다 테니스를 쳐요.|I play tennis on Mondays.|jugar a + 운동.|Jugar a + sport.
+A2|명령형|___ la puerta, por favor.|Cierra|Cierras|Cerrando|Cerra|문 좀 닫아 줘.|Close the door, please.|tú 명령은 3인칭 현재형과 같아요.|Tú command equals third person present.
+A2|명령형|___ aquí, por favor. (usted)|Espere|Espera|Esperas|Esperad|여기서 기다려 주세요.|Please wait here.|usted 명령은 접속법형: espere.|Usted command: espere.
+A2|불규칙 명령|___ la verdad.|Di|Dice|Dices|Diciendo|사실대로 말해.|Tell the truth.|decir의 tú 명령은 di.|Tú command of decir: di.
+A2|불규칙 명령|___ cuidado con el perro.|Ten|Tene|Tienes|Teniendo|개 조심해.|Be careful of the dog.|tener의 tú 명령은 ten.|Tú command of tener: ten.
+A2|재귀 과거|Esta mañana me ___ tarde.|he levantado|ha levantado|he levantar|soy levantado|오늘 아침에 늦게 일어났어요.|I got up late this morning.|재귀동사의 완료도 haber.|Reflexives also use haber.
+A2|재귀|Después de comer, mi padre ___ acuesta un rato.|se|le|lo|te|점심 뒤에 아버지는 잠깐 누우셔요.|After lunch my father lies down for a while.|3인칭 재귀 se.|Third person: se.
+A2|부정어|No hay ___ en la nevera.|nada|algo ninguno|nadie de|ninguno nada|냉장고에 아무것도 없어요.|There is nothing in the fridge.|no … nada.|No ... nada.
+A2|부정어|___ ha llamado esta tarde.|Nadie|Nada|Ningún|No nadie|오늘 오후에 아무도 전화하지 않았어요.|Nobody has called this afternoon.|사람은 nadie. 앞에 오면 no 없이.|People: nadie, without no when first.
+A2|부정어|No tengo ___ problema.|ningún|ninguno|nada|nadie|아무 문제도 없어요.|I have no problem at all.|남성 단수 명사 앞에서 ningún.|Ningún before a masculine noun.
+A2|também|Yo no bebo café. — Yo ___.|tampoco|también|no también|nunca no|저는 커피 안 마셔요. 저도요.|I don't drink coffee. Me neither.|부정에 동의는 tampoco.|Agreeing with a negative: tampoco.
+A2|muy/mucho|Hoy estoy ___ cansado.|muy|mucho|mucha|muchos|오늘 아주 피곤해요.|I am very tired today.|형용사 앞 muy.|Muy before adjectives.
+A2|형용사 위치|Es un ___ día.|buen|bueno|buena|bien|좋은 날이에요.|It is a good day.|남성 단수 명사 앞에서 buen.|Bueno becomes buen.
+A2|형용사 위치|Vivimos en el ___ piso.|tercer|tercero|tercera|tres de|우리는 3층에 살아요.|We live on the third floor.|남성 명사 앞에서 tercer.|Tercero becomes tercer.
+A2|ser/estar|La sopa ya ___ fría.|está|es|hay|tiene|수프가 식었어요.|The soup is cold.|상태 변화의 결과는 estar.|A resulting state takes estar.
+A2|ser/estar|La boda ___ en una iglesia.|es|está|hay|tiene|결혼식은 성당에서 해요.|The wedding is in a church.|행사가 열리는 곳은 ser.|Where an event takes place: ser.
+A2|ser/estar|Mi hermano ___ muy listo.|es|son|hay|tiene|형은 아주 똑똑해요.|My brother is very clever.|ser listo 똑똑하다.|Ser listo means clever.
+A2|관계대명사|El libro ___ leo es interesante.|que|quien|donde|cual|내가 읽는 책은 재미있어요.|The book I am reading is interesting.|사물·사람 모두 que가 기본.|Que is the default relative.
+A2|관계대명사|La ciudad ___ nací es pequeña.|donde|que|quien|cuando|내가 태어난 도시는 작아요.|The city where I was born is small.|장소는 donde.|Place: donde.
+A2|의문사|¿___ es tu número de teléfono?|Cuál|Qué|Quién|Cómo de|전화번호가 뭐예요?|What is your phone number?|여러 것 중 하나를 물을 때 ser 앞에는 cuál.|Before ser asking for a specific item: cuál.
+A2|조건문|Si tengo tiempo, ___ contigo.|voy|iría|fuera|fui|시간 있으면 너랑 갈게.|If I have time, I'll go with you.|실현 가능한 조건: si + 현재, 현재/미래.|Real condition: si + present, present/future.
+A2|미래|Mañana ___ sol en el norte.|hará|hacerá|hizo|hacía|내일 북부는 맑겠어요.|Tomorrow it will be sunny in the north.|hacer의 미래 어간은 har-.|Future stem of hacer: har-.
+A2|미래|El año que viene ___ a México.|iré|fui|iba|he ido|내년에 멕시코에 갈 거예요.|Next year I will go to Mexico.|ir의 미래 iré.|Future of ir: iré.
+A2|공손 표현|___ un café, por favor.|Quería|Quiero de|Querer|Queriendo|커피 한 잔 부탁해요.|I would like a coffee, please.|주문할 때 quería가 부드러워요.|Quería is a polite way to order.
+A2|전치사+대명사|Esto es para ___.|mí|yo|me|mi|이건 내 거야.|This is for me.|전치사 뒤에는 mí(강세 부호).|After prepositions: mí.
+A2|conmigo|¿Quieres venir ___?|conmigo|con mí|con yo|con me|나랑 같이 갈래?|Do you want to come with me?|con + mí = conmigo.|Con + mí = conmigo.
+A2|수 일치|Hay ___ personas en la sala.|doscientas|doscientos|dos cientas|doscienta|홀에 200명이 있어요.|There are two hundred people in the hall.|백 단위는 성을 맞춰요.|Hundreds agree in gender.
+A2|중성 관사|___ mejor es descansar.|Lo|El|La|Ello|가장 좋은 건 쉬는 거예요.|The best thing is to rest.|lo + 형용사 = ~한 것.|Lo + adjective.
+A2|전치사|Pienso ___ mi familia.|en|de que|a|con|가족 생각을 해요.|I am thinking about my family.|pensar en.|Pensar en.
+A2|전치사|Sueño ___ viajar.|con|de|en de|por|여행을 꿈꿔요.|I dream of travelling.|soñar con.|Soñar con.
+B1|접속법 현재|Quiero que ___ conmigo.|vengas|vienes|venir|vendrás|네가 나랑 같이 가면 좋겠어.|I want you to come with me.|querer que + 접속법.|Querer que + subjunctive.
+B1|접속법 현재|Espero que ___ bien.|estés|estás|estar|estarás|네가 잘 지내길 바라.|I hope you are well.|esperar que + 접속법.|Esperar que + subjunctive.
+B1|접속법 현재|Ojalá ___ sol mañana.|haga|hace|hará|hacer|내일 맑으면 좋겠다.|I hope it is sunny tomorrow.|ojalá 뒤에는 접속법.|Ojalá takes the subjunctive.
+B1|접속법 현재|Es importante que ___ la verdad.|sepamos|sabemos|saber|sabremos|우리가 진실을 아는 것이 중요해요.|It is important that we know the truth.|es importante que + 접속법. saber는 sepa-.|Saber: sepamos.
+B1|접속법 현재|No creo que ___ razón.|tenga|tiene|tener|tendrá|그 사람 말이 맞는 것 같지 않아요.|I don't think they are right.|부정한 creer 뒤는 접속법.|Negated creer takes the subjunctive.
+B1|직설법/접속법|Creo que ___ razón.|tienes|tengas|tener|tuvieras|네 말이 맞는 것 같아.|I think you are right.|긍정의 creer que는 직설법.|Affirmative creer que takes the indicative.
+B1|접속법 현재|Dudo que ___ a tiempo.|lleguen|llegan|llegar|llegarán|그들이 제시간에 올지 의심스러워요.|I doubt they will arrive on time.|dudar que + 접속법.|Dudar que + subjunctive.
+B1|접속법 현재|Me alegro de que ___ aquí.|estés|estás|estar|estabas|네가 여기 있어서 기뻐.|I am glad you are here.|감정 + que + 접속법.|Emotion + que + subjunctive.
+B1|접속법 현재|Te pido que no ___ tarde.|llegues|llegas|llegar|llegarás|늦지 말아 줘.|I ask you not to be late.|부탁 + que + 접속법.|Request + que + subjunctive.
+B1|접속법 현재|Hace falta que alguien ___ la puerta.|abra|abre|abrir|abrirá|누군가 문을 열어야 해요.|Someone needs to open the door.|hace falta que + 접속법.|Hace falta que + subjunctive.
+B1|cuando|Cuando ___ a casa, llámame.|llegues|llegas|llegarás|llegaste|집에 도착하면 전화해.|When you get home, call me.|미래의 때는 cuando + 접속법.|Future time: cuando + subjunctive.
+B1|cuando|Cuando ___ a casa, ceno.|llego|llegue|llegaré|llegaría|집에 오면 저녁을 먹어요.|When I get home, I have dinner.|습관은 직설법 현재.|Habits take the indicative.
+B1|para que|Te lo explico para que lo ___.|entiendas|entiendes|entender|entenderás|이해하도록 설명해 줄게.|I'll explain it so that you understand.|para que + 접속법.|Para que + subjunctive.
+B1|antes de que|Vámonos antes de que ___.|llueva|llueve|llover|lloverá|비 오기 전에 가자.|Let's go before it rains.|antes de que + 접속법.|Antes de que + subjunctive.
+B1|sin que|Salió sin que nadie lo ___.|viera|vio|veía|verá|아무도 못 본 채 나갔어요.|They left without anyone seeing.|sin que + 접속법(과거).|Sin que + past subjunctive.
+B1|aunque|Aunque ___ cansado, fue a trabajar.|estaba|esté|estará|estar|피곤했지만 일하러 갔어요.|Although tired, they went to work.|실제 사실은 직설법.|A known fact takes the indicative.
+B1|부정 명령|No ___ eso, por favor.|digas|di|dices|decir|그런 말 하지 마.|Don't say that, please.|부정 명령은 접속법.|Negative commands use the subjunctive.
+B1|부정 명령|No te ___ todavía.|vayas|ve|vas|irte|아직 가지 마.|Don't go yet.|irse의 부정 명령: no te vayas.|No te vayas.
+B1|명령+대명사|¿La carta? ___ ahora.|Envíala|La envía tú|Envía la|Envíalo|편지? 지금 보내.|The letter? Send it now.|긍정 명령은 대명사를 뒤에 붙여요.|Affirmative commands attach the pronoun.
+B1|se 구문|Aquí ___ habla español.|se|le|lo|es|여기서는 스페인어를 씁니다.|Spanish is spoken here.|비인칭·수동 se.|Impersonal se.
+B1|se 구문|En esta tienda se ___ flores.|venden|vende|venda|vender|이 가게에서는 꽃을 팔아요.|Flowers are sold in this shop.|주어가 복수면 venden.|Plural subject: venden.
+B1|se 구문|Se me ___ las llaves.|han olvidado|ha olvidado|he olvidado|olvidé|열쇠를 깜빡했어요.|I forgot the keys.|주어는 llaves(복수).|The keys are the subject.
+B1|가정미래|Yo que tú, ___ al médico.|iría|iré|vaya|fui|내가 너라면 병원에 갈 거야.|If I were you, I'd see a doctor.|조언은 가정미래.|Advice takes the conditional.
+B1|가정미래|¿___ ayudarme un momento?|Podrías|Podría tú|Puedas|Poder|잠깐 도와줄 수 있어?|Could you help me for a moment?|공손한 부탁은 podrías.|Polite request: podrías.
+B1|가정미래|Me ___ vivir cerca del mar.|gustaría|gustará yo|gustaba de|guste|바다 근처에 살고 싶어요.|I would like to live near the sea.|바람은 me gustaría.|Wish: me gustaría.
+B1|접속법 과거|Si ___ dinero, viajaría más.|tuviera|tengo|tendría|tenga|돈이 있으면 여행을 더 할 텐데.|If I had money, I would travel more.|현실과 다른 가정: si + 접속법 과거.|Unreal condition: si + past subjunctive.
+B1|조건문|Si fuera rico, ___ una casa grande.|compraría|compraré|compro|compre|부자라면 큰 집을 살 텐데.|If I were rich, I would buy a big house.|결과절은 가정미래.|The result takes the conditional.
+B1|대과거|Cuando llegué, el tren ya ___.|había salido|ha salido|salía ya de|habrá salido|도착했을 때 기차는 이미 떠났어요.|When I arrived, the train had already left.|과거보다 앞선 일: había + 분사.|Earlier past: había + participle.
+B1|대과거|Nunca ___ visto nieve antes de ese día.|había|he|habré|habría de|그날 전에는 눈을 본 적이 없었어요.|I had never seen snow before that day.|had + 분사 = había + 분사.|Past perfect: había.
+B1|과거 대조|Mientras yo ___, sonó el teléfono.|dormía|dormí|duermo|dormiré|자고 있는데 전화가 울렸어요.|While I was sleeping, the phone rang.|배경은 불완료과거.|Background takes the imperfect.
+B1|과거 대조|Estaba leyendo cuando ___ mi hermano.|llegó|llega|llegará|llegue|책을 읽는데 형이 왔어요.|I was reading when my brother arrived.|끼어든 사건은 단순과거.|The interrupting event takes the preterite.
+B1|과거 대조|El concierto ___ dos horas.|duró|dure|durando|durar|콘서트는 두 시간 걸렸어요.|The concert lasted two hours.|기간이 정해진 과거는 단순과거.|A bounded period takes the preterite.
+B1|불규칙 과거|Ayer me ___ una sorpresa.|dieron|daron|dan|darán|어제 깜짝 놀랄 일을 받았어요.|Yesterday they gave me a surprise.|dar 과거: di, diste, dio, dieron.|Dar preterite: dieron.
+B1|불규칙 과거|¿Dónde ___ las gafas? — En la mesa.|pusiste|poniste|ponisteis|pondrás|안경 어디 뒀어? 탁자에.|Where did you put the glasses? On the table.|poner 과거: puse, pusiste.|Poner preterite: pusiste.
+B1|불규칙 과거|No ___ nada porque había ruido.|oí|oyí|oió|oigo|시끄러워서 아무것도 못 들었어요.|I heard nothing because of the noise.|oír 1인칭 과거 oí.|Oír preterite: oí.
+B1|현재완료 접속법|Me alegro de que ___ venido.|hayas|has|habrás|habías|와 줘서 기뻐.|I am glad you have come.|감정 + que + haya + 분사.|Perfect subjunctive: hayas.
+B1|간접화법|Dijo que ___ cansado.|estaba|esté|estar|estando|그는 피곤하다고 말했어요.|He said he was tired.|과거 전달에서는 불완료과거.|Reported speech after a past verb: imperfect.
+B1|간접화법|Me preguntó ___ quería café.|si|que sí|cuando si|como que|커피를 원하냐고 물었어요.|They asked me whether I wanted coffee.|예/아니요 의문은 si.|Yes/no questions: si.
+B1|간접명령|Me dijo que ___ más despacio.|hablara|hablo|hablaré|hablar|더 천천히 말하라고 했어요.|They told me to speak more slowly.|지시 전달: que + 접속법 과거.|Reported command: past subjunctive.
+B1|관계대명사|La chica con ___ hablo es mi prima.|la que|lo que|quienes|cuyo|내가 이야기하는 여자아이는 사촌이에요.|The girl I am talking to is my cousin.|전치사 뒤 사람: la que.|After a preposition: la que.
+B1|관계대명사|No entiendo ___ dices.|lo que|el que|que lo|cual|네가 하는 말을 모르겠어.|I don't understand what you say.|'~하는 것'은 lo que.|What = lo que.
+B1|관계대명사|Es un autor ___ libros me encantan.|cuyos|cuyo|que sus|quien|그의 책들이 내 마음에 드는 작가예요.|He is an author whose books I love.|cuyo는 뒤 명사에 일치.|Cuyo agrees with what follows.
+B1|관계절 접속법|Busco un piso que ___ terraza.|tenga|tiene|tener|tendrá|테라스 있는 집을 찾아요.|I am looking for a flat with a terrace.|아직 모르는 대상은 접속법.|An unknown antecedent takes the subjunctive.
+B1|por/para|La casa fue construida ___ mi abuelo.|por|para|de parte a|con|그 집은 할아버지가 지었어요.|The house was built by my grandfather.|수동의 행위자는 por.|Passive agent: por.
+B1|por/para|Necesito el informe ___ el lunes.|para|por|en de|a|월요일까지 보고서가 필요해요.|I need the report for Monday.|마감은 para.|Deadline: para.
+B1|por/para|Cambié el coche ___ una moto.|por|para|de|a|차를 오토바이로 바꿨어요.|I swapped the car for a motorbike.|교환은 por.|Exchange: por.
+B1|llevar|___ una hora esperando.|Llevo|Llevo que|Hago|Tengo|한 시간째 기다리고 있어요.|I have been waiting for an hour.|llevar + 기간 + -ando.|Llevar + period + gerund.
+B1|seguir|¿Sigues ___ en Madrid?|viviendo|vivir|vivido|a vivir|아직 마드리드에 살아?|Do you still live in Madrid?|seguir + 현재분사 = 여전히.|Seguir + gerund: still.
+B1|acabar de|Acabo ___ llegar.|de|a|que|en|방금 도착했어요.|I have just arrived.|acabar de + 동사원형.|Acabar de + infinitive.
+B1|volver a|Volví ___ llamar.|a|de|que|por|다시 전화했어요.|I called again.|volver a + 동사원형.|Volver a + infinitive.
+B1|dejar de|He dejado ___ fumar.|de|a|que|en|담배를 끊었어요.|I have stopped smoking.|dejar de + 동사원형.|Dejar de + infinitive.
+B1|ponerse|Se puso ___ al oír la noticia.|nervioso|nerviosamente|nervios de|a nervioso|소식을 듣고 긴장했어요.|They got nervous on hearing the news.|ponerse + 형용사.|Ponerse + adjective.
+B1|al + 원형|___ salir, apaga la luz.|Al|A el|En el|Del|나갈 때 불 꺼.|When you leave, turn off the light.|al + 동사원형 = ~할 때.|Al + infinitive: when.
+B1|양보|A pesar ___ la lluvia, salimos.|de|a|que|por|비에도 불구하고 나갔어요.|Despite the rain, we went out.|a pesar de + 명사.|A pesar de + noun.
+B1|원인|No fui ___ estaba enfermo.|porque|por qué|porqué|para que|아파서 안 갔어요.|I didn't go because I was ill.|이유는 porque(붙여 씀).|Because: porque.
+B1|의문|¿___ no viniste?|Por qué|Porque|Porqué|Para que|왜 안 왔어?|Why didn't you come?|'왜'는 띄어 쓰고 é.|Why: por qué.
+B1|sino|No es rojo, ___ naranja.|sino|pero|mas bien que|aunque|빨간색이 아니라 주황색이에요.|It isn't red but orange.|부정 뒤 정정은 sino.|Correction after a negative: sino.
+B1|부정 접속법|No hay nadie que ___ coreano.|hable|habla|hablar|hablará|한국어를 하는 사람이 없어요.|There is nobody who speaks Korean.|없는 대상의 관계절은 접속법.|A non-existent antecedent takes the subjunctive.
+B1|como si|Habla como si lo ___ todo.|supiera|sabe|sabrá|sepa|모든 걸 아는 것처럼 말해요.|They talk as if they knew everything.|como si + 접속법 과거.|Como si + past subjunctive.
+B1|중복 대명사|A Juan ___ vi ayer en el metro.|lo|les|la|se|후안은 어제 지하철에서 봤어.|I saw Juan on the underground yesterday.|목적어가 앞에 오면 대명사를 반복(스페인에서는 le도 씀).|A fronted object is repeated with a pronoun.
+B1|se lo|¿El paquete? Ya ___ he enviado a Marta.|se lo|le lo|lo le|la se|소포? 벌써 마르타에게 보냈어.|The parcel? I've already sent it to Marta.|le + lo → se lo.|Le + lo becomes se lo.
+B1|비교|Tiene más ___ veinte años.|de|que|como|a|스무 살이 넘었어요.|They are over twenty.|숫자 앞의 '~보다 많이'는 más de.|More than + number: más de.
+B1|quizás|Quizás ___ mañana, no estoy seguro.|vaya|fui|iba|ido|아마 내일 갈지도 몰라, 확실하지 않아.|Maybe I'll go tomorrow, I'm not sure.|불확실하면 quizás + 접속법.|Uncertainty: quizás + subjunctive.
+B1|mientras|Mientras no ___, no salgo.|pare de llover|para de llover|parará de llover|parar de llover|비가 그치기 전에는 안 나가.|I won't go out until it stops raining.|미래 조건의 mientras는 접속법.|Future condition: mientras + subjunctive.
+B1|hasta que|Espera aquí hasta que ___.|vuelva|vuelvo|volveré|volver|내가 돌아올 때까지 여기서 기다려.|Wait here until I come back.|미래의 hasta que는 접속법.|Future: hasta que + subjunctive.
+A2|단순과거|El lunes ___ a mi jefe.|llamé|llamo|llamaré|llame|월요일에 상사에게 전화했어요.|I called my boss on Monday.|끝난 일, 1인칭 -é.|Finished action: -é.
+A2|단순과거|Nosotros ___ a las once anoche.|salimos|salemos|saldremos|salgamos|우리는 어젯밤 11시에 나갔어요.|We went out at eleven last night.|salir 과거 nosotros는 salimos.|Salir preterite: salimos.
+A2|불규칙 과거|¿Dónde ___ ayer?|estuviste|estaste|estás|estarás|어제 어디 있었어?|Where were you yesterday?|estar 과거는 estuve, estuviste.|Estar preterite: estuviste.
+A2|불규칙 과거|Mis padres ___ a verme el domingo.|vinieron|venieron|vienen|vendrán|부모님이 일요일에 나를 보러 오셨어요.|My parents came to see me on Sunday.|venir 과거는 vin-.|Venir preterite stem: vin-.
+A2|불규칙 과거|Ella me ___ la noticia.|dijo|decí|dició|diga|그녀가 나에게 그 소식을 말했어요.|She told me the news.|decir 과거 dij-.|Decir preterite stem: dij-.
+A2|철자 변화|Ayer ___ tarde al trabajo.|llegué|llegé|llego|llegue|어제 직장에 늦게 도착했어요.|I got to work late yesterday.|-gar 동사 1인칭 과거는 -gué.|-gar verbs: -gué.
+A2|불완료과거|Los veranos ___ a la playa.|íbamos|vamos|iremos|vayamos|여름마다 바닷가에 가곤 했어요.|In summers we used to go to the beach.|ir의 불완료과거 iba, íbamos.|Imperfect of ir: íbamos.
+A2|불완료과거|Antes no ___ teléfonos móviles.|había|hubieron|habían|habrá|예전에는 휴대폰이 없었어요.|There were no mobile phones before.|존재의 haber는 복수라도 había.|Existential había stays singular.
+A2|목적대명사|¿Conoces a Marta? Sí, ___ conozco.|la|lo|les|se|마르타 알아? 응, 알아.|Do you know Marta? Yes, I know her.|여성 직접목적어 la.|Feminine object: la.
+A2|목적대명사|¿___ llamas esta noche? (a mí)|Me|Mí|Yo|Conmigo|오늘 밤에 전화할 거야?|Will you call me tonight?|동사 앞의 목적대명사는 me.|Object pronoun: me.
+A2|gustar|A nosotros ___ gusta bailar.|nos|os|les|me|우리는 춤추는 걸 좋아해요.|We like dancing.|a nosotros ↔ nos.|A nosotros goes with nos.
+A2|encantar|Me ___ las fresas.|encantan|encanta|encanto|encantas|딸기를 아주 좋아해요.|I love strawberries.|복수 주어라 encantan.|Plural subject: encantan.
+A2|지시사|___ edificios de allí son antiguos.|Aquellos|Aquellas|Aquel|Aquello|저기 저 건물들은 오래됐어요.|Those buildings over there are old.|먼 것, 남성 복수 aquellos.|Far, masculine plural: aquellos.
+A2|소유사|Este libro es ___.|mío|mi|mía|yo|이 책은 내 거야.|This book is mine.|동사 뒤에서는 mío, libro에 일치.|After ser: mío.
+A2|부사|Habla muy ___.|despacio|despacios|despaciamente|despacia|그는 아주 천천히 말해요.|They speak very slowly.|despacio는 부사라 변하지 않아요.|Despacio is an invariable adverb.
+A2|부사|Conduce ___.|tranquilamente|tranquilomente|tranquilmente|tranquilasmente|그는 차분하게 운전해요.|They drive calmly.|부사는 여성형 + -mente.|Adverb: feminine form + -mente.
+A2|전치사|El tren sale ___ Madrid a las ocho.|de|a|en|con|기차는 8시에 마드리드에서 출발해요.|The train leaves Madrid at eight.|출발점은 salir de.|Departure point: salir de.
+A2|전치사|Trabajo de nueve ___ cinco.|a|al|en|por|9시부터 5시까지 일해요.|I work from nine to five.|de ... a ...|De... a...
+A2|서수|Mi oficina está en la ___ planta.|primera|primer|primero|uno|사무실은 1층(한국식 2층)에 있어요.|My office is on the first floor.|planta가 여성이라 primera.|Primera agrees with planta.
+A2|estar + 전치사|El gato está ___ de la mesa.|debajo|bajo|abajo|debaja|고양이는 탁자 아래에 있어요.|The cat is under the table.|debajo de + 명사.|Debajo de + noun.
+A2|조동사|¿___ abrir la ventana? Hace calor.|Puedo|Sé|Conozco|Soy|창문 열어도 돼요? 더워요.|May I open the window? It's hot.|허락은 poder, saber는 할 줄 앎.|Permission: poder.
+A2|saber/conocer|No ___ dónde vive.|sé|conozco|saber|sabe|어디 사는지 몰라요.|I don't know where they live.|사실·정보는 saber(yo sé).|Facts take saber.
+A2|saber/conocer|¿___ Barcelona?|Conoces|Sabes|Sabe|Saber|바르셀로나 가 봤어?|Do you know Barcelona?|장소를 아는 것은 conocer.|Places take conocer.
+A2|pedir/preguntar|Voy a ___ la cuenta.|pedir|preguntar|pregunta|pido|계산서를 달라고 할게요.|I'm going to ask for the bill.|달라는 요청은 pedir.|Requests take pedir.
+A2|llevar/traer|Camarero, ¿me ___ una cuchara?|trae|va|viene|trayendo|저기요, 숟가락 하나 갖다 주시겠어요?|Waiter, could you bring me a spoon?|말하는 쪽으로 가져오면 traer.|Toward the speaker: traer.
+A2|복수형|Las ___ de la casa son blancas.|paredes|pareds|pared|paredas|집 벽은 흰색이에요.|The walls of the house are white.|자음 뒤 -es.|Consonant: add -es.
+A2|복수형|Compré dos ___ de azúcar.|paquetes|paquete|paquetos|paquetas|설탕 두 봉지를 샀어요.|I bought two packets of sugar.|모음 뒤 -s.|Vowel: add -s.
+B1|접속법 현재|Me molesta que la gente ___ aquí.|fume|fuma|fumar|fumará|사람들이 여기서 담배 피우는 게 거슬려요.|It bothers me that people smoke here.|감정 + que + 접속법.|Emotion + subjunctive.
+B1|접속법 현재|Prefiero que me lo ___ ahora.|digas|dices|decir|dirás|지금 말해 주면 좋겠어.|I'd rather you told me now.|preferir que + 접속법.|Preferir que + subjunctive.
+B1|접속법 현재|Es posible que ___ más tarde.|vuelva|vuelve|volver|volviendo|그가 더 늦게 돌아올 수도 있어요.|They may come back later.|es posible que + 접속법.|Es posible que + subjunctive.
+B1|직설법|Es verdad que ___ mucho.|trabaja|trabaje|trabajar|trabajando|그가 일을 많이 하는 건 사실이에요.|It is true that they work a lot.|사실 진술은 직설법.|Statements of truth take the indicative.
+B1|접속법 현재|Busco a alguien que ___ arreglar esto.|sepa|sabe|saber|sabrá|이걸 고칠 줄 아는 사람을 찾아요.|I'm looking for someone who can fix this.|특정되지 않은 사람은 접속법.|Unknown person: subjunctive.
+B1|접속법 현재|En cuanto ___ algo, te aviso.|sepa|sé|sabré|supe|뭔가 알게 되면 바로 알려 줄게.|As soon as I know something, I'll tell you.|미래의 en cuanto는 접속법.|Future en cuanto + subjunctive.
+B1|조건|Te presto el coche con tal de que ___ con cuidado.|conduzcas|conduces|conducir|conducirás|조심해서 운전한다면 차를 빌려줄게.|I'll lend you the car as long as you drive carefully.|con tal de que + 접속법.|Con tal de que + subjunctive.
+B1|조건|No iré a menos que me ___.|inviten|invitan|invitar|invitarán|초대받지 않으면 안 갈 거야.|I won't go unless they invite me.|a menos que + 접속법.|A menos que + subjunctive.
+B1|접속법 과거|Quería que me ___.|ayudaras|ayudes|ayudas|ayudar|네가 도와주길 바랐어.|I wanted you to help me.|주절이 과거면 접속법 과거.|Past main clause: past subjunctive.
+B1|가정미래|Dijo que ___ al día siguiente.|llamaría|llame|llama|llamando|다음 날 전화하겠다고 했어요.|They said they would call the next day.|과거에서 본 미래는 가정미래.|Future in the past: conditional.
+B1|추측|¿Qué hora es? — ___ las dos.|Serán|Serías|Sean|Siendo|몇 시야? 두 시쯤 됐을걸.|What time is it? It's probably two.|미래형은 현재의 추측.|The future expresses a present guess.
+B1|미래|No ___ venir a la reunión mañana.|podré|poderé|pueda|pude|내일 회의에 못 올 거예요.|I won't be able to come tomorrow.|poder 미래 podr-.|Future stem: podr-.
+B1|미래|El tren ___ con retraso, dicen.|saldrá|salirá|saliera|salido|기차가 늦게 출발할 거래요.|They say the train will leave late.|salir 미래 saldr-.|Future stem: saldr-.
+B1|현재분사|Se fue ___.|corriendo|corrido|correr|corre|그는 뛰어서 가 버렸어요.|They ran off.|방식은 현재분사.|Manner: gerund.
+B1|수동태|El puente fue ___ en 1900.|construido|construida|construyendo|construir|그 다리는 1900년에 지어졌어요.|The bridge was built in 1900.|ser + 분사, 주어에 일치.|Ser + participle agrees.
+B1|estar + 분사|Las tiendas están ___ los domingos.|cerradas|cerrado|cerrando|cerrar|가게들은 일요일에 닫혀 있어요.|Shops are closed on Sundays.|분사가 주어에 일치.|The participle agrees.
+B1|중성 lo|No sabes ___ difícil que es.|lo|el|la|que|그게 얼마나 어려운지 넌 몰라.|You don't know how hard it is.|lo + 형용사 + que = 얼마나 ~한지.|Lo + adjective + que: how.
+B1|전치사+관계|El pueblo en ___ vivo es pequeño.|el que|lo que|cuyo|quien|내가 사는 마을은 작아요.|The village I live in is small.|선행사가 남성 단수: el que.|Masculine antecedent: el que.
+B1|속성 변화|Con los años se ha vuelto muy ___.|desconfiado|desconfiar|desconfianza|desconfiadamente|세월이 지나며 의심이 아주 많아졌어요.|Over the years they have become very distrustful.|volverse + 형용사.|Volverse + adjective.
+B1|감탄|¡___ pena!|Qué|Cómo|Cuánto|Cuál|정말 안타깝다!|What a shame!|qué + 명사.|Qué + noun.
+B1|접속사|Estudia mucho, ___ aprobará.|así que|para que|sin que|a fin de que|공부를 많이 해요, 그러니 합격할 거예요.|They study hard, so they'll pass.|결과는 así que + 직설법.|Result: así que + indicative.
+B1|접속사|No solo canta, ___ también baila.|sino que|pero que|aunque|si no que|노래뿐 아니라 춤도 춰요.|Not only do they sing, they dance too.|no solo … sino que.|No solo ... sino que.
+B1|전치사|Se casó ___ un médico.|con|a|de|por|그는 의사와 결혼했어요.|They married a doctor.|casarse con.|Casarse con.
+B1|전치사|Me he enamorado ___ esta ciudad.|de|con|en|a|이 도시에 반했어요.|I've fallen in love with this city.|enamorarse de.|Enamorarse de.
+B1|전치사|Depende ___ tiempo.|del|al|en el|con el|날씨에 달렸어요.|It depends on the weather.|depender de.|Depender de.
+B1|전치사|¿Te acuerdas ___ mí?|de|a|en|con|나 기억나?|Do you remember me?|acordarse de.|Acordarse de.
+B1|전치사|Tardé una hora ___ llegar.|en|a|de|para que|도착하는 데 한 시간 걸렸어요.|It took me an hour to arrive.|tardar en.|Tardar en.
+B1|전치사|Trata ___ entenderlo.|de|en|que|por|이해하려고 해 봐.|Try to understand it.|tratar de + 동사원형.|Tratar de + infinitive.
+B1|todavía/ya|¿Has terminado? — No, ___ no.|todavía|ya|pronto|siempre|끝냈어? 아니, 아직.|Have you finished? No, not yet.|'아직'은 todavía(aún).|Not yet: todavía no.
+B1|cualquier|Puedes venir a ___ hora.|cualquier|cualquiera|cualesquiera|alguno|아무 때나 와도 돼.|You can come at any time.|명사 앞에서는 cualquier.|Cualquier before a noun.
+B1|alguno|¿Tienes ___ pregunta?|alguna|algún|alguien|algo|질문 있어요?|Do you have any questions?|pregunta가 여성이라 alguna.|Alguna agrees.
+B1|부정 대명사|¿Hay ___ en casa?|alguien|alguno|algún|algo|집에 누구 있어요?|Is anyone home?|사람 '누군가'는 alguien.|Someone: alguien.
+B1|se 수동|Se ___ pisos.|alquilan|alquilando|alquilar|alquilado|아파트 임대합니다.|Flats to let.|주어 pisos(복수) → alquilan.|Plural subject: alquilan.
+B1|접속법|¡Que te ___ bien!|vaya|va|irá|ir|잘 지내, 잘 다녀와!|All the best!|바람의 que + 접속법.|A wish: que + subjunctive.
+B1|접속법|Que yo ___, no ha llegado.|sepa|sé|sabré|supiera|내가 아는 한 아직 안 왔어요.|As far as I know, they haven't arrived.|que yo sepa는 굳어진 표현.|Que yo sepa is fixed.
