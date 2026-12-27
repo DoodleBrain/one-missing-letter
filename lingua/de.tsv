@@ -265,6 +265,210 @@ Frage|die|질문|question
 Antwort|die|대답|answer
 Wort|das|단어, 말|word
 Sprache|die|언어|language
+#W A2
+Gemüsesuppe|die|채소 수프|vegetable soup
+Rechnung|die|계산서, 청구서|bill
+Trinkgeld|das|팁|tip
+Speisekarte|die|메뉴판|menu
+Vorspeise|die|전채 요리|starter
+Nachtisch|der|후식|dessert
+Getränk|das|음료|drink
+Gabel|die|포크|fork
+Messer|das|칼|knife
+Löffel|der|숟가락|spoon
+Teller|der|접시|plate
+Hunger|der|배고픔|hunger
+Durst|der|갈증|thirst
+Geschmack|der|맛, 취향|taste
+Einkauf|der|장보기, 산 물건|shopping
+Verkäufer|der|판매원|sales assistant
+Kunde|der|손님, 고객|customer
+Preis|der|가격, 상|price, prize
+Angebot|das|할인, 제안|offer
+Größe|die|크기, 치수|size
+Kasse|die|계산대|checkout
+Quittung|die|영수증|receipt
+Münze|die|동전|coin
+Konto|das|계좌|bank account
+Gehalt|das|월급|salary
+Miete|die|집세|rent
+Nachbar|der|이웃|neighbour
+Aufzug|der|엘리베이터|lift
+Treppe|die|계단|stairs
+Boden|der|바닥, 땅|floor, ground
+Wand|die|벽|wall
+Decke|die|천장, 이불|ceiling, blanket
+Kissen|das|베개, 쿠션|pillow
+Kühlschrank|der|냉장고|fridge
+Herd|der|가스레인지, 조리대|cooker
+Waschmaschine|die|세탁기|washing machine
+Müll|der|쓰레기|rubbish
+Seife|die|비누|soap
+Handtuch|das|수건|towel
+Spiegel|der|거울|mirror
+Regenschirm|der|우산|umbrella
+Brille|die|안경|glasses
+Geschenk|das|선물|present
+Geburtstag|der|생일|birthday
+Feier|die|파티, 축하 모임|celebration
+Weihnachten|das|크리스마스|Christmas
+Hochzeit|die|결혼식|wedding
+Gast|der|손님|guest
+Termin|der|약속, 예약|appointment
+Besuch|der|방문, 손님|visit, visitors
+Kalender|der|달력|calendar
+Frühling|der|봄|spring
+Herbst|der|가을|autumn
+Wind|der|바람|wind
+Wolke|die|구름|cloud
+Himmel|der|하늘|sky
+Fluss|der|강|river
+See|der|호수|lake
+Wald|der|숲|forest
+Insel|die|섬|island
+Strand|der|해변|beach
+Grenze|die|국경, 한계|border, limit
+Ausweis|der|신분증|ID card
+Reisepass|der|여권|passport
+Gepäck|das|짐|luggage
+Fahrplan|der|시간표|timetable
+Gleis|das|승강장, 선로|platform, track
+Verspätung|die|지연|delay
+Ampel|die|신호등|traffic lights
+Brücke|die|다리(교량)|bridge
+Ecke|die|모퉁이|corner
+Kirche|die|교회|church
+Museum|das|박물관|museum
+Bibliothek|die|도서관|library
+Universität|die|대학교|university
+Student|der|대학생|student
+Prüfung|die|시험|exam
+Fehler|der|실수, 오류|mistake
+Beispiel|das|예|example
+Kurs|der|강좌, 수업|course
+Aufgabe|die|과제, 업무|task, exercise
+Kollege|der|동료|colleague
+Chef|der|상사, 사장|boss
+Besprechung|die|회의|meeting
+Firma|die|회사|company
+Beruf|der|직업|profession
+Stelle|die|일자리, 자리|job, place
+Gesundheit|die|건강|health
+Krankheit|die|병|illness
+Fieber|das|열|fever
+Husten|der|기침|cough
+Schnupfen|der|콧물, 코감기|runny nose, cold
+Schmerz|der|통증|pain
+Rücken|der|등, 허리|back
+Hals|der|목|neck, throat
+Arm|der|팔|arm
+Finger|der|손가락|finger
+Knie|das|무릎|knee
+Herz|das|심장, 마음|heart
+Blut|das|피|blood
+Tablette|die|알약|tablet
+Rezept|das|처방전, 요리법|prescription, recipe
+Zahnarzt|der|치과 의사|dentist
+Musik|die|음악|music
+Lied|das|노래|song
+Bild|das|그림, 사진|picture
+Foto|das|사진|photo
+Film|der|영화|film
+Spiel|das|게임, 경기|game
+Sport|der|운동, 스포츠|sport
+Ball|der|공|ball
+Nachricht|die|소식, 메시지|news, message
+Internet|das|인터넷|internet
+Passwort|das|비밀번호|password
+Bildschirm|der|화면|screen
+Fernseher|der|텔레비전|television set
+Wohnzimmer|das|거실|living room
+Schlafzimmer|das|침실|bedroom
+Keller|der|지하실|cellar
+Balkon|der|발코니|balcony
+Umzug|der|이사|move
+Vermieter|der|집주인|landlord
+Vertrag|der|계약(서)|contract
+Formular|das|서식, 신청서|form
+Unterschrift|die|서명|signature
+Anmeldung|die|등록, 신고|registration
+aufstehen||일어나다|to get up
+anfangen||시작하다|to begin
+aufhören||그만두다|to stop
+einkaufen||장을 보다|to shop
+anrufen||전화하다|to phone
+einladen||초대하다|to invite
+abholen||데리러 가다, 찾아오다|to pick up
+mitbringen||가져오다|to bring along
+ankommen||도착하다|to arrive
+abfahren||출발하다|to depart
+umsteigen||갈아타다|to change (trains)
+einsteigen||(차에) 타다|to get in, board
+aussteigen||내리다|to get off
+ausgeben||(돈을) 쓰다|to spend
+sparen||저축하다, 아끼다|to save
+verdienen||(돈을) 벌다|to earn
+leihen||빌려주다, 빌리다|to lend, borrow
+schicken||보내다|to send
+bekommen||받다, 얻다|to get, receive
+vergessen||잊다|to forget
+erinnern||상기시키다, 기억하다|to remind, remember
+erklären||설명하다|to explain
+erzählen||이야기하다|to tell
+zeigen||보여 주다|to show
+bestellen||주문하다|to order
+reservieren||예약하다|to reserve
+anprobieren||입어 보다|to try on
+passen||(치수·시간이) 맞다|to fit, suit
+gefallen||마음에 들다|to please
+schmecken||맛이 나다|to taste
+putzen||닦다, 청소하다|to clean
+waschen||씻다, 빨다|to wash
+aufräumen||정리하다|to tidy up
+reparieren||수리하다|to repair
+studieren||(대학에서) 전공하다|to study at university
+heiraten||결혼하다|to marry
+reisen||여행하다|to travel
+fliegen||비행기를 타고 가다, 날다|to fly
+übernachten||묵다|to stay overnight
+wandern||하이킹하다|to hike
+wünschen||바라다|to wish
+hoffen||바라다, 희망하다|to hope
+freuen||기쁘게 하다|to be glad
+ärgern||화나게 하다|to annoy
+treffen||만나다|to meet
+besuchen||방문하다|to visit
+rauchen||담배를 피우다|to smoke
+schwierig||어려운|difficult
+einfach||간단한, 쉬운|simple
+wichtig||중요한|important
+interessant||흥미로운|interesting
+langweilig||지루한|boring
+lustig||웃긴, 재미있는|funny
+fleißig||부지런한|hard-working
+faul||게으른|lazy
+freundlich||친절한|friendly
+höflich||예의 바른|polite
+ehrlich||솔직한, 정직한|honest
+pünktlich||시간을 잘 지키는|punctual
+spät||늦은|late
+früh||이른|early
+nah||가까운|near
+weit||먼|far
+hoch||높은|high
+dunkel||어두운|dark
+hell||밝은|bright, light
+sauber||깨끗한|clean
+schmutzig||더러운|dirty
+nass||젖은|wet
+trocken||마른, 건조한|dry
+weich||부드러운|soft
+hart||딱딱한, 힘든|hard
+frisch||신선한|fresh
+süß||달콤한, 귀여운|sweet
+sauer||신, 화난|sour, cross
+scharf||매운, 날카로운|spicy, sharp
+salzig||짠|salty
 #P A1
 ein Glas Wasser||물 한 잔|a glass of water
 Brot mit Butter||버터 바른 빵|bread and butter
@@ -530,6 +734,210 @@ eine Frage stellen||질문하다|to ask a question
 eine Antwort geben||대답하다|to give an answer
 ein neues Wort||새 단어|a new word
 eine Fremdsprache lernen||외국어를 배우다|to learn a foreign language
+#P A2
+eine warme Gemüsesuppe||따뜻한 채소 수프|a warm vegetable soup
+die Rechnung bezahlen||계산하다|to pay the bill
+Trinkgeld geben||팁을 주다|to give a tip
+auf der Speisekarte||메뉴판에|on the menu
+eine leichte Vorspeise||가벼운 전채|a light starter
+zum Nachtisch||후식으로|for dessert
+ein kaltes Getränk||차가운 음료|a cold drink
+Messer und Gabel||나이프와 포크|knife and fork
+ein scharfes Messer||잘 드는 칼|a sharp knife
+ein Löffel Zucker||설탕 한 숟갈|a spoonful of sugar
+ein voller Teller||가득 담은 접시|a full plate
+vor Hunger sterben||배고파 죽겠다|to be starving
+den Durst löschen||갈증을 풀다|to quench one's thirst
+nach meinem Geschmack||내 취향에 맞게|to my taste
+den Einkauf erledigen||장보기를 마치다|to get the shopping done
+den Verkäufer fragen||판매원에게 묻다|to ask the sales assistant
+ein guter Kunde||단골손님|a good customer
+zum halben Preis||반값에|at half price
+im Angebot||할인 중인|on offer
+in meiner Größe||내 치수로|in my size
+an der Kasse||계산대에서|at the checkout
+eine Quittung ausstellen||영수증을 발행하다|to issue a receipt
+eine alte Münze||옛날 동전|an old coin
+Geld auf dem Konto||계좌의 돈|money in the account
+ein hohes Gehalt||높은 월급|a high salary
+die Miete zahlen||집세를 내다|to pay the rent
+beim Nachbarn||이웃집에서|at the neighbour's
+mit dem Aufzug||엘리베이터로|by lift
+die Treppe hochgehen||계단을 올라가다|to go up the stairs
+auf den Boden fallen||바닥에 떨어지다|to fall on the floor
+an der Wand||벽에|on the wall
+eine warme Decke||따뜻한 담요|a warm blanket
+ein weiches Kissen||푹신한 베개|a soft pillow
+im Kühlschrank||냉장고에|in the fridge
+den Herd ausmachen||레인지를 끄다|to turn off the cooker
+die Waschmaschine einschalten||세탁기를 켜다|to start the washing machine
+den Müll trennen||쓰레기를 분리하다|to sort rubbish
+ein Stück Seife||비누 한 개|a bar of soap
+sich mit dem Handtuch abtrocknen||수건으로 몸을 닦다|to dry oneself with a towel
+in den Spiegel schauen||거울을 보다|to look in the mirror
+den Regenschirm aufmachen||우산을 펴다|to open the umbrella
+eine Brille tragen||안경을 쓰다|to wear glasses
+ein Geschenk einpacken||선물을 포장하다|to wrap a present
+zum Geburtstag gratulieren||생일을 축하하다|to wish someone a happy birthday
+zur Feier einladen||파티에 초대하다|to invite to the party
+an Weihnachten||크리스마스에|at Christmas
+zur Hochzeit einladen||결혼식에 초대하다|to invite to the wedding
+ein Gast aus Korea||한국에서 온 손님|a guest from Korea
+einen Termin vereinbaren||약속을 잡다|to make an appointment
+zu Besuch kommen||놀러 오다|to come to visit
+in den Kalender eintragen||달력에 적다|to enter in the calendar
+ein warmer Frühling||따뜻한 봄|a warm spring
+im Herbst||가을에|in autumn
+starker Wind||강한 바람|strong wind
+eine dunkle Wolke||먹구름|a dark cloud
+am Himmel||하늘에|in the sky
+am Fluss spazieren gehen||강가를 산책하다|to walk along the river
+am See||호숫가에서|by the lake
+im Wald||숲속에서|in the forest
+auf der Insel||섬에서|on the island
+am Strand||해변에서|on the beach
+an der Grenze||국경에서|at the border
+den Ausweis zeigen||신분증을 보여 주다|to show ID
+den Reisepass verlängern||여권을 갱신하다|to renew one's passport
+das Gepäck aufgeben||짐을 부치다|to check in luggage
+laut Fahrplan||시간표에 따르면|according to the timetable
+auf Gleis drei||3번 선로에서|on platform three
+mit Verspätung||지연되어|late
+bei Rot an der Ampel||빨간불에|at a red light
+über die Brücke||다리를 건너|across the bridge
+um die Ecke||모퉁이를 돌아|around the corner
+in die Kirche gehen||교회에 가다|to go to church
+ins Museum gehen||박물관에 가다|to go to the museum
+ein Buch ausleihen||책을 빌리다|to borrow a book
+an der Universität||대학에서|at university
+ein ausländischer Student||외국인 학생|a foreign student
+eine Prüfung bestehen||시험에 합격하다|to pass an exam
+einen Fehler machen||실수하다|to make a mistake
+zum Beispiel||예를 들어|for example
+einen Kurs besuchen||수업을 듣다|to attend a course
+eine Aufgabe lösen||과제를 풀다|to solve a task
+ein netter Kollege||친절한 동료|a nice colleague
+mit dem Chef sprechen||상사와 이야기하다|to speak with the boss
+in einer Besprechung||회의 중|in a meeting
+bei einer Firma||회사에|at a company
+von Beruf||직업이|by profession
+sich um eine Stelle bewerben||일자리에 지원하다|to apply for a job
+auf die Gesundheit achten||건강에 신경 쓰다|to look after one's health
+an einer Krankheit leiden||병을 앓다|to suffer from an illness
+hohes Fieber||높은 열|a high fever
+Husten haben||기침하다|to have a cough
+einen Schnupfen bekommen||코감기에 걸리다|to catch a cold
+starke Schmerzen||심한 통증|severe pain
+auf dem Rücken liegen||등을 대고 눕다|to lie on one's back
+Halsschmerzen haben||목이 아프다|to have a sore throat
+den Arm heben||팔을 들다|to raise one's arm
+mit dem Finger zeigen||손가락으로 가리키다|to point
+auf den Knien||무릎을 꿇고|on one's knees
+von ganzem Herzen||진심으로|with all one's heart
+Blut abnehmen||피를 뽑다|to take blood
+eine Tablette nehmen||알약을 먹다|to take a tablet
+ein Rezept ausprobieren||요리법을 시도하다|to try a recipe
+beim Zahnarzt||치과에서|at the dentist's
+klassische Musik||클래식 음악|classical music
+ein Lied singen||노래를 부르다|to sing a song
+ein Bild malen||그림을 그리다|to paint a picture
+ein Foto machen||사진을 찍다|to take a photo
+einen Film sehen||영화를 보다|to watch a film
+ein Spiel gewinnen||경기에 이기다|to win a game
+Sport treiben||운동하다|to do sport
+den Ball werfen||공을 던지다|to throw the ball
+eine Nachricht schicken||메시지를 보내다|to send a message
+im Internet||인터넷에서|on the internet
+das Passwort ändern||비밀번호를 바꾸다|to change the password
+am Bildschirm arbeiten||화면 앞에서 일하다|to work at a screen
+den Fernseher ausmachen||TV를 끄다|to turn off the TV
+im Wohnzimmer||거실에서|in the living room
+im Schlafzimmer||침실에서|in the bedroom
+im Keller||지하실에|in the cellar
+auf dem Balkon||발코니에서|on the balcony
+beim Umzug helfen||이사를 돕다|to help with the move
+mit dem Vermieter||집주인과|with the landlord
+einen Vertrag unterschreiben||계약서에 서명하다|to sign a contract
+ein Formular ausfüllen||서식을 작성하다|to fill in a form
+mit Unterschrift||서명과 함께|signed
+die Anmeldung zum Kurs||수업 등록|course registration
+früh aufstehen||일찍 일어나다|to get up early
+mit der Arbeit anfangen||일을 시작하다|to start work
+mit dem Rauchen aufhören||담배를 끊다|to quit smoking
+groß einkaufen||장을 많이 보다|to do a big shop
+bei der Bank anrufen||은행에 전화하다|to ring the bank
+zum Geburtstag einladen||생일에 초대하다|to invite to a birthday
+vom Bahnhof abholen||역으로 마중 가다|to meet at the station
+Blumen mitbringen||꽃을 가져오다|to bring flowers
+am Bahnhof ankommen||역에 도착하다|to arrive at the station
+pünktlich abfahren||정시에 출발하다|to leave on time
+in Köln umsteigen||쾰른에서 갈아타다|to change in Cologne
+in den Zug einsteigen||기차에 타다|to board the train
+aus dem Bus aussteigen||버스에서 내리다|to get off the bus
+Geld ausgeben||돈을 쓰다|to spend money
+Geld sparen||돈을 모으다|to save money
+viel Geld verdienen||돈을 많이 벌다|to earn a lot
+sich Geld leihen||돈을 빌리다|to borrow money
+per E-Mail schicken||이메일로 보내다|to send by email
+eine Antwort bekommen||답을 받다|to get an answer
+nicht vergessen||잊지 않다|not to forget
+sich an die Kindheit erinnern||어린 시절을 기억하다|to remember one's childhood
+die Grammatik erklären||문법을 설명하다|to explain the grammar
+eine Geschichte erzählen||이야기를 들려주다|to tell a story
+den Weg zeigen||길을 알려 주다|to show the way
+eine Pizza bestellen||피자를 주문하다|to order a pizza
+einen Tisch reservieren||테이블을 예약하다|to book a table
+die Schuhe anprobieren||신발을 신어 보다|to try on the shoes
+gut passen||잘 맞다|to fit well
+mir gefällt es||마음에 들어|I like it
+gut schmecken||맛있다|to taste good
+die Fenster putzen||창문을 닦다|to clean the windows
+Wäsche waschen||빨래하다|to do the laundry
+die Wohnung aufräumen||집을 정리하다|to tidy the flat
+das Auto reparieren lassen||차를 수리 맡기다|to have the car repaired
+Medizin studieren||의학을 전공하다|to study medicine
+bald heiraten||곧 결혼하다|to marry soon
+ins Ausland reisen||해외여행을 가다|to travel abroad
+nach Korea fliegen||비행기로 한국에 가다|to fly to Korea
+bei Freunden übernachten||친구 집에서 자다|to sleep over at friends'
+in den Alpen wandern||알프스를 걷다|to hike in the Alps
+viel Erfolg wünschen||성공을 빌다|to wish success
+auf gutes Wetter hoffen||좋은 날씨를 바라다|to hope for good weather
+sich über ein Geschenk freuen||선물을 받고 기뻐하다|to be pleased with a present
+sich über den Chef ärgern||상사 때문에 화나다|to be annoyed with the boss
+sich mit Freunden treffen||친구들과 만나다|to meet up with friends
+einen Freund besuchen||친구를 찾아가다|to visit a friend
+auf dem Balkon rauchen||발코니에서 담배 피우다|to smoke on the balcony
+eine schwierige Frage||어려운 질문|a difficult question
+eine einfache Fahrt||편도|a one-way trip
+für mich wichtig||나에게 중요한|important to me
+eine interessante Idee||흥미로운 생각|an interesting idea
+ein langweiliger Film||지루한 영화|a boring film
+ein lustiger Abend||즐거운 저녁|a fun evening
+fleißig lernen||열심히 공부하다|to study hard
+ein fauler Tag||게으른 하루|a lazy day
+freundlich grüßen||상냥하게 인사하다|to greet kindly
+höflich fragen||공손히 묻다|to ask politely
+ehrlich gesagt||솔직히 말해서|to be honest
+pünktlich kommen||제시간에 오다|to come on time
+zu spät kommen||지각하다|to be late
+morgen früh||내일 아침 일찍|early tomorrow
+in der Nähe||근처에|nearby
+weit weg||멀리 떨어진|far away
+ein hoher Turm||높은 탑|a high tower
+dunkle Haare||짙은 색 머리|dark hair
+ein helles Zimmer||밝은 방|a bright room
+sauber machen||청소하다|to clean
+schmutzige Wäsche||더러운 빨래|dirty laundry
+nass werden||젖다|to get wet
+trockene Luft||건조한 공기|dry air
+ein weiches Bett||푹신한 침대|a soft bed
+hart arbeiten||힘들게 일하다|to work hard
+frische Luft||맑은 공기|fresh air
+ein süßes Baby||귀여운 아기|a sweet baby
+auf jemanden sauer sein||누구에게 화나다|to be cross with someone
+scharfes Essen||매운 음식|spicy food
+zu salzig||너무 짠|too salty
 #S A1
 Ich heiße Minji und komme aus Korea.||저는 민지이고 한국에서 왔어요.|My name is Minji and I come from Korea.
 Wie geht es dir heute?||오늘 기분이 어때?|How are you today?
