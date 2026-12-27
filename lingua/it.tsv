@@ -864,6 +864,226 @@ stanco||피곤한|tired
 felice||행복한|happy
 sempre||항상|always
 spesso||자주|often
+consapevole||알고 있는, 의식하는|aware
+disponibile||시간이 되는, 협조적인|available
+affidabile||믿을 만한|reliable
+coerente||일관된|consistent
+opportuno||적절한|appropriate
+indispensabile||필수적인|indispensable
+superfluo||불필요한|superfluous
+efficace||효과적인|effective
+efficiente||효율적인|efficient
+accurato||정확한, 꼼꼼한|accurate, careful
+vago||모호한|vague
+esplicito||명시적인|explicit
+implicito||암묵적인|implicit
+lieve||가벼운, 경미한|slight
+grave||심각한|serious
+urgente||긴급한|urgent
+provvisorio||임시의|temporary
+definitivo||최종적인|final
+precedente||이전의|previous
+successivo||그다음의|following
+complessivo||전체의|overall
+approfondito||심층적인|in-depth
+impegnativo||힘이 드는|demanding
+promettente||유망한|promising
+diffuso||널리 퍼진|widespread
+raro||드문|rare
+autentico||진짜의|authentic
+approccio|l'|접근법|approach
+ambito|l'|분야, 영역|field, sphere
+aspetto|l'|측면, 외모|aspect; appearance
+punto di vista|il|관점|point of view
+dibattito|il|토론, 논쟁|debate
+polemica|la|논란|controversy
+argomento|l'|주제, 논거|topic; argument
+ipotesi|l'|가설|hypothesis
+conclusione|la|결론|conclusion
+premessa|la|전제, 서두|premise
+conseguenza|la|결과|consequence
+contesto|il|맥락|context
+tendenza|la|경향|trend
+fenomeno|il|현상|phenomenon
+criterio|il|기준|criterion
+strategia|la|전략|strategy
+risorsa|la|자원|resource
+fonte|la|원천, 출처|source
+dato|il|데이터|data, fact
+indagine|l'|조사|survey, investigation
+sondaggio|il|여론조사|poll
+percentuale|la|비율|percentage
+calo|il|감소|drop
+aumento|l'|증가, 인상|increase
+crisi|la|위기|crisis
+settore|il|부문, 업계|sector
+impresa|l'|기업, 위업|company; feat
+dirigente|il|임원|manager, executive
+dipendente|il|직원|employee
+libero professionista|il|프리랜서, 자영 전문직|freelancer
+trattativa|la|협상|negotiation
+sindacato|il|노동조합|trade union
+concorrenza|la|경쟁|competition
+guadagno|il|수익|earnings
+bilancio|il|예산, 결산|budget, balance
+investimento|l'|투자|investment
+valore|il|가치|value
+rischio|il|위험|risk
+vantaggio|il|이점|advantage
+svantaggio|lo|불이익|disadvantage
+limite|il|한계, 제한|limit
+obbligo|l'|의무|obligation
+divieto|il|금지|ban
+accordo|l'|합의|agreement
+disaccordo|il|불일치|disagreement
+compromesso|il|타협|compromise
+pretesa|la|요구, 과도한 기대|claim, demand
+impegno|l'|노력, 약속|commitment, effort
+sforzo|lo|애씀|effort
+affrontare||맞서다, 다루다|to face
+approfondire||심화하다|to deepen
+sostenere||주장하다, 지지하다|to maintain; support
+ritenere||…라고 여기다|to consider
+affermare||단언하다|to state
+ribadire||거듭 강조하다|to reiterate
+sottolineare||강조하다, 밑줄 긋다|to stress; underline
+evidenziare||부각하다|to highlight
+dimostrare||증명하다, 보여주다|to prove, show
+ipotizzare||가정하다|to hypothesise
+presupporre||전제로 하다|to presuppose
+comportare||수반하다|to entail
+implicare||의미하다, 포함하다|to imply
+favorire||돕다, 촉진하다|to favour
+ostacolare||방해하다|to hinder
+promuovere||촉진하다, 승진·진급시키다|to promote
+contrastare||대항하다|to combat
+garantire||보장하다|to guarantee
+ottenere||얻다|to obtain
+conseguire||취득하다, 달성하다|to achieve
+acquisire||습득하다|to acquire
+sviluppare||개발하다, 발전시키다|to develop
+valutare||평가하다|to evaluate
+analizzare||분석하다|to analyse
+verificare||확인·검증하다|to verify
+accertare||확실히 확인하다|to ascertain
+individuare||찾아내다|to identify
+rivelare||드러내다|to reveal
+nascondere||숨기다|to hide
+rinunciare||포기하다|to give up
+insistere||고집하다|to insist
+persuadere||설득하다|to persuade
+convincere||납득시키다|to convince
+suscitare||불러일으키다|to arouse
+provocare||유발하다|to cause
+prevenire||예방하다|to prevent
+tutelare||보호하다(법적)|to protect
+incrementare||늘리다|to increase
+ridurre||줄이다|to reduce
+adeguato||적절한, 알맞은|adequate
+rilevante||중요한, 상당한|significant
+marginale||부차적인|marginal
+sostanziale||실질적인|substantial
+approssimativo||대략의|approximate
+contraddittorio||모순된|contradictory
+ambiguo||애매한|ambiguous
+plausibile||그럴듯한|plausible
+attendibile||신빙성 있는|credible
+scontato||뻔한, 할인된|obvious; discounted
+insolito||드문, 색다른|unusual
+sorprendente||놀라운|surprising
+deludente||실망스러운|disappointing
+evidente||분명한|evident
+ovvio||당연한|obvious
+indubbio||의심할 여지 없는|undoubted
+discutibile||논란의 여지 있는|debatable
+innovativo||혁신적인|innovative
+sostenibile||지속 가능한|sustainable
+obsoleto||구식의|obsolete
+attuale||현재의|current
+recente||최근의|recent
+reciproco||상호의|mutual
+collettivo||집단의|collective
+individuale||개인의|individual
+trascurare||소홀히 하다|to neglect
+rimandare||미루다|to postpone
+anticipare||앞당기다, 예상하다|to bring forward; anticipate
+adattarsi||적응하다|to adapt
+abituarsi||익숙해지다|to get used to
+accorgersi||알아차리다|to notice
+occuparsi||맡다, 돌보다|to deal with
+fidarsi||믿다(신뢰)|to trust
+lamentarsi||불평하다|to complain
+vergognarsi||부끄러워하다|to be ashamed
+impegnarsi||전념하다|to commit
+pentirsi||후회하다|to regret
+sbrigarsi||서두르다|to hurry
+liberarsi||벗어나다, 시간이 나다|to get free
+astenersi||삼가다, 기권하다|to abstain
+riferirsi||가리키다, 말하다|to refer to
+dedicarsi||몰두하다|to devote oneself
+approvare||승인하다|to approve
+adottare||채택하다, 입양하다|to adopt
+attuare||실행하다|to implement
+avviare||시작하다, 시동 걸다|to start
+concludere||마치다, 체결하다|to conclude
+prevedere||예상·규정하다|to foresee
+riguardare||관계되다|to concern
+dipendere||…에 달리다|to depend
+consistere||…로 이루어지다|to consist of
+contribuire||기여하다|to contribute
+ricorrere||호소하다, 의존하다|to resort to
+tener conto||고려하다|to take into account
+venire incontro||양보하다, 맞춰 주다|to meet halfway
+mettere in discussione||의문을 제기하다|to question
+prendere atto||확인하다, 받아들이다|to take note
+fare i conti||결산하다, 직시하다|to reckon with
+rendersi conto||깨닫다|to realise
+cavarsela||그럭저럭 해내다|to manage
+inoltre||게다가|moreover
+invece||반면에, 대신|instead
+piuttosto||차라리, 꽤|rather
+comunque||어쨌든|anyway
+ormai||이제는|by now
+addirittura||심지어|even
+appunto||바로 그것|precisely
+infatti||과연, 그래서|indeed
+soprattutto||특히|above all
+perfino||심지어|even
+pertanto||따라서(격식)|therefore
+dunque||그러므로, 그럼|so, therefore
+in realtà||사실은|actually
+a quanto pare||보아하니|apparently
+del resto||게다가, 하긴|after all
+in effetti||사실, 그러고 보니|indeed, actually
+al contrario||반대로|on the contrary
+a meno che||…하지 않는 한|unless
+purché||…하기만 하면|provided that
+sebbene||비록 …지만|although
+circostanza||상황|circumstance
+occasione||기회|chance
+opportunità||기회|opportunity
+requisito||요건|requirement
+prestazione||성과, 서비스|performance, service
+graduatoria||순위표|ranking list
+bando||공고|call, notice
+procedura||절차|procedure
+pratica||서류 처리, 실천|paperwork; practice
+burocrazia||관료제, 행정 절차|bureaucracy
+normativa||규정, 법규|regulations
+emendamento||수정안|amendment
+dibattimento||공판, 심리|trial hearing
+sentenza||판결|verdict
+provvedimento||조치|measure
+finanziamento||자금 지원|funding
+sovvenzione||보조금|subsidy
+patrimonio||유산, 재산|heritage, assets
+cittadinanza||시민권|citizenship
+convivenza||공존, 동거|coexistence; cohabitation
+integrazione||통합|integration
+emergenza||비상|emergency
+prevenzione||예방|prevention
+mediazione||중재|mediation
+tutela||보호|protection
 #W C2
 società|la|사회|society
 ambiente|l'|환경|environment
@@ -1729,6 +1949,257 @@ un paio di orecchini||귀걸이 한 쌍|a pair of earrings
 anello di fidanzamento||약혼반지|engagement ring
 una collana d'oro||금목걸이|a gold necklace
 un portachiavi nuovo||새 열쇠고리|a new key ring
+#P C1
+in buona salute||건강한|in good health
+il pensiero di||…라는 생각|the thought of
+in ricordo di||…을 기리며|in memory of
+senza speranza||희망 없는|hopeless
+avere paura di||…을 무서워하다|to be afraid of
+piangere di gioia||기뻐서 울다|to cry with joy
+fare amicizia||친구가 되다|to make friends
+fare una domanda||질문하다|to ask a question
+in risposta a||…에 대한 답으로|in reply to
+per esempio||예를 들어|for example
+risolvere un problema||문제를 해결하다|to solve a problem
+trovare una soluzione||해결책을 찾다|to find a solution
+fare una scelta||선택하다|to make a choice
+per abitudine||습관적으로|out of habit
+prendere un appuntamento||예약을 잡다|to make an appointment
+per esperienza||경험상|from experience
+avere successo||성공하다|to be successful
+per sbaglio||실수로|by mistake
+dare un consiglio||조언하다|to give advice
+vicino a||…근처에|near
+da lontano||멀리서|from afar
+più veloce possibile||최대한 빨리|as fast as possible
+a fuoco lento||약불로|over a low heat
+facile da||…하기 쉬운|easy to
+difficile da||…하기 어려운|hard to
+stai tranquillo||걱정 마|don't worry
+stanco di||…에 지친|tired of
+felice di||…해서 기쁜|happy to
+da sempre||늘, 예부터|always (since forever)
+sempre più spesso||점점 더 자주|more and more often
+essere consapevole di||…을 알고 있다|to be aware of
+essere disponibile a||…할 의향이 있다|to be willing to
+una persona affidabile||믿을 만한 사람|a reliable person
+essere coerente con||…과 일관되다|to be consistent with
+al momento opportuno||적절한 때에|at the right moment
+è indispensabile||꼭 필요하다|it is essential
+spese superflue||불필요한 지출|unnecessary expenses
+un metodo efficace||효과적인 방법|an effective method
+un servizio efficiente||효율적인 서비스|an efficient service
+un'analisi accurata||정밀한 분석|a careful analysis
+una risposta vaga||모호한 대답|a vague answer
+in modo esplicito||명시적으로|explicitly
+un significato implicito||숨은 뜻|an implied meaning
+un lieve miglioramento||약간의 호전|a slight improvement
+un errore grave||중대한 실수|a serious mistake
+una questione urgente||급한 문제|an urgent matter
+una soluzione provvisoria||임시 해결책|a temporary solution
+in via definitiva||최종적으로|definitively
+senza precedenti||전례 없는|unprecedented
+il giorno successivo||다음 날|the following day
+il costo complessivo||총비용|the total cost
+uno studio approfondito||심층 연구|an in-depth study
+un lavoro impegnativo||힘든 일|a demanding job
+un giovane promettente||유망한 젊은이|a promising youngster
+un'opinione diffusa||널리 퍼진 의견|a widespread opinion
+in rari casi||드문 경우에|in rare cases
+un sapore autentico||진짜 맛|an authentic taste
+un nuovo approccio||새로운 접근|a new approach
+in ambito scientifico||과학 분야에서|in the scientific field
+sotto ogni aspetto||모든 면에서|in every respect
+dal mio punto di vista||내 관점에서|from my point of view
+al centro del dibattito||논쟁의 중심에|at the centre of the debate
+scatenare una polemica||논란을 일으키다|to spark a controversy
+cambiare argomento||화제를 바꾸다|to change the subject
+nell'ipotesi che||…라고 가정할 때|assuming that
+in conclusione||결론적으로|in conclusion
+fare una premessa||전제를 밝히다|to make a preliminary remark
+di conseguenza||따라서|consequently
+fuori contesto||맥락을 벗어난|out of context
+seguire la tendenza||유행을 따르다|to follow the trend
+un fenomeno sociale||사회 현상|a social phenomenon
+secondo criteri chiari||명확한 기준에 따라|according to clear criteria
+strategia di marketing||마케팅 전략|marketing strategy
+risorse naturali||천연자원|natural resources
+fonte di informazione||정보원|source of information
+secondo i dati||자료에 따르면|according to the data
+aprire un'indagine||조사에 착수하다|to open an investigation
+un sondaggio d'opinione||여론조사|an opinion poll
+in percentuale||비율로|as a percentage
+in calo||감소 중인|falling
+in aumento||증가 중인|rising
+in crisi||위기에 처한|in crisis
+nel settore turistico||관광업에서|in the tourism sector
+piccole imprese||소기업|small businesses
+dirigente d'azienda||기업 임원|company executive
+i dipendenti pubblici||공무원|public employees
+fare il libero professionista||프리랜서로 일하다|to work freelance
+avviare una trattativa||협상을 시작하다|to start negotiations
+iscriversi al sindacato||노조에 가입하다|to join a union
+fare concorrenza a||…와 경쟁하다|to compete with
+margine di guadagno||이윤 폭|profit margin
+fare un bilancio||결산하다(돌아보다)|to take stock
+fare un investimento||투자하다|to invest
+di grande valore||매우 귀중한|of great value
+a rischio||위험에 처한|at risk
+a vantaggio di||…에 유리하게|to the advantage of
+in svantaggio||불리한|at a disadvantage
+limite di velocità||속도 제한|speed limit
+avere l'obbligo di||…할 의무가 있다|to be obliged to
+divieto di sosta||주차 금지|no parking
+essere d'accordo||동의하다|to agree
+essere in disaccordo||의견이 다르다|to disagree
+raggiungere un compromesso||타협에 이르다|to reach a compromise
+senza pretese||소박한|unpretentious
+prendere un impegno||약속을 하다|to make a commitment
+fare uno sforzo||애쓰다|to make an effort
+affrontare un problema||문제에 대처하다|to tackle a problem
+approfondire un argomento||주제를 깊이 파다|to explore a topic further
+sostenere una tesi||주장을 펴다|to argue a thesis
+ritenere opportuno||적절하다고 여기다|to deem appropriate
+affermare la verità||진실을 주장하다|to state the truth
+ribadire un concetto||요점을 거듭 말하다|to reiterate a point
+sottolineare l'importanza||중요성을 강조하다|to stress the importance
+evidenziare le differenze||차이를 부각하다|to highlight differences
+dimostrare il contrario||반대를 증명하다|to prove otherwise
+ipotizzare una causa||원인을 가정하다|to hypothesise a cause
+presupporre la fiducia||신뢰를 전제하다|to presuppose trust
+comportare rischi||위험을 수반하다|to carry risks
+implicare un cambiamento||변화를 뜻하다|to imply a change
+favorire il dialogo||대화를 촉진하다|to foster dialogue
+ostacolare i lavori||작업을 방해하다|to hinder the work
+promuovere la cultura||문화를 진흥하다|to promote culture
+contrastare l'inflazione||인플레이션에 맞서다|to fight inflation
+garantire un diritto||권리를 보장하다|to guarantee a right
+ottenere un risultato||성과를 얻다|to get a result
+conseguire una laurea||학위를 취득하다|to earn a degree
+acquisire competenze||역량을 습득하다|to gain skills
+sviluppare un progetto||프로젝트를 발전시키다|to develop a project
+valutare le alternative||대안을 검토하다|to weigh the alternatives
+analizzare i dati||데이터를 분석하다|to analyse data
+verificare le informazioni||정보를 확인하다|to check information
+accertare le cause||원인을 규명하다|to establish the causes
+individuare l'errore||오류를 찾아내다|to pinpoint the error
+rivelare un segreto||비밀을 밝히다|to reveal a secret
+non avere nulla da nascondere||숨길 게 없다|to have nothing to hide
+rinunciare a||…을 포기하다|to give up on
+insistere su||…을 강조·고집하다|to insist on
+persuadere qualcuno||누구를 설득하다|to persuade someone
+convincere a fare||…하도록 설득하다|to convince to do
+suscitare interesse||관심을 끌다|to arouse interest
+provocare danni||피해를 일으키다|to cause damage
+prevenire le malattie||질병을 예방하다|to prevent disease
+tutelare l'ambiente naturale||자연환경을 보호하다|to protect nature
+incrementare le vendite||매출을 늘리다|to boost sales
+ridurre i costi||비용을 줄이다|to cut costs
+una risposta adeguata||적절한 대응|an adequate response
+un fattore rilevante||중요한 요인|a significant factor
+un ruolo marginale||주변적 역할|a marginal role
+una differenza sostanziale||본질적 차이|a substantial difference
+in modo approssimativo||대략적으로|roughly
+notizie contraddittorie||엇갈린 소식|contradictory news
+una frase ambigua||애매한 문장|an ambiguous sentence
+un'ipotesi plausibile||타당한 가설|a plausible hypothesis
+fonti attendibili||믿을 만한 출처|reliable sources
+dare per scontato||당연시하다|to take for granted
+un'ora insolita||평소와 다른 시간|an unusual hour
+un risultato sorprendente||놀라운 결과|a surprising result
+un film deludente||실망스러운 영화|a disappointing film
+è evidente che||…는 분명하다|it is clear that
+è ovvio che||당연히 …이다|obviously
+senza alcun dubbio||의심의 여지 없이|without any doubt
+una scelta discutibile||논란거리 선택|a debatable choice
+un progetto innovativo||혁신 프로젝트|an innovative project
+turismo sostenibile||지속 가능한 관광|sustainable tourism
+un sistema obsoleto||낡은 시스템|an obsolete system
+la situazione attuale||현 상황|the current situation
+di recente||최근에|recently
+rispetto reciproco||상호 존중|mutual respect
+uno sforzo collettivo||집단적 노력|a collective effort
+libertà individuale||개인의 자유|individual freedom
+trascurare la salute||건강을 소홀히 하다|to neglect one's health
+rimandare a domani||내일로 미루다|to put off until tomorrow
+anticipare la partenza||출발을 앞당기다|to leave earlier
+adattarsi a||…에 적응하다|to adapt to
+abituarsi a||…에 익숙해지다|to get used to
+accorgersi di||…을 깨닫다|to notice
+occuparsi di||…을 맡다|to take care of
+fidarsi di||…을 믿다|to trust
+lamentarsi di||…에 대해 불평하다|to complain about
+vergognarsi di||…을 부끄러워하다|to be ashamed of
+impegnarsi a||…하기로 다짐하다|to commit to
+pentirsi di||…을 후회하다|to regret
+sbrigarsi a||서둘러 …하다|to hurry up and
+liberarsi di||…에서 벗어나다|to get rid of
+astenersi dal||…을 삼가다|to refrain from
+riferirsi a||…을 가리키다|to refer to
+dedicarsi a||…에 몰두하다|to devote oneself to
+approvare una legge||법을 통과시키다|to pass a law
+adottare una misura||조치를 취하다|to take a measure
+attuare un piano||계획을 실행하다|to implement a plan
+avviare un'attività||사업을 시작하다|to start a business
+concludere un affare||거래를 맺다|to close a deal
+prevedere il futuro||미래를 예측하다|to predict the future
+per quanto riguarda||…에 관해서는|as regards
+dipende da||…에 달렸다|it depends on
+consistere in||…에 있다|to consist in
+contribuire a||…에 기여하다|to contribute to
+ricorrere a||…에 의지하다|to resort to
+tenere conto di||…을 고려하다|to take into account
+venire incontro a||…의 편의를 봐주다|to meet someone halfway
+mettere in discussione un'idea||생각에 의문을 제기하다|to question an idea
+prendere atto di||…을 인정하다|to acknowledge
+fare i conti con||…을 직시하다|to come to terms with
+rendersi conto di||…을 깨닫다|to realise
+cavarsela bene||잘 해내다|to manage well
+e inoltre||게다가|and what's more
+invece di||…대신에|instead of
+piuttosto che||…느니|rather than
+comunque sia||어쨌든|be that as it may
+ormai è tardi||이제 늦었다|it's too late now
+addirittura troppo||지나치게까지|even too much
+per l'appunto||마침|as it happens
+e infatti||과연|and indeed
+soprattutto quando||특히 …할 때|especially when
+perfino in inverno||겨울에도|even in winter
+e pertanto||따라서|and therefore
+dunque, vediamo||자, 봅시다|so, let's see
+in realtà no||사실은 아니다|actually no
+a quanto pare sì||그런 것 같다|apparently so
+del resto è normale||하긴 당연하다|after all it's normal
+in effetti sì||하긴 그렇네|come to think of it, yes
+tutto il contrario||정반대|the exact opposite
+a meno che non piova||비만 안 오면|unless it rains
+purché sia||…이기만 하면|as long as it is
+sebbene sia||…이지만|although it is
+in tali circostanze||그런 상황에서|in such circumstances
+cogliere l'occasione||기회를 잡다|to seize the chance
+pari opportunità||기회 균등|equal opportunities
+avere i requisiti||요건을 갖추다|to meet the requirements
+una prestazione sanitaria||의료 서비스|a health service
+in graduatoria||순위에|on the ranking list
+partecipare a un bando||공모에 지원하다|to apply to a call
+seguire la procedura||절차를 따르다|to follow the procedure
+sbrigare una pratica||서류를 처리하다|to deal with paperwork
+la burocrazia italiana||이탈리아 행정|Italian bureaucracy
+la normativa vigente||현행 법규|current regulations
+presentare un emendamento||수정안을 내다|to table an amendment
+in dibattimento||법정 심리에서|at the hearing
+emettere una sentenza||판결을 내리다|to deliver a verdict
+adottare un provvedimento||조치를 취하다|to adopt a measure
+chiedere un finanziamento||자금을 신청하다|to apply for funding
+ottenere una sovvenzione||보조금을 받다|to obtain a grant
+patrimonio culturale||문화유산|cultural heritage
+chiedere la cittadinanza||시민권을 신청하다|to apply for citizenship
+la convivenza civile||시민 공존|civil coexistence
+favorire l'integrazione||통합을 돕다|to foster integration
+in caso di emergenza||비상시에|in an emergency
+campagna di prevenzione||예방 캠페인|prevention campaign
+ricorrere alla mediazione||중재를 이용하다|to resort to mediation
+tutela dei consumatori||소비자 보호|consumer protection
 #S A1
 Mi chiamo Anna e sono coreana.||제 이름은 안나이고 한국 사람이에요.|My name is Anna and I'm Korean.
 Abito a Seul con la mia famiglia.||저는 가족과 서울에 살아요.|I live in Seoul with my family.
@@ -1803,3 +2274,22 @@ Più che un problema, direi che è un'opportunità.||문제라기보다는 기�
 Finché non avrò il permesso, non potrò lavorare.||허가를 받기 전까지는 일할 수 없어.|Until I have the permit, I can't work.
 Si prega di lasciare il bagno come lo si è trovato.||화장실은 처음 상태로 남겨 주세요.|Please leave the bathroom as you found it.
 Che ne diresti di passare il fine settimana in montagna?||주말을 산에서 보내는 게 어때?|How about spending the weekend in the mountains?
+#S C1
+Per quanto sia difficile, non intendo rinunciare.||아무리 어려워도 포기할 생각은 없어.|However hard it is, I don't intend to give up.
+Il governo avrebbe deciso di rinviare la riforma.||정부가 개혁을 미루기로 한 것으로 알려졌어.|The government has reportedly decided to postpone the reform.
+Non è detto che i dati siano attendibili.||데이터가 믿을 만하다고 할 수 없어.|The data aren't necessarily reliable.
+Lungi dal risolvere il problema, la misura lo ha aggravato.||문제를 풀기는커녕 조치가 악화시켰어.|Far from solving the problem, the measure worsened it.
+Si direbbe che nessuno voglia assumersi la responsabilità.||아무도 책임지려 하지 않는 것 같아.|It would seem nobody wants to take responsibility.
+Una volta approvata la legge, sarà difficile modificarla.||법이 일단 통과되면 고치기 어려울 거야.|Once the law is passed, it will be hard to change.
+Mi chiedo se valga la pena insistere.||고집할 가치가 있는지 모르겠어.|I wonder whether it's worth insisting.
+Quanto più si legge, tanto più si amplia il lessico.||많이 읽을수록 어휘가 늘어.|The more one reads, the more one's vocabulary grows.
+Pur essendo d'accordo in linea di massima, ho qualche riserva.||대체로 동의하지만 유보 사항이 있어.|While I agree in principle, I have some reservations.
+Il che dimostra quanto sia fragile il sistema.||이는 시스템이 얼마나 취약한지 보여 줘.|Which shows how fragile the system is.
+Sarebbe opportuno che venisse chiarito il punto.||그 점이 분명해지면 좋겠어.|It would be appropriate for the point to be clarified.
+Ammesso che abbia ragione, il modo è sbagliato.||그가 옳다 치더라도 방식이 틀렸어.|Even granting he's right, the manner is wrong.
+A forza di rimandare, abbiamo perso l'occasione.||미루다 보니 기회를 놓쳤어.|By putting it off so long, we missed the chance.
+Non fa che lamentarsi.||그는 불평만 해.|He does nothing but complain.
+La questione, per quanto spinosa, va affrontata.||문제가 까다로워도 다뤄야 해.|Thorny as it is, the issue must be addressed.
+Ho l'impressione di averlo già sentito.||이미 들은 것 같은 느낌이야.|I have the feeling I've heard it before.
+Tutt'al più possiamo rinviare di una settimana.||기껏해야 일주일 미룰 수 있어.|At most we can postpone by a week.
+Più che convinto, mi è sembrato rassegnato.||확신한다기보다 체념한 것 같았어.|He seemed resigned rather than convinced.
