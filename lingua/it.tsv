@@ -452,6 +452,126 @@ scegliere||고르다|to choose
 dimenticare||잊다|to forget
 ricordare||기억하다|to remember
 chiamare||부르다; 전화하다|to call
+accettare||받아들이다|to accept
+rifiutare||거절하다|to refuse
+aiutare||돕다|to help
+cominciare||시작하다|to begin
+finire||끝내다|to finish
+continuare||계속하다|to continue
+smettere||그만두다|to stop
+provare||시도하다, 입어 보다|to try
+riuscire||해내다|to manage
+decidere||결정하다|to decide
+sperare||바라다|to hope
+pensare||생각하다|to think
+credere||믿다, 생각하다|to believe
+sembrare||…처럼 보이다|to seem
+diventare||…이 되다|to become
+rimanere||남다|to stay, remain
+restare||머물다|to stay
+passare||지나다, 보내다|to pass; to spend
+cambiare||바꾸다|to change
+perdere||잃다, 놓치다|to lose; to miss
+vincere||이기다|to win
+salire||올라가다, 타다|to go up; get on
+scendere||내려가다, 내리다|to go down; get off
+correre||달리다|to run
+camminare||걷다|to walk
+nuotare||수영하다|to swim
+ballare||춤추다|to dance
+cantare||노래하다|to sing
+ridere||웃다|to laugh
+piangere||울다|to cry
+sorridere||미소 짓다|to smile
+gridare||소리치다|to shout
+ascoltare||듣다|to listen
+guardare||보다|to look, watch
+mostrare||보여 주다|to show
+spiegare||설명하다|to explain
+imparare||배우다|to learn
+insegnare||가르치다|to teach
+ripetere||반복하다|to repeat
+rispondere||대답하다|to answer
+domandare||묻다|to ask
+raccontare||이야기하다|to tell
+salutare||인사하다|to greet
+invitare||초대하다|to invite
+festeggiare||축하하다|to celebrate
+prenotare||예약하다|to book
+annullare||취소하다|to cancel
+spedire||부치다, 보내다|to send
+ricevere||받다|to receive
+firmare||서명하다|to sign
+compilare||작성하다|to fill in
+controllare||확인하다|to check
+riparare||수리하다|to repair
+pulire||청소하다|to clean
+cucinare||요리하다|to cook
+tagliare||자르다|to cut
+lavare||씻다, 빨다|to wash
+vestirsi||옷을 입다|to get dressed
+svegliarsi||잠에서 깨다|to wake up
+alzarsi||일어나다|to get up
+riposare||쉬다|to rest
+divertirsi||즐기다|to have fun
+arrabbiarsi||화내다|to get angry
+preoccuparsi||걱정하다|to worry
+sposarsi||결혼하다|to get married
+nascere||태어나다|to be born
+crescere||자라다|to grow
+morire||죽다|to die
+vivere||살다|to live
+abitare||거주하다|to reside
+traslocare||이사하다|to move house
+affittare||임대하다|to rent
+guidare||운전하다|to drive
+parcheggiare||주차하다|to park
+attraversare||건너다|to cross
+girare||돌다, 돌아다니다|to turn; go around
+seguire||따라가다, 수강하다|to follow
+fermare||세우다|to stop
+portare||가져가다, 착용하다|to bring, wear
+lasciare||남기다, 두다|to leave
+rompere||깨다|to break
+usare||사용하다|to use
+funzionare||작동하다|to work
+costare||값이 …이다|to cost
+bastare||충분하다|to be enough
+mancare||부족하다, 그립다|to be missing
+mandare||보내다|to send
+ordinare||주문하다|to order
+consigliare||추천하다, 조언하다|to recommend
+promettere||약속하다|to promise
+permettere||허락하다|to allow
+evitare||피하다|to avoid
+migliorare||나아지다, 향상하다|to improve
+aumentare||증가하다, 올리다|to increase
+diminuire||줄다|to decrease
+risparmiare||절약하다|to save
+spendere||쓰다(돈)|to spend money
+guadagnare||벌다|to earn
+prestare||빌려주다|to lend
+restituire||돌려주다|to give back
+regalare||선물하다|to give as a present
+organizzare||준비하다, 조직하다|to organise
+partecipare||참여하다|to take part
+incontrare||만나다|to meet
+accompagnare||함께 가다, 바래다주다|to accompany
+raggiungere||도달하다, 합류하다|to reach
+sbagliare||틀리다|to get wrong
+correggere||고치다|to correct
+tradurre||번역하다|to translate
+disegnare||그리다|to draw
+suonare||연주하다, 울리다|to play (music); ring
+accendere||켜다|to switch on
+spegnere||끄다|to switch off
+scaricare||내려받다|to download
+salvare||저장하다, 구하다|to save
+cancellare||지우다, 취소하다|to delete
+collegare||연결하다|to connect
+caricare||충전하다, 싣다|to charge; load
+suggerire||제안하다|to suggest
+discutere||토론하다|to discuss
 #W B2
 viaggio|il|여행|trip
 stazione|la|역|station
@@ -967,6 +1087,208 @@ sul cuscino||베개에|on the pillow
 sotto la coperta||담요 속에|under the blanket
 in tenda||텐트에서|in a tent
 sul tappeto||러그 위에서|on the rug
+#P B1
+mangiare fuori||외식하다|to eat out
+offrire da bere||술·음료를 사다|to buy a drink
+andare a dormire||자러 가다|to go to sleep
+parlare di||…에 대해 말하다|to talk about
+leggere ad alta voce||소리 내어 읽다|to read aloud
+scrivere a mano||손으로 쓰다|to write by hand
+andare via||가 버리다, 떠나다|to go away, leave
+venire a trovare||만나러 오다|to come and visit
+non vedere l'ora||몹시 기다려지다|to look forward to
+sentire la mancanza||그리워하다|to miss
+far capire||이해시키다|to make understood
+voler bene||아끼다, 사랑하다|to love, care for
+non poterne più||더는 못 참다|to have had enough
+fare il proprio dovere||의무를 다하다|to do one's duty
+far sapere||알려 주다|to let know
+conoscere di vista||얼굴만 알다|to know by sight
+comprare a rate||할부로 사다|to buy in instalments
+pagare le tasse||세금을 내다|to pay taxes
+aspettare un bambino||임신 중이다|to be expecting a baby
+chiedere aiuto||도움을 청하다|to ask for help
+aprire un conto||계좌를 열다|to open an account
+chiudere un occhio||눈감아 주다|to turn a blind eye
+lavorare in proprio||자영업을 하다|to be self-employed
+studiare a memoria||암기하다|to learn by heart
+giocare a carte||카드놀이를 하다|to play cards
+cercare lavoro||구직하다|to look for work
+trovarsi bene||잘 지내다|to feel at home, get on well
+prendere in giro||놀리다|to make fun of
+mettere in ordine||정리하다|to tidy up
+per piacere||부탁합니다|please
+arrivare in ritardo||지각하다|to arrive late
+a partire da||…부터|starting from
+uscire di casa||집을 나서다|to leave the house
+entrare in vigore||시행되다|to come into force
+tornare indietro||되돌아가다|to go back
+in vendita||판매 중|for sale
+avere da scegliere||고를 게 있다|to have a choice
+dimenticarsi di||…을 잊다|to forget (to)
+ricordare a qualcuno||누구에게 상기시키다|to remind someone
+chiamare al telefono||전화를 걸다|to phone
+accettare un invito||초대를 수락하다|to accept an invitation
+rifiutare un'offerta||제안을 거절하다|to turn down an offer
+aiutare qualcuno a||…하는 걸 돕다|to help someone to
+cominciare a||…하기 시작하다|to start to
+finire di||…하기를 마치다|to finish doing
+continuare a||계속 …하다|to keep on
+smettere di fumare||담배를 끊다|to quit smoking
+provare a||…해 보다|to try to
+riuscire a||…해내다|to manage to
+decidere di||…하기로 하다|to decide to
+sperare di||…하기를 바라다|to hope to
+pensare a||…을 생각하다|to think about
+credere in||…을 믿다|to believe in
+sembrare stanco||피곤해 보이다|to look tired
+diventare grande||어른이 되다|to grow up
+rimanere a casa||집에 남다|to stay home
+restare in contatto||연락을 유지하다|to keep in touch
+passare il tempo||시간을 보내다|to spend time
+cambiare idea||마음을 바꾸다|to change one's mind
+perdere tempo||시간을 낭비하다|to waste time
+vincere un premio||상을 타다|to win a prize
+salire sull'autobus||버스에 타다|to get on the bus
+scendere dal treno||기차에서 내리다|to get off the train
+correre il rischio||위험을 무릅쓰다|to run the risk
+camminare a lungo||오래 걷다|to walk a long way
+nuotare in mare||바다에서 수영하다|to swim in the sea
+andare a ballare||춤추러 가다|to go dancing
+cantare in coro||합창하다|to sing in a choir
+far ridere||웃기다|to make laugh
+mettersi a piangere||울기 시작하다|to start crying
+sorridere a||…에게 미소 짓다|to smile at
+gridare aiuto||도와 달라고 외치다|to cry for help
+ascoltare con attenzione||주의 깊게 듣다|to listen carefully
+guardare fuori||밖을 내다보다|to look outside
+mostrare il documento||신분증을 보이다|to show ID
+spiegare il motivo||이유를 설명하다|to explain the reason
+imparare a||…하는 법을 배우다|to learn to
+insegnare a||…하는 법을 가르치다|to teach to
+ripetere la domanda||질문을 다시 하다|to repeat the question
+rispondere al telefono||전화를 받다|to answer the phone
+domandare scusa||사과하다|to apologise
+raccontare una storia||이야기를 들려주다|to tell a story
+passare a salutare||인사하러 들르다|to drop by to say hi
+invitare a una festa||파티에 초대하다|to invite to a party
+festeggiare il compleanno||생일을 축하하다|to celebrate a birthday
+prenotare una camera||방을 예약하다|to book a room
+annullare la prenotazione||예약을 취소하다|to cancel a booking
+spedire un pacco||소포를 부치다|to send a parcel
+ricevere una risposta||답을 받다|to get a reply
+firmare un contratto||계약서에 서명하다|to sign a contract
+compilare un modulo||서류를 작성하다|to fill in a form
+controllare la posta||메일을 확인하다|to check mail
+far riparare||수리를 맡기다|to have repaired
+pulire la casa||집을 청소하다|to clean the house
+cucinare la cena||저녁을 요리하다|to cook dinner
+farsi tagliare i capelli||머리를 자르다(미용실)|to get a haircut
+lavare i piatti||설거지하다|to wash up
+vestirsi bene||잘 차려입다|to dress well
+svegliarsi presto||일찍 일어나다|to wake up early
+alzarsi dal letto||침대에서 일어나다|to get out of bed
+riposare un po'||좀 쉬다|to have a rest
+divertirsi un mondo||아주 즐겁게 놀다|to have a great time
+arrabbiarsi con||…에게 화내다|to get angry with
+preoccuparsi per||…을 걱정하다|to worry about
+sposarsi in chiesa||성당에서 결혼하다|to marry in church
+nascere in||…에서 태어나다|to be born in
+crescere in campagna||시골에서 자라다|to grow up in the country
+morire di fame||배고파 죽겠다|to be starving
+vivere all'estero||해외에 살다|to live abroad
+abitare da solo||혼자 살다|to live alone
+traslocare in un nuovo appartamento||새 아파트로 이사하다|to move into a new flat
+affittare una stanza||방을 임대하다|to rent a room
+guidare con prudenza||조심해서 운전하다|to drive carefully
+parcheggiare sotto casa||집 앞에 주차하다|to park outside one's house
+attraversare sulle strisce||횡단보도로 건너다|to cross at the crossing
+girare l'angolo||모퉁이를 돌다|to turn the corner
+seguire le istruzioni||지시를 따르다|to follow instructions
+fermare un taxi||택시를 세우다|to hail a taxi
+portare a casa||집으로 가져가다|to take home
+lasciare un messaggio||메시지를 남기다|to leave a message
+rompere il ghiaccio||어색함을 깨다|to break the ice
+imparare a usare||사용법을 배우다|to learn to use
+far funzionare||작동시키다|to get working
+costare un occhio della testa||엄청 비싸다|to cost an arm and a leg
+basta così||그만하면 됐어|that's enough
+mancare poco||얼마 남지 않다|to be nearly there
+mandare un'e-mail||이메일을 보내다|to send an email
+ordinare da mangiare||음식을 주문하다|to order food
+consigliare un ristorante||식당을 추천하다|to recommend a restaurant
+promettere di||…하겠다고 약속하다|to promise to
+permettersi di||…할 여유가 있다|to afford to
+evitare di||…하지 않도록 하다|to avoid doing
+migliorare la pronuncia||발음을 향상하다|to improve pronunciation
+aumentare di peso||체중이 늘다|to gain weight
+diminuire la velocità||속도를 줄이다|to slow down
+risparmiare tempo||시간을 절약하다|to save time
+spendere molto||돈을 많이 쓰다|to spend a lot
+guadagnare bene||돈을 잘 벌다|to earn well
+prestare attenzione||주의를 기울이다|to pay attention
+restituire un libro||책을 반납하다|to return a book
+regalare fiori||꽃을 선물하다|to give flowers
+organizzare un viaggio||여행을 계획하다|to organise a trip
+partecipare a una riunione||회의에 참석하다|to attend a meeting
+incontrare gli amici||친구들을 만나다|to meet friends
+accompagnare a casa||집에 바래다주다|to see someone home
+raggiungere un obiettivo||목표를 이루다|to reach a goal
+sbagliare strada||길을 잘못 들다|to take the wrong road
+correggere gli errori||실수를 고치다|to correct mistakes
+tradurre in italiano||이탈리아어로 번역하다|to translate into Italian
+imparare a disegnare||그림을 배우다|to learn to draw
+suonare la chitarra||기타를 치다|to play the guitar
+accendere il forno||오븐을 켜다|to turn on the oven
+spegnere il telefono||휴대폰을 끄다|to switch off the phone
+scaricare un'app||앱을 내려받다|to download an app
+salvare un file||파일을 저장하다|to save a file
+cancellare un messaggio||메시지를 지우다|to delete a message
+collegare il computer||컴퓨터를 연결하다|to connect the computer
+caricare il telefono||휴대폰을 충전하다|to charge the phone
+suggerire un'idea||아이디어를 내다|to suggest an idea
+discutere di politica||정치를 논하다|to discuss politics
+#P B2
+buon viaggio||좋은 여행 되세요|have a good trip
+alla stazione||역에서, 역에|at / to the station
+fare il biglietto||표를 사다|to buy a ticket
+in aeroporto||공항에서, 공항에|at / to the airport
+in albergo||호텔에서|at the hotel
+cenare al ristorante||식당에서 저녁 먹다|to dine at a restaurant
+un negozio di abbigliamento||옷 가게|a clothes shop
+farmacia di turno||당번 약국|duty chemist
+in ospedale||병원에|in hospital
+andare in banca||은행에 가다|to go to the bank
+ufficio postale||우체국|post office
+in giardino||정원에서|in the garden
+in montagna||산에|in / to the mountains
+in spiaggia||해변에서|on the beach
+sotto la pioggia||빗속에서|in the rain
+un pupazzo di neve||눈사람|a snowman
+in primavera||봄에|in spring
+in estate||여름에|in summer
+un giorno d'autunno||가을날|an autumn day
+d'inverno||겨울에|in winter
+la settimana prossima||다음 주|next week
+al mese||한 달에|per month
+buon anno||새해 복 많이 받으세요|happy New Year
+domani mattina||내일 아침|tomorrow morning
+buona sera||안녕하세요(저녁)|good evening
+fare colazione||아침 먹다|to have breakfast
+a pranzo||점심에|at lunch
+invitare a cena||저녁 식사에 초대하다|to invite to dinner
+bicchiere di carta||종이컵|paper cup
+in bottiglia||병에 담긴|bottled
+fare le valigie||짐을 싸다|to pack
+al binario||승강장에서|on the platform
+rinnovare il passaporto||여권을 갱신하다|to renew a passport
+pagare la bolletta||공과금을 내다|to pay the bill
+pagare l'affitto||월세를 내다|to pay rent
+andare dal medico||병원에 가다|to see a doctor
+seguire la ricetta||요리법대로 하다|to follow the recipe
+in orario||정시에|on time
+fare sciopero||파업하다|to strike
+su prenotazione||예약제|by reservation
 #S A1
 Mi chiamo Anna e sono coreana.||제 이름은 안나이고 한국 사람이에요.|My name is Anna and I'm Korean.
 Abito a Seul con la mia famiglia.||저는 가족과 서울에 살아요.|I live in Seoul with my family.
@@ -1004,3 +1326,22 @@ Mia madre cucina meglio di me.||어머니는 나보다 요리를 잘하세요.|M
 Il negozio è chiuso perché è domenica.||일요일이라 가게가 닫혔어요.|The shop is closed because it's Sunday.
 Scusi il ritardo, c'era molto traffico.||늦어서 죄송해요, 차가 많이 막혔어요.|Sorry I'm late, there was a lot of traffic.
 Appena arrivo a casa ti chiamo.||집에 도착하자마자 전화할게.|As soon as I get home I'll call you.
+#S B1
+Penso che questa sia la soluzione migliore.||이게 가장 좋은 해결책인 것 같아.|I think this is the best solution.
+Se avessi più tempo, imparerei a suonare il piano.||시간이 더 있으면 피아노를 배울 텐데.|If I had more time, I'd learn to play the piano.
+Mi hanno detto che il treno sarebbe arrivato in ritardo.||기차가 늦게 도착할 거라고 들었어.|I was told the train would arrive late.
+Appena avrò finito il lavoro, ti raggiungerò.||일이 끝나는 대로 너에게 갈게.|As soon as I've finished work, I'll join you.
+Nonostante la pioggia, siamo usciti a fare una passeggiata.||비가 왔지만 산책을 나갔어.|Despite the rain, we went out for a walk.
+La città in cui sono nato è molto tranquilla.||내가 태어난 도시는 아주 조용해.|The town where I was born is very quiet.
+Gliel'ho già spiegato tre volte.||그에게 이미 세 번 설명했어.|I've already explained it to him three times.
+Non credo che lui abbia capito il problema.||그가 문제를 이해한 것 같지 않아.|I don't think he has understood the problem.
+Se fossi in te, parlerei con il direttore.||내가 너라면 책임자와 얘기할 거야.|If I were you, I'd talk to the manager.
+Ci sono voluti tre mesi per trovare casa.||집 구하는 데 석 달 걸렸어.|It took three months to find a flat.
+Vorrei che tu venissi con noi.||네가 우리랑 같이 가면 좋겠어.|I wish you would come with us.
+Mentre aspettavo l'autobus, ho incontrato un vecchio compagno.||버스를 기다리다가 옛 친구를 만났어.|While waiting for the bus, I met an old classmate.
+Più studio, più capisco la lingua.||공부할수록 언어가 더 이해돼.|The more I study, the better I understand the language.
+Dato che domani è festa, possiamo dormire di più.||내일이 휴일이니 더 잘 수 있어.|Since tomorrow is a holiday, we can sleep more.
+Ho deciso di non comprare più bottiglie di plastica.||플라스틱병을 더 이상 안 사기로 했어.|I've decided not to buy plastic bottles any more.
+Il museo, che è stato restaurato, riapre domani.||복원된 박물관이 내일 다시 열어.|The museum, which has been restored, reopens tomorrow.
+Fammi sapere quando torni.||언제 돌아오는지 알려 줘.|Let me know when you're back.
+Ti conviene prenotare, altrimenti non trovi posto.||예약하는 게 나아. 안 그러면 자리 없어.|You'd better book, otherwise you won't find a seat.
