@@ -1,0 +1,51 @@
+# level|topic|sentence with ___|answer|wrong|wrong|wrong|ko|en|ko note|en note
+A1|관사|Ho ___ gatto.|un|uno|una|un'|고양이 한 마리가 있어요.|I have a cat.|남성 명사 gatto에는 un.|gatto is masculine: un.
+A1|관사|Vorrei ___ mela.|una|un|uno|il|사과 하나 주세요.|I'd like an apple.|여성 명사에는 una.|Feminine nouns take una.
+A1|관사|Mio cugino è ___ studente.|uno|un|una|un'|내 사촌은 학생이에요.|My cousin is a student.|s+자음 앞 남성은 uno.|Masculine before s + consonant: uno.
+A1|관사|___ zaino è pesante.|Lo|Il|La|L'|배낭이 무거워요.|The backpack is heavy.|z 앞 남성 정관사는 lo.|Before z: lo.
+A1|관사|___ casa è grande.|La|Il|Lo|I|집이 커요.|The house is big.|casa는 여성이라 la.|casa is feminine: la.
+A1|관사|___ libri sono sul tavolo.|I|Gli|Le|Il|책들이 탁자 위에 있어요.|The books are on the table.|자음으로 시작하는 남성 복수는 i.|Masculine plural before a consonant: i.
+A1|관사|___ studenti sono in classe.|Gli|I|Le|Lo|학생들이 교실에 있어요.|The students are in class.|s+자음 앞 남성 복수는 gli.|Masculine plural before s + consonant: gli.
+A1|관사|___ chiavi sono in tasca.|Le|I|La|Gli|열쇠는 주머니에 있어요.|The keys are in the pocket.|여성 복수는 le.|Feminine plural: le.
+A1|관사|___ acqua è fredda.|L'|La|Il|Lo|물이 차가워요.|The water is cold.|모음 앞에서는 l'.|Before a vowel: l'.
+A1|형용사|La zuppa è ___.|calda|caldo|caldi|calde|수프가 뜨거워요.|The soup is hot.|zuppa(여성 단수)에 맞춰 calda.|Agrees with feminine zuppa.
+A1|형용사|I ragazzi sono ___.|simpatici|simpatico|simpatiche|simpatica|그 소년들은 호감형이에요.|The boys are nice.|남성 복수는 simpatici.|Masculine plural: simpatici.
+A1|형용사|Le scarpe sono ___.|nuove|nuovi|nuova|nuovo|신발이 새것이에요.|The shoes are new.|scarpe는 여성 복수라 nuove.|scarpe is feminine plural: nuove.
+A1|형용사|Mio nonno è ___.|vecchio|vecchia|vecchi|vecchie|할아버지는 연세가 많으세요.|My grandfather is old.|남성 단수 vecchio.|Masculine singular: vecchio.
+A1|essere|Io ___ coreano.|sono|sei|è|siamo|저는 한국 사람이에요.|I'm Korean.|io → sono.|io takes sono.
+A1|essere|Tu ___ molto gentile.|sei|sono|è|siete|너는 아주 친절해.|You are very kind.|tu → sei.|tu takes sei.
+A1|essere|Noi ___ a casa.|siamo|siete|sono|sei|우리는 집에 있어요.|We are at home.|noi → siamo.|noi takes siamo.
+A1|essere|Voi ___ pronti?|siete|siamo|sono|sei|너희 준비됐어?|Are you ready?|voi → siete.|voi takes siete.
+A1|essere|Marco ___ medico.|è|sono|sei|siete|마르코는 의사예요.|Marco is a doctor.|3인칭 단수 è.|Third person singular: è.
+A1|avere|Io ___ due fratelli.|ho|hai|ha|hanno|저는 형제가 둘 있어요.|I have two brothers.|io → ho.|io takes ho.
+A1|avere|Tu ___ fame?|hai|ho|ha|avete|배고파?|Are you hungry?|배고픔은 avere: hai fame.|Hunger uses avere: hai fame.
+A1|avere|Lei ___ vent'anni.|ha|è|ho|hai|그녀는 스무 살이에요.|She is twenty.|나이는 avere: ha.|Age uses avere.
+A1|avere|Noi ___ una macchina rossa.|abbiamo|avete|hanno|ho|우리는 빨간 차가 있어요.|We have a red car.|noi → abbiamo.|noi takes abbiamo.
+A1|avere|I bambini ___ sonno.|hanno|sono|ha|avete|아이들이 졸려요.|The children are sleepy.|졸음은 avere sonno, 복수는 hanno.|avere sonno; plural hanno.
+A1|현재형 -are|Io ___ italiano.|studio|studi|studia|studiano|저는 이탈리아어를 공부해요.|I study Italian.|-are 동사 io는 -o.|-are verbs: io ends in -o.
+A1|현재형 -are|Noi ___ al parco.|giochiamo|giocate|giocano|gioco|우리는 공원에서 놀아요.|We play in the park.|noi는 -iamo, g 소리 유지.|noi ends in -iamo.
+A1|현재형 -are|Loro ___ a Milano.|abitano|abita|abitiamo|abitate|그들은 밀라노에 살아요.|They live in Milan.|loro는 -ano.|-are verbs: loro ends in -ano.
+A1|현재형 -ere|Tu ___ molti libri.|leggi|leggo|legge|leggete|너는 책을 많이 읽어.|You read a lot of books.|-ere 동사 tu는 -i.|-ere verbs: tu ends in -i.
+A1|현재형 -ere|Paolo ___ una lettera.|scrive|scrivi|scrivo|scrivono|파올로는 편지를 써요.|Paolo is writing a letter.|3인칭 단수 -e.|Third singular ends in -e.
+A1|현재형 -ire|Io ___ sempre con la finestra aperta.|dormo|dormi|dorme|dormono|저는 늘 창문을 열고 자요.|I always sleep with the window open.|-ire 동사 io는 -o.|-ire verbs: io ends in -o.
+A1|현재형 -ire|Il treno ___ alle otto.|parte|parto|parti|partono|기차는 8시에 떠나요.|The train leaves at eight.|3인칭 단수 parte.|Third singular: parte.
+A1|현재형 -isc-|Io non ___ la domanda.|capisco|capite|capisce|capiamo|질문이 이해 안 돼요.|I don't understand the question.|capire는 -isc-: capisco.|capire inserts -isc-: capisco.
+A1|불규칙|Oggi io ___ al mercato.|vado|va|vai|andiamo|오늘 저는 시장에 가요.|Today I'm going to the market.|andare의 io형은 vado.|andare: io vado.
+A1|불규칙|Che cosa ___ tu la sera?|fai|fa|faccio|fanno|저녁에 뭐 해?|What do you do in the evening?|fare의 tu형은 fai.|fare: tu fai.
+A1|불규칙|Loro ___ alle sette.|vengono|viene|veniamo|venite|그들은 7시에 와요.|They come at seven.|venire의 loro형은 vengono.|venire: loro vengono.
+A1|조동사|___ un caffè, per favore.|Vorrei|Vorresti|Vuole|Volete|커피 한 잔 주세요.|I'd like a coffee, please.|vorrei는 공손한 주문 표현.|vorrei is the polite way to order.
+A1|piacere|Mi ___ il gelato.|piace|piacciono|piaccio|piaci|저는 젤라토가 좋아요.|I like ice cream.|단수면 piace.|Singular subject: piace.
+A1|piacere|Mi ___ i gatti.|piacciono|piace|piaccio|piacete|저는 고양이가 좋아요.|I like cats.|복수면 piacciono.|Plural subject: piacciono.
+A1|전치사|Vado ___ Roma.|a|in|da|di|로마에 가요.|I'm going to Rome.|도시 앞에는 a.|Cities take a.
+A1|전치사|Abito ___ Italia.|in|a|al|di|이탈리아에 살아요.|I live in Italy.|나라 앞에는 in.|Countries take in.
+A1|전치사|Il treno arriva ___ stazione.|alla|al|allo|ai|기차가 역에 도착해요.|The train arrives at the station.|a + la = alla.|a + la = alla.
+A1|전치사|Il libro è ___ tavolo.|sul|sulla|sullo|sui|책이 탁자 위에 있어요.|The book is on the table.|su + il = sul.|su + il = sul.
+A1|전치사|Ceno ___ miei genitori.|dai|dal|dagli|da|부모님 댁에서 저녁을 먹어요.|I have dinner at my parents'.|da + i = dai.|da + i = dai.
+A1|부정|Io ___ mangio carne.|non|no|niente|né|저는 고기를 안 먹어요.|I don't eat meat.|부정은 동사 앞 non.|Negate with non before the verb.
+A1|의문사|___ ti chiami?|Come|Che cosa|Dove|Quanto|이름이 뭐야?|What's your name?|이름은 come ti chiami.|Ask a name with come.
+A1|의문사|___ abiti?|Dove|Come|Chi|Quale|어디 살아?|Where do you live?|장소는 dove.|Place: dove.
+A1|의문사|___ costa questa borsa?|Quanto|Quanti|Quale|Chi|이 가방 얼마예요?|How much is this bag?|값은 quanto costa.|Price: quanto costa.
+A1|c'è / ci sono|In camera ___ due letti.|ci sono|c'è|sono|è|방에 침대가 두 개 있어요.|There are two beds in the room.|복수는 ci sono.|Plural: ci sono.
+A1|c'è / ci sono|Nel frigorifero ___ del latte.|c'è|ci sono|ha|sono|냉장고에 우유가 좀 있어요.|There is some milk in the fridge.|단수·셀 수 없는 것은 c'è.|Singular or uncountable: c'è.
+A1|소유|Questa è ___ madre.|mia|la mia|mio|il mio|이분은 제 어머니예요.|This is my mother.|가족 단수에는 관사 없이 mia.|No article with a singular family noun.
+A1|소유|Questi sono ___ amici.|i miei|miei|le mie|mio|이 사람들은 제 친구들이에요.|These are my friends.|amici 앞에는 i miei.|amici takes i miei.
