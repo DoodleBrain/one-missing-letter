@@ -62,6 +62,8 @@ for line in (d / 'words.tsv').read_text().splitlines():
 tpl = (d / 'template.html').read_text()
 # once lingua/it.tsv exists, lingua/build.py builds the Korean and English pages (phrases, sentences, grammar)
 moved = ('ko', 'en') if (root / 'lingua' / 'it.tsv').exists() else ()
+if moved and (root / 'lingua' / 'it_pl.tsv').exists():
+    moved += ('pl',)
 for lang, P in PAGES.items():
     if lang in moved:
         continue

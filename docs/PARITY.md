@@ -16,7 +16,7 @@
 | F8 | 레벨 A1~C2, 자동 레벨, 빈칸 수 설정 | 완료(C1·C2는 내용 대기) | 완료(C1·C2는 내용 대기) | - | - |
 | F9 | 문장에 속담·격언(출처가 확실한 것만) | - | - | - | - |
 
-이탈리아어(ko·en 페이지): F1~F8 기능은 준비됨. `lingua/it.tsv`가 main에 들어간 뒤 `python3 italian/build.py && python3 lingua/build.py`를 실행해 페이지를 커밋하면 켜진다(기록 키 `omli-*` 유지). 폴란드어 화면은 내용 파일에 폴란드어 뜻이 없어 이전 페이지 그대로.
+이탈리아어(ko·en 페이지): F1~F8 기능은 준비됨. `lingua/it.tsv`가 main에 들어간 뒤 `python3 italian/build.py && python3 lingua/build.py`를 실행해 페이지를 커밋하면 켜진다(기록 키 `omli-*` 유지). 폴란드어 화면은 `lingua/it_pl.tsv`까지 있으면 같이 켜진다(뜻이 없는 항목은 숨김, 문법 문제·회화는 폴란드어 열이 없어 숨김).
 
 독일어(한국어 화면): 엔진은 준비됨. `lingua/de.tsv`가 main에 들어간 뒤 `python3 lingua/build.py`로 `german-for-korean/`을 만들고, 같은 커밋에서 index·map·sitemap·sw.js에 항목을 넣는다(sitemap 검사가 요구함). 한글 발음은 철자 규칙 근사치(`start/data.js`의 57/60과 일치, 합성어·외래어는 틀릴 수 있음).
 

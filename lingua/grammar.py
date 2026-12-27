@@ -45,3 +45,11 @@ def de(ko):
         table(['', 'machen', 'sein', 'haben'], ['ich|mache|bin|habe', 'du|machst|bist|hast', 'er / sie / es|macht|ist|hat', 'wir|machen|sind|haben', 'ihr|macht|seid|habt', 'sie / Sie|machen|sind|haben']),
         f'<h2>{t("어순", "Word order")}</h2><p>{t("평서문에서 동사는 두 번째 자리에 와요. 종속절에서는 동사가 맨 끝에 와요.", "In a main clause the verb is in second place; in a subordinate clause it goes to the end.")}</p>',
     ])
+
+def it_pl():
+    return ''.join([
+        '<h2>passato prossimo: essere / avere</h2>',
+        '<p>Większość czasowników łączy się z avere. Czasowniki ruchu, takie jak andare, venire, arrivare, czasowniki zmiany stanu i zwrotne łączą się z essere (ale camminare, viaggiare z avere). Przy essere imiesłów zgadza się z podmiotem.</p>',
+        table(['Przykład', 'Znaczenie'], ['Ho mangiato una pizza.|Zjadłem pizzę.', 'Maria è andata a Roma.|Maria pojechała do Rzymu.', 'I ragazzi sono arrivati.|Chłopcy przyjechali.', 'Mi sono svegliato alle sette.|Obudziłem się o siódmej.']),
+        '<p>Częsty błąd: Ho andato → Sono andato</p>',
+    ])

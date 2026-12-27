@@ -9,7 +9,7 @@ import grammar
 from pron import pron
 sys.path.append(str(d.parent / 'italian'))
 from tips import TIPS
-from extra import extras, notes, quiz, talk
+from extra import extras, notes, quiz, talk, polish
 root = d.parent
 BASE = 'https://doodlebrain.github.io/one-missing-letter/'
 STYLE = re.search(r'<style>.*?</style>', (root / 'korean/template.html').read_text(), re.S).group(0)
@@ -49,7 +49,18 @@ EN = dict(tabs=dict(w='Words', p='Phrases', s='Sentences', g='Grammar', c='Talk'
           intro='Pick the missing letter. Meaning and reading appear at the end.', start='Start', ok='Correct', was='It was {c}', score='{a} / {b} correct', listen='Listen', nextWord='Next')
 # Italian only: daily goal, streak of days, level complete
 DAILY = {'ko': dict(tipsHead='발음 팁', today='오늘 {n} / {g}', days='{n}일 연속', goal='오늘 목표 {g}개 달성!', combo='{n}번 연속', weak='전에 틀렸던 단어', lvdone='{l} 완료: 단어 {t}개를 모두 풀었어요.', nextLv='{l}로 가기'),
-         'en': dict(tipsHead='Sound tips', today='Today {n} / {g}', days='{n} days in a row', goal='Daily goal reached: {g} today.', combo='{n} in a row', weak='A word you missed earlier', lvdone='Level {l} complete: all {t} words done.', nextLv='Go to level {l}')}
+         'en': dict(tipsHead='Sound tips', today='Today {n} / {g}', days='{n} days in a row', goal='Daily goal reached: {g} today.', combo='{n} in a row', weak='A word you missed earlier', lvdone='Level {l} complete: all {t} words done.', nextLv='Go to level {l}'),
+         'pl': dict(tipsHead='Wskazówki dźwiękowe', today='Dziś {n} / {g}', days='{n} dni z rzędu', goal='Cel dnia osiągnięty: {g}.', combo='{n} z rzędu', weak='Słowo, w którym był błąd', lvdone='Poziom {l} ukończony: wszystkie słowa ({t}).', nextLv='Przejdź na {l}')}
+PL = dict(tabs=dict(w='Słowa', p='Wyrażenia', s='Zdania', g='Gramatyka', c='Rozmowy'), rep='Powt.', more='Ucz się dalej', ex='Przykład', why='Gramatyka', redo='↻ Jeszcze raz',
+          next='Dalej {n} s', nextTap='Dalej: dotknij', learned='Opanowane {l}: {k} / {t}', intro='Wybierz brakującą literę. Na końcu zobaczysz znaczenie.', start='Start', ok='Dobrze', was='Poprawnie: {c}', score='Dobrze: {a} z {b}', listen='Posłuchaj', nextWord='Dalej',
+          bl='Luki {n}', auto='Auto {v}', on='wł.', off='wył.',
+          lvmsg=dict(streak='Z rzędu: {n}/3', probe='Wyzwanie · {l} (poziom wyżej)', nup='Dwa wyzwania zaliczone. Awans na {l}!', nok='Wyzwanie zaliczone ({l} {n}/2)', nno='{l} jest jeszcze trudny. Wracamy na {m}.', ndown='Trzy błędy z rzędu. Wracamy na {l}.'),
+          tk=dict(intro='', they='Rozmówca', fast='🔊 Szybko', slow='🐢 Wolno', show='Pokaż'),
+          gp=dict(views=['✎ Ćwiczenia', '📖 Objaśnienia', '🎲 Powtórka'], all='Wszystkie tematy', ask='Co pasuje?', done='Zrobione', tip='💡 Znaczenie', good='Dobrze!', bad='Niestety. Wróci za trzy pytania.', next='Dalej', test='Test', none='Jeszcze nic.', about='{m} / {n}', toq='Do ćwiczeń', start='Start', see='Wynik', result='Wynik', again='Tylko błędne', fresh='Nowy test', yours='Twoja odpowiedź'),
+          log='Historia nauki', q='Szukaj', none='Jeszcze nic.', nomatch='Brak wyników.', logHint='Dotknij, aby rozwiązać jeszcze raz.', sorts=['Ostatnio', 'A–Z', 'Najczęściej błędne'], right='{ok}/{n} dobrze',
+          mv=dict(h='Przenieś lub zapisz historię', from_='Na tym urządzeniu (wysyłasz)', to='Na nowym urządzeniu (odbierasz)', c='1. Eksportuj (kopiuj)', v='2. Wklej', i='3. Zastosuj', ph='Tu pojawi się historia',
+                  ok='Skopiowano ({n}). Na nowym urządzeniu naciśnij 2 i 3.', sel='Zaznacz cały tekst w polu i skopiuj ({n}).', pasted='Wklejono. Teraz naciśnij 3.', hold='Przytrzymaj pole, wybierz „Wklej”, potem naciśnij 3.',
+                  got='Zastosowano: {n}', bad='To nie jest historia tej gry albo brakuje fragmentu. Zacznij od 1.'))
 NOTE_KO = '단어·뜻·문법 설명은 AI가 썼고 원어민 검수를 받지 않았어요. 한글 발음은 규칙으로 자동 생성한 근사치예요.'
 PAGES = [
     dict(dir='spanish-for-korean', lang='es', ui='ko', site='es-ko', sub='스페인어 · 한국어 사용자용', title='스페인어 단어 게임 (빠진 글자 하나) · 한국어 사용자용', desc='스페인어 단어·구문·문장에서 빠진 글자를 고르는 무료 게임. 뜻, 한글 발음, 문법. 가입 없이.'),
@@ -65,6 +76,20 @@ if (d / 'it.tsv').exists():
         dict(dir='italian-for-korean', lang='it', ui='ko', site='it-ko', key='omli-ko', sub='이탈리아어 · 한국어 사용자용', title='이탈리아어 단어 게임 (빠진 글자 하나) · 한국어 사용자용', desc='이탈리아어 단어·구문·문장에서 빠진 글자를 고르는 무료 게임. 뜻, 한글 발음, 발음 팁, 문법. 가입 없이.'),
         dict(dir='italian-for-english', lang='it', ui='en', site='it-en', key='omli-en', sub='Italian · for English speakers', title='Italian vocabulary game: one missing letter', desc='Free game: pick the missing letter in Italian words, phrases and sentences. Meaning, sound tips and grammar. No sign-up.'),
     ]
+# the Polish page needs the Polish translations too
+if (d / 'it.tsv').exists() and (d / 'it_pl.tsv').exists():
+    PAGES.append(dict(dir='italian-for-polish', lang='it', ui='pl', site='it-pl', key='omli-pl', sub='Włoski · dla mówiących po polsku', title='Włoskie słówka: brakująca litera · dla Polaków', desc='Darmowa gra: brakująca litera we włoskich słowach, wyrażeniach i zdaniach. Znaczenie, wskazówki, gramatyka. Bez rejestracji.'))
+PL_OLD = {r[0]: r[5] for r in (l.split('|') for l in (root / 'italian/words.tsv').read_text().splitlines()) if len(r) == 6}
+
+def translated(raw, pl):
+    """rows with the Polish meaning in the English column; an item without one is not shown"""
+    out = {}
+    for sec, levels in raw.items():
+        have = {**(PL_OLD if sec == 'w' else {}), **pl[sec.upper()]}
+        out[sec] = {lv: [[*r[:3], have[r[0]]] for r in rs if r[0] in have] for lv, rs in levels.items()}
+        out[sec] = {lv: rs for lv, rs in out[sec].items() if rs}
+    return out
+
 # hand-written Korean readings of the first Italian words; the rest come from the rules in hangul.py
 IT_READ = {r[0]: r[2] for r in (l.split('|') for l in (root / 'italian/words.tsv').read_text().splitlines()) if len(r) == 6}
 
@@ -93,23 +118,27 @@ tpl = (d / 'template.html').read_text()
 for P in PAGES:
     ui, lang = P['ui'], P['lang']
     raw = read(lang)
-    X = extras(lang, ui, raw)
-    N = notes(lang, ui, raw)
+    pl = polish(lang) if ui == 'pl' else None
+    if pl:
+        raw = translated(raw, pl)
+    X = extras(lang, ui, raw, pl)
+    N = notes(lang, ui, raw, pl)
+    words = dict(ko=KO, en=EN, pl=PL)[ui]
     data = {sec: {lv: [dict(k=r[0], a=r[1], h=reading(lang, r[0]) if ui == 'ko' else '', m=r[2] if ui == 'ko' else r[3], x=X[sec, r[0]], **({'i': ipa(r[0])} if lang == 'el' else {}), **N.get((sec, r[0]), {})) for r in rows] for lv, rows in lv_.items()} for sec, lv_ in raw.items()}
     if lang == 'it':
         others = [(q, n) for q, n in (('korean', '한국어'), ('polish', 'Polski'), ('english', 'English'))]
         links = [f'<a href="../italian-for-{q}/">{n}</a>' for q, n in others]
     else:
         links = [f'<a href="../{q["dir"]}/">{q["sub"]}</a>' for q in PAGES if q is not P and q['lang'] != 'it']
-    links = ' · '.join(links + [f'<a href="../">{"← 모든 언어" if ui == "ko" else "← All languages"}</a>'])
+    links = ' · '.join(links + [f'<a href="../">{dict(ko="← 모든 언어", en="← All languages", pl="← Wszystkie języki")[ui]}</a>'])
     rep = {'LANG': ui, 'TITLE': P['title'], 'DESC': P['desc'], 'URL': BASE + P['dir'] + '/', 'SUB': P['sub'],
-           'SAVED': '이 기기에 저장돼요' if ui == 'ko' else 'Saved on this device',
-           'NOTE': NOTE_KO if ui == 'ko' else 'Words, meanings and grammar notes were written by AI and have not been reviewed by a native speaker.',
-           'LINKS': links, 'SITE': P['site'], 'GRAM': getattr(grammar, lang)(ui == 'ko'), 'PRON': pron() if lang == 'el' else '',
-           'L': json.dumps(dict(site=P['site'], **(KO if ui == 'ko' else EN), **LANG[lang], **({'key': P['key'], 'tips': TIPS[ui], **DAILY[ui]} if lang == 'it' else {})), ensure_ascii=False),
+           'SAVED': dict(ko='이 기기에 저장돼요', en='Saved on this device', pl='Zapisane na tym urządzeniu')[ui],
+           'NOTE': dict(ko=NOTE_KO, en='Words, meanings and grammar notes were written by AI and have not been reviewed by a native speaker.', pl='Słowa, tłumaczenia i objaśnienia napisała AI; nie sprawdził ich native speaker.')[ui],
+           'LINKS': links, 'SITE': P['site'], 'GRAM': grammar.it_pl() if ui == 'pl' else getattr(grammar, lang)(ui == 'ko'), 'PRON': pron() if lang == 'el' else '',
+           'L': json.dumps(dict(site=P['site'], **words, **LANG[lang], **({'key': P['key'], 'tips': TIPS[ui], **DAILY[ui]} if lang == 'it' else {})), ensure_ascii=False),
            'DATA': json.dumps(data, ensure_ascii=False, separators=(',', ':')),
-           'QUIZ': json.dumps(quiz(lang, ui), ensure_ascii=False, separators=(',', ':')),
-           'TALK': json.dumps(talk(lang, ui, lambda s: reading(lang, s)), ensure_ascii=False, separators=(',', ':'))}
+           'QUIZ': json.dumps({} if pl else quiz(lang, ui), ensure_ascii=False, separators=(',', ':')),
+           'TALK': json.dumps([] if pl else talk(lang, ui, lambda s: reading(lang, s)), ensure_ascii=False, separators=(',', ':'))}
     out = tpl.replace('/*STYLE*/', STYLE)
     for k, v in rep.items():
         out = out.replace(f'/*{k}*/', v)
