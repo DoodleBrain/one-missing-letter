@@ -142,7 +142,7 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL','A0 first steps',ok?'':why);if(!ok)fail++}
   // features fed by optional data files: serve a built page with some data put in, so they are testable before the files exist
-  const withData=async(dir,change,quiz)=>{const fs=require('fs'),html=fs.readFileSync(path.join(root,dir,'index.html'),'utf8').replace(/^const D=(.*);$/m,(_,j)=>{const D=JSON.parse(j);change(D);return 'const D='+JSON.stringify(D)+';'}).replace(/^const G=(.*);$/m,(m,j)=>quiz?'const G='+JSON.stringify(quiz)+';':m);
+  const withData=async(dir,change,quiz,talk)=>{const fs=require('fs'),html=fs.readFileSync(path.join(root,dir,'index.html'),'utf8').replace(/^const D=(.*);$/m,(_,j)=>{const D=JSON.parse(j);change(D);return 'const D='+JSON.stringify(D)+';'}).replace(/^const G=(.*);$/m,(m,j)=>quiz?'const G='+JSON.stringify(quiz)+';':m).replace(/^const TALK=(.*);$/m,(m,j)=>talk?'const TALK='+JSON.stringify(talk)+';':m);
     const p=await (await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
     await p.route('**/*',r=>{const u=new URL(r.request().url());if(u.host!=='oml.test')return r.abort();
       if(u.pathname==='/'+dir+'/')return r.fulfill({contentType:'text/html; charset=utf-8',body:html});
@@ -203,4 +203,15 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     ok=gs===Math.max(1,Math.min(2,len-2))&&blanks===gs&&first==='A1'&&probed&&S.lv==='A2'&&wide<=360&&!errs.length;why=JSON.stringify({gs,blanks,len,first,probed,lv:S.lv,wide,errs})}
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL','lingua blanks setting and auto level',ok?'':why);if(!ok)fail++}
+  // conversation tab: only with data
+  for(const has of [true,false]){let ok=false,why='';
+  try{const talk=has?['one','two'].map(id=>({id,t:'묶음 '+id,l:[['Y','¿Hola <'+id+'>?','올라','안녕하세요?','메모'],['M','Sí.','시','네.','메모']]})):[];
+    const {p,errs}=await withData('greek-for-korean',()=>{},null,talk);
+    const tab=await p.$$eval('[data-m="c"]',a=>a.length);
+    if(has){await p.click('[data-m="c"]');await p.click('[data-set="two"]');const hidden=!(await p.isVisible('#talk .tl'));await p.click('#talk summary');
+      const line=await p.textContent('#talk .tl');await p.click('#talk [data-r="0.65"]');const game=await p.isVisible('#stage'),wide=await p.evaluate(()=>document.documentElement.scrollWidth);
+      ok=tab===1&&hidden&&line==='¿Hola <two>?'&&!game&&wide<=360&&!errs.length;why=JSON.stringify({tab,hidden,line,game,wide,errs})}
+    else{ok=tab===0&&!errs.length;why=JSON.stringify({tab,errs})}}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','lingua conversation '+(has?'tab':'hidden without data'),ok?'':why);if(!ok)fail++}
   await b.close();process.exit(fail?1:0)})();

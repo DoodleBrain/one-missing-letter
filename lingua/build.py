@@ -7,7 +7,7 @@ from hangul import hangul
 from ipa import ipa
 import grammar
 from pron import pron
-from extra import extras, notes, quiz
+from extra import extras, notes, quiz, talk
 root = d.parent
 BASE = 'https://doodlebrain.github.io/one-missing-letter/'
 STYLE = re.search(r'<style>.*?</style>', (root / 'korean/template.html').read_text(), re.S).group(0)
@@ -21,7 +21,8 @@ LANG = {
     'es': dict(tts='es-ES', pools=['aeiou', 'áéíóú', 'bcdfghjlmnprstvz'], groups=['bv', 'cszqk', 'gjh', 'lyr', 'nñm', 'dtpb', 'eiaou', 'éíáóú']),
     'el': dict(tts='el-GR', pools=['αεηιουω', 'άέήίόύώ', 'βγδζθκλμνπρστφχ'], groups=['ηιυε', 'οω', 'αε', 'ήίύέ', 'όώ', 'άέ', 'δθτ', 'βφπ', 'γχκ', 'λρ', 'μν', 'σςζξψ']),
 }
-KO = dict(tabs=dict(w='단어', p='구문', s='문장', g='문법', r='발음'), rep='반복', more='이어서 배우기', ex='예문', why='문법 설명', bl='빈칸 {n}', auto='자동 {v}', on='켬', off='끔',
+KO = dict(tabs=dict(w='단어', p='구문', s='문장', g='문법', c='회화', r='발음'), rep='반복', more='이어서 배우기', ex='예문', why='문법 설명',
+          tk=dict(intro='상대의 말(👂)은 먼저 듣고 나서 펼치세요. 내 말(🗣)은 뜻을 보고 먼저 말해 본 뒤 펼치세요. 기계 음성은 실제 사람보다 또렷해요.', they='상대가 말해요', fast='🔊 실전 속도', slow='🐢 천천히', show='펼치기'), bl='빈칸 {n}', auto='자동 {v}', on='켬', off='끔',
           lvmsg=dict(streak='연속 정답 {n}/3', probe='도전 · {l} (한 단계 위)', nup='도전 2번 통과! {l}로 올라가요.', nok='도전 성공 ({l} {n}/2)', nno='{l}은 아직 어려워요. {m}로 돌아가요.', ndown='연속으로 틀려서 {l}로 내려가요.'), redo='↻ 다시 풀기',
           log='공부 기록', q='검색', none='아직 기록이 없어요.', nomatch='찾는 것이 없어요.', logHint='누르면 다시 풀 수 있어요.', sorts=['최근 공부순', '가나다(글자)순', '많이 틀린 순'], right='정답 {ok}/{n}',
           gp=dict(views=['✎ 연습', '📖 설명', '🎲 복습'], all='전체 항목', ask='알맞은 말은?', done='푼 문제', tip='💡 뜻 보기', good='맞았어요!', bad='아쉬워요. 세 문제 뒤에 다시 나와요.', next='다음',
@@ -31,7 +32,8 @@ KO = dict(tabs=dict(w='단어', p='구문', s='문장', g='문법', r='발음'),
                   ok='복사했어요 ({n}개). 새 기기에서 ②, ③을 누르세요.', sel='칸의 글자를 모두 선택해서 복사하세요 ({n}개).', pasted='붙여넣었어요. ③ 적용을 누르세요.', hold='칸을 길게 눌러 "붙여넣기"를 한 뒤 ③ 적용을 누르세요.',
                   got='적용했어요: {n}개', bad='이 게임의 기록이 아니거나 일부가 잘렸어요. ①부터 다시 해 주세요.'),  next='다음 {n}초', nextTap='넘김 수동', learned='{l} 학습: {k} / {t}',
           intro='빠진 글자를 골라요. 다 풀면 뜻과 발음이 나와요.', start='시작', ok='정답', was='정답은 {c}', score='{a} / {b} 정답', listen='듣기', nextWord='다음')
-EN = dict(tabs=dict(w='Words', p='Phrases', s='Sentences', g='Grammar'), rep='Rep', more='Learn it with', ex='Example', why='Grammar note', bl='Blanks {n}', auto='Auto {v}', on='on', off='off',
+EN = dict(tabs=dict(w='Words', p='Phrases', s='Sentences', g='Grammar', c='Talk'), rep='Rep', more='Learn it with', ex='Example', why='Grammar note',
+          tk=dict(intro='Listen before opening their lines (👂). For your lines (🗣), try saying it first. The computer voice is clearer than real people.', they='They say', fast='🔊 Fast', slow='🐢 Slow', show='Show'), bl='Blanks {n}', auto='Auto {v}', on='on', off='off',
           lvmsg=dict(streak='In a row: {n}/3', probe='Challenge · {l} (one level up)', nup='Two challenges passed. Level up to {l}!', nok='Challenge passed ({l} {n}/2)', nno='{l} is still tough. Back to {m}.', ndown='Three misses in a row. Back to {l}.'), redo='↻ Again',
           log='Study log', q='Search', none='Nothing studied yet.', nomatch='No match.', logHint='Tap an item to solve it again.', sorts=['Last studied', 'A to Z', 'Most missed'], right='{ok}/{n} right',
           gp=dict(views=['✎ Practice', '📖 Explain', '🎲 Review'], all='All topics', ask='Which fits?', done='Done', tip='💡 Show the meaning', good='Correct!', bad='Not quite. It comes back after three others.', next='Next',
@@ -80,7 +82,8 @@ for P in PAGES:
            'LINKS': links, 'SITE': P['site'], 'GRAM': getattr(grammar, lang)(ui == 'ko'), 'PRON': pron() if lang == 'el' else '',
            'L': json.dumps(dict(site=P['site'], **(KO if ui == 'ko' else EN), **LANG[lang]), ensure_ascii=False),
            'DATA': json.dumps(data, ensure_ascii=False, separators=(',', ':')),
-           'QUIZ': json.dumps(quiz(lang, ui), ensure_ascii=False, separators=(',', ':'))}
+           'QUIZ': json.dumps(quiz(lang, ui), ensure_ascii=False, separators=(',', ':')),
+           'TALK': json.dumps(talk(lang, ui, lambda s: hangul(lang, s)), ensure_ascii=False, separators=(',', ':'))}
     out = tpl.replace('/*STYLE*/', STYLE)
     for k, v in rep.items():
         out = out.replace(f'/*{k}*/', v)

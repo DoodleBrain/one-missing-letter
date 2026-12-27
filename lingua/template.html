@@ -17,7 +17,7 @@
 <style>.setb{flex-wrap:wrap;gap:4px}.setb button{padding-left:6px;padding-right:6px}#badge{margin:2px 0;text-align:center}#badge[hidden]{display:none}#badge.hl{font-weight:700}.tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;margin:4px 0}.tabs button{min-height:36px;border:0;border-radius:10px;background:var(--soft);color:inherit;font:600 14px system-ui,sans-serif}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .it.sent{flex-wrap:wrap;gap:.2em .4em;display:flex;justify-content:center}.it .wd{display:inline-flex}.it.sent{font-weight:600}.it.sent b{min-width:0}.it.sent .wd{gap:0}.it.sent b.blank,.it.sent b.later{min-width:.6em}.it b.later{border-bottom:3px dashed currentColor;opacity:.35;min-width:.6em;margin:0 1px}
 .more{width:100%;text-align:left;margin:6px 0}.more h3{font-size:14px;margin:4px 0;opacity:.7}.more button{display:block;width:100%;text-align:left;background:var(--soft);color:inherit;border:0;border-radius:10px;padding:6px 10px;margin:4px 0;font:15px/1.4 system-ui,sans-serif}.more small{display:block;font-size:11px;opacity:.65}.more b{display:block}.prac{display:flex;flex-direction:column;gap:8px;text-align:center}.pq{display:flex;justify-content:space-between;gap:8px;font-size:14px;opacity:.85;margin:0}.ptop{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.ptop .tabs{flex:1}.ptop select,.gsel{font:16px system-ui,sans-serif;padding:6px;border-radius:10px;border:1px solid #8886;background:var(--bg);color:inherit;max-width:100%}.gs{font:700 23px/1.5 system-ui,sans-serif;margin:4px 0;overflow-wrap:anywhere}.gs .gap{display:inline-block;min-width:2.4em;border:3px dashed var(--acc);border-radius:9px;line-height:1.2;color:var(--acc)}.gs .ok{color:var(--ok)}.gm{font-size:17px;margin:4px 0}.go4{display:grid;grid-template-columns:1fr 1fr;gap:8px}.go4 button{background:var(--soft);color:inherit;border:2px solid transparent;border-radius:12px;font:700 18px system-ui,sans-serif;min-height:56px;padding:6px;overflow-wrap:anywhere}.go4 [aria-pressed=true]{border-color:var(--ink)}.go4 button.ok{background:var(--ok);color:var(--bg)}.go4 button.no{background:var(--acc);color:#fff}.prac .go:disabled{opacity:.35}.tres{border-bottom:1px solid #8884;padding:6px 0}.tres .gs{font-size:18px}.rec{margin:8px 0;text-align:left}.rec summary{cursor:pointer;font-weight:600;padding:8px 0}.recf{display:grid;grid-template-columns:1fr auto;gap:6px}.rec input,.rec select,.rec textarea{box-sizing:border-box;width:100%;font:16px system-ui,sans-serif;padding:8px;border-radius:10px;border:1px solid #8886;background:var(--bg);color:inherit}.rec textarea{margin-top:6px}.rec .row{margin:4px 0}.more p{background:var(--soft);border-radius:10px;padding:8px 10px;margin:4px 0;font:15px/1.5 system-ui,sans-serif}
-#gram,#pron{text-align:left;font-size:15px}#gram h2,#pron h2{font-size:18px;margin:14px 0 6px}#gram table,#pron table{width:100%;border-collapse:collapse;font-size:14px}#gram td,#gram th,#pron td,#pron th{padding:4px 3px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);text-align:left}#gram[hidden],#pron[hidden],.tabs[hidden],#setb[hidden],#stage[hidden],#foot[hidden],#bar[hidden]{display:none}</style>
+#gram,#pron{text-align:left;font-size:15px}#gram h2,#pron h2{font-size:18px;margin:14px 0 6px}#gram table,#pron table{width:100%;border-collapse:collapse;font-size:14px}#gram td,#gram th,#pron td,#pron th{padding:4px 3px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);text-align:left}#gram[hidden],#pron[hidden],.tabs[hidden],#setb[hidden],#stage[hidden],#foot[hidden],#bar[hidden],#talk[hidden]{display:none}#talk{text-align:left}.sets{display:flex;flex-wrap:wrap;gap:4px}.sets button{min-height:36px;border:0;border-radius:10px;background:var(--soft);color:inherit;font:600 14px system-ui,sans-serif;padding:4px 10px}.sets button[aria-pressed=true]{background:var(--ink);color:var(--bg)}#talk article{border-bottom:1px solid #8884;padding:8px 0}#talk article p{margin:4px 0}#talk .tl{font:700 18px/1.4 system-ui,sans-serif}#talk summary{cursor:pointer;padding:8px 0}</style>
 </head>
 <body>
 <main>
@@ -31,6 +31,7 @@
   <div class="foot" id="foot"><div id="learned"></div></div>
   <div class="bar" id="bar"><i id="prog" style="width:0"></i></div>
   <section id="gram" hidden><div id="gq"></div><div id="gx">/*GRAM*/</div></section>
+  <section id="talk" hidden></section>
   <section id="pron" hidden>/*PRON*/</section>
   </div>
   <details class="rec" id="logd"><summary id="logh"></summary><div class="recf"><input type="search" id="q"><select id="sort"></select></div><p class="note" id="logn"></p><div class="more" id="rows"></div></details>
@@ -45,6 +46,7 @@
 const L=/*L*/;
 const D=/*DATA*/;
 const G=/*QUIZ*/;
+const TALK=/*TALK*/;
 const KEY='oml-'+L.site,ADV=[0,1,1.5,2,3,5];
 const $=id=>document.getElementById(id);
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -102,6 +104,12 @@ function testHTML(){
   return `<article class="prac"><h3 role="status">${T.result} ${N-bad.length} / ${N}</h3><div class="row">${bad.length?`<button type="button" class="ghost" data-g="tbad">${T.again}</button>`:''}<button type="button" class="go" data-g="tnew">${T.fresh}</button></div></article>`+
     [...bad,...gt.qs.filter(x=>!bad.includes(x))].map(x=>{const q=x.q,ok=x.pick===q[2];return `<article class="tres"><p class="gs" lang="${L.tts}">${ok?'✓':'✗'} ${gline(q,`<b class="ok">${esc(q[2])}</b>`)}</p><p class="gm">${esc(q[6])}</p>${ok?'':`<p class="note">${T.yours}: <s lang="${L.tts}">${esc(x.pick)}</s></p><p>${esc(q[7])}</p>`}<button type="button" class="ghost" data-say="${esc(gfull(q))}">${L.listen}</button></article>`}).join('');
 }
+// conversation: hear their line first, say yours first; hidden while there is no data
+function renderTalk(){
+  const T=L.tk,set=TALK.find(x=>x.id===S.talk)||TALK[0];
+  $('talk').innerHTML=`<div class="sets">${TALK.map(x=>`<button type="button" data-set="${esc(x.id)}" aria-pressed="${x===set}">${esc(x.t)}</button>`).join('')}</div><p class="note">${T.intro}</p>`+
+    set.l.map(([who,line,read,mean,note],i)=>`<article><p>${who==='Y'?'👂 '+T.they:'🗣 '+esc(mean)}</p><div class="row"><button type="button" class="ghost" data-i="${i}" data-r="1.1">${T.fast}</button><button type="button" class="ghost" data-i="${i}" data-r="0.65">${T.slow}</button></div><details><summary>${T.show}</summary><p class="tl" lang="${L.tts}">${esc(line)}</p>${read?`<p class="note">${esc(read)}</p>`:''}${who==='Y'?`<p><b>${esc(mean)}</b></p>`:''}<p>💡 ${esc(note)}</p></details></article>`).join('');
+}
 function renderGram(){
   const has=GL.length>0,v=has?S.gv||'q':'x';
   $('gx').hidden=v!=='x';
@@ -156,7 +164,7 @@ function judge(){
   }
 }
 function badge(){
-  const b=$('badge'),M=L.lvmsg;b.hidden=S.mode==='g'||S.mode==='r'||!S.auto;if(b.hidden)return;
+  const b=$('badge'),M=L.lvmsg;b.hidden=['g','r','c'].includes(S.mode)||!S.auto;if(b.hidden)return;
   const n=cur&&cur.fin&&cur.note,probe=!n&&cur&&cur.probe;
   b.textContent=n?M[n[0]].replace('{l}',n[1]).replace(n[0]==='nno'?'{m}':'{n}',n[2]):probe?M.probe.replace('{l}',cur.lv):M.streak.replace('{n}',Math.min(S.streak||0,3));
   b.classList.toggle('hl',!!(n||probe));
@@ -171,7 +179,7 @@ function textHTML(hole,state){
   const n=[...cur.w.k].length,fs=many?26:Math.max(18,Math.min(44,Math.floor((Math.min(innerWidth,560)-44-n*4)/n/.74)));
   return `<div class="it${many?' sent':''}" style="font-size:${fs}px">${words.join('')}</div>`;
 }
-const speak=t=>{try{const u=new SpeechSynthesisUtterance(t);u.lang=L.tts;u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch{}};
+const speak=(t,rate=.9)=>{try{const u=new SpeechSynthesisUtterance(t);u.lang=L.tts;u.rate=rate;speechSynthesis.cancel();speechSynthesis.speak(u)}catch{}};
 const more=w=>w.x&&w.x.length?`<div class="more"><h3>${L.more}</h3>${w.x.map(([l,t,m])=>`<button type="button" data-say="${esc(t)}"><small>${l}</small><b lang="${L.tts}">${t}</b><span>${m}</span></button>`).join('')}</div>`:'';
 // example sentence and grammar note of a phrase or sentence, when the data has them
 const esc=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -219,10 +227,13 @@ $('q').oninput=renderLog;$('sort').onchange=renderLog;$('logd').addEventListener
 $('rows').addEventListener('click',e=>{const b=e.target.closest('button');if(b)redo(b.dataset.k)});
 function render(){
   renderLog();badge();
-  const op=$('opts'),st=$('stage'),pr=!!$('pron').innerHTML.trim(),rm=pr&&S.mode==='r',gm=S.mode==='g'||rm;
-  $('modes').innerHTML=(pr?['w','p','s','g','r']:['w','p','s','g']).map(m=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${L.tabs[m]}</button>`).join('');
+  const op=$('opts'),st=$('stage'),pr=!!$('pron').innerHTML.trim(),rm=pr&&S.mode==='r',cm=S.mode==='c',gm=S.mode==='g'||rm||cm;
+  if(S.mode==='c'&&!TALK.length)S.mode='w';
+  $('modes').innerHTML=['w','p','s','g',...(TALK.length?['c']:[]),...(pr?['r']:[])].map(m=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${L.tabs[m]}</button>`).join('');
   $('gram').hidden=S.mode!=='g';$('pron').hidden=!rm;for(const id of ['setb','stage','foot','bar'])$(id).hidden=gm;
+  $('talk').hidden=!cm;
   if(S.mode==='g')renderGram();
+  if(cm)renderTalk();
   if(gm){op.hidden=true;return}
   $('lvls').innerHTML=LVS.map(l=>`<option value="${l}"${l===S.lv?' selected':''}>${l}</option>`).join('');
   $('rep').textContent=L.rep+' ×'+S.rep;$('bl').textContent=L.bl.replace('{n}',S.bl);$('auto').textContent=L.auto.replace('{v}',S.auto?L.on:L.off);$('auto').setAttribute('aria-pressed',!!S.auto);$('rep').hidden=false;$('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;
@@ -243,6 +254,11 @@ function render(){
   if(state==='q'){if(cur.optsFor!==cur.round){cur.opts=options(c);cur.optsFor=cur.round}op.innerHTML=cur.opts.map(x=>`<button data-c="${x}">${x}</button>`).join('')}
   else op.querySelectorAll('button').forEach(b=>b.disabled=true);
 }
+$('talk').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.set){S.talk=b.dataset.set;save();render()}
+  else{const set=TALK.find(x=>x.id===S.talk)||TALK[0];speak(set.l[+b.dataset.i][1],+b.dataset.r)}
+});
 $('gram').addEventListener('click',e=>{
   const say=e.target.closest('[data-say]');if(say){speak(say.dataset.say);return}
   const b=e.target.closest('[data-g]');if(!b)return;

@@ -59,6 +59,18 @@ def quiz(lang, ui):
         out.setdefault(level, []).append([topic, s, *opts, r[7 if ko else 8], r[9 if ko else 10]])
     return {k: out[k] for k in sorted(out)}
 
+def talk(lang, ui, read=lambda s: ''):
+    """conversation sets in file order: [{id, t: title, l: [[who, line, reading, meaning, note]]}]"""
+    ko = ui == 'ko'
+    sets = {}
+    for r in rows(f'{lang}_talk.tsv', 9):
+        if r[3] not in ('M', 'Y'):
+            print('warning:', f'{lang}_talk.tsv', 'speaker must be M or Y:', '|'.join(r[:5]))
+            continue
+        s = sets.setdefault(r[0], dict(id=r[0], t=r[1 if ko else 2], l=[]))
+        s['l'].append([r[3], r[4], read(r[4]) if ko else '', r[5 if ko else 6], r[7 if ko else 8]])
+    return list(sets.values())
+
 def extras(lang, ui, data):
     """data: {sec: {level: rows}}; returns {(sec, key): [[label, text, meaning], ...]}"""
     ko = ui == 'ko'
