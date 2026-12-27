@@ -126,4 +126,22 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     ok=S.rep===3&&n===first*3&&S.cur.pass===2&&!!S.log[word]&&!errs.length;why=JSON.stringify({rep:S.rep,n,first,pass:S.cur.pass,errs})}
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL',dir+' '+m+' asked 3 times',ok?'':why);if(!ok)fail++}
+  // features fed by optional data files: serve a built page with some data put in, so they are testable before the files exist
+  const withData=async(dir,change,lsKey)=>{const fs=require('fs'),html=fs.readFileSync(path.join(root,dir,'index.html'),'utf8').replace(/^const D=(.*);$/m,(_,j)=>{const D=JSON.parse(j);change(D);return 'const D='+JSON.stringify(D)+';'});
+    const p=await (await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
+    await p.route('**/*',r=>{const u=new URL(r.request().url());if(u.host!=='oml.test')return r.abort();
+      if(u.pathname==='/'+dir+'/')return r.fulfill({contentType:'text/html; charset=utf-8',body:html});
+      const f=path.join(root,u.pathname);fs.existsSync(f)?r.fulfill({path:f}):r.fulfill({status:404,body:''})});
+    await p.goto('http://oml.test/'+dir+'/');return {p,errs}};
+  const solve=async(p,key)=>{let S=await p.evaluate(k=>JSON.parse(localStorage.getItem(k)),key),n=0;
+    while(!S.cur.fin&&n++<200){const c=[...S.cur.w.k][S.cur.holes[S.cur.round]],at=(S.cur.pass||0)+':'+S.cur.round;await p.click('#opts button[data-c="'+c+'"]');
+      await p.waitForFunction(([k,at])=>{const x=JSON.parse(localStorage.getItem(k)).cur;return x.fin||(x.pass||0)+':'+x.round!==at},[key,at]);S=await p.evaluate(k=>JSON.parse(localStorage.getItem(k)),key)}
+    return S};
+  for(const [m,has] of [['p',true],['p',false],['s',true]]){let ok=false,why='';
+  try{const {p,errs}=await withData('spanish-for-korean',D=>{for(const sec of ['p','s'])for(const w of Object.values(D[sec]).flat()){delete w.e;delete w.y;if(has){if(sec==='p')w.e=['Ejemplo <uno>.','예시'];w.y='설명 & 메모'}}});
+    await p.click('[data-m="'+m+'"]');await p.click('#b');await solve(p,'oml-es-ko');
+    const r=await p.evaluate(()=>({ex:document.querySelector('.ex b')?.textContent||'',y:document.querySelector('.why p')?.textContent||'',wide:document.documentElement.scrollWidth}));
+    ok=(has?r.y==='설명 & 메모'&&r.ex===(m==='p'?'Ejemplo <uno>.':''):!r.ex&&!r.y)&&r.wide<=360&&!errs.length;why=JSON.stringify({r,errs})}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','lingua '+m+' example and grammar note '+(has?'shown':'hidden without data'),ok?'':why);if(!ok)fail++}
   await b.close();process.exit(fail?1:0)})();

@@ -9,6 +9,41 @@ def tsv(name):
 def toks(text):
     return re.findall(r'[^\W\d_]+', text.lower())
 
+def rows(name, n):
+    """rows of an optional data file; a wrong line is reported and left out, a missing file gives nothing"""
+    out = []
+    for r in tsv(name):
+        if len(r) == n and all(x.strip() for x in r):
+            out.append([x.strip() for x in r])
+        else:
+            print('warning:', name, 'skipped line:', '|'.join(r))
+    return out
+
+def known(name, found, data, secs):
+    have = {r[0] for s in secs for rs in data[s].values() for r in rs}
+    for k in found:
+        if k not in have:
+            print('warning:', name, 'no such phrase or sentence:', k)
+
+def notes(lang, ui, data):
+    """shown after a phrase or sentence: {(sec, key): {'e': [example, meaning], 'y': grammar note}}"""
+    ko = ui == 'ko'
+    ex = {r[0]: [r[1], r[2 if ko else 3]] for r in rows(f'{lang}_pex.tsv', 4)}
+    why = {r[0]: r[1 if ko else 2] for r in rows(f'{lang}_why.tsv', 3)}
+    known(f'{lang}_pex.tsv', ex, data, 'p')
+    known(f'{lang}_why.tsv', why, data, 'ps')
+    out = {}
+    for sec in 'ps':
+        for rs in data[sec].values():
+            for r in rs:
+                n = {}
+                if sec == 'p' and r[0] in ex:
+                    n['e'] = ex[r[0]]
+                if r[0] in why:
+                    n['y'] = why[r[0]]
+                out[sec, r[0]] = n
+    return out
+
 def extras(lang, ui, data):
     """data: {sec: {level: rows}}; returns {(sec, key): [[label, text, meaning], ...]}"""
     ko = ui == 'ko'
