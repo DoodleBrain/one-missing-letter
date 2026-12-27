@@ -105,13 +105,16 @@ const RULES={
 function draw(){
   document.title=L('Numbers · One Missing Letter','숫자 공부 · One Missing Letter');
   $('title').textContent=L('Numbers','숫자 공부');$('next').textContent=L('Next →','다음 →');$('rs').textContent=L('How it works (not yet checked by native speakers)','읽는 법 (원어민 검수 전)');
+  // the way back to the course the learner came from
+  const q=qs.get('from')||'',home=/^[a-z-]+$/.test(q)&&!['numbers','start'].includes(q)?q:'';
+  $('back').href='../'+(home?home+'/':'');$('back').textContent=L('← Back','← 돌아가기');
   $('cats').innerHTML='';for(const [k,en,ko] of CATS){const b=document.createElement('button');b.type='button';b.textContent=L(en,ko);b.setAttribute('aria-pressed',k===cat);b.onclick=()=>{cat=k;draw()};$('cats').appendChild(b)}
   $('rule').textContent=RULES[lang][cat][ui==='ko'?1:0];
   $('lv').innerHTML='';levels().forEach((x,i)=>$('lv').add(new Option(L('Level '+(i+1),(i+1)+'단계'),i)));$('lv').value=P().lv;
   $('help').textContent=L('Basics','기본 설명');P().seen?ask():intro();
 }
 for(const [k,[n]] of Object.entries(LANGS))$('lang').add(new Option(n,k,false,k===lang));
-$('lang').onchange=e=>{lang=e.target.value;history.replaceState(null,'','?l='+lang+'&ui='+ui);draw()};
+$('lang').onchange=e=>{lang=e.target.value;history.replaceState(null,'','?l='+lang+'&ui='+ui+(qs.get('from')?'&from='+encodeURIComponent(qs.get('from')):''));draw()};
 $('next').onclick=ask;
 $('help').onclick=intro;
 $('lv').onchange=e=>{const p=P();p.lv=+e.target.value;p.run=0;keepP();p.seen?ask():intro()};

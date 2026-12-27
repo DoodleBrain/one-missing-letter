@@ -136,8 +136,13 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
       const kinds=await p.$$eval('#kinds button',a=>a.length);
       for(let k=0;k<kinds;k++){await p.click('#kinds button >> nth='+k);for(let i=0;i<6;i++){const o=await p.$$eval('#opts button',a=>a.map(x=>x.textContent));await p.click('#opts button >> nth=0');
         const good=await p.$$eval('#opts .good',a=>a.length),y=await p.$eval('#next',x=>x.getBoundingClientRect().bottom);if(o.length!==4||new Set(o).size!==4||good!==1||y>640)bad.push([l,k,o,good,y]);await p.click('#next')}}}
-    await p.goto('file://'+path.join(root,'spanish-for-korean/index.html'));await p.waitForSelector('#lvls option[value="A0"]',{state:'attached'});const [r1,r2]=await p.evaluate(()=>['num-b','a0-b'].map(i=>{const r=document.getElementById(i).getBoundingClientRect();return [r.left,r.right]}));if(r2[0]<r1[1])bad.push(['buttons overlap',r1,r2]);const own=errs.length;await p.selectOption('#lvls','A0');await p.waitForURL(/start\//);errs.length=own;
-    const went=p.url().includes('l=es');
+    // served like the real site: folder addresses such as start/ do not open over file://
+    await p.route('http://app.test/**',r=>{let f=decodeURIComponent(new URL(r.request().url()).pathname);if(f.endsWith('/'))f+='index.html';const file=path.join(root,f);return require('fs').existsSync(file)?r.fulfill({path:file}):r.fulfill({status:404,body:''})});
+    await p.goto('http://app.test/spanish-for-korean/');await p.waitForSelector('#lvls option[value="A0"]',{state:'attached'});const [r1,r2]=await p.evaluate(()=>['num-b','a0-b'].map(i=>{const r=document.getElementById(i).getBoundingClientRect();return [r.left,r.right]}));if(r2[0]<r1[1])bad.push(['buttons overlap',r1,r2]);const own=errs.length;
+    await p.selectOption('#lvls','A0');await p.waitForURL(/start\//);const went=p.url().includes('l=es');
+    await p.click('#back');await p.waitForURL(/spanish-for-korean/);await p.waitForSelector('#lvls option[value="A0"]',{state:'attached'});const lv=await p.$eval('#lvls',x=>[x.value,x.options.length]);if(lv[0]==='A0'||lv[1]<3)bad.push(['no way back',lv]);
+    await p.goBack();await p.waitForURL(/start\//);await p.goBack();await p.waitForURL(/spanish-for-korean/);await p.waitForSelector('#lvls');const lv2=await p.$eval('#lvls',x=>x.value);if(lv2==='A0')bad.push(['level stuck on A0']);
+    await p.click('#num-b');await p.waitForURL(/numbers/);await p.click('#back');await p.waitForURL(/spanish-for-korean/);errs.length=own;
     ok=!bad.length&&went&&!errs.length;why=JSON.stringify({bad:bad.slice(0,3),went,errs})}
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL','A0 first steps',ok?'':why);if(!ok)fail++}
