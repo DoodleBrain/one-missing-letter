@@ -103,5 +103,9 @@ if(sel){addA0();mo.observe(sel,{childList:true});document.addEventListener('chan
 return()=>{st.remove();b.remove();d.remove();if(n)n.remove();if(a0)a0.remove();if(mo){mo.disconnect();document.removeEventListener('change',goA0,true)}};
 };
 let off=mount();
+// a level picked on the A0 page: set it through the course's own level list, as if picked there
+const url=new URL(location.href),want=url.searchParams.get('lv'),list=document.getElementById('lvls');
+if(want&&list&&site!=='start'){url.searchParams.delete('lv');history.replaceState(history.state,'',url);
+  if(want!=='A0'&&want!==list.value&&[...list.options].some(o=>o.value===want)){list.value=want;list.dispatchEvent(new Event('change',{bubbles:true}))}}
 addEventListener('oml-ui',()=>{off();off=mount()});
 })();
