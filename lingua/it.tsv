@@ -1,0 +1,688 @@
+# word|article|ko|en   sections: #W words, #P phrases, #S sentences, then level
+#W A1
+acqua|l'|물|water
+pane|il|빵|bread
+casa|la|집|house; home
+amico|l'|친구|friend
+scuola|la|학교|school
+libro|il|책|book
+gatto|il|고양이|cat
+cane|il|개|dog
+latte|il|우유|milk
+caffè|il|커피|coffee
+mela|la|사과|apple
+sole|il|해, 태양|sun
+mare|il|바다|sea
+fiore|il|꽃|flower
+mano|la|손|hand
+occhio|l'|눈|eye
+mamma|la|엄마|mom
+papà|il|아빠|dad
+nome|il|이름|name
+giorno|il|날, 하루|day
+notte|la|밤|night
+oggi||오늘|today
+domani||내일|tomorrow
+sì||네|yes
+grazie||고마워요|thank you
+ciao||안녕|hi; bye
+uno||하나|one
+due||둘|two
+tre||셋|three
+rosso||빨간|red
+uomo|l'|남자|man
+donna|la|여자|woman
+ragazzo|il|소년, 청년|boy; young man
+ragazza|la|소녀, 젊은 여자|girl; young woman
+signore|il|(남성 존칭) 선생님, 신사|sir; gentleman
+signora|la|(여성 존칭) 부인, 여사|madam; lady
+persona|la|사람|person
+gente|la|사람들|people
+padre|il|아버지|father
+madre|la|어머니|mother
+genitori|i|부모님|parents
+marito|il|남편|husband
+moglie|la|아내|wife
+figlia|la|딸|daughter
+zio|lo|삼촌|uncle
+zia|la|이모, 고모|aunt
+cugino|il|사촌|cousin
+testa|la|머리|head
+faccia|la|얼굴|face
+capello|il|머리카락|hair
+bocca|la|입|mouth
+naso|il|코|nose
+orecchio|l'|귀|ear
+dente|il|이, 치아|tooth
+piede|il|발|foot
+gamba|la|다리|leg
+braccio|il|팔|arm
+pancia|la|배|tummy, belly
+frutta|la|과일|fruit
+verdura|la|채소|vegetables
+arancia|l'|오렌지|orange
+banana|la|바나나|banana
+limone|il|레몬|lemon
+fragola|la|딸기|strawberry
+uva|l'|포도|grapes
+patata|la|감자|potato
+cipolla|la|양파|onion
+insalata|l'|샐러드, 양상추|salad; lettuce
+riso|il|쌀, 밥|rice
+pasta|la|파스타|pasta
+pizza|la|피자|pizza
+sale|il|소금|salt
+olio|l'|기름, 올리브유|oil
+burro|il|버터|butter
+miele|il|꿀|honey
+biscotto|il|쿠키|biscuit, cookie
+cioccolato|il|초콜릿|chocolate
+torta|la|케이크, 파이|cake
+panino|il|샌드위치, 작은 빵|sandwich; roll
+prosciutto|il|햄, 프로슈토|ham
+vino|il|포도주, 와인|wine
+birra|la|맥주|beer
+succo|il|주스|juice
+tè|il|차|tea
+tazza|la|컵, 찻잔|cup
+pentola|la|냄비|pot
+frigorifero|il|냉장고|fridge
+forno|il|오븐|oven
+stanza|la|방|room
+soggiorno|il|거실|living room
+corridoio|il|복도|corridor
+scala|la|계단, 사다리|stairs; ladder
+tetto|il|지붕|roof
+muro|il|벽|wall
+divano|il|소파|sofa
+armadio|l'|옷장|wardrobe
+specchio|lo|거울|mirror
+lampada|la|램프, 전등|lamp
+luce|la|빛, 전등|light
+telefono|il|전화|phone
+computer|il|컴퓨터|computer
+televisione|la|텔레비전|television
+orologio|l'|시계|watch, clock
+penna|la|펜|pen
+matita|la|연필|pencil
+quaderno|il|공책|notebook
+foglio|il|종이 한 장|sheet of paper
+zaino|lo|배낭|backpack
+classe|la|학급, 교실|class
+lezione|la|수업|lesson
+compito|il|숙제|homework
+studente|lo|학생|student
+maestro|il|(초등) 선생님|teacher (primary)
+professore|il|교수, 선생님|professor, teacher
+parola|la|단어|word
+frase|la|문장|sentence
+lingua|la|언어, 혀|language; tongue
+numero|il|숫자, 번호|number
+quattro||넷|four
+cinque||다섯|five
+sei||여섯|six
+sette||일곱|seven
+otto||여덟|eight
+nove||아홉|nine
+dieci||열|ten
+primo||첫 번째|first
+lunedì|il|월요일|Monday
+martedì|il|화요일|Tuesday
+mercoledì|il|수요일|Wednesday
+giovedì|il|목요일|Thursday
+venerdì|il|금요일|Friday
+sabato|il|토요일|Saturday
+domenica|la|일요일|Sunday
+gennaio|il|1월|January
+marzo|il|3월|March
+maggio|il|5월|May
+agosto|l'|8월|August
+dicembre|il|12월|December
+ora|l'|시간, 시|hour; time
+minuto|il|분|minute
+adesso||지금|now
+ieri||어제|yesterday
+presto||일찍, 곧|early; soon
+tardi||늦게|late
+mezzogiorno|il|정오|noon
+fine settimana|il|주말|weekend
+bianco||흰|white
+nero||검은|black
+blu||파란|blue
+verde||초록|green
+giallo||노란|yellow
+grigio||회색|grey
+colore|il|색|colour
+nuovo||새|new
+vecchio||오래된, 늙은|old
+giovane||젊은|young
+buono||좋은, 맛있는|good
+cattivo||나쁜|bad
+caldo||뜨거운, 더운|hot
+freddo||차가운, 추운|cold
+alto||키 큰, 높은|tall; high
+basso||낮은, 키 작은|low; short
+lungo||긴|long
+corto||짧은|short
+pieno||가득 찬|full
+vuoto||빈|empty
+molto||많이, 아주|very; a lot
+poco||조금, 적게|little, few
+troppo||너무|too much
+bagaglio|il|짐, 수하물|luggage
+macchina|la|자동차, 기계|car; machine
+autobus|l'|버스|bus
+bicicletta|la|자전거|bicycle
+aereo|l'|비행기|plane
+metro|la|지하철|metro
+fermata|la|정류장|stop
+via|la|길, 거리|street
+indirizzo|l'|주소|address
+posta|la|우체국, 우편|post; post office
+chiesa|la|교회, 성당|church
+cinema|il|영화관, 영화|cinema
+parco|il|공원|park
+museo|il|박물관|museum
+mercato|il|시장|market
+supermercato|il|슈퍼마켓|supermarket
+bar|il|카페 겸 바|bar, café
+centro|il|중심, 시내|centre
+paese|il|나라, 마을|country; village
+mondo|il|세계|world
+natura|la|자연|nature
+albero|l'|나무|tree
+erba|l'|풀|grass
+cielo|il|하늘|sky
+stella|la|별|star
+luna|la|달|moon
+vento|il|바람|wind
+nuvola|la|구름|cloud
+fiume|il|강|river
+lago|il|호수|lake
+isola|l'|섬|island
+animale|l'|동물|animal
+uccello|l'|새|bird
+cavallo|il|말|horse
+mucca|la|젖소|cow
+maiale|il|돼지|pig; pork
+pollo|il|닭, 닭고기|chicken
+vestito|il|옷, 원피스|dress; suit
+maglietta|la|티셔츠|T-shirt
+pantaloni|i|바지|trousers
+camicia|la|셔츠|shirt
+cappotto|il|코트|coat
+giacca|la|재킷|jacket
+cappello|il|모자|hat
+calzino|il|양말|sock
+guanto|il|장갑|glove
+sciarpa|la|목도리|scarf
+occhiali|gli|안경|glasses
+tasca|la|주머니|pocket
+portafoglio|il|지갑|wallet
+carta|la|종이, 카드|paper; card
+prezzo|il|가격|price
+conto|il|계산서|bill
+euro|l'|유로|euro
+saluto|il|인사|greeting
+favore|il|부탁, 호의|favour
+scusa|la|사과, 미안|apology; sorry
+prego||천만에요, 어서|you're welcome; go ahead
+buongiorno||안녕하세요(아침·낮)|good morning
+buonasera||안녕하세요(저녁)|good evening
+arrivederci||안녕히 계세요/가세요|goodbye
+spazzolino|lo|칫솔|toothbrush
+sapone|il|비누|soap
+asciugamano|l'|수건|towel
+doccia|la|샤워|shower
+piano|il|층, 계획, 피아노|floor; plan; piano
+gioco|il|놀이, 게임|game
+palla|la|공|ball
+musica|la|음악|music
+canzone|la|노래|song
+film|il|영화|film
+foto|la|사진|photo
+festa|la|파티, 축제|party; holiday
+regalo|il|선물|present
+compleanno|il|생일|birthday
+età|l'|나이|age
+nazione|la|나라, 국가|nation
+italiano||이탈리아어, 이탈리아의|Italian
+coreano||한국어, 한국의|Korean
+spesa|la|장보기, 지출|shopping; expense
+vacanza|la|휴가, 방학|holiday
+#W A2
+famiglia|la|가족|family
+fratello|il|형제|brother
+sorella|la|자매|sister
+bambino|il|아이|child
+città|la|도시|city
+strada|la|길|street; road
+treno|il|기차|train
+chiave|la|열쇠|key
+finestra|la|창문|window
+porta|la|문|door
+tavolo|il|탁자|table
+sedia|la|의자|chair
+letto|il|침대|bed
+scarpa|la|신발|shoe
+borsa|la|가방|bag
+formaggio|il|치즈|cheese
+pesce|il|생선|fish
+carne|la|고기|meat
+uovo|l'|달걀|egg
+zucchero|lo|설탕|sugar
+pomodoro|il|토마토|tomato
+gelato|il|아이스크림|ice cream
+cucina|la|부엌; 요리|kitchen; cooking
+bagno|il|욕실, 화장실|bathroom
+lavoro|il|일|work; job
+soldi|i|돈|money
+tempo|il|시간; 날씨|time; weather
+grande||큰|big
+piccolo||작은|small
+bello||예쁜, 멋진|beautiful
+nonno|il|할아버지|grandfather
+nonna|la|할머니|grandmother
+figlio|il|아들|son
+piazza|la|광장|square
+piatto|il|접시; 요리|plate; dish
+forchetta|la|포크|fork
+coltello|il|칼|knife
+cucchiaio|il|숟가락|spoon
+camera|la|방, 침실|room; bedroom
+ombrello|l'|우산|umbrella
+#W B1
+mangiare||먹다|to eat
+bere||마시다|to drink
+dormire||자다|to sleep
+parlare||말하다|to speak
+leggere||읽다|to read
+scrivere||쓰다|to write
+andare||가다|to go
+venire||오다|to come
+vedere||보다|to see
+sentire||듣다; 느끼다|to hear; to feel
+capire||이해하다|to understand
+volere||원하다|to want
+potere||할 수 있다|to be able to
+dovere||해야 한다|to have to
+sapere||알다|to know (a fact)
+conoscere||(사람·곳을) 알다|to know (a person)
+comprare||사다|to buy
+pagare||지불하다|to pay
+aspettare||기다리다|to wait
+chiedere||묻다; 부탁하다|to ask
+aprire||열다|to open
+chiudere||닫다|to close
+lavorare||일하다|to work
+studiare||공부하다|to study
+giocare||놀다; 경기하다|to play
+cercare||찾다|to look for
+trovare||발견하다|to find
+prendere||잡다, 타다|to take
+mettere||놓다|to put
+piacere||마음에 들다|to be liked (I like)
+arrivare||도착하다|to arrive
+partire||출발하다|to leave
+uscire||나가다|to go out
+entrare||들어가다|to enter
+tornare||돌아오다|to return
+vendere||팔다|to sell
+scegliere||고르다|to choose
+dimenticare||잊다|to forget
+ricordare||기억하다|to remember
+chiamare||부르다; 전화하다|to call
+#W B2
+viaggio|il|여행|trip
+stazione|la|역|station
+biglietto|il|표|ticket
+aeroporto|l'|공항|airport
+albergo|l'|호텔|hotel
+ristorante|il|식당|restaurant
+negozio|il|가게|shop
+farmacia|la|약국|pharmacy
+ospedale|l'|병원|hospital
+banca|la|은행|bank
+ufficio|l'|사무실|office
+giardino|il|정원|garden
+montagna|la|산|mountain
+spiaggia|la|해변|beach
+pioggia|la|비|rain
+neve|la|눈(雪)|snow
+primavera|la|봄|spring
+estate|l'|여름|summer
+autunno|l'|가을|autumn
+inverno|l'|겨울|winter
+settimana|la|주|week
+mese|il|달, 월|month
+anno|l'|해, 년|year
+mattina|la|아침|morning
+sera|la|저녁|evening
+colazione|la|아침 식사|breakfast
+pranzo|il|점심|lunch
+cena|la|저녁 식사|dinner
+bicchiere|il|유리잔|glass
+bottiglia|la|병(容器)|bottle
+valigia|la|여행 가방|suitcase
+binario|il|승강장, 선로|platform; track
+passaporto|il|여권|passport
+bolletta|la|공과금 고지서|utility bill
+affitto|l'|집세, 임대료|rent
+medico|il|의사|doctor
+ricetta|la|처방전; 조리법|prescription; recipe
+orario|l'|시간표|timetable
+sciopero|lo|파업|strike
+prenotazione|la|예약|booking
+#W C1
+salute|la|건강|health
+pensiero|il|생각|thought
+ricordo|il|기억, 추억|memory
+speranza|la|희망|hope
+paura|la|두려움|fear
+gioia|la|기쁨|joy
+amicizia|l'|우정|friendship
+domanda|la|질문|question
+risposta|la|대답|answer
+esempio|l'|예, 본보기|example
+problema|il|문제|problem
+soluzione|la|해결책|solution
+scelta|la|선택|choice
+abitudine|l'|습관|habit
+appuntamento|l'|약속(만남)|appointment
+esperienza|l'|경험|experience
+successo|il|성공|success
+sbaglio|lo|실수|mistake
+consiglio|il|조언|advice
+vicino||가까운|near
+lontano||먼|far
+veloce||빠른|fast
+lento||느린|slow
+facile||쉬운|easy
+difficile||어려운|difficult
+tranquillo||조용한, 평온한|calm
+stanco||피곤한|tired
+felice||행복한|happy
+sempre||항상|always
+spesso||자주|often
+#W C2
+società|la|사회|society
+ambiente|l'|환경|environment
+economia|l'|경제|economy
+cultura|la|문화|culture
+governo|il|정부|government
+libertà|la|자유|freedom
+uguaglianza|l'|평등|equality
+giustizia|la|정의|justice
+conoscenza|la|지식|knowledge
+coscienza|la|의식; 양심|conscience
+scienza|la|과학|science
+ricerca|la|연구|research
+sviluppo|lo|발전|development
+crescita|la|성장|growth
+obiettivo|l'|목표|goal
+sfida|la|도전|challenge
+cambiamento|il|변화|change
+opinione|l'|의견|opinion
+atteggiamento|l'|태도|attitude
+comportamento|il|행동|behaviour
+responsabilità|la|책임|responsibility
+possibilità|la|가능성|possibility
+qualità|la|품질|quality
+differenza|la|차이|difference
+rapporto|il|관계; 보고서|relationship; report
+pregiudizio|il|편견|prejudice
+consapevolezza|la|자각|awareness
+tuttavia||그러나|however
+affinché||~하기 위하여|so that
+nonostante||~에도 불구하고|despite
+#P A1
+acqua frizzante||탄산수|sparkling water
+pane fresco||갓 구운 빵|fresh bread
+a casa||집에, 집으로|at home, home
+un mio amico||내 친구 한 명|a friend of mine
+andare a scuola||학교에 가다|to go to school
+leggere un libro||책을 읽다|to read a book
+un gatto nero||검은 고양이|a black cat
+portare fuori il cane||개를 산책시키다|to take the dog out
+caffè con latte||우유 넣은 커피|coffee with milk
+prendere un caffè||커피 한 잔 하다|to have a coffee
+una mela rossa||빨간 사과|a red apple
+al sole||햇볕에|in the sun
+al mare||바닷가에, 바다로|at / to the seaside
+un mazzo di fiori||꽃다발|a bunch of flowers
+lavarsi le mani||손을 씻다|to wash one's hands
+gli occhi azzurri||파란 눈|blue eyes
+la mia mamma||우리 엄마|my mum
+il mio papà||우리 아빠|my dad
+nome e cognome||이름과 성|first name and surname
+ogni giorno||매일|every day
+buona notte||잘 자요|good night
+oggi pomeriggio||오늘 오후|this afternoon
+a domani||내일 봐요|see you tomorrow
+sì, certo||네, 그럼요|yes, of course
+grazie mille||정말 고마워요|thanks a lot
+ciao a tutti||모두 안녕|hi everyone
+uno alla volta||한 번에 하나씩|one at a time
+tutti e due||둘 다|both
+alle tre||3시에|at three o'clock
+il vino rosso||레드 와인|red wine
+un uomo alto||키 큰 남자|a tall man
+una donna gentile||친절한 여자|a kind woman
+il mio ragazzo||내 남자친구|my boyfriend
+una ragazza simpatica||성격 좋은 여자|a nice girl
+il signor Rossi||로시 씨|Mr Rossi
+la signora Bianchi||비앙키 여사|Mrs Bianchi
+una brava persona||좋은 사람|a good person
+tanta gente||많은 사람|so many people
+mio padre||우리 아버지|my father
+mia madre||우리 어머니|my mother
+i miei genitori||우리 부모님|my parents
+mio marito||우리 남편|my husband
+mia moglie||우리 아내|my wife
+nostra figlia||우리 딸|our daughter
+mio zio||우리 삼촌|my uncle
+mia zia||우리 이모|my aunt
+mio cugino||내 사촌|my cousin
+mal di testa||두통|headache
+che faccia!||표정 좀 봐!|what a face!
+i capelli lunghi||긴 머리|long hair
+in bocca al lupo||행운을 빌어|good luck
+il naso rosso||빨간 코|a red nose
+le orecchie||양쪽 귀|ears
+lavarsi i denti||이를 닦다|to brush one's teeth
+a piedi||걸어서|on foot
+in gamba||유능한|smart, capable
+in braccio||품에 안고|in one's arms
+a pancia piena||배부른 상태로|on a full stomach
+frutta fresca||신선한 과일|fresh fruit
+la verdura cotta||익힌 채소|cooked vegetables
+succo d'arancia||오렌지 주스|orange juice
+un chilo di banane||바나나 1킬로|a kilo of bananas
+tè al limone||레몬차|lemon tea
+gelato alla fragola||딸기 아이스크림|strawberry ice cream
+un grappolo d'uva||포도 한 송이|a bunch of grapes
+patate al forno||오븐 구이 감자|roast potatoes
+senza cipolla||양파 빼고|without onion
+un'insalata mista||믹스 샐러드|a mixed salad
+un piatto di riso||밥 한 접시|a plate of rice
+pasta al pomodoro||토마토 파스타|pasta with tomato sauce
+una pizza margherita||마르게리타 피자|a margherita pizza
+un po' di sale||소금 조금|a bit of salt
+olio d'oliva||올리브유|olive oil
+pane e burro||버터 바른 빵|bread and butter
+latte e miele||꿀 넣은 우유|milk and honey
+biscotti al cioccolato||초코 쿠키|chocolate biscuits
+cioccolato fondente||다크 초콜릿|dark chocolate
+la torta di compleanno||생일 케이크|birthday cake
+un panino al prosciutto||햄 샌드위치|a ham sandwich
+prosciutto crudo||생햄|cured ham
+un bicchiere di vino||와인 한 잔|a glass of wine
+una birra piccola||작은 맥주|a small beer
+un succo di mela||사과 주스|an apple juice
+una tazza di tè||차 한 잔|a cup of tea
+una tazza grande||큰 컵|a big cup
+una pentola d'acqua||물 한 냄비|a pot of water
+nel frigorifero||냉장고 안에|in the fridge
+in forno||오븐에|in the oven
+in questa stanza||이 방에|in this room
+in soggiorno||거실에서|in the living room
+in fondo al corridoio||복도 끝에|at the end of the corridor
+salire le scale||계단을 오르다|to go up the stairs
+sul tetto||지붕 위에|on the roof
+appeso al muro||벽에 걸린|hanging on the wall
+sul divano||소파에|on the sofa
+nell'armadio||옷장 안에|in the wardrobe
+allo specchio||거울 앞에서|in the mirror
+accendere la lampada||등을 켜다|to switch on the lamp
+spegnere la luce||불을 끄다|to switch off the light
+numero di telefono||전화번호|phone number
+al computer||컴퓨터 앞에서|at the computer
+guardare la televisione||TV를 보다|to watch TV
+al polso||손목에|on one's wrist
+una penna blu||파란 펜|a blue pen
+a matita||연필로|in pencil
+un quaderno a righe||줄 공책|a lined notebook
+un foglio di carta||종이 한 장|a sheet of paper
+nello zaino||배낭 안에|in the backpack
+in classe||교실에서, 수업 중에|in class
+lezione di italiano||이탈리아어 수업|Italian lesson
+fare i compiti||숙제를 하다|to do homework
+sono uno studente||저는 학생이에요|I'm a student
+la maestra Anna||안나 선생님|teacher Anna
+il professor Neri||네리 교수|Professor Neri
+una parola nuova||새 단어|a new word
+ripetere la frase||문장을 다시 말하다|to repeat the sentence
+una lingua straniera||외국어|a foreign language
+numero di casa||집 번지|house number
+alle quattro||4시에|at four o'clock
+cinque minuti||5분|five minutes
+sei uova||달걀 여섯 개|six eggs
+sette giorni su sette||일주일 내내|seven days a week
+otto ore||8시간|eight hours
+alle nove e un quarto||9시 15분에|at quarter past nine
+dieci minuti||10분|ten minutes
+il primo piano||2층(지상 다음 층)|first floor
+lunedì mattina||월요일 아침|Monday morning
+martedì sera||화요일 저녁|Tuesday evening
+ogni mercoledì||매주 수요일|every Wednesday
+giovedì prossimo||다음 주 목요일|next Thursday
+venerdì sera||금요일 저녁|Friday evening
+il sabato sera||토요일 저녁마다|on Saturday evenings
+la domenica mattina||일요일 아침마다|on Sunday mornings
+a gennaio||1월에|in January
+a marzo||3월에|in March
+il primo maggio||5월 1일|the first of May
+ferie d'agosto||8월 휴가|August holidays
+in dicembre||12월에|in December
+a che ora||몇 시에|at what time
+tra un minuto||1분 후에|in a minute
+proprio adesso||바로 지금|right now
+ieri sera||어제 저녁|last night
+a presto||곧 봐요|see you soon
+più tardi||나중에|later
+a mezzogiorno||정오에|at noon
+buon fine settimana||주말 잘 보내요|have a nice weekend
+vino bianco||화이트 와인|white wine
+pantaloni neri||검은 바지|black trousers
+una maglia blu||파란 스웨터|a blue sweater
+al verde||돈이 없는|broke
+un film giallo||추리 영화|a detective film
+una giornata grigia||흐린 날|a grey day
+di che colore||무슨 색|what colour
+di nuovo||다시|again
+un vecchio amico||오랜 친구|an old friend
+da giovane||젊었을 때|when young
+buon appetito||맛있게 드세요|enjoy your meal
+di cattivo umore||기분이 나쁜|in a bad mood
+ho caldo||더워요|I'm hot
+ho freddo||추워요|I'm cold
+ad alta voce||큰 소리로|out loud
+a basso prezzo||싼 가격에|at a low price
+a lungo||오랫동안|for a long time
+i capelli corti||짧은 머리|short hair
+pieno di gente||사람이 가득한|full of people
+a stomaco vuoto||빈속에|on an empty stomach
+molto bene||아주 좋아, 잘|very well
+un poco di||…을 조금|a little of
+troppo caro||너무 비싼|too expensive
+bagaglio a mano||기내 수하물|hand luggage
+in macchina||차로|by car
+prendere l'autobus||버스를 타다|to take the bus
+andare in bicicletta||자전거를 타다|to ride a bike
+in aereo||비행기로|by plane
+fermata della metro||지하철역|metro stop
+fermata dell'autobus||버스 정류장|bus stop
+in via Roma||로마 거리에|in Via Roma
+indirizzo di casa||집 주소|home address
+per posta||우편으로|by post
+andare in chiesa||교회에 가다|to go to church
+al cinema||영화관에서, 영화관에|at / to the cinema
+al parco||공원에서, 공원에|at / to the park
+visitare un museo||박물관을 방문하다|to visit a museum
+al mercato||시장에서, 시장에|at / to the market
+fare la spesa al supermercato||슈퍼에서 장보다|to shop at the supermarket
+al bar||바에서|at the café
+in centro||시내에|in the centre
+un paese vicino||가까운 마을|a nearby village
+in tutto il mondo||전 세계에|all over the world
+nella natura||자연 속에서|in nature
+sotto un albero||나무 아래|under a tree
+sull'erba||풀 위에|on the grass
+in cielo||하늘에|in the sky
+una stella cadente||별똥별|a shooting star
+luna di miele||신혼여행|honeymoon
+c'è vento||바람이 불어요|it's windy
+tra le nuvole||딴생각에 빠진|with one's head in the clouds
+lungo il fiume||강을 따라|along the river
+al lago||호숫가에, 호수로|at / to the lake
+su un'isola||섬에서|on an island
+animale domestico||반려동물|pet
+un uccello sull'albero||나무 위의 새|a bird in the tree
+andare a cavallo||말을 타다|to ride a horse
+latte di mucca||우유(소젖)|cow's milk
+carne di maiale||돼지고기|pork
+petto di pollo||닭가슴살|chicken breast
+un vestito nuovo||새 옷|a new dress
+una maglietta bianca||흰 티셔츠|a white T-shirt
+un paio di pantaloni||바지 한 벌|a pair of trousers
+camicia da notte||잠옷(원피스)|nightdress
+mettersi il cappotto||코트를 입다|to put on one's coat
+in giacca e cravatta||정장에 넥타이 차림으로|in jacket and tie
+cappello di paglia||밀짚모자|straw hat
+un paio di calzini||양말 한 켤레|a pair of socks
+i guanti di lana||털장갑|woollen gloves
+sciarpa di lana||털목도리|woollen scarf
+occhiali da sole||선글라스|sunglasses
+in tasca||주머니에|in one's pocket
+nel portafoglio||지갑 안에|in the wallet
+carta di credito||신용카드|credit card
+a buon prezzo||좋은 가격에|at a good price
+pagare il conto||계산하다|to pay the bill
+quanto costa||얼마예요|how much is it
+cari saluti||안부 전하며|kind regards
+per favore||부탁합니다|please
+chiedere scusa||사과하다|to apologise
+prego, si accomodi||어서 앉으세요|please, take a seat
+buongiorno a tutti||여러분 안녕하세요|good morning everyone
+buonasera a lei||안녕하세요(답인사)|good evening to you
+arrivederci a presto||또 봐요|goodbye, see you soon
+spazzolino da denti||칫솔|toothbrush
+acqua e sapone||물과 비누|soap and water
+un asciugamano pulito||깨끗한 수건|a clean towel
+fare la doccia||샤워하다|to take a shower
+piano piano||천천히|slowly, little by little
+un gioco da tavolo||보드게임|a board game
+giocare a palla||공놀이하다|to play ball
+ascoltare la musica||음악을 듣다|to listen to music
+cantare una canzone||노래를 부르다|to sing a song
+guardare un film||영화를 보다|to watch a film
+fare una foto||사진을 찍다|to take a photo
+una festa di compleanno||생일 파티|a birthday party
+fare un regalo||선물하다|to give a present
+buon compleanno||생일 축하해|happy birthday
+alla stessa età||같은 나이에|at the same age
+in ogni nazione||모든 나라에|in every nation
+parlare italiano||이탈리아어를 하다|to speak Italian
+cucina coreana||한국 음식|Korean cuisine
+fare la spesa||장을 보다|to do the grocery shopping
+in vacanza||휴가 중|on holiday
