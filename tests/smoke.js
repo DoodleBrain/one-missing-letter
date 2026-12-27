@@ -178,4 +178,14 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     else{ok=tabs===0&&shown&&!errs.length;why=JSON.stringify({tabs,shown,errs})}}
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL','lingua grammar '+(n?'practice and review test':'hidden without questions'),ok?'':why);if(!ok)fail++}
+  // lingua: blanks per word, and the level moving up after clean answers
+  {let ok=false,why='';
+  try{const {p,errs}=await withData('spanish-for-korean',()=>{});const get=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('oml-es-ko')));
+    await p.click('#bl');await p.click('#b');let S=await get();const gs=S.cur.gs,blanks=await p.$$eval('#stage .it b.blank, #stage .it b.later',a=>a.length),len=[...S.cur.w.k].filter(c=>/\p{Ll}/u.test(c)).length;
+    await solve(p,'oml-es-ko');let turns=1,probed=false,first=(await get()).lv;
+    while(turns<8){await p.click('#b');S=await get();probed=probed||S.cur.probe;await solve(p,'oml-es-ko');turns++}
+    S=await get();const wide=await p.evaluate(()=>document.documentElement.scrollWidth);
+    ok=gs===Math.max(1,Math.min(2,len-2))&&blanks===gs&&first==='A1'&&probed&&S.lv==='A2'&&wide<=360&&!errs.length;why=JSON.stringify({gs,blanks,len,first,probed,lv:S.lv,wide,errs})}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','lingua blanks setting and auto level',ok?'':why);if(!ok)fail++}
   await b.close();process.exit(fail?1:0)})();

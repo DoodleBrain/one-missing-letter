@@ -14,7 +14,7 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 /*STYLE*/
-<style>.tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;margin:4px 0}.tabs button{min-height:36px;border:0;border-radius:10px;background:var(--soft);color:inherit;font:600 14px system-ui,sans-serif}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+<style>.setb{flex-wrap:wrap;gap:4px}.setb button{padding-left:6px;padding-right:6px}#badge{margin:2px 0;text-align:center}#badge[hidden]{display:none}#badge.hl{font-weight:700}.tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;margin:4px 0}.tabs button{min-height:36px;border:0;border-radius:10px;background:var(--soft);color:inherit;font:600 14px system-ui,sans-serif}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .it.sent{flex-wrap:wrap;gap:.2em .4em;display:flex;justify-content:center}.it .wd{display:inline-flex}.it.sent{font-weight:600}.it.sent b{min-width:0}.it.sent .wd{gap:0}.it.sent b.blank,.it.sent b.later{min-width:.6em}.it b.later{border-bottom:3px dashed currentColor;opacity:.35;min-width:.6em;margin:0 1px}
 .more{width:100%;text-align:left;margin:6px 0}.more h3{font-size:14px;margin:4px 0;opacity:.7}.more button{display:block;width:100%;text-align:left;background:var(--soft);color:inherit;border:0;border-radius:10px;padding:6px 10px;margin:4px 0;font:15px/1.4 system-ui,sans-serif}.more small{display:block;font-size:11px;opacity:.65}.more b{display:block}.prac{display:flex;flex-direction:column;gap:8px;text-align:center}.pq{display:flex;justify-content:space-between;gap:8px;font-size:14px;opacity:.85;margin:0}.ptop{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.ptop .tabs{flex:1}.ptop select,.gsel{font:16px system-ui,sans-serif;padding:6px;border-radius:10px;border:1px solid #8886;background:var(--bg);color:inherit;max-width:100%}.gs{font:700 23px/1.5 system-ui,sans-serif;margin:4px 0;overflow-wrap:anywhere}.gs .gap{display:inline-block;min-width:2.4em;border:3px dashed var(--acc);border-radius:9px;line-height:1.2;color:var(--acc)}.gs .ok{color:var(--ok)}.gm{font-size:17px;margin:4px 0}.go4{display:grid;grid-template-columns:1fr 1fr;gap:8px}.go4 button{background:var(--soft);color:inherit;border:2px solid transparent;border-radius:12px;font:700 18px system-ui,sans-serif;min-height:56px;padding:6px;overflow-wrap:anywhere}.go4 [aria-pressed=true]{border-color:var(--ink)}.go4 button.ok{background:var(--ok);color:var(--bg)}.go4 button.no{background:var(--acc);color:#fff}.prac .go:disabled{opacity:.35}.tres{border-bottom:1px solid #8884;padding:6px 0}.tres .gs{font-size:18px}.rec{margin:8px 0;text-align:left}.rec summary{cursor:pointer;font-weight:600;padding:8px 0}.recf{display:grid;grid-template-columns:1fr auto;gap:6px}.rec input,.rec select,.rec textarea{box-sizing:border-box;width:100%;font:16px system-ui,sans-serif;padding:8px;border-radius:10px;border:1px solid #8886;background:var(--bg);color:inherit}.rec textarea{margin-top:6px}.rec .row{margin:4px 0}.more p{background:var(--soft);border-radius:10px;padding:8px 10px;margin:4px 0;font:15px/1.5 system-ui,sans-serif}
 #gram,#pron{text-align:left;font-size:15px}#gram h2,#pron h2{font-size:18px;margin:14px 0 6px}#gram table,#pron table{width:100%;border-collapse:collapse;font-size:14px}#gram td,#gram th,#pron td,#pron th{padding:4px 3px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);text-align:left}#gram[hidden],#pron[hidden],.tabs[hidden],#setb[hidden],#stage[hidden],#foot[hidden],#bar[hidden]{display:none}</style>
@@ -24,7 +24,8 @@
   <div class="play">
   <header><h1><span style="display:block;font-size:.66em;font-weight:600;opacity:.75">Your Vocabulary:</span>One Missing Letter</h1><span class="note">/*SUB*/</span><div id="today" class="note"></div></header>
   <nav class="tabs" id="modes"></nav>
-  <div class="setb" id="setb"><select id="lvls" class="lvsel" aria-label="Level"></select><button class="ghost" id="rep"></button><button class="ghost" id="adv"></button></div>
+  <div class="setb" id="setb"><select id="lvls" class="lvsel" aria-label="Level"></select><button class="ghost" id="rep"></button><button class="ghost" id="bl"></button><button class="ghost" id="auto"></button><button class="ghost" id="adv"></button></div>
+  <p class="note" id="badge" role="status"></p>
   <section id="stage" aria-live="polite"></section>
   <div class="opts" id="opts" hidden></div>
   <div class="foot" id="foot"><div id="learned"></div></div>
@@ -47,7 +48,7 @@ const G=/*QUIZ*/;
 const KEY='oml-'+L.site,ADV=[0,1,1.5,2,3,5];
 const $=id=>document.getElementById(id);
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-let S={mode:'w',lv:'A1',rep:3,adv:0,log:{},cur:null,last:null};
+let S={mode:'w',lv:'A1',rep:3,adv:0,bl:1,auto:true,log:{},cur:null,last:null};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
 const LVS=Object.keys(D.w);if(!D.w[S.lv])S.lv=LVS[0];
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
@@ -118,28 +119,54 @@ function options(c){
 const isL=c=>/\p{Ll}/u.test(c);
 function holesFor(k){
   const ch=[...k];
-  if(S.mode==='w'){let out=[],bag=[];for(let i=0;i<S.rep;i++){if(!bag.length)bag=shuf(ch.map((c,j)=>j).filter(j=>isL(ch[j])));out.push(bag.pop())}return out}
+  if(S.mode==='w'){const idx=ch.map((c,j)=>j).filter(j=>isL(ch[j])),gs=groupOf(k);let out=[],bag=[];
+    for(let i=0;i<S.rep;i++){if(bag.length<gs)bag=shuf(idx);out.push(...bag.splice(0,gs).sort((a,b)=>a-b))}return out}
   const words=[];let w=[];ch.forEach((c,i)=>{if(isL(c))w.push(i);else if(!/\p{L}/u.test(c)){if(w.length)words.push(w);w=[]}});if(w.length)words.push(w);
-  return words.map(x=>x[Math.floor(Math.random()*x.length)]);
+  return words.flatMap(x=>shuf(x).slice(0,Math.min(S.bl,Math.max(1,x.length-1)))).sort((a,b)=>a-b);
 }
+// blanks shown together in one round of a word; at least two letters stay visible
+const groupOf=k=>Math.max(1,Math.min(S.bl,[...k].filter(isL).length-2));
+// auto level: after three clean answers in a row, try items one level up
+const at=(mode,l)=>D[mode][l]||[];
 function pick(){
   clearTimeout(autoT);
-  const all=pool();if(!all.length){cur=S.cur=null;render();return}
+  const up=LVS[LVS.indexOf(S.lv)+1],probe=!!(S.auto&&S.streak>=3&&up&&at(S.mode,up).length),lv=probe?up:S.lv;
+  const all=at(S.mode,lv);if(!all.length){cur=S.cur=null;render();return}
   let from=all.filter(w=>!S.log[w.k]&&w.k!==S.last);if(!from.length)from=all.filter(w=>w.k!==S.last);if(!from.length)from=all;
-  const old=SRS.choose(Object.values(D[S.mode]).flat().filter(w=>w.k!==S.last),w=>S.log[w.k]);
-  start(old&&(all.every(w=>S.log[w.k])||Math.random()<.5)?old:from[Math.floor(Math.random()*from.length)]);
+  const old=probe?null:SRS.choose(Object.values(D[S.mode]).flat().filter(w=>w.k!==S.last),w=>S.log[w.k]);
+  const w=old&&(all.every(w=>S.log[w.k])||Math.random()<.5)?old:from[Math.floor(Math.random()*from.length)];
+  start(w,w===old?LVS.find(l=>at(S.mode,l).includes(w)):lv,{probe});
 }
 // ask one item of the current tab
-function start(w){
+function start(w,lv,more){
   clearTimeout(autoT);S.last=w.k;
-  cur={w,mode:S.mode,holes:holesFor(w.k),round:0,ok:0,picked:null,pass:0,tot:0};S.cur=cur;save();render();
+  cur={w,mode:S.mode,lv,...more,holes:holesFor(w.k),gs:S.mode==='w'?groupOf(w.k):1,round:0,ok:0,picked:null,pass:0,tot:0};S.cur=cur;save();render();
+}
+function judge(){
+  if(!S.auto||cur.again)return;
+  const lv=cur.lv||S.lv;
+  if(!cur.probe&&lv!==S.lv)return; // a review from another level does not move the level
+  const tot=(cur.tot||0)+cur.holes.length,good=cur.ok===tot,bad=cur.ok*2<tot,i=LVS.indexOf(S.lv);
+  if(cur.probe){S.streak=0;
+    if(good){S.pw=(S.pw||0)+1;if(S.pw>=2){S.lv=lv;S.pw=S.wrong=0;cur.note=['nup',lv]}else cur.note=['nok',lv,S.pw]}
+    else{S.pw=0;cur.note=['nno',lv,S.lv]}
+  }else{
+    if(good){S.streak=(S.streak||0)+1;S.wrong=0}else{S.streak=0;S.wrong=bad?(S.wrong||0)+1:0}
+    if(S.wrong>=3&&i>0){S.lv=LVS[i-1];S.wrong=S.pw=0;cur.note=['ndown',S.lv]}
+  }
+}
+function badge(){
+  const b=$('badge'),M=L.lvmsg;b.hidden=S.mode==='g'||S.mode==='r'||!S.auto;if(b.hidden)return;
+  const n=cur&&cur.fin&&cur.note,probe=!n&&cur&&cur.probe;
+  b.textContent=n?M[n[0]].replace('{l}',n[1]).replace(n[0]==='nno'?'{m}':'{n}',n[2]):probe?M.probe.replace('{l}',cur.lv):M.streak.replace('{n}',Math.min(S.streak||0,3));
+  b.classList.toggle('hl',!!(n||probe));
 }
 function textHTML(hole,state){
-  const many=cur.mode!=='w',solved=new Set(many?cur.holes.slice(0,cur.round):[]);
+  const many=cur.mode!=='w',gs=cur.gs||1,from=many?0:cur.round-cur.round%gs,now=many?cur.holes:cur.holes.slice(from,from+gs),solved=new Set(cur.holes.slice(from,cur.round));
   let i=0;
   const words=cur.w.k.split(' ').map(word=>{const h=[...word].map(c=>{const n=i++;
       if(n===hole&&!cur.fin)return state==='q'?'<b class="blank">&nbsp;</b>':`<b class="${state}">${c}</b>`;
-      if(many&&!cur.fin&&cur.holes.includes(n)&&!solved.has(n))return '<b class="later">&nbsp;</b>';
+      if(!cur.fin&&now.includes(n)&&!solved.has(n))return '<b class="later">&nbsp;</b>';
       return `<b>${c}</b>`}).join('');i++;return `<span class="wd">${h}</span>`});
   const n=[...cur.w.k].length,fs=many?26:Math.max(18,Math.min(44,Math.floor((Math.min(innerWidth,560)-44-n*4)/n/.74)));
   return `<div class="it${many?' sent':''}" style="font-size:${fs}px">${words.join('')}</div>`;
@@ -162,9 +189,9 @@ function renderLog(){
   $('rows').innerHTML=list.map(k=>{const {sec,lv,w}=AT[k],x=e(k),d=x.last?new Date(x.last):null;
     return `<button type="button" data-k="${esc(k)}"><small>${lv} · ${L.tabs[sec]}${x.n?' · '+L.right.replace('{ok}',+x.ok||0).replace('{n}',+x.n):''}${d?` · ${d.getMonth()+1}/${d.getDate()}`:''}</small><b lang="${L.tts}">${esc(full(w))} ↻</b><span>${esc(w.m)}</span></button>`}).join('');
 }
-function redo(k){const {sec,lv,w}=AT[k];S.mode=sec;S.lv=lv;start(w);document.querySelector('.play').scrollIntoView()}
+function redo(k){const {sec,lv,w}=AT[k];S.mode=sec;start(w,lv,{again:true});document.querySelector('.play').scrollIntoView()}
 // moving the record to another device. Same entries, nothing added; pasted text is not trusted.
-const exportRecord=()=>'OML1:'+JSON.stringify({site:L.site,lv:S.lv,rep:S.rep,log:S.log,glog:S.glog});
+const exportRecord=()=>'OML1:'+JSON.stringify({site:L.site,lv:S.lv,rep:S.rep,bl:S.bl,auto:S.auto,log:S.log,glog:S.glog});
 function importRecord(text){
   const d=JSON.parse(text.trim().replace(/^OML1:/,''));
   if(!d||d.site!==L.site||!d.log||typeof d.log!=='object')throw 0;
@@ -178,6 +205,7 @@ function importRecord(text){
   }
   if(LVS.includes(d.lv))S.lv=d.lv;
   if([1,2,3].includes(d.rep))S.rep=d.rep;
+  if([1,2,3].includes(d.bl))S.bl=d.bl;if(typeof d.auto==='boolean')S.auto=d.auto;
   return n;
 }
 {const M=L.mv;for(const [id,k] of [['mvh','h'],['mvh1','from_'],['mvh2','to'],['mvc','c'],['mvv','v'],['mvi','i']])$(id).textContent=M[k];
@@ -190,14 +218,14 @@ $('q').placeholder=L.q;$('q').setAttribute('aria-label',L.q);$('sort').innerHTML
 $('q').oninput=renderLog;$('sort').onchange=renderLog;$('logd').addEventListener('toggle',renderLog);
 $('rows').addEventListener('click',e=>{const b=e.target.closest('button');if(b)redo(b.dataset.k)});
 function render(){
-  renderLog();
+  renderLog();badge();
   const op=$('opts'),st=$('stage'),pr=!!$('pron').innerHTML.trim(),rm=pr&&S.mode==='r',gm=S.mode==='g'||rm;
   $('modes').innerHTML=(pr?['w','p','s','g','r']:['w','p','s','g']).map(m=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${L.tabs[m]}</button>`).join('');
   $('gram').hidden=S.mode!=='g';$('pron').hidden=!rm;for(const id of ['setb','stage','foot','bar'])$(id).hidden=gm;
   if(S.mode==='g')renderGram();
   if(gm){op.hidden=true;return}
   $('lvls').innerHTML=LVS.map(l=>`<option value="${l}"${l===S.lv?' selected':''}>${l}</option>`).join('');
-  $('rep').textContent=L.rep+' ×'+S.rep;$('rep').hidden=false;$('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;
+  $('rep').textContent=L.rep+' ×'+S.rep;$('bl').textContent=L.bl.replace('{n}',S.bl);$('auto').textContent=L.auto.replace('{v}',S.auto?L.on:L.off);$('auto').setAttribute('aria-pressed',!!S.auto);$('rep').hidden=false;$('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;
   const all=pool(),kn=all.filter(w=>S.log[w.k]).length;
   $('learned').innerHTML=L.learned.replace('{l}',S.lv).replace('{k}',`<b>${kn}</b>`).replace('{t}',all.length);$('prog').style.width=(all.length?kn/all.length*100:0)+'%';
   if(!cur||cur.mode!==S.mode){op.hidden=true;st.innerHTML=`<p class="hint">${L.intro}</p><button class="go" id="b">${L.start}</button>`;$('b').onclick=pick;return}
@@ -205,7 +233,7 @@ function render(){
   if(cur.fin){
     op.hidden=true;
     st.innerHTML=`${cur.mode==='w'?`<div class="it big">${full(w)}</div>`:textHTML(-1)}<p class="rom">${w.i?`<span lang="el-fonipa">/${w.i}/</span><br><small>${w.h}</small>`:w.h}</p><p class="mean">${w.m}</p>${notes(w)}${more(w)}<p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',(cur.tot||0)+cur.holes.length)} · ${SRS.when(S.log[w.k])}</p><div class="row"><button class="ghost" id="sp">${L.listen}</button><button class="ghost" id="again">${L.redo}</button><button class="go" id="b">${L.nextWord}</button></div>`;
-    $('sp').onclick=()=>{clearTimeout(autoT);speak(full(w))};$('b').onclick=pick;$('again').onclick=()=>start(w);
+    $('sp').onclick=()=>{clearTimeout(autoT);speak(full(w))};$('b').onclick=pick;$('again').onclick=()=>start(w,cur.lv,{again:true});
     st.querySelectorAll('.more button').forEach(x=>x.onclick=()=>{clearTimeout(autoT);speak(x.dataset.say)});return;
   }
   const hole=cur.holes[cur.round],c=[...w.k][hole],state=cur.picked==null?'q':(cur.picked===c?'ok':'no');
@@ -240,10 +268,12 @@ $('opts').addEventListener('click',e=>{
   if(right)cur.ok++;
   render();
   const last=cur.round+1>=cur.holes.length;
-  setTimeout(()=>{if(cur!==me)return;cur.round++;cur.picked=null;if(cur.mode!=='w'&&cur.round>=cur.holes.length&&(cur.pass||0)+1<S.rep){cur.tot=(cur.tot||0)+cur.holes.length;cur.pass=(cur.pass||0)+1;cur.holes=holesFor(cur.w.k);cur.round=0;cur.optsFor=null}else if(cur.round>=cur.holes.length){cur.fin=1;const old=S.log[cur.w.k],asked=(cur.tot||0)+cur.holes.length;S.log[cur.w.k]={last:Date.now(),n:(old?.n||0)+asked,ok:(old?.ok||0)+cur.ok,...SRS.next(old,cur.ok===asked)};if(S.adv)autoT=setTimeout(pick,S.adv*1000+((cur.w.e?1:0)+(cur.w.y?1:0))*3000)}save();render()},last?1000:right?500:1000);
+  setTimeout(()=>{if(cur!==me)return;cur.round++;cur.picked=null;if(cur.mode!=='w'&&cur.round>=cur.holes.length&&(cur.pass||0)+1<S.rep){cur.tot=(cur.tot||0)+cur.holes.length;cur.pass=(cur.pass||0)+1;cur.holes=holesFor(cur.w.k);cur.round=0;cur.optsFor=null}else if(cur.round>=cur.holes.length){cur.fin=1;const old=S.log[cur.w.k],asked=(cur.tot||0)+cur.holes.length;S.log[cur.w.k]={last:Date.now(),n:(old?.n||0)+asked,ok:(old?.ok||0)+cur.ok,...SRS.next(old,cur.ok===asked)};judge();if(S.adv)autoT=setTimeout(pick,S.adv*1000+((cur.w.e?1:0)+(cur.w.y?1:0))*3000)}save();render()},last?1000:right?500:1000);
 });
 $('modes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;clearTimeout(autoT);S.mode=b.dataset.m;S.cur=cur=null;save();render()});
-$('lvls').addEventListener('change',e=>{S.lv=e.target.value;S.cur=cur=null;clearTimeout(autoT);save();render()});
+$('lvls').addEventListener('change',e=>{S.lv=e.target.value;S.streak=S.wrong=S.pw=0;S.cur=cur=null;clearTimeout(autoT);save();render()});
+$('bl').onclick=()=>{S.bl=S.bl%3+1;save();render()};
+$('auto').onclick=()=>{S.auto=!S.auto;S.streak=S.wrong=S.pw=0;save();render()};
 $('rep').onclick=()=>{S.rep=S.rep%3+1;save();render()};
 $('adv').onclick=()=>{S.adv=ADV[(ADV.indexOf(S.adv)+1)%ADV.length];if(!S.adv)clearTimeout(autoT);save();render()};
 $('stage').addEventListener('pointerdown',()=>{if(cur&&cur.fin)clearTimeout(autoT)});
