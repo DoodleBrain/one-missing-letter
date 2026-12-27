@@ -1,0 +1,265 @@
+# word|example|ko|en|goes-with|ko|en   (every word in de.tsv needs one line)
+Wasser|Ich trinke viel Wasser.|물을 많이 마셔요.|I drink a lot of water.|ein Glas Wasser|물 한 잔|a glass of water
+Brot|Ich kaufe frisches Brot.|갓 구운 빵을 사요.|I buy fresh bread.|Brot mit Butter|버터 바른 빵|bread and butter
+Milch|Das Kind trinkt Milch.|아이가 우유를 마셔요.|The child drinks milk.|Kaffee mit Milch|우유 넣은 커피|coffee with milk
+Kaffee|Morgens trinke ich Kaffee.|아침마다 커피를 마셔요.|I drink coffee in the mornings.|eine Tasse Kaffee|커피 한 잔|a cup of coffee
+Tee|Möchtest du einen Tee?|차 한 잔 할래?|Would you like a tea?|grüner Tee|녹차|green tea
+Saft|Der Saft ist kalt.|주스가 차가워요.|The juice is cold.|ein Glas Saft|주스 한 잔|a glass of juice
+Bier|Er bestellt ein Bier.|그는 맥주 한 잔을 주문해요.|He orders a beer.|ein kaltes Bier|시원한 맥주|a cold beer
+Wein|Dieser Wein ist sehr gut.|이 와인은 아주 좋아요.|This wine is very good.|ein Glas Wein|와인 한 잔|a glass of wine
+Fleisch|Ich esse kein Fleisch.|저는 고기를 안 먹어요.|I don't eat meat.|Fleisch braten|고기를 굽다|to fry meat
+Fisch|Freitags essen wir Fisch.|금요일마다 생선을 먹어요.|We eat fish on Fridays.|frischer Fisch|신선한 생선|fresh fish
+Ei|Zum Frühstück esse ich ein Ei.|아침으로 달걀 하나를 먹어요.|I have an egg for breakfast.|ein gekochtes Ei|삶은 달걀|a boiled egg
+Käse|Der Käse schmeckt gut.|치즈가 맛있어요.|The cheese tastes good.|Brot mit Käse|치즈를 얹은 빵|bread with cheese
+Butter|Die Butter ist im Kühlschrank.|버터는 냉장고에 있어요.|The butter is in the fridge.|ein Stück Butter|버터 한 조각|a piece of butter
+Reis|Wir kochen Reis.|우리는 밥을 지어요.|We are cooking rice.|Reis mit Gemüse|채소를 곁들인 밥|rice with vegetables
+Kartoffel|Die Kartoffel ist noch heiß.|감자가 아직 뜨거워요.|The potato is still hot.|Kartoffeln schälen|감자 껍질을 벗기다|to peel potatoes
+Gemüse|Gemüse ist gesund.|채소는 건강에 좋아요.|Vegetables are healthy.|frisches Gemüse|신선한 채소|fresh vegetables
+Obst|Sie kauft Obst auf dem Markt.|그녀는 시장에서 과일을 사요.|She buys fruit at the market.|Obst und Gemüse|과일과 채소|fruit and vegetables
+Apfel|Der Apfel ist süß.|사과가 달아요.|The apple is sweet.|einen Apfel essen|사과를 먹다|to eat an apple
+Banane|Ich nehme eine Banane mit.|바나나 하나를 챙겨 가요.|I take a banana with me.|eine reife Banane|잘 익은 바나나|a ripe banana
+Suppe|Die Suppe ist zu salzig.|수프가 너무 짜요.|The soup is too salty.|eine heiße Suppe|뜨거운 수프|a hot soup
+Salz|Gibst du mir das Salz?|소금 좀 줄래?|Can you pass me the salt?|Salz und Pfeffer|소금과 후추|salt and pepper
+Zucker|Ich nehme keinen Zucker.|저는 설탕을 안 넣어요.|I don't take sugar.|ohne Zucker|설탕 없이|without sugar
+Kuchen|Meine Oma backt einen Kuchen.|할머니가 케이크를 구워요.|My grandma is baking a cake.|ein Stück Kuchen|케이크 한 조각|a piece of cake
+Frühstück|Das Frühstück ist fertig.|아침 식사가 준비됐어요.|Breakfast is ready.|zum Frühstück|아침 식사로|for breakfast
+Mittagessen|Das Mittagessen beginnt um zwölf.|점심은 열두 시에 시작해요.|Lunch starts at twelve.|beim Mittagessen|점심 먹을 때|at lunch
+Abendessen|Was gibt es zum Abendessen?|저녁에 뭐 먹어?|What's for dinner?|das Abendessen kochen|저녁을 짓다|to cook dinner
+Familie|Meine Familie wohnt in Seoul.|우리 가족은 서울에 살아요.|My family lives in Seoul.|eine große Familie|대가족|a big family
+Mutter|Meine Mutter arbeitet heute.|어머니는 오늘 일하세요.|My mother is working today.|die Mutter anrufen|어머니께 전화하다|to call one's mother
+Vater|Mein Vater liest die Zeitung.|아버지는 신문을 읽으세요.|My father is reading the newspaper.|Vater und Sohn|아버지와 아들|father and son
+Eltern|Meine Eltern sind zu Hause.|부모님은 집에 계세요.|My parents are at home.|bei den Eltern|부모님 댁에서|at one's parents'
+Kind|Das Kind spielt im Garten.|아이가 정원에서 놀아요.|The child is playing in the garden.|ein kleines Kind|어린아이|a small child
+Sohn|Ihr Sohn ist fünf Jahre alt.|그녀의 아들은 다섯 살이에요.|Her son is five years old.|mein ältester Sohn|내 큰아들|my oldest son
+Tochter|Unsere Tochter geht zur Schule.|우리 딸은 학교에 다녀요.|Our daughter goes to school.|eine erwachsene Tochter|다 큰 딸|a grown-up daughter
+Bruder|Mein Bruder studiert Medizin.|제 남자 형제는 의학을 공부해요.|My brother studies medicine.|mein großer Bruder|우리 형(오빠)|my big brother
+Schwester|Hast du eine Schwester?|여자 형제 있어?|Do you have a sister?|meine kleine Schwester|내 여동생|my little sister
+Großmutter|Die Großmutter erzählt eine Geschichte.|할머니가 이야기를 들려주세요.|Grandmother is telling a story.|bei der Großmutter|할머니 댁에서|at grandmother's
+Großvater|Mein Großvater ist achtzig.|할아버지는 여든이세요.|My grandfather is eighty.|der Garten vom Großvater|할아버지네 정원|grandfather's garden
+Mann|Der Mann dort ist mein Lehrer.|저기 있는 남자분은 제 선생님이에요.|The man over there is my teacher.|mein Mann|우리 남편|my husband
+Frau|Die Frau wartet auf den Bus.|그 여자는 버스를 기다려요.|The woman is waiting for the bus.|Frau Müller|뮐러 씨(여)|Mrs/Ms Müller
+Junge|Der Junge spielt Fußball.|남자아이가 축구를 해요.|The boy is playing football.|ein kleiner Junge|꼬마 남자아이|a little boy
+Mädchen|Das Mädchen liest ein Buch.|여자아이가 책을 읽어요.|The girl is reading a book.|ein nettes Mädchen|상냥한 여자아이|a nice girl
+Freund|Heute besuche ich einen Freund.|오늘은 친구를 만나러 가요.|Today I'm visiting a friend.|ein guter Freund|좋은 친구|a good friend
+Freundin|Meine Freundin kommt aus Berlin.|제 여자 친구는 베를린 출신이에요.|My friend comes from Berlin.|meine beste Freundin|나의 가장 친한 친구(여)|my best friend
+Name|Mein Name ist Minji.|제 이름은 민지예요.|My name is Minji.|der Vorname und der Nachname|이름과 성|first and last name
+Lehrer|Unser Lehrer spricht langsam.|우리 선생님은 천천히 말해요.|Our teacher speaks slowly.|den Lehrer fragen|선생님께 묻다|to ask the teacher
+Arzt|Ich muss zum Arzt.|병원에 가야 해요.|I have to see a doctor.|beim Arzt|병원에서|at the doctor's
+Haus|Das Haus ist alt.|그 집은 오래됐어요.|The house is old.|zu Hause|집에|at home
+Wohnung|Die Wohnung hat drei Zimmer.|그 집에는 방이 세 개 있어요.|The flat has three rooms.|eine Wohnung mieten|집을 빌리다|to rent a flat
+Zimmer|Mein Zimmer ist klein.|제 방은 작아요.|My room is small.|ein Zimmer buchen|방을 예약하다|to book a room
+Küche|Wir essen in der Küche.|우리는 부엌에서 먹어요.|We eat in the kitchen.|in der Küche helfen|부엌일을 돕다|to help in the kitchen
+Bad|Das Bad ist oben.|욕실은 위층에 있어요.|The bathroom is upstairs.|ein Bad nehmen|목욕하다|to take a bath
+Toilette|Wo ist die Toilette?|화장실이 어디예요?|Where is the toilet?|auf die Toilette gehen|화장실에 가다|to go to the toilet
+Tür|Bitte mach die Tür zu.|문 좀 닫아 줘.|Please close the door.|an der Tür|문 앞에|at the door
+Fenster|Das Fenster ist offen.|창문이 열려 있어요.|The window is open.|am Fenster|창가에|by the window
+Tisch|Das Buch liegt auf dem Tisch.|책이 탁자 위에 있어요.|The book is on the table.|am Tisch sitzen|식탁에 앉아 있다|to sit at the table
+Stuhl|Der Stuhl ist bequem.|그 의자는 편해요.|The chair is comfortable.|auf dem Stuhl|의자 위에|on the chair
+Bett|Ich gehe früh ins Bett.|저는 일찍 자러 가요.|I go to bed early.|ins Bett gehen|잠자리에 들다|to go to bed
+Schrank|Die Jacke hängt im Schrank.|재킷은 옷장에 걸려 있어요.|The jacket is hanging in the wardrobe.|im Schrank|장 안에|in the cupboard
+Lampe|Die Lampe ist kaputt.|등이 고장 났어요.|The lamp is broken.|die Lampe anmachen|등을 켜다|to switch on the lamp
+Garten|Im Garten blühen Rosen.|정원에 장미가 피어 있어요.|Roses are blooming in the garden.|im Garten arbeiten|정원을 가꾸다|to work in the garden
+Schlüssel|Ich finde meinen Schlüssel nicht.|열쇠를 못 찾겠어요.|I can't find my key.|den Schlüssel verlieren|열쇠를 잃어버리다|to lose the key
+Buch|Das Buch ist spannend.|그 책은 흥미진진해요.|The book is exciting.|ein Buch lesen|책을 읽다|to read a book
+Zeitung|Er liest jeden Morgen die Zeitung.|그는 매일 아침 신문을 읽어요.|He reads the newspaper every morning.|in der Zeitung|신문에|in the newspaper
+Brief|Ich schreibe einen Brief.|편지를 써요.|I am writing a letter.|einen Brief bekommen|편지를 받다|to get a letter
+Handy|Mein Handy ist leer.|휴대폰 배터리가 다 됐어요.|My phone is dead.|das Handy laden|휴대폰을 충전하다|to charge the phone
+Computer|Sie arbeitet am Computer.|그녀는 컴퓨터로 일해요.|She works on the computer.|den Computer anmachen|컴퓨터를 켜다|to turn on the computer
+Tasche|Die Tasche ist schwer.|가방이 무거워요.|The bag is heavy.|in der Tasche|가방 안에|in the bag
+Geld|Ich habe kein Geld dabei.|돈을 안 가져왔어요.|I have no money with me.|Geld wechseln|돈을 바꾸다|to change money
+Uhr|Es ist drei Uhr.|세 시예요.|It is three o'clock.|um acht Uhr|여덟 시에|at eight o'clock
+Zeit|Ich habe heute keine Zeit.|오늘은 시간이 없어요.|I have no time today.|viel Zeit|많은 시간|a lot of time
+Stunde|Die Fahrt dauert eine Stunde.|타고 가는 데 한 시간 걸려요.|The trip takes an hour.|eine halbe Stunde|30분|half an hour
+Minute|Ich komme in fünf Minuten.|5분 뒤에 갈게요.|I'll be there in five minutes.|zehn Minuten zu spät|10분 늦게|ten minutes late
+Tag|Heute ist ein schöner Tag.|오늘은 날이 좋아요.|Today is a lovely day.|den ganzen Tag|하루 종일|all day
+Woche|Die Woche war lang.|이번 주는 길었어요.|The week was long.|nächste Woche|다음 주에|next week
+Monat|Ein Monat hat etwa vier Wochen.|한 달은 약 4주예요.|A month has about four weeks.|jeden Monat|매달|every month
+Jahr|Ich lerne seit einem Jahr Deutsch.|독일어를 1년째 배우고 있어요.|I've been learning German for a year.|nächstes Jahr|내년에|next year
+Vormittag|Am Vormittag habe ich Unterricht.|오전에는 수업이 있어요.|I have class in the morning.|am Vormittag|오전에|in the morning
+Abend|Am Abend sehe ich fern.|저녁에는 TV를 봐요.|I watch TV in the evening.|Guten Abend|좋은 저녁이에요|good evening
+Nacht|In der Nacht ist es ruhig.|밤에는 조용해요.|It is quiet at night.|Gute Nacht|잘 자요|good night
+Montag|Am Montag beginnt der Kurs.|월요일에 수업이 시작돼요.|The course starts on Monday.|am Montag|월요일에|on Monday
+Wochenende|Am Wochenende schlafe ich lange.|주말에는 늦잠을 자요.|At the weekend I sleep in.|ein schönes Wochenende|즐거운 주말|a nice weekend
+Sonntag|Am Sonntag sind die Geschäfte zu.|일요일에는 가게들이 문을 닫아요.|The shops are closed on Sunday.|jeden Sonntag|일요일마다|every Sunday
+Sommer|Der Sommer in Korea ist heiß.|한국의 여름은 더워요.|Summer in Korea is hot.|im Sommer|여름에|in summer
+Winter|Im Winter fällt Schnee.|겨울에는 눈이 와요.|It snows in winter.|ein kalter Winter|추운 겨울|a cold winter
+Wetter|Das Wetter ist schön.|날씨가 좋아요.|The weather is nice.|schlechtes Wetter|나쁜 날씨|bad weather
+Sonne|Die Sonne scheint.|해가 비쳐요.|The sun is shining.|in der Sonne|햇볕에서|in the sun
+Regen|Der Regen hört nicht auf.|비가 그치지 않아요.|The rain won't stop.|im Regen|빗속에|in the rain
+Schnee|Der Schnee ist weiß.|눈은 하얘요.|Snow is white.|viel Schnee|많은 눈|a lot of snow
+Stadt|Die Stadt ist sehr groß.|그 도시는 아주 커요.|The city is very big.|in der Stadt|시내에|in town
+Dorf|Meine Tante lebt in einem Dorf.|이모는 작은 마을에 살아요.|My aunt lives in a village.|auf dem Dorf|시골 마을에서|in the village
+Straße|Die Straße ist nass.|길이 젖었어요.|The street is wet.|auf der Straße|길에서|in the street
+Platz|Ist dieser Platz frei?|이 자리 비었나요?|Is this seat free?|Platz nehmen|자리에 앉다|to take a seat
+Schule|Die Schule beginnt um acht.|학교는 8시에 시작해요.|School starts at eight.|in der Schule|학교에서|at school
+Arbeit|Die Arbeit macht Spaß.|일이 재미있어요.|The work is fun.|zur Arbeit fahren|출근하다|to go to work
+Büro|Er ist noch im Büro.|그는 아직 사무실에 있어요.|He is still at the office.|im Büro|사무실에서|in the office
+Geschäft|Das Geschäft öffnet um neun.|가게는 9시에 열어요.|The shop opens at nine.|ein kleines Geschäft|작은 가게|a small shop
+Supermarkt|Im Supermarkt ist es voll.|슈퍼마켓이 붐벼요.|The supermarket is crowded.|im Supermarkt einkaufen|슈퍼에서 장을 보다|to shop at the supermarket
+Markt|Samstags gehen wir auf den Markt.|토요일마다 시장에 가요.|On Saturdays we go to the market.|auf dem Markt|시장에서|at the market
+Bäckerei|Die Bäckerei ist um die Ecke.|빵집은 모퉁이를 돌면 있어요.|The bakery is around the corner.|in der Bäckerei|빵집에서|at the bakery
+Restaurant|Das Restaurant ist teuer.|그 식당은 비싸요.|The restaurant is expensive.|im Restaurant essen|식당에서 먹다|to eat at a restaurant
+Café|Wir treffen uns im Café.|우리는 카페에서 만나요.|We meet at the café.|ein gemütliches Café|아늑한 카페|a cosy café
+Hotel|Unser Hotel liegt am Bahnhof.|우리 호텔은 기차역 옆에 있어요.|Our hotel is by the station.|im Hotel übernachten|호텔에서 묵다|to stay at a hotel
+Bank|Die Bank ist heute geschlossen.|은행은 오늘 문을 닫았어요.|The bank is closed today.|auf der Bank sitzen|벤치에 앉아 있다|to sit on the bench
+Post|Ich bringe das Paket zur Post.|소포를 우체국에 가져가요.|I take the parcel to the post office.|mit der Post|우편으로|by post
+Apotheke|Die Apotheke ist neben der Bank.|약국은 은행 옆에 있어요.|The pharmacy is next to the bank.|in der Apotheke|약국에서|at the pharmacy
+Krankenhaus|Er liegt im Krankenhaus.|그는 병원에 입원해 있어요.|He is in hospital.|ins Krankenhaus fahren|병원에 가다|to go to hospital
+Kino|Heute Abend gehen wir ins Kino.|오늘 저녁에 영화 보러 가요.|Tonight we're going to the cinema.|im Kino|영화관에서|at the cinema
+Park|Die Kinder laufen im Park.|아이들이 공원에서 뛰어요.|The children are running in the park.|im Park spazieren gehen|공원을 산책하다|to take a walk in the park
+Bahnhof|Der Bahnhof ist weit.|기차역은 멀어요.|The station is far.|am Bahnhof|기차역에서|at the station
+Flughafen|Wir fahren zum Flughafen.|우리는 공항으로 가요.|We are going to the airport.|am Flughafen|공항에서|at the airport
+Zug|Der Zug kommt pünktlich.|기차가 제시간에 와요.|The train arrives on time.|mit dem Zug|기차로|by train
+Bus|Der Bus ist voll.|버스가 만원이에요.|The bus is full.|mit dem Bus fahren|버스를 타고 가다|to go by bus
+Auto|Unser Auto ist neu.|우리 차는 새 차예요.|Our car is new.|mit dem Auto|차로|by car
+Fahrrad|Ich fahre mit dem Fahrrad zur Arbeit.|자전거로 출근해요.|I cycle to work.|Fahrrad fahren|자전거를 타다|to ride a bike
+Flugzeug|Das Flugzeug landet um zehn.|비행기는 10시에 착륙해요.|The plane lands at ten.|mit dem Flugzeug|비행기로|by plane
+Fahrkarte|Ich brauche eine Fahrkarte.|승차권이 필요해요.|I need a ticket.|eine Fahrkarte kaufen|표를 사다|to buy a ticket
+Haltestelle|Die Haltestelle ist da drüben.|정류장은 저쪽에 있어요.|The stop is over there.|an der Haltestelle|정류장에서|at the stop
+Reise|Die Reise war sehr schön.|여행은 정말 좋았어요.|The trip was lovely.|eine Reise machen|여행을 하다|to take a trip
+Urlaub|Wir machen Urlaub am Meer.|우리는 바닷가에서 휴가를 보내요.|We are holidaying by the sea.|im Urlaub|휴가 중에|on holiday
+Koffer|Mein Koffer ist schwer.|제 여행 가방은 무거워요.|My suitcase is heavy.|den Koffer packen|짐을 싸다|to pack the suitcase
+Land|Korea ist ein schönes Land.|한국은 아름다운 나라예요.|Korea is a beautiful country.|auf dem Land|시골에서|in the countryside
+Meer|Das Meer ist ruhig.|바다가 잔잔해요.|The sea is calm.|am Meer|바닷가에서|by the sea
+Berg|Der Berg ist sehr hoch.|그 산은 아주 높아요.|The mountain is very high.|in den Bergen|산속에서|in the mountains
+Baum|Vor dem Haus steht ein Baum.|집 앞에 나무가 한 그루 있어요.|There is a tree in front of the house.|unter dem Baum|나무 아래에|under the tree
+Blume|Die Blume riecht gut.|꽃 냄새가 좋아요.|The flower smells nice.|Blumen schenken|꽃을 선물하다|to give flowers
+Hund|Der Hund bellt laut.|개가 크게 짖어요.|The dog is barking loudly.|mit dem Hund spazieren gehen|개를 산책시키다|to walk the dog
+Katze|Die Katze schläft auf dem Sofa.|고양이가 소파에서 자요.|The cat is sleeping on the sofa.|eine schwarze Katze|검은 고양이|a black cat
+Kopf|Mein Kopf tut weh.|머리가 아파요.|My head hurts.|den Kopf schütteln|고개를 젓다|to shake one's head
+Auge|Sie hat braune Augen.|그녀는 갈색 눈을 가졌어요.|She has brown eyes.|die Augen zumachen|눈을 감다|to close one's eyes
+Ohr|Mein linkes Ohr tut weh.|왼쪽 귀가 아파요.|My left ear hurts.|ins Ohr sagen|귀에 대고 말하다|to whisper in someone's ear
+Nase|Meine Nase ist zu.|코가 막혔어요.|My nose is blocked.|sich die Nase putzen|코를 풀다|to blow one's nose
+Mund|Mach den Mund auf.|입을 벌려 봐.|Open your mouth.|mit vollem Mund|입에 음식을 가득 문 채|with one's mouth full
+Zahn|Der Zahn tut weh.|이가 아파요.|The tooth hurts.|die Zähne putzen|이를 닦다|to brush one's teeth
+Hand|Er gibt mir die Hand.|그가 나와 악수해요.|He shakes my hand.|die Hände waschen|손을 씻다|to wash one's hands
+Fuß|Mein Fuß ist kalt.|발이 시려요.|My foot is cold.|zu Fuß|걸어서|on foot
+Bein|Er hat sich das Bein gebrochen.|그는 다리가 부러졌어요.|He has broken his leg.|das linke Bein|왼쪽 다리|the left leg
+Bauch|Mein Bauch tut weh.|배가 아파요.|My stomach hurts.|auf dem Bauch liegen|엎드려 있다|to lie on one's stomach
+Hose|Die Hose ist zu lang.|바지가 너무 길어요.|The trousers are too long.|eine kurze Hose|반바지|shorts
+Hemd|Er trägt ein weißes Hemd.|그는 흰 셔츠를 입었어요.|He is wearing a white shirt.|ein Hemd bügeln|셔츠를 다리다|to iron a shirt
+Jacke|Zieh deine Jacke an.|재킷 입어.|Put your jacket on.|eine warme Jacke|따뜻한 재킷|a warm jacket
+Kleid|Das Kleid steht dir gut.|그 원피스 너한테 잘 어울려.|The dress suits you.|ein rotes Kleid|빨간 원피스|a red dress
+Schuh|Der Schuh ist mir zu klein.|신발이 저한테 너무 작아요.|The shoe is too small for me.|neue Schuhe|새 신발|new shoes
+Farbe|Welche Farbe magst du?|무슨 색 좋아해?|Which colour do you like?|in allen Farben|온갖 색으로|in all colours
+sein|Ich bin müde.|저는 피곤해요.|I am tired.|zu Hause sein|집에 있다|to be at home
+haben|Wir haben einen Hund.|우리는 개를 키워요.|We have a dog.|Hunger haben|배가 고프다|to be hungry
+werden|Sie will Ärztin werden.|그녀는 의사가 되고 싶어 해요.|She wants to become a doctor.|alt werden|늙다|to get old
+machen|Was machst du heute?|오늘 뭐 해?|What are you doing today?|Hausaufgaben machen|숙제를 하다|to do homework
+gehen|Ich gehe jetzt nach Hause.|이제 집에 가요.|I am going home now.|spazieren gehen|산책하다|to go for a walk
+kommen|Woher kommst du?|어디에서 왔어?|Where do you come from?|nach Hause kommen|집에 오다|to come home
+fahren|Er fährt nach Berlin.|그는 베를린에 가요.|He is going to Berlin.|langsam fahren|천천히 운전하다|to drive slowly
+essen|Wir essen um sieben.|우리는 7시에 먹어요.|We eat at seven.|zu Mittag essen|점심을 먹다|to have lunch
+trinken|Was möchtest du trinken?|뭐 마실래?|What would you like to drink?|Tee trinken|차를 마시다|to drink tea
+schlafen|Das Baby schläft schon.|아기는 벌써 자요.|The baby is already asleep.|gut schlafen|잘 자다|to sleep well
+wohnen|Wo wohnst du?|어디 살아?|Where do you live?|in Berlin wohnen|베를린에 살다|to live in Berlin
+arbeiten|Sie arbeitet in einer Bank.|그녀는 은행에서 일해요.|She works in a bank.|viel arbeiten|일을 많이 하다|to work a lot
+lernen|Ich lerne Deutsch.|저는 독일어를 배워요.|I am learning German.|für die Prüfung lernen|시험공부를 하다|to study for the exam
+sprechen|Sprechen Sie Englisch?|영어 하세요?|Do you speak English?|langsam sprechen|천천히 말하다|to speak slowly
+sagen|Was hat er gesagt?|그가 뭐라고 했어?|What did he say?|Danke sagen|고맙다고 하다|to say thank you
+fragen|Darf ich etwas fragen?|뭐 좀 물어봐도 돼요?|May I ask something?|nach dem Weg fragen|길을 묻다|to ask the way
+antworten|Er antwortet nicht.|그는 대답이 없어요.|He doesn't answer.|auf eine Frage antworten|질문에 대답하다|to answer a question
+lesen|Ich lese gern Romane.|저는 소설 읽는 걸 좋아해요.|I like reading novels.|laut lesen|소리 내어 읽다|to read aloud
+schreiben|Schreib mir eine Nachricht.|나한테 메시지 보내 줘.|Write me a message.|eine E-Mail schreiben|이메일을 쓰다|to write an email
+hören|Ich höre gern Musik.|음악 듣는 걸 좋아해요.|I like listening to music.|Radio hören|라디오를 듣다|to listen to the radio
+sehen|Ich sehe dich nicht.|네가 안 보여.|I can't see you.|gut sehen|잘 보이다, 눈이 좋다|to see well
+geben|Gib mir bitte den Schlüssel.|열쇠 좀 줘.|Please give me the key.|es gibt|~이 있다|there is, there are
+nehmen|Ich nehme den Bus.|버스를 탈게요.|I'll take the bus.|sich Zeit nehmen|시간을 내다|to take the time
+bringen|Der Kellner bringt die Rechnung.|종업원이 계산서를 가져와요.|The waiter brings the bill.|nach Hause bringen|집에 바래다주다|to take home
+holen|Ich hole schnell Brot.|빵을 얼른 사 올게요.|I'll quickly fetch some bread.|Hilfe holen|도움을 청해 오다|to get help
+finden|Ich finde das Buch gut.|저는 그 책이 좋다고 생각해요.|I think the book is good.|eine Lösung finden|해결책을 찾다|to find a solution
+suchen|Ich suche meine Brille.|안경을 찾고 있어요.|I am looking for my glasses.|Arbeit suchen|일자리를 구하다|to look for work
+kaufen|Wir kaufen ein neues Sofa.|우리는 새 소파를 사요.|We are buying a new sofa.|billig kaufen|싸게 사다|to buy cheaply
+bezahlen|Kann ich mit Karte bezahlen?|카드로 계산할 수 있나요?|Can I pay by card?|bar bezahlen|현금으로 내다|to pay in cash
+kosten|Was kostet das?|이거 얼마예요?|How much is that?|viel kosten|돈이 많이 들다|to cost a lot
+öffnen|Er öffnet das Fenster.|그가 창문을 열어요.|He opens the window.|die Tür öffnen|문을 열다|to open the door
+schließen|Die Geschäfte schließen um acht.|가게들은 8시에 닫아요.|The shops close at eight.|die Augen schließen|눈을 감다|to close one's eyes
+spielen|Die Kinder spielen draußen.|아이들이 밖에서 놀아요.|The children are playing outside.|Klavier spielen|피아노를 치다|to play the piano
+kochen|Mein Vater kocht gern.|아버지는 요리를 좋아해요.|My father likes cooking.|Suppe kochen|국을 끓이다|to make soup
+helfen|Kannst du mir helfen?|나 좀 도와줄래?|Can you help me?|beim Kochen helfen|요리를 돕다|to help with the cooking
+warten|Ich warte auf den Zug.|기차를 기다려요.|I am waiting for the train.|lange warten|오래 기다리다|to wait a long time
+brauchen|Ich brauche Hilfe.|도움이 필요해요.|I need help.|Zeit brauchen|시간이 걸리다|to need time
+mögen|Ich mag Hunde.|저는 개를 좋아해요.|I like dogs.|sehr mögen|아주 좋아하다|to like very much
+lieben|Ich liebe meine Familie.|저는 가족을 사랑해요.|I love my family.|das Leben lieben|삶을 사랑하다|to love life
+wissen|Ich weiß es nicht.|모르겠어요.|I don't know.|Bescheid wissen|사정을 알고 있다|to be in the know
+kennen|Kennst du diese Frau?|이 여자분 알아?|Do you know this woman?|die Stadt gut kennen|그 도시를 잘 알다|to know the city well
+denken|Ich denke oft an dich.|네 생각을 자주 해.|I often think of you.|an die Zukunft denken|미래를 생각하다|to think of the future
+glauben|Ich glaube, er kommt morgen.|그는 내일 올 것 같아요.|I think he is coming tomorrow.|an Gott glauben|신을 믿다|to believe in God
+verstehen|Das verstehe ich nicht.|그건 이해가 안 돼요.|I don't understand that.|falsch verstehen|오해하다|to misunderstand
+können|Ich kann gut schwimmen.|저는 수영을 잘해요.|I can swim well.|Deutsch können|독일어를 할 줄 알다|to know German
+müssen|Ich muss jetzt gehen.|이제 가야 해요.|I have to go now.|früh aufstehen müssen|일찍 일어나야 하다|to have to get up early
+wollen|Er will Pilot werden.|그는 조종사가 되려 해요.|He wants to become a pilot.|mitkommen wollen|같이 가고 싶어 하다|to want to come along
+dürfen|Darf ich hier rauchen?|여기서 담배 피워도 되나요?|May I smoke here?|nicht dürfen|해서는 안 되다|not to be allowed
+sollen|Was soll ich tun?|어떻게 해야 하지?|What should I do?|anrufen sollen|전화하라는 말을 듣다|to be supposed to call
+möchten|Ich möchte einen Kaffee.|커피 한 잔 주세요.|I would like a coffee.|gern möchten|꼭 하고 싶다|would very much like
+stehen|Das Glas steht auf dem Tisch.|유리잔이 탁자 위에 있어요.|The glass is on the table.|Schlange stehen|줄을 서다|to queue
+sitzen|Wir sitzen im Garten.|우리는 정원에 앉아 있어요.|We are sitting in the garden.|bequem sitzen|편히 앉다|to sit comfortably
+liegen|Das Handy liegt auf dem Bett.|휴대폰이 침대 위에 있어요.|The phone is on the bed.|im Bett liegen|침대에 누워 있다|to lie in bed
+laufen|Er läuft jeden Morgen.|그는 매일 아침 달려요.|He runs every morning.|schnell laufen|빨리 달리다|to run fast
+schwimmen|Im Sommer schwimmen wir im See.|여름에는 호수에서 수영해요.|In summer we swim in the lake.|schwimmen gehen|수영하러 가다|to go swimming
+tanzen|Sie tanzt sehr gern.|그녀는 춤추는 걸 아주 좋아해요.|She loves dancing.|tanzen gehen|춤추러 가다|to go dancing
+singen|Die Kinder singen ein Lied.|아이들이 노래를 불러요.|The children are singing a song.|im Chor singen|합창단에서 노래하다|to sing in a choir
+lachen|Alle lachen laut.|모두 크게 웃어요.|Everyone laughs loudly.|über einen Witz lachen|농담에 웃다|to laugh at a joke
+gut|Das Essen ist sehr gut.|음식이 아주 맛있어요.|The food is very good.|Alles Gute|행운을 빌어요|all the best
+schlecht|Mir ist schlecht.|속이 안 좋아요.|I feel sick.|schlechte Laune|나쁜 기분|a bad mood
+groß|Berlin ist eine große Stadt.|베를린은 큰 도시예요.|Berlin is a big city.|groß und klein|크고 작은|big and small
+klein|Wir haben eine kleine Küche.|우리 부엌은 작아요.|We have a small kitchen.|ein kleiner Hund|작은 개|a small dog
+neu|Ich habe ein neues Handy.|새 휴대폰이 생겼어요.|I have a new phone.|ganz neu|완전히 새로운|brand new
+alt|Wie alt bist du?|몇 살이야?|How old are you?|eine alte Kirche|오래된 교회|an old church
+jung|Meine Lehrerin ist noch jung.|우리 선생님(여)은 아직 젊어요.|My teacher is still young.|jung und alt|젊은이와 노인|young and old
+schön|Was für ein schöner Garten!|정원이 정말 예쁘네요!|What a beautiful garden!|schönes Wetter|좋은 날씨|nice weather
+heiß|Der Tee ist noch heiß.|차가 아직 뜨거워요.|The tea is still hot.|ein heißer Tag|더운 날|a hot day
+kalt|Mir ist kalt.|추워요.|I am cold.|kaltes Wasser|찬물|cold water
+warm|Heute ist es warm.|오늘은 따뜻해요.|It is warm today.|warm anziehen|따뜻하게 입다|to dress warmly
+teuer|Die Schuhe sind zu teuer.|신발이 너무 비싸요.|The shoes are too expensive.|ein teures Auto|비싼 차|an expensive car
+billig|Das Ticket war billig.|표는 쌌어요.|The ticket was cheap.|billig einkaufen|싸게 장을 보다|to shop cheaply
+schnell|Der Zug ist sehr schnell.|그 기차는 아주 빨라요.|The train is very fast.|so schnell wie möglich|가능한 한 빨리|as fast as possible
+langsam|Bitte sprechen Sie langsam.|천천히 말씀해 주세요.|Please speak slowly.|langsam gehen|천천히 걷다|to walk slowly
+lang|Der Film ist sehr lang.|영화가 아주 길어요.|The film is very long.|lange Haare|긴 머리|long hair
+kurz|Die Pause war kurz.|쉬는 시간이 짧았어요.|The break was short.|kurze Haare|짧은 머리|short hair
+leicht|Die Aufgabe ist leicht.|그 문제는 쉬워요.|The exercise is easy.|leicht wie eine Feder|깃털처럼 가벼운|light as a feather
+schwer|Deutsch ist nicht so schwer.|독일어는 그렇게 어렵지 않아요.|German isn't that hard.|ein schwerer Koffer|무거운 여행 가방|a heavy suitcase
+richtig|Deine Antwort ist richtig.|네 대답이 맞아.|Your answer is correct.|richtig schreiben|바르게 쓰다|to write correctly
+falsch|Die Nummer ist falsch.|번호가 틀려요.|The number is wrong.|falsch liegen|잘못 생각하다|to be mistaken
+müde|Nach der Arbeit bin ich müde.|일이 끝나면 피곤해요.|I am tired after work.|todmüde|녹초가 된|dead tired
+krank|Mein Kind ist krank.|우리 아이가 아파요.|My child is ill.|krank werden|병이 나다|to fall ill
+gesund|Obst ist gesund.|과일은 몸에 좋아요.|Fruit is healthy.|gesund bleiben|건강을 유지하다|to stay healthy
+glücklich|Sie ist sehr glücklich.|그녀는 아주 행복해요.|She is very happy.|glücklich sein|행복하다|to be happy
+traurig|Warum bist du so traurig?|왜 그렇게 슬퍼?|Why are you so sad?|ein trauriger Film|슬픈 영화|a sad film
+nett|Die Nachbarn sind nett.|이웃들이 친절해요.|The neighbours are nice.|Das ist nett von dir|친절하기도 해라|that's kind of you
+ruhig|Unsere Straße ist ruhig.|우리 길은 조용해요.|Our street is quiet.|ruhig bleiben|침착하게 있다|to stay calm
+laut|Die Musik ist zu laut.|음악 소리가 너무 커요.|The music is too loud.|laut sprechen|크게 말하다|to speak loudly
+voll|Der Bus ist schon voll.|버스는 벌써 만원이에요.|The bus is already full.|voll von Menschen|사람으로 가득한|full of people
+leer|Die Flasche ist leer.|병이 비었어요.|The bottle is empty.|ein leeres Zimmer|빈방|an empty room
+offen|Die Tür ist offen.|문이 열려 있어요.|The door is open.|offen bleiben|열린 채로 있다|to stay open
+fertig|Ich bin gleich fertig.|곧 끝나요.|I'll be ready in a moment.|mit der Arbeit fertig|일을 끝낸|finished with work
+frei|Morgen habe ich frei.|내일은 쉬는 날이에요.|I have tomorrow off.|freie Zeit|여가|free time
+heute|Heute bleibe ich zu Hause.|오늘은 집에 있어요.|Today I'm staying at home.|heute Abend|오늘 저녁|this evening
+morgen|Morgen fahre ich nach Hamburg.|내일 함부르크에 가요.|Tomorrow I'm going to Hamburg.|bis morgen|내일 봐|see you tomorrow
+gestern|Gestern war ich im Kino.|어제 영화관에 갔어요.|Yesterday I was at the cinema.|gestern Abend|어제저녁|last night
+jetzt|Ich habe jetzt Pause.|지금 쉬는 시간이에요.|I have a break now.|jetzt gleich|지금 당장|right now
+immer|Er kommt immer zu spät.|그는 항상 늦어요.|He is always late.|immer wieder|자꾸만|again and again
+oft|Wir gehen oft spazieren.|우리는 자주 산책해요.|We often go for walks.|wie oft|얼마나 자주|how often
+manchmal|Manchmal koche ich koreanisch.|가끔 한식을 해요.|Sometimes I cook Korean food.|manchmal auch|때로는 ~도|sometimes also
+nie|Ich rauche nie.|저는 담배를 절대 안 피워요.|I never smoke.|noch nie|한 번도 ~한 적 없이|never yet
+hier|Hier ist mein Ausweis.|여기 제 신분증이 있어요.|Here is my ID.|hier und da|여기저기|here and there
+dort|Dort steht mein Auto.|저기 제 차가 있어요.|My car is over there.|von dort|거기에서|from there
+links|Gehen Sie hier links.|여기서 왼쪽으로 가세요.|Turn left here.|links abbiegen|좌회전하다|to turn left
+rechts|Die Post ist rechts.|우체국은 오른쪽에 있어요.|The post office is on the right.|rechts abbiegen|우회전하다|to turn right
+geradeaus|Fahren Sie immer geradeaus.|계속 직진하세요.|Keep going straight ahead.|immer geradeaus|계속 곧장|straight on
+gern|Ich trinke gern Tee.|저는 차 마시는 걸 좋아해요.|I like drinking tea.|sehr gern|기꺼이|with pleasure
+sehr|Das ist sehr interessant.|그거 아주 흥미롭네요.|That is very interesting.|sehr viel|아주 많이|very much
+viel|Er liest viel.|그는 책을 많이 읽어요.|He reads a lot.|viel Glück|행운을 빌어|good luck
+wenig|Ich habe wenig Geld.|저는 돈이 별로 없어요.|I have little money.|ein wenig|조금|a little
+auch|Ich komme auch mit.|나도 같이 갈게.|I'm coming too.|ich auch|나도|me too
+noch|Er ist noch nicht da.|그는 아직 안 왔어요.|He is not here yet.|noch einmal|한 번 더|once more
+schon|Ich habe schon gegessen.|벌써 먹었어요.|I have already eaten.|schon wieder|또, 벌써 다시|yet again
+bitte|Einen Kaffee, bitte.|커피 한 잔 주세요.|A coffee, please.|Wie bitte?|네? 뭐라고요?|Pardon?
+danke|Danke für deine Hilfe.|도와줘서 고마워.|Thanks for your help.|danke schön|정말 고마워요|thank you very much
+hallo|Hallo, wie geht's?|안녕, 잘 지내?|Hi, how are you?|Hallo sagen|인사하다|to say hello
+tschüss|Tschüss, bis morgen!|안녕, 내일 봐!|Bye, see you tomorrow!|Tschüss sagen|작별 인사를 하다|to say goodbye
+Entschuldigung|Entschuldigung, wo ist der Bahnhof?|실례지만 기차역이 어디예요?|Excuse me, where is the station?|um Entschuldigung bitten|사과하다|to apologise
+Frage|Ich habe eine Frage.|질문이 하나 있어요.|I have a question.|eine Frage stellen|질문하다|to ask a question
+Antwort|Die Antwort ist einfach.|대답은 간단해요.|The answer is simple.|eine Antwort geben|대답하다|to give an answer
+Wort|Was bedeutet dieses Wort?|이 단어는 무슨 뜻이에요?|What does this word mean?|ein neues Wort|새 단어|a new word
+Sprache|Deutsch ist eine schöne Sprache.|독일어는 아름다운 언어예요.|German is a beautiful language.|eine Fremdsprache lernen|외국어를 배우다|to learn a foreign language

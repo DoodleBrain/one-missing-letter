@@ -1,0 +1,267 @@
+# word|article|ko|en   sections: #W words, #P phrases, #S sentences, then level
+# AI-written, not yet reviewed by a native speaker
+#W A1
+Wasser|das|물|water
+Brot|das|빵|bread
+Milch|die|우유|milk
+Kaffee|der|커피|coffee
+Tee|der|차|tea
+Saft|der|주스|juice
+Bier|das|맥주|beer
+Wein|der|포도주|wine
+Fleisch|das|고기|meat
+Fisch|der|생선, 물고기|fish
+Ei|das|달걀|egg
+Käse|der|치즈|cheese
+Butter|die|버터|butter
+Reis|der|쌀, 밥|rice
+Kartoffel|die|감자|potato
+Gemüse|das|채소|vegetables
+Obst|das|과일|fruit
+Apfel|der|사과|apple
+Banane|die|바나나|banana
+Suppe|die|수프, 국|soup
+Salz|das|소금|salt
+Zucker|der|설탕|sugar
+Kuchen|der|케이크|cake
+Frühstück|das|아침 식사|breakfast
+Mittagessen|das|점심 식사|lunch
+Abendessen|das|저녁 식사|dinner
+Familie|die|가족|family
+Mutter|die|어머니|mother
+Vater|der|아버지|father
+Eltern|die|부모님|parents
+Kind|das|아이|child
+Sohn|der|아들|son
+Tochter|die|딸|daughter
+Bruder|der|형제(오빠, 남동생)|brother
+Schwester|die|자매(언니, 여동생)|sister
+Großmutter|die|할머니|grandmother
+Großvater|der|할아버지|grandfather
+Mann|der|남자, 남편|man, husband
+Frau|die|여자, 아내|woman, wife
+Junge|der|소년|boy
+Mädchen|das|소녀|girl
+Freund|der|친구(남), 남자친구|friend, boyfriend
+Freundin|die|친구(여), 여자친구|friend, girlfriend
+Name|der|이름|name
+Lehrer|der|선생님|teacher
+Arzt|der|의사|doctor
+Haus|das|집(건물)|house
+Wohnung|die|아파트, 집|flat
+Zimmer|das|방|room
+Küche|die|부엌|kitchen
+Bad|das|욕실, 목욕|bathroom, bath
+Toilette|die|화장실|toilet
+Tür|die|문|door
+Fenster|das|창문|window
+Tisch|der|탁자, 식탁|table
+Stuhl|der|의자|chair
+Bett|das|침대|bed
+Schrank|der|장, 옷장|cupboard, wardrobe
+Lampe|die|등, 램프|lamp
+Garten|der|정원|garden
+Schlüssel|der|열쇠|key
+Buch|das|책|book
+Zeitung|die|신문|newspaper
+Brief|der|편지|letter
+Handy|das|휴대폰|mobile phone
+Computer|der|컴퓨터|computer
+Tasche|die|가방, 주머니|bag, pocket
+Geld|das|돈|money
+Uhr|die|시계, ~시|clock, o'clock
+Zeit|die|시간|time
+Stunde|die|한 시간, 수업 시간|hour, lesson
+Minute|die|분|minute
+Tag|der|날, 하루|day
+Woche|die|주|week
+Monat|der|달, 월|month
+Jahr|das|해, 년|year
+Vormittag|der|오전|late morning
+Abend|der|저녁|evening
+Nacht|die|밤|night
+Montag|der|월요일|Monday
+Wochenende|das|주말|weekend
+Sonntag|der|일요일|Sunday
+Sommer|der|여름|summer
+Winter|der|겨울|winter
+Wetter|das|날씨|weather
+Sonne|die|해, 태양|sun
+Regen|der|비|rain
+Schnee|der|눈|snow
+Stadt|die|도시|city
+Dorf|das|마을|village
+Straße|die|거리, 길|street
+Platz|der|광장, 자리|square, seat
+Schule|die|학교|school
+Arbeit|die|일, 직장|work, job
+Büro|das|사무실|office
+Geschäft|das|가게|shop
+Supermarkt|der|슈퍼마켓|supermarket
+Markt|der|시장|market
+Bäckerei|die|빵집|bakery
+Restaurant|das|식당|restaurant
+Café|das|카페|café
+Hotel|das|호텔|hotel
+Bank|die|은행, 벤치|bank, bench
+Post|die|우체국, 우편|post office, mail
+Apotheke|die|약국|pharmacy
+Krankenhaus|das|병원|hospital
+Kino|das|영화관|cinema
+Park|der|공원|park
+Bahnhof|der|기차역|railway station
+Flughafen|der|공항|airport
+Zug|der|기차|train
+Bus|der|버스|bus
+Auto|das|자동차|car
+Fahrrad|das|자전거|bicycle
+Flugzeug|das|비행기|plane
+Fahrkarte|die|승차권|ticket
+Haltestelle|die|정류장|stop
+Reise|die|여행|trip
+Urlaub|der|휴가|holiday
+Koffer|der|여행 가방|suitcase
+Land|das|나라, 시골|country, countryside
+Meer|das|바다|sea
+Berg|der|산|mountain
+Baum|der|나무|tree
+Blume|die|꽃|flower
+Hund|der|개|dog
+Katze|die|고양이|cat
+Kopf|der|머리|head
+Auge|das|눈(신체)|eye
+Ohr|das|귀|ear
+Nase|die|코|nose
+Mund|der|입|mouth
+Zahn|der|이, 치아|tooth
+Hand|die|손|hand
+Fuß|der|발|foot
+Bein|das|다리(신체)|leg
+Bauch|der|배(신체)|belly, stomach
+Hose|die|바지|trousers
+Hemd|das|셔츠|shirt
+Jacke|die|재킷|jacket
+Kleid|das|원피스|dress
+Schuh|der|신발|shoe
+Farbe|die|색|colour
+sein||~이다, 있다|to be
+haben||가지다|to have
+werden||되다|to become
+machen||하다, 만들다|to do, to make
+gehen||가다(걸어서)|to go
+kommen||오다|to come
+fahren||(타고) 가다, 운전하다|to go, to drive
+essen||먹다|to eat
+trinken||마시다|to drink
+schlafen||자다|to sleep
+wohnen||살다, 거주하다|to live, reside
+arbeiten||일하다|to work
+lernen||배우다, 공부하다|to learn
+sprechen||말하다|to speak
+sagen||말하다(~라고 하다)|to say
+fragen||묻다|to ask
+antworten||대답하다|to answer
+lesen||읽다|to read
+schreiben||쓰다|to write
+hören||듣다|to hear, to listen
+sehen||보다|to see
+geben||주다|to give
+nehmen||가져가다, (교통편을) 타다|to take
+bringen||가져다주다|to bring
+holen||가져오다, 사 오다|to fetch
+finden||찾다, ~라고 생각하다|to find
+suchen||찾다(찾는 중)|to look for
+kaufen||사다|to buy
+bezahlen||지불하다|to pay
+kosten||(값이) ~이다|to cost
+öffnen||열다|to open
+schließen||닫다|to close
+spielen||놀다, (운동·악기를) 하다|to play
+kochen||요리하다|to cook
+helfen||돕다|to help
+warten||기다리다|to wait
+brauchen||필요하다|to need
+mögen||좋아하다|to like
+lieben||사랑하다|to love
+wissen||(사실을) 알다|to know (a fact)
+kennen||(사람·장소를) 알다|to know, be acquainted
+denken||생각하다|to think
+glauben||믿다, ~인 것 같다|to believe, think
+verstehen||이해하다|to understand
+können||할 수 있다|can
+müssen||해야 한다|must, have to
+wollen||원하다, ~하려 하다|to want
+dürfen||해도 된다|may, be allowed
+sollen||~해야 한다(권유·지시)|should, be supposed to
+möchten||~하고 싶다(공손)|would like
+stehen||서 있다|to stand
+sitzen||앉아 있다|to sit
+liegen||누워 있다, 놓여 있다|to lie
+laufen||달리다, 걷다|to run, walk
+schwimmen||수영하다|to swim
+tanzen||춤추다|to dance
+singen||노래하다|to sing
+lachen||웃다|to laugh
+gut||좋은, 잘|good, well
+schlecht||나쁜|bad
+groß||큰|big, tall
+klein||작은|small
+neu||새로운|new
+alt||오래된, 늙은|old
+jung||젊은|young
+schön||아름다운, 좋은|beautiful, nice
+heiß||뜨거운, 더운|hot
+kalt||차가운, 추운|cold
+warm||따뜻한|warm
+teuer||비싼|expensive
+billig||싼|cheap
+schnell||빠른, 빨리|fast
+langsam||느린, 천천히|slow
+lang||긴|long
+kurz||짧은|short
+leicht||쉬운, 가벼운|easy, light
+schwer||무거운, 어려운|heavy, difficult
+richtig||맞는, 올바른|right, correct
+falsch||틀린|wrong
+müde||피곤한|tired
+krank||아픈|ill
+gesund||건강한|healthy
+glücklich||행복한|happy
+traurig||슬픈|sad
+nett||친절한, 상냥한|nice, kind
+ruhig||조용한|quiet, calm
+laut||시끄러운, 큰 소리의|loud
+voll||가득 찬|full
+leer||빈|empty
+offen||열린|open
+fertig||준비된, 끝난|ready, finished
+frei||비어 있는, 자유로운|free
+heute||오늘|today
+morgen||내일|tomorrow
+gestern||어제|yesterday
+jetzt||지금|now
+immer||항상|always
+oft||자주|often
+manchmal||가끔|sometimes
+nie||결코 ~않다|never
+hier||여기|here
+dort||거기, 저기|there
+links||왼쪽에|left
+rechts||오른쪽에|right
+geradeaus||곧장|straight ahead
+gern||즐겨, 기꺼이|gladly, like to
+sehr||아주|very
+viel||많은, 많이|much, a lot
+wenig||적은, 조금|little, few
+auch||~도|also
+noch||아직, 더|still, another
+schon||벌써, 이미|already
+bitte||제발, 부탁해요, 천만에요|please, you're welcome
+danke||고마워요|thank you
+hallo||안녕(만날 때)|hello
+tschüss||안녕(헤어질 때)|bye
+Entschuldigung|die|실례합니다, 사과|excuse me, apology
+Frage|die|질문|question
+Antwort|die|대답|answer
+Wort|das|단어, 말|word
+Sprache|die|언어|language
