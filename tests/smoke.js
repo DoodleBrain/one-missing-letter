@@ -144,4 +144,20 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     ok=(has?r.y==='설명 & 메모'&&r.ex===(m==='p'?'Ejemplo <uno>.':''):!r.ex&&!r.y)&&r.wide<=360&&!errs.length;why=JSON.stringify({r,errs})}
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL','lingua '+m+' example and grammar note '+(has?'shown':'hidden without data'),ok?'':why);if(!ok)fail++}
+  // lingua study log: an old entry is listed and kept, an item can be searched and solved again, the record moves to an empty device
+  {let ok=false,why='';
+  try{const open=async()=>{const p=await (await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));await p.route(/gc\.zgo\.at|fonts\./,r=>r.abort());
+      await p.goto('file://'+path.join(root,'spanish-for-korean/index.html'));return {p,errs}};
+    const read=p=>p.evaluate(()=>JSON.parse(localStorage.getItem('oml-es-ko')));
+    const a=await open();await a.p.evaluate(()=>localStorage.setItem('oml-es-ko',JSON.stringify({mode:'w',lv:'A1',rep:1,log:{'un vaso de agua':{last:1000,box:2,due:2000}}})));await a.p.reload();
+    await a.p.click('#logh');await a.p.fill('#q','물 한');const found=await a.p.$$eval('#rows button',x=>x.length);
+    await a.p.click('#rows button');await solve(a.p,'oml-es-ko');await a.p.click('#again');const again=(await read(a.p)).cur;
+    const e=(await read(a.p)).log['un vaso de agua'];
+    await a.p.click('#mvh');await a.p.click('#mvc');const code=await a.p.inputValue('#mvt');
+    const n=await open();await n.p.click('#mvh');await n.p.fill('#mvt',code);await n.p.click('#mvi');await n.p.reload();const got=(await read(n.p)).log;
+    await n.p.click('#mvh');await n.p.fill('#mvt',code.replace('es-ko','el-ko'));await n.p.click('#mvi');const refused=(await n.p.textContent('#mvm')).includes('아니거나');
+    const wide=await n.p.evaluate(()=>document.documentElement.scrollWidth);
+    ok=found===1&&again.mode==='p'&&!again.fin&&e.n===4&&e.ok===4&&['last','box','due','n','ok'].every(f=>got['un vaso de agua'][f]===e[f])&&refused&&wide<=360&&!a.errs.length&&!n.errs.length;why=JSON.stringify({found,again:again.mode,e,got,refused,wide,errs:[a.errs,n.errs]})}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','lingua study log, redo, record moves',ok?'':why);if(!ok)fail++}
   await b.close();process.exit(fail?1:0)})();

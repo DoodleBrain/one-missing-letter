@@ -21,9 +21,17 @@ LANG = {
     'es': dict(tts='es-ES', pools=['aeiou', 'áéíóú', 'bcdfghjlmnprstvz'], groups=['bv', 'cszqk', 'gjh', 'lyr', 'nñm', 'dtpb', 'eiaou', 'éíáóú']),
     'el': dict(tts='el-GR', pools=['αεηιουω', 'άέήίόύώ', 'βγδζθκλμνπρστφχ'], groups=['ηιυε', 'οω', 'αε', 'ήίύέ', 'όώ', 'άέ', 'δθτ', 'βφπ', 'γχκ', 'λρ', 'μν', 'σςζξψ']),
 }
-KO = dict(tabs=dict(w='단어', p='구문', s='문장', g='문법', r='발음'), rep='반복', more='이어서 배우기', ex='예문', why='문법 설명',  next='다음 {n}초', nextTap='넘김 수동', learned='{l} 학습: {k} / {t}',
+KO = dict(tabs=dict(w='단어', p='구문', s='문장', g='문법', r='발음'), rep='반복', more='이어서 배우기', ex='예문', why='문법 설명', redo='↻ 다시 풀기',
+          log='공부 기록', q='검색', none='아직 기록이 없어요.', nomatch='찾는 것이 없어요.', logHint='누르면 다시 풀 수 있어요.', sorts=['최근 공부순', '가나다(글자)순', '많이 틀린 순'], right='정답 {ok}/{n}',
+          mv=dict(h='공부 기록 옮기기 · 백업', from_='지금 기기에서 (보내는 쪽)', to='새 기기에서 (받는 쪽)', c='① 내보내기 (복사)', v='② 붙여넣기', i='③ 적용', ph='기록이 여기에 보여요',
+                  ok='복사했어요 ({n}개). 새 기기에서 ②, ③을 누르세요.', sel='칸의 글자를 모두 선택해서 복사하세요 ({n}개).', pasted='붙여넣었어요. ③ 적용을 누르세요.', hold='칸을 길게 눌러 "붙여넣기"를 한 뒤 ③ 적용을 누르세요.',
+                  got='적용했어요: {n}개', bad='이 게임의 기록이 아니거나 일부가 잘렸어요. ①부터 다시 해 주세요.'),  next='다음 {n}초', nextTap='넘김 수동', learned='{l} 학습: {k} / {t}',
           intro='빠진 글자를 골라요. 다 풀면 뜻과 발음이 나와요.', start='시작', ok='정답', was='정답은 {c}', score='{a} / {b} 정답', listen='듣기', nextWord='다음')
-EN = dict(tabs=dict(w='Words', p='Phrases', s='Sentences', g='Grammar'), rep='Rep', more='Learn it with', ex='Example', why='Grammar note',  next='Next {n}s', nextTap='Next: tap', learned='Learned in {l}: {k} / {t}',
+EN = dict(tabs=dict(w='Words', p='Phrases', s='Sentences', g='Grammar'), rep='Rep', more='Learn it with', ex='Example', why='Grammar note', redo='↻ Again',
+          log='Study log', q='Search', none='Nothing studied yet.', nomatch='No match.', logHint='Tap an item to solve it again.', sorts=['Last studied', 'A to Z', 'Most missed'], right='{ok}/{n} right',
+          mv=dict(h='Move or back up your record', from_='On this device (sending)', to='On the new device (receiving)', c='1. Export (copy)', v='2. Paste', i='3. Apply', ph='Your record appears here',
+                  ok='Copied ({n}). On the new device press 2 and 3.', sel='Select all the text in the box and copy it ({n}).', pasted='Pasted. Now press 3, Apply.', hold='Press and hold the box, choose "Paste", then press 3, Apply.',
+                  got='Applied: {n}', bad='This is not a record of this game, or part of it is missing. Start again from 1.'),  next='Next {n}s', nextTap='Next: tap', learned='Learned in {l}: {k} / {t}',
           intro='Pick the missing letter. Meaning and reading appear at the end.', start='Start', ok='Correct', was='It was {c}', score='{a} / {b} correct', listen='Listen', nextWord='Next')
 NOTE_KO = '단어·뜻·문법 설명은 AI가 썼고 원어민 검수를 받지 않았어요. 한글 발음은 규칙으로 자동 생성한 근사치예요.'
 PAGES = [
