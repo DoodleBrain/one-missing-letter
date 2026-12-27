@@ -16,6 +16,7 @@ What you can learn (depends on the language you speak)
 
 • Words come back for review on later days
 • Polish mock test
+• Number practice: numbers, time, dates and money
 • No sign-up, no ads. Study records stay on your device
 • Word lists, meanings and pronunciation guides have not been reviewed by native speakers yet. Levels are rough estimates.
 
