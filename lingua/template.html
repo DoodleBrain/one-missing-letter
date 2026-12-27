@@ -71,7 +71,7 @@ function pick(){
   let from=all.filter(w=>!S.log[w.k]&&w.k!==S.last);if(!from.length)from=all.filter(w=>w.k!==S.last);if(!from.length)from=all;
   const old=SRS.choose(Object.values(D[S.mode]).flat().filter(w=>w.k!==S.last),w=>S.log[w.k]);
   const w=old&&(all.every(w=>S.log[w.k])||Math.random()<.5)?old:from[Math.floor(Math.random()*from.length)];S.last=w.k;
-  cur={w,mode:S.mode,holes:holesFor(w.k),round:0,ok:0,picked:null};S.cur=cur;save();render();
+  cur={w,mode:S.mode,holes:holesFor(w.k),round:0,ok:0,picked:null,pass:0,tot:0};S.cur=cur;save();render();
 }
 function textHTML(hole,state){
   const many=cur.mode!=='w',solved=new Set(many?cur.holes.slice(0,cur.round):[]);
@@ -91,19 +91,20 @@ function render(){
   $('gram').hidden=S.mode!=='g';$('pron').hidden=!rm;for(const id of ['setb','stage','foot','bar'])$(id).hidden=gm;
   if(gm){op.hidden=true;return}
   $('lvls').innerHTML=LVS.map(l=>`<option value="${l}"${l===S.lv?' selected':''}>${l}</option>`).join('');
-  $('rep').textContent=L.rep+' ×'+S.rep;$('rep').hidden=S.mode!=='w';$('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;
+  $('rep').textContent=L.rep+' ×'+S.rep;$('rep').hidden=false;$('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;
   const all=pool(),kn=all.filter(w=>S.log[w.k]).length;
   $('learned').innerHTML=L.learned.replace('{l}',S.lv).replace('{k}',`<b>${kn}</b>`).replace('{t}',all.length);$('prog').style.width=(all.length?kn/all.length*100:0)+'%';
   if(!cur||cur.mode!==S.mode){op.hidden=true;st.innerHTML=`<p class="hint">${L.intro}</p><button class="go" id="b">${L.start}</button>`;$('b').onclick=pick;return}
   const w=cur.w;
   if(cur.fin){
     op.hidden=true;
-    st.innerHTML=`${cur.mode==='w'?`<div class="it big">${full(w)}</div>`:textHTML(-1)}<p class="rom">${w.i?`<span lang="el-fonipa">/${w.i}/</span><br><small>${w.h}</small>`:w.h}</p><p class="mean">${w.m}</p>${more(w)}<p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',cur.holes.length)} · ${SRS.when(S.log[w.k])}</p><div class="row"><button class="ghost" id="sp">${L.listen}</button><button class="go" id="b">${L.nextWord}</button></div>`;
+    st.innerHTML=`${cur.mode==='w'?`<div class="it big">${full(w)}</div>`:textHTML(-1)}<p class="rom">${w.i?`<span lang="el-fonipa">/${w.i}/</span><br><small>${w.h}</small>`:w.h}</p><p class="mean">${w.m}</p>${more(w)}<p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',(cur.tot||0)+cur.holes.length)} · ${SRS.when(S.log[w.k])}</p><div class="row"><button class="ghost" id="sp">${L.listen}</button><button class="go" id="b">${L.nextWord}</button></div>`;
     $('sp').onclick=()=>{clearTimeout(autoT);speak(full(w))};$('b').onclick=pick;
     st.querySelectorAll('.more button').forEach((x,k)=>x.onclick=()=>{clearTimeout(autoT);speak(w.x[k][1])});return;
   }
   const hole=cur.holes[cur.round],c=[...w.k][hole],state=cur.picked==null?'q':(cur.picked===c?'ok':'no');
-  st.innerHTML=`${textHTML(hole,state)}<p class="hint">${SRS.isDue(S.log[w.k])?SRS.tag()+' · ':''}${state==='q'?`${cur.round+1} / ${cur.holes.length}`:state==='ok'?L.ok:L.was.replace('{c}',c)}</p>`;
+  const dots=cur.mode!=='w'&&S.rep>1?`<div class="round">${Array.from({length:S.rep},(_,i)=>`<b class="${i<=(cur.pass||0)?'on':''}"></b>`).join('')}</div>`:'';
+  st.innerHTML=`${dots}${textHTML(hole,state)}<p class="hint">${SRS.isDue(S.log[w.k])?SRS.tag()+' · ':''}${state==='q'?`${cur.round+1} / ${cur.holes.length}`:state==='ok'?L.ok:L.was.replace('{c}',c)}</p>`;
   op.hidden=false;
   if(state==='q'){if(cur.optsFor!==cur.round){cur.opts=options(c);cur.optsFor=cur.round}op.innerHTML=cur.opts.map(x=>`<button data-c="${x}">${x}</button>`).join('')}
   else op.querySelectorAll('button').forEach(b=>b.disabled=true);
@@ -114,7 +115,7 @@ $('opts').addEventListener('click',e=>{
   if(right)cur.ok++;
   render();
   const last=cur.round+1>=cur.holes.length;
-  setTimeout(()=>{if(cur!==me)return;cur.round++;cur.picked=null;if(cur.round>=cur.holes.length){cur.fin=1;S.log[cur.w.k]={last:Date.now(),...SRS.next(S.log[cur.w.k],cur.ok===cur.holes.length)};if(S.adv)autoT=setTimeout(pick,S.adv*1000)}save();render()},last?1000:right?500:1000);
+  setTimeout(()=>{if(cur!==me)return;cur.round++;cur.picked=null;if(cur.mode!=='w'&&cur.round>=cur.holes.length&&(cur.pass||0)+1<S.rep){cur.tot=(cur.tot||0)+cur.holes.length;cur.pass=(cur.pass||0)+1;cur.holes=holesFor(cur.w.k);cur.round=0;cur.optsFor=null}else if(cur.round>=cur.holes.length){cur.fin=1;S.log[cur.w.k]={last:Date.now(),...SRS.next(S.log[cur.w.k],cur.ok===(cur.tot||0)+cur.holes.length)};if(S.adv)autoT=setTimeout(pick,S.adv*1000)}save();render()},last?1000:right?500:1000);
 });
 $('modes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;clearTimeout(autoT);S.mode=b.dataset.m;S.cur=cur=null;save();render()});
 $('lvls').addEventListener('change',e=>{S.lv=e.target.value;S.cur=cur=null;clearTimeout(autoT);save();render()});

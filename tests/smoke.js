@@ -117,4 +117,13 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     ok=!bad.length&&!!before&&before===after&&!errs.length;why=JSON.stringify({bad:bad.slice(0,2),kept:before===after,errs})}
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL','numbers '+l,ok?'':why);if(!ok)fail++}
+  for(const [dir,key] of [['spanish-for-korean','oml-es-ko'],['greek-for-korean','oml-el-ko']])for(const m of ['p','s']){const p=await (await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));await p.route(/gc\.zgo\.at|fonts\./,r=>r.abort());
+  let ok=false,why='';
+  try{await p.goto('file://'+path.join(root,dir,'index.html'));await p.click('[data-m="'+m+'"]');await p.click('#b');
+    const get=()=>p.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);let S=await get();const word=S.cur.w.k,first=S.cur.holes.length;let n=0;
+    while(!S.cur.fin&&n<200){const c=[...S.cur.w.k][S.cur.holes[S.cur.round]];const at=S.cur.pass+':'+S.cur.round;await p.click('#opts button[data-c="'+c+'"]');n++;
+      await p.waitForFunction(([k,at])=>{const x=JSON.parse(localStorage.getItem(k)).cur;return x.fin||x.pass+':'+x.round!==at},[key,at]);S=await get()}
+    ok=S.rep===3&&n===first*3&&S.cur.pass===2&&!!S.log[word]&&!errs.length;why=JSON.stringify({rep:S.rep,n,first,pass:S.cur.pass,errs})}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL',dir+' '+m+' asked 3 times',ok?'':why);if(!ok)fail++}
   await b.close();process.exit(fail?1:0)})();
