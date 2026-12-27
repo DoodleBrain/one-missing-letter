@@ -44,6 +44,21 @@ def notes(lang, ui, data):
                 out[sec, r[0]] = n
     return out
 
+def quiz(lang, ui):
+    """grammar questions by level: [topic, sentence with ___, answer, wrong, wrong, wrong, meaning, note]"""
+    ko = ui == 'ko'
+    out, seen = {}, set()
+    for r in rows(f'{lang}_gq.tsv', 11):
+        level, topic, s, opts = r[0], r[1], r[2], r[3:7]
+        if not re.fullmatch(r'[ABC][12]', level) or s.count('___') != 1 or len(set(opts)) != 4 or (s, opts[0]) in seen:
+            print('warning:', f'{lang}_gq.tsv', 'skipped question:', '|'.join(r[:4]))
+            continue
+        seen.add((s, opts[0]))
+        if not ko and re.search('[가-힣]', topic):
+            topic = ''  # a topic name written only in Korean is not shown on the English page
+        out.setdefault(level, []).append([topic, s, *opts, r[7 if ko else 8], r[9 if ko else 10]])
+    return {k: out[k] for k in sorted(out)}
+
 def extras(lang, ui, data):
     """data: {sec: {level: rows}}; returns {(sec, key): [[label, text, meaning], ...]}"""
     ko = ui == 'ko'

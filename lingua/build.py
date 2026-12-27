@@ -7,7 +7,7 @@ from hangul import hangul
 from ipa import ipa
 import grammar
 from pron import pron
-from extra import extras, notes
+from extra import extras, notes, quiz
 root = d.parent
 BASE = 'https://doodlebrain.github.io/one-missing-letter/'
 STYLE = re.search(r'<style>.*?</style>', (root / 'korean/template.html').read_text(), re.S).group(0)
@@ -23,12 +23,18 @@ LANG = {
 }
 KO = dict(tabs=dict(w='단어', p='구문', s='문장', g='문법', r='발음'), rep='반복', more='이어서 배우기', ex='예문', why='문법 설명', redo='↻ 다시 풀기',
           log='공부 기록', q='검색', none='아직 기록이 없어요.', nomatch='찾는 것이 없어요.', logHint='누르면 다시 풀 수 있어요.', sorts=['최근 공부순', '가나다(글자)순', '많이 틀린 순'], right='정답 {ok}/{n}',
+          gp=dict(views=['✎ 연습', '📖 설명', '🎲 복습'], all='전체 항목', ask='알맞은 말은?', done='푼 문제', tip='💡 뜻 보기', good='맞았어요!', bad='아쉬워요. 세 문제 뒤에 다시 나와요.', next='다음',
+                  test='복습 테스트', none='아직 배운 문제가 없어요. 연습을 먼저 풀어 보세요.', about='배운 {n}개 중에서 {m}문제가 랜덤으로 나와요. 틀렸던 것과 복습할 때가 된 것이 더 자주 나와요. 정답은 끝나면 보여 줘요.',
+                  toq='연습하러 가기', start='시작', see='결과 보기', result='결과', again='틀린 것만 다시', fresh='새 테스트', yours='내가 고른 답'),
           mv=dict(h='공부 기록 옮기기 · 백업', from_='지금 기기에서 (보내는 쪽)', to='새 기기에서 (받는 쪽)', c='① 내보내기 (복사)', v='② 붙여넣기', i='③ 적용', ph='기록이 여기에 보여요',
                   ok='복사했어요 ({n}개). 새 기기에서 ②, ③을 누르세요.', sel='칸의 글자를 모두 선택해서 복사하세요 ({n}개).', pasted='붙여넣었어요. ③ 적용을 누르세요.', hold='칸을 길게 눌러 "붙여넣기"를 한 뒤 ③ 적용을 누르세요.',
                   got='적용했어요: {n}개', bad='이 게임의 기록이 아니거나 일부가 잘렸어요. ①부터 다시 해 주세요.'),  next='다음 {n}초', nextTap='넘김 수동', learned='{l} 학습: {k} / {t}',
           intro='빠진 글자를 골라요. 다 풀면 뜻과 발음이 나와요.', start='시작', ok='정답', was='정답은 {c}', score='{a} / {b} 정답', listen='듣기', nextWord='다음')
 EN = dict(tabs=dict(w='Words', p='Phrases', s='Sentences', g='Grammar'), rep='Rep', more='Learn it with', ex='Example', why='Grammar note', redo='↻ Again',
           log='Study log', q='Search', none='Nothing studied yet.', nomatch='No match.', logHint='Tap an item to solve it again.', sorts=['Last studied', 'A to Z', 'Most missed'], right='{ok}/{n} right',
+          gp=dict(views=['✎ Practice', '📖 Explain', '🎲 Review'], all='All topics', ask='Which fits?', done='Done', tip='💡 Show the meaning', good='Correct!', bad='Not quite. It comes back after three others.', next='Next',
+                  test='Review test', none='Nothing learned yet. Try some practice first.', about='{m} random questions out of the {n} you have learned. Missed and due ones come up more often. Answers are shown at the end.',
+                  toq='Go to practice', start='Start', see='See the result', result='Result', again='Missed ones again', fresh='New test', yours='Your answer'),
           mv=dict(h='Move or back up your record', from_='On this device (sending)', to='On the new device (receiving)', c='1. Export (copy)', v='2. Paste', i='3. Apply', ph='Your record appears here',
                   ok='Copied ({n}). On the new device press 2 and 3.', sel='Select all the text in the box and copy it ({n}).', pasted='Pasted. Now press 3, Apply.', hold='Press and hold the box, choose "Paste", then press 3, Apply.',
                   got='Applied: {n}', bad='This is not a record of this game, or part of it is missing. Start again from 1.'),  next='Next {n}s', nextTap='Next: tap', learned='Learned in {l}: {k} / {t}',
@@ -71,7 +77,8 @@ for P in PAGES:
            'NOTE': NOTE_KO if ui == 'ko' else 'Words, meanings and grammar notes were written by AI and have not been reviewed by a native speaker.',
            'LINKS': links, 'SITE': P['site'], 'GRAM': getattr(grammar, lang)(ui == 'ko'), 'PRON': pron() if lang == 'el' else '',
            'L': json.dumps(dict(site=P['site'], **(KO if ui == 'ko' else EN), **LANG[lang]), ensure_ascii=False),
-           'DATA': json.dumps(data, ensure_ascii=False, separators=(',', ':'))}
+           'DATA': json.dumps(data, ensure_ascii=False, separators=(',', ':')),
+           'QUIZ': json.dumps(quiz(lang, ui), ensure_ascii=False, separators=(',', ':'))}
     out = tpl.replace('/*STYLE*/', STYLE)
     for k, v in rep.items():
         out = out.replace(f'/*{k}*/', v)

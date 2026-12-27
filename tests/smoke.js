@@ -127,7 +127,7 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL',dir+' '+m+' asked 3 times',ok?'':why);if(!ok)fail++}
   // features fed by optional data files: serve a built page with some data put in, so they are testable before the files exist
-  const withData=async(dir,change,lsKey)=>{const fs=require('fs'),html=fs.readFileSync(path.join(root,dir,'index.html'),'utf8').replace(/^const D=(.*);$/m,(_,j)=>{const D=JSON.parse(j);change(D);return 'const D='+JSON.stringify(D)+';'});
+  const withData=async(dir,change,quiz)=>{const fs=require('fs'),html=fs.readFileSync(path.join(root,dir,'index.html'),'utf8').replace(/^const D=(.*);$/m,(_,j)=>{const D=JSON.parse(j);change(D);return 'const D='+JSON.stringify(D)+';'}).replace(/^const G=(.*);$/m,(m,j)=>quiz?'const G='+JSON.stringify(quiz)+';':m);
     const p=await (await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
     await p.route('**/*',r=>{const u=new URL(r.request().url());if(u.host!=='oml.test')return r.abort();
       if(u.pathname==='/'+dir+'/')return r.fulfill({contentType:'text/html; charset=utf-8',body:html});
@@ -160,4 +160,22 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     ok=found===1&&again.mode==='p'&&!again.fin&&e.n===4&&e.ok===4&&['last','box','due','n','ok'].every(f=>got['un vaso de agua'][f]===e[f])&&refused&&wide<=360&&!a.errs.length&&!n.errs.length;why=JSON.stringify({found,again:again.mode,e,got,refused,wide,errs:[a.errs,n.errs]})}
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL','lingua study log, redo, record moves',ok?'':why);if(!ok)fail++}
+  // grammar practice and review test; without questions the tab shows only the explanation
+  for(const n of [6,0]){let ok=false,why='';
+  try{const quiz={};if(n)quiz.A1=Array.from({length:n},(_,i)=>['ser','Yo ___ '+i+' <x>.','soy','eres','es','son','뜻 '+i,'설명 '+i]);
+    const {p,errs}=await withData('spanish-for-english',()=>{},n?quiz:{});await p.click('[data-m="g"]');
+    const tabs=await p.$$eval('[data-g="view"]',a=>a.length),shown=await p.isVisible('#gx');
+    if(n){
+      for(let i=0;i<3;i++){await p.click('.go4 [data-v="soy"]');await p.click('#gnext')}
+      await p.click('[data-g="view"][data-v="t"]');await p.click('[data-g="tnew"]');let asked=0;
+      while(await p.$('.go4')){asked++;await p.click('.go4 [data-v="eres"]');await p.click('#gnext')}
+      const rows=await p.$$eval('.tres',a=>a.length),log=await p.evaluate(()=>JSON.parse(localStorage.getItem('oml-es-en')).glog);
+      await p.click('#mvh');await p.click('#mvc');const code=await p.inputValue('#mvt');
+      await p.evaluate(()=>localStorage.clear());await p.reload();await p.click('#mvh');await p.fill('#mvt',code);await p.click('#mvi');
+      const back=await p.evaluate(()=>JSON.parse(localStorage.getItem('oml-es-en')).glog);
+      const wide=await p.evaluate(()=>document.documentElement.scrollWidth),keys=Object.keys(log);
+      ok=tabs===3&&!shown&&keys.length===3&&asked===3&&rows===3&&keys.every(k=>back[k]?.n===log[k].n&&back[k].due===log[k].due)&&wide<=360&&!errs.length;why=JSON.stringify({tabs,shown,asked,rows,keys:keys.length,wide,errs})}
+    else{ok=tabs===0&&shown&&!errs.length;why=JSON.stringify({tabs,shown,errs})}}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','lingua grammar '+(n?'practice and review test':'hidden without questions'),ok?'':why);if(!ok)fail++}
   await b.close();process.exit(fail?1:0)})();

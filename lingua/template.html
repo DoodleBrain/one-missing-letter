@@ -16,7 +16,7 @@
 /*STYLE*/
 <style>.tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;margin:4px 0}.tabs button{min-height:36px;border:0;border-radius:10px;background:var(--soft);color:inherit;font:600 14px system-ui,sans-serif}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .it.sent{flex-wrap:wrap;gap:.2em .4em;display:flex;justify-content:center}.it .wd{display:inline-flex}.it.sent{font-weight:600}.it.sent b{min-width:0}.it.sent .wd{gap:0}.it.sent b.blank,.it.sent b.later{min-width:.6em}.it b.later{border-bottom:3px dashed currentColor;opacity:.35;min-width:.6em;margin:0 1px}
-.more{width:100%;text-align:left;margin:6px 0}.more h3{font-size:14px;margin:4px 0;opacity:.7}.more button{display:block;width:100%;text-align:left;background:var(--soft);color:inherit;border:0;border-radius:10px;padding:6px 10px;margin:4px 0;font:15px/1.4 system-ui,sans-serif}.more small{display:block;font-size:11px;opacity:.65}.more b{display:block}.rec{margin:8px 0;text-align:left}.rec summary{cursor:pointer;font-weight:600;padding:8px 0}.recf{display:grid;grid-template-columns:1fr auto;gap:6px}.rec input,.rec select,.rec textarea{box-sizing:border-box;width:100%;font:16px system-ui,sans-serif;padding:8px;border-radius:10px;border:1px solid #8886;background:var(--bg);color:inherit}.rec textarea{margin-top:6px}.rec .row{margin:4px 0}.more p{background:var(--soft);border-radius:10px;padding:8px 10px;margin:4px 0;font:15px/1.5 system-ui,sans-serif}
+.more{width:100%;text-align:left;margin:6px 0}.more h3{font-size:14px;margin:4px 0;opacity:.7}.more button{display:block;width:100%;text-align:left;background:var(--soft);color:inherit;border:0;border-radius:10px;padding:6px 10px;margin:4px 0;font:15px/1.4 system-ui,sans-serif}.more small{display:block;font-size:11px;opacity:.65}.more b{display:block}.prac{display:flex;flex-direction:column;gap:8px;text-align:center}.pq{display:flex;justify-content:space-between;gap:8px;font-size:14px;opacity:.85;margin:0}.ptop{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.ptop .tabs{flex:1}.ptop select,.gsel{font:16px system-ui,sans-serif;padding:6px;border-radius:10px;border:1px solid #8886;background:var(--bg);color:inherit;max-width:100%}.gs{font:700 23px/1.5 system-ui,sans-serif;margin:4px 0;overflow-wrap:anywhere}.gs .gap{display:inline-block;min-width:2.4em;border:3px dashed var(--acc);border-radius:9px;line-height:1.2;color:var(--acc)}.gs .ok{color:var(--ok)}.gm{font-size:17px;margin:4px 0}.go4{display:grid;grid-template-columns:1fr 1fr;gap:8px}.go4 button{background:var(--soft);color:inherit;border:2px solid transparent;border-radius:12px;font:700 18px system-ui,sans-serif;min-height:56px;padding:6px;overflow-wrap:anywhere}.go4 [aria-pressed=true]{border-color:var(--ink)}.go4 button.ok{background:var(--ok);color:var(--bg)}.go4 button.no{background:var(--acc);color:#fff}.prac .go:disabled{opacity:.35}.tres{border-bottom:1px solid #8884;padding:6px 0}.tres .gs{font-size:18px}.rec{margin:8px 0;text-align:left}.rec summary{cursor:pointer;font-weight:600;padding:8px 0}.recf{display:grid;grid-template-columns:1fr auto;gap:6px}.rec input,.rec select,.rec textarea{box-sizing:border-box;width:100%;font:16px system-ui,sans-serif;padding:8px;border-radius:10px;border:1px solid #8886;background:var(--bg);color:inherit}.rec textarea{margin-top:6px}.rec .row{margin:4px 0}.more p{background:var(--soft);border-radius:10px;padding:8px 10px;margin:4px 0;font:15px/1.5 system-ui,sans-serif}
 #gram,#pron{text-align:left;font-size:15px}#gram h2,#pron h2{font-size:18px;margin:14px 0 6px}#gram table,#pron table{width:100%;border-collapse:collapse;font-size:14px}#gram td,#gram th,#pron td,#pron th{padding:4px 3px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);text-align:left}#gram[hidden],#pron[hidden],.tabs[hidden],#setb[hidden],#stage[hidden],#foot[hidden],#bar[hidden]{display:none}</style>
 </head>
 <body>
@@ -29,7 +29,7 @@
   <div class="opts" id="opts" hidden></div>
   <div class="foot" id="foot"><div id="learned"></div></div>
   <div class="bar" id="bar"><i id="prog" style="width:0"></i></div>
-  <section id="gram" hidden>/*GRAM*/</section>
+  <section id="gram" hidden><div id="gq"></div><div id="gx">/*GRAM*/</div></section>
   <section id="pron" hidden>/*PRON*/</section>
   </div>
   <details class="rec" id="logd"><summary id="logh"></summary><div class="recf"><input type="search" id="q"><select id="sort"></select></div><p class="note" id="logn"></p><div class="more" id="rows"></div></details>
@@ -43,6 +43,7 @@
 {
 const L=/*L*/;
 const D=/*DATA*/;
+const G=/*QUIZ*/;
 const KEY='oml-'+L.site,ADV=[0,1,1.5,2,3,5];
 const $=id=>document.getElementById(id);
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -51,6 +52,60 @@ try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
 const LVS=Object.keys(D.w);if(!D.w[S.lv])S.lv=LVS[0];
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 let cur=S.cur,autoT=null;
+// grammar: practice and review test from the quiz data; hidden while there is none
+const GL=Object.keys(G),gid=q=>'g:'+q[1]+'|'+q[2],GQS=GL.flatMap(l=>G[l]);
+if(!S.glog)S.glog={};
+let gq=null,gt=null,gn=0,gMiss=[];
+const gLv=()=>G[S.glv]?S.glv:G[S.lv]?S.lv:GL[0];
+const gTopics=()=>[...new Set(G[gLv()].map(q=>q[0]).filter(Boolean))];
+const gPool=()=>G[gLv()].filter(q=>!gTopics().includes(S.gk)||q[0]===S.gk);
+function recG(q,ok){
+  const id=gid(q),old=S.glog[id],now=Date.now();
+  if(!ok)gMiss.push({q,at:gn+4});
+  S.glog[id]={l:GL.find(l=>G[l].includes(q)),n:(old?.n||0)+1,ok:(old?.ok||0)+(ok?1:0),first:old?.first||now,last:now,...SRS.next(old||null,ok,now)};
+}
+const askG=q=>{gq={q,o:shuf(q.slice(2,6)),pick:null,tip:false}};
+function pickG(){
+  const pool=gPool(),e=q=>S.glog[gid(q)];gn++;
+  const m=gMiss.findIndex(x=>gn>=x.at&&pool.includes(x.q)); // a missed one comes back after three others
+  if(m>=0){askG(gMiss.splice(m,1)[0].q);return}
+  const rest=pool.filter(q=>q!==gq?.q),fresh=rest.filter(q=>!e(q)),old=rest.filter(e),any=a=>a[Math.floor(Math.random()*a.length)];
+  askG(fresh.length&&!(old.length>=3&&Math.random()<.4)?any(fresh):SRS.choose(old,e)||any(old)||pool[0]);
+}
+const gKnown=()=>GQS.filter(q=>S.glog[gid(q)]);
+function newTest(from){
+  const now=Date.now(),wt=q=>{const e=S.glog[gid(q)];return e?1+3*(1-e.ok/e.n)+(e.due<=now?2:0):2};
+  const qs=(from||gKnown()).map(q=>[Math.random()**(1/wt(q)),q]).sort((a,b)=>b[0]-a[0]).slice(0,10).map(([,q])=>({q,o:shuf(q.slice(2,6)),pick:null}));
+  gt=qs.length?{qs,i:0}:null;
+}
+const gline=(q,mid)=>esc(q[1]).replace('___',()=>mid);
+const gfull=q=>q[1].replace('___',()=>q[2]);
+const opt=(o,attr,cls)=>`<button type="button" data-g="${attr}" data-v="${esc(o)}" lang="${L.tts}" ${cls}>${esc(o)}</button>`;
+function pracHTML(){
+  const T=L.gp,lv=gLv(),topics=gTopics(),pool=gPool();
+  if(!gq||!pool.includes(gq.q))pickG();
+  const q=gq.q,done=gq.pick!=null,right=gq.pick===q[2];
+  const top=topics.length>1?`<select class="gsel" data-gk aria-label="${T.all}"><option value="">${T.all}</option>${topics.map(x=>`<option${x===S.gk?' selected':''}>${esc(x)}</option>`).join('')}</select>`:'';
+  return `<article class="prac">${top}<p class="note pq"><span>${T.ask}${done&&q[0]?' · '+esc(q[0]):''}</span><span>${T.done} <b>${pool.filter(x=>S.glog[gid(x)]).length}</b>/${pool.length}</span></p><p class="gs" lang="${L.tts}">${gline(q,done?`<b class="ok">${esc(q[2])}</b>`:'<b class="gap">?</b>')}</p>
+${done||gq.tip?`<p class="gm">${esc(q[6])}</p>`:`<button type="button" class="ghost" data-g="tip">${T.tip}</button>`}
+<div class="go4">${gq.o.map(o=>opt(o,'pick',done?`disabled class="${o===q[2]?'ok':o===gq.pick?'no':''}"`:'')).join('')}</div>
+${done?`<p class="note" role="status">${right?T.good:T.bad}</p><p class="gm">${esc(q[7])}</p><div class="row"><button type="button" class="ghost" data-say="${esc(gfull(q))}">${L.listen}</button><button type="button" class="ghost" data-g="redo">${L.redo}</button><button type="button" class="go" data-g="next" id="gnext">${T.next}</button></div>`:''}</article>`;
+}
+function testHTML(){
+  const T=L.gp,n=gKnown().length;
+  if(!gt)return `<article class="prac"><h3>${T.test}</h3><p>${n?T.about.replace('{n}',n).replace('{m}',Math.min(10,n)):T.none}</p><div class="row">${n?`<button type="button" class="go" data-g="tnew">${T.start}</button>`:`<button type="button" class="go" data-g="view" data-v="q">${T.toq}</button>`}</div></article>`;
+  const x=gt.qs[gt.i],N=gt.qs.length;
+  if(x)return `<article class="prac"><p class="note pq"><span>${T.ask}</span><span><b>${gt.i+1}</b>/${N}</span></p><p class="gs" lang="${L.tts}">${gline(x.q,'<b class="gap">?</b>')}</p>
+<div class="go4">${x.o.map(o=>opt(o,'tpick',`aria-pressed="${o===x.pick}"`)).join('')}</div><div class="row"><button type="button" class="go" data-g="tnext" id="gnext"${x.pick==null?' disabled':''}>${gt.i+1<N?T.next:T.see}</button></div></article>`;
+  const bad=gt.qs.filter(x=>x.pick!==x.q[2]);
+  return `<article class="prac"><h3 role="status">${T.result} ${N-bad.length} / ${N}</h3><div class="row">${bad.length?`<button type="button" class="ghost" data-g="tbad">${T.again}</button>`:''}<button type="button" class="go" data-g="tnew">${T.fresh}</button></div></article>`+
+    [...bad,...gt.qs.filter(x=>!bad.includes(x))].map(x=>{const q=x.q,ok=x.pick===q[2];return `<article class="tres"><p class="gs" lang="${L.tts}">${ok?'✓':'✗'} ${gline(q,`<b class="ok">${esc(q[2])}</b>`)}</p><p class="gm">${esc(q[6])}</p>${ok?'':`<p class="note">${T.yours}: <s lang="${L.tts}">${esc(x.pick)}</s></p><p>${esc(q[7])}</p>`}<button type="button" class="ghost" data-say="${esc(gfull(q))}">${L.listen}</button></article>`}).join('');
+}
+function renderGram(){
+  const has=GL.length>0,v=has?S.gv||'q':'x';
+  $('gx').hidden=v!=='x';
+  $('gq').innerHTML=has?`<div class="ptop">${v==='q'?`<select data-glv aria-label="Level">${GL.map(l=>`<option${l===gLv()?' selected':''}>${l}</option>`).join('')}</select>`:''}<nav class="tabs">${['q','x','t'].map((k,i)=>`<button type="button" data-g="view" data-v="${k}" aria-pressed="${k===v}">${L.gp.views[i]}</button>`).join('')}</nav></div>`+(v==='q'?pracHTML():v==='t'?testHTML():''):'';
+}
 if(cur){cur.picked=null;if(cur.round>=cur.holes.length&&!cur.fin)cur=null}
 const pool=()=>D[S.mode][S.lv]||[];
 const full=w=>w.a?w.a+' '+w.k:w.k;
@@ -109,16 +164,17 @@ function renderLog(){
 }
 function redo(k){const {sec,lv,w}=AT[k];S.mode=sec;S.lv=lv;start(w);document.querySelector('.play').scrollIntoView()}
 // moving the record to another device. Same entries, nothing added; pasted text is not trusted.
-const exportRecord=()=>'OML1:'+JSON.stringify({site:L.site,lv:S.lv,rep:S.rep,log:S.log});
+const exportRecord=()=>'OML1:'+JSON.stringify({site:L.site,lv:S.lv,rep:S.rep,log:S.log,glog:S.glog});
 function importRecord(text){
   const d=JSON.parse(text.trim().replace(/^OML1:/,''));
   if(!d||d.site!==L.site||!d.log||typeof d.log!=='object')throw 0;
   let n=0;
-  for(const [k,v] of Object.entries(d.log)){
-    if(!v||typeof v!=='object'||k==='__proto__')continue;
-    const x={};for(const f of ['last','box','due','n','ok'])if(Number.isFinite(v[f]))x[f]=v[f];
-    const old=Object.hasOwn(S.log,k)?S.log[k]:null;
-    if(!old||(x.last||0)>(old.last||0)){S.log[k]=x;n++}
+  for(const [src,dst,gram] of [[d.log,S.log],[d.glog||{},S.glog,true]])for(const [k,v] of Object.entries(src)){
+    if(!v||typeof v!=='object'||k==='__proto__'||(gram&&!k.startsWith('g:')))continue;
+    const x={};for(const f of ['last','box','due','n','ok','first'])if(Number.isFinite(v[f]))x[f]=v[f];
+    if(gram&&/^[ABC][12]$/.test(v.l))x.l=v.l;
+    const old=Object.hasOwn(dst,k)?dst[k]:null;
+    if(!old||(x.last||0)>(old.last||0)){dst[k]=x;n++}
   }
   if(LVS.includes(d.lv))S.lv=d.lv;
   if([1,2,3].includes(d.rep))S.rep=d.rep;
@@ -126,7 +182,7 @@ function importRecord(text){
 }
 {const M=L.mv;for(const [id,k] of [['mvh','h'],['mvh1','from_'],['mvh2','to'],['mvc','c'],['mvv','v'],['mvi','i']])$(id).textContent=M[k];
   const say=(k,n)=>{$('mvm').textContent=M[k].replace('{n}',n)},box=$('mvt');box.placeholder=M.ph;
-  $('mvc').onclick=async()=>{const n=Object.keys(S.log).length;box.value=exportRecord();box.focus();box.select();
+  $('mvc').onclick=async()=>{const n=Object.keys(S.log).length+Object.keys(S.glog).length;box.value=exportRecord();box.focus();box.select();
     try{await navigator.clipboard.writeText(box.value);say('ok',n)}catch{say('sel',n)}};
   $('mvv').onclick=async()=>{try{const t=await navigator.clipboard.readText();if(!t.trim().startsWith('OML1:')){say('bad',0);return}box.value=t;say('pasted',0)}catch{box.value='';box.focus();say('hold',0)}};
   $('mvi').onclick=()=>{try{const n=importRecord(box.value);box.value='';clearTimeout(autoT);S.cur=cur=null;save();render();say('got',n)}catch{say('bad',0)}}}
@@ -138,6 +194,7 @@ function render(){
   const op=$('opts'),st=$('stage'),pr=!!$('pron').innerHTML.trim(),rm=pr&&S.mode==='r',gm=S.mode==='g'||rm;
   $('modes').innerHTML=(pr?['w','p','s','g','r']:['w','p','s','g']).map(m=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${L.tabs[m]}</button>`).join('');
   $('gram').hidden=S.mode!=='g';$('pron').hidden=!rm;for(const id of ['setb','stage','foot','bar'])$(id).hidden=gm;
+  if(S.mode==='g')renderGram();
   if(gm){op.hidden=true;return}
   $('lvls').innerHTML=LVS.map(l=>`<option value="${l}"${l===S.lv?' selected':''}>${l}</option>`).join('');
   $('rep').textContent=L.rep+' ×'+S.rep;$('rep').hidden=false;$('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;
@@ -158,6 +215,25 @@ function render(){
   if(state==='q'){if(cur.optsFor!==cur.round){cur.opts=options(c);cur.optsFor=cur.round}op.innerHTML=cur.opts.map(x=>`<button data-c="${x}">${x}</button>`).join('')}
   else op.querySelectorAll('button').forEach(b=>b.disabled=true);
 }
+$('gram').addEventListener('click',e=>{
+  const say=e.target.closest('[data-say]');if(say){speak(say.dataset.say);return}
+  const b=e.target.closest('[data-g]');if(!b)return;
+  const a=b.dataset.g,v=b.dataset.v;
+  if(a==='view')S.gv=v;
+  else if(a==='pick'){if(gq.pick!=null)return;gq.pick=v;recG(gq.q,v===gq.q[2])}
+  else if(a==='tip')gq.tip=true;
+  else if(a==='redo')askG(gq.q);
+  else if(a==='next')pickG();
+  else if(a==='tnew')newTest();
+  else if(a==='tbad')newTest(gt.qs.filter(x=>x.pick!==x.q[2]).map(x=>x.q));
+  else if(a==='tpick')gt.qs[gt.i].pick=v;
+  else if(a==='tnext'){const x=gt.qs[gt.i];if(x.pick==null)return;recG(x.q,x.pick===x.q[2]);gt.i++}
+  save();render();
+});
+$('gram').addEventListener('change',e=>{
+  if(e.target.matches('[data-glv]')){S.glv=e.target.value;S.gk=''}else if(e.target.matches('[data-gk]'))S.gk=e.target.value;else return;
+  gq=null;save();render();
+});
 $('opts').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||!cur||cur.picked!=null||cur.fin)return;
   cur.picked=b.dataset.c;const right=cur.picked===[...cur.w.k][cur.holes[cur.round]],me=cur;
