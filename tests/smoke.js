@@ -126,6 +126,21 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     ok=S.rep===3&&n===first*3&&S.cur.pass===2&&!!S.log[word]&&!errs.length;why=JSON.stringify({rep:S.rep,n,first,pass:S.cur.pass,errs})}
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL',dir+' '+m+' asked 3 times',ok?'':why);if(!ok)fail++}
+  {const p=await (await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));await p.route(/gc\.zgo\.at|fonts\./,r=>r.abort());
+  let ok=false,why='';
+  try{const bad=[];for(const l of ['es','pl','it','el','de','ko']){
+      for(const t of ['abc','num','word','talk']){await p.goto('file://'+path.join(root,'start/index.html')+'?l='+l+'&ui=ko&t='+t);const txt=await p.textContent('#view');
+        if(/undefined|NaN/.test(txt)||await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth))bad.push([l,t]);
+        if(t==='word'){const n=await p.$$eval('.li.w',a=>a.length),ex=await p.$$eval('.ex',a=>a.length);if(n!==47||(['es','pl'].includes(l)&&ex!==94))bad.push([l,t,n,ex])}}
+      await p.goto('file://'+path.join(root,'start/index.html')+'?l='+l+'&ui=ko&t=quiz');
+      const kinds=await p.$$eval('#kinds button',a=>a.length);
+      for(let k=0;k<kinds;k++){await p.click('#kinds button >> nth='+k);for(let i=0;i<6;i++){const o=await p.$$eval('#opts button',a=>a.map(x=>x.textContent));await p.click('#opts button >> nth=0');
+        const good=await p.$$eval('#opts .good',a=>a.length),y=await p.$eval('#next',x=>x.getBoundingClientRect().bottom);if(o.length!==4||new Set(o).size!==4||good!==1||y>640)bad.push([l,k,o,good,y]);await p.click('#next')}}}
+    await p.goto('file://'+path.join(root,'spanish-for-korean/index.html'));await p.waitForSelector('#lvls option[value="A0"]',{state:'attached'});const [r1,r2]=await p.evaluate(()=>['num-b','a0-b'].map(i=>{const r=document.getElementById(i).getBoundingClientRect();return [r.left,r.right]}));if(r2[0]<r1[1])bad.push(['buttons overlap',r1,r2]);const own=errs.length;await p.selectOption('#lvls','A0');await p.waitForURL(/start\//);errs.length=own;
+    const went=p.url().includes('l=es');
+    ok=!bad.length&&went&&!errs.length;why=JSON.stringify({bad:bad.slice(0,3),went,errs})}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','A0 first steps',ok?'':why);if(!ok)fail++}
   // features fed by optional data files: serve a built page with some data put in, so they are testable before the files exist
   const withData=async(dir,change,quiz)=>{const fs=require('fs'),html=fs.readFileSync(path.join(root,dir,'index.html'),'utf8').replace(/^const D=(.*);$/m,(_,j)=>{const D=JSON.parse(j);change(D);return 'const D='+JSON.stringify(D)+';'}).replace(/^const G=(.*);$/m,(m,j)=>quiz?'const G='+JSON.stringify(quiz)+';':m);
     const p=await (await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));

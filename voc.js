@@ -12,6 +12,7 @@ const site=(document.currentScript&&document.currentScript.dataset.site)||'unkno
 // link from each language game to the numbers practice for its target language
 const NUMS={'en-ko':'ko','ru-ko':'ko','pl-ko':'ko','fr-ko':'ko','pl-ko-en':'pl','it-en':'it','it-ko':'it','it-pl':'it','es-en':'es','es-ko':'es','el-ko':'el'}[site];
 const numURL=NUMS&&new URL('numbers/',document.currentScript.src).href+'?l='+NUMS+(['es-ko','el-ko','it-ko'].includes(site)?'&ui=ko':'');
+const START=NUMS&&new URL('start/',document.currentScript.src).href+'?l='+NUMS+(['es-ko','el-ko','it-ko'].includes(site)?'&ui=ko':['en-ko','ru-ko','pl-ko','fr-ko','it-en','it-pl','es-en'].includes(site)?'&ui=en':'');
 // touch targets of at least 48px on every page; the game card shrinks a little so the choices stay on the first screen
 const base=document.createElement('style');
 base.textContent=`button,select{min-height:48px!important}#home{display:flex!important;align-items:center;min-height:48px}#stage{min-height:min(46vh,460px)!important}.play #stage{min-height:0!important}.play{min-height:calc(100svh - 70px)!important}`;
@@ -91,7 +92,15 @@ $('#voc-f').addEventListener('submit',async e=>{
 const n=numURL&&document.createElement('a');
 if(n){n.id='num-b';n.href=numURL;n.textContent='123';n.setAttribute('aria-label',L('숫자 공부','Numbers practice'));
   n.style.cssText='position:absolute;left:96px;top:6px;z-index:5;min-width:52px;min-height:48px;display:flex;align-items:center;justify-content:center;border:2px solid #8886;border-radius:999px;color:inherit;text-decoration:none;font:700 14px system-ui,sans-serif';document.body.appendChild(n)}
-return()=>{st.remove();b.remove();d.remove();if(n)n.remove()};
+// A0 (alphabet, first words): a button, and the first entry of the level list
+const a0=START&&document.createElement('a');
+if(a0){a0.id='a0-b';a0.href=START;a0.textContent='A0';a0.setAttribute('aria-label',L('첫걸음: 알파벳과 기본어','First steps: letters and basic words'));
+  a0.style.cssText=n.style.cssText;a0.style.left='156px';document.body.appendChild(a0)}
+const sel=START&&document.getElementById('lvls'),addA0=()=>{if(sel&&!sel.querySelector('[value="A0"]'))sel.insertBefore(new Option('A0','A0'),sel.firstChild)};
+const goA0=e=>{if(e.target===sel&&sel.value==='A0'){e.stopImmediatePropagation();location.href=START}};
+const mo=sel&&new MutationObserver(addA0);
+if(sel){addA0();mo.observe(sel,{childList:true});document.addEventListener('change',goA0,true)}
+return()=>{st.remove();b.remove();d.remove();if(n)n.remove();if(a0)a0.remove();if(mo){mo.disconnect();document.removeEventListener('change',goA0,true)}};
 };
 let off=mount();
 addEventListener('oml-ui',()=>{off();off=mount()});
