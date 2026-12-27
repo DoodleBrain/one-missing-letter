@@ -1,0 +1,53 @@
+# level|grammar point|sentence with ___|answer|wrong|wrong|wrong|ko meaning|en meaning|ko note|en note
+A1|sein|Ich ___ aus Korea.|bin|bist|ist|sind|저는 한국에서 왔어요.|I am from Korea.|ich에는 bin.|ich takes bin.
+A1|sein|Du ___ sehr nett.|bist|bin|ist|seid|너는 아주 친절해.|You are very kind.|du에는 bist.|du takes bist.
+A1|sein|Das Wetter ___ heute schön.|ist|bin|seid|sind|오늘 날씨가 좋아요.|The weather is nice today.|3인칭 단수는 ist.|Third person singular: ist.
+A1|sein|Wo ___ ihr jetzt?|seid|sind|bist|ist|너희 지금 어디 있어?|Where are you now?|ihr(너희)에는 seid.|ihr takes seid.
+A1|haben|Er ___ zwei Kinder.|hat|habt|habe|haben|그는 아이가 둘이에요.|He has two children.|er/sie/es에는 hat.|er/sie/es take hat.
+A1|haben|___ du heute Zeit?|Hast|Hat|Habe|Habt|오늘 시간 있어?|Do you have time today?|du에는 hast.|du takes hast.
+A1|현재 인칭 변화|Wir ___ in Seoul.|wohnen|wohnt|wohne|wohnst|우리는 서울에 살아요.|We live in Seoul.|wir는 원형과 같은 -en.|wir takes -en.
+A1|현재 인칭 변화|Sie (she) ___ in einer Bank.|arbeitet|arbeite|arbeitest|arbeiten|그녀는 은행에서 일해요.|She works in a bank.|어간이 -t면 e를 넣어 arbeitet.|Stems ending in -t insert e: arbeitet.
+A1|모음 변화 동사|Er ___ gern Fisch.|isst|esst|esse|essen|그는 생선을 좋아해요.|He likes eating fish.|essen: du/er isst.|essen: du/er isst.
+A1|모음 변화 동사|___ du auch Deutsch?|Sprichst|Sprechst|Spricht|Sprecht|너도 독일어 해?|Do you speak German too?|sprechen: du sprichst.|sprechen: du sprichst.
+A1|모음 변화 동사|Der Bus ___ zum Bahnhof.|fährt|fahrt|fahre|fährst|그 버스는 기차역에 가요.|The bus goes to the station.|fahren: er fährt(움라우트).|fahren: er fährt (umlaut).
+A1|모음 변화 동사|Das Kind ___ ein Buch.|liest|lest|lese|lesen|아이가 책을 읽어요.|The child is reading a book.|lesen: er/es liest.|lesen: er/es liest.
+A1|정관사(성)|___ Tisch ist neu.|Der|Die|Das|Den|그 탁자는 새 거예요.|The table is new.|Tisch는 남성, 주어는 der.|Tisch is masculine; subject takes der.
+A1|정관사(성)|___ Lampe ist kaputt.|Die|Der|Das|Den|그 등은 고장 났어요.|The lamp is broken.|Lampe는 여성 die.|Lampe is feminine: die.
+A1|정관사(성)|___ Mädchen lacht.|Das|Die|Der|Den|여자아이가 웃어요.|The girl is laughing.|-chen 명사는 중성 das.|Nouns in -chen are neuter.
+A1|4격|Ich sehe ___ Hund.|den|der|dem|des|그 개가 보여요.|I see the dog.|목적어는 4격: 남성 den.|Direct object: masculine den.
+A1|4격|Er kauft ___ Apfel.|einen|ein|eine|einem|그는 사과 하나를 사요.|He buys an apple.|남성 4격 einen.|Masculine accusative: einen.
+A1|4격|Wir haben ___ Wohnung in Berlin.|eine|ein|einen|einem|우리는 베를린에 집이 있어요.|We have a flat in Berlin.|여성 4격 eine.|Feminine accusative: eine.
+A1|4격|Sie braucht ___ Auto.|ein|einen|eine|einem|그녀는 차가 필요해요.|She needs a car.|중성 4격 ein.|Neuter accusative: ein.
+A1|부정 kein/nicht|Ich habe ___ Geld.|kein|nicht|keine|keinen|저는 돈이 없어요.|I have no money.|관사 없는 명사 부정은 kein(중성).|Nouns without article are negated with kein.
+A1|부정 kein/nicht|Er hat ___ Schwester.|keine|kein|nicht|keinen|그는 여자 형제가 없어요.|He has no sister.|여성 명사 앞 keine.|keine before a feminine noun.
+A1|부정 kein/nicht|Heute arbeite ich ___.|nicht|kein|keine|nein|오늘은 일하지 않아요.|I'm not working today.|동사 부정은 nicht.|Verbs are negated with nicht.
+A1|부정 kein/nicht|Wir haben ___ Hund.|keinen|kein|keine|nicht|우리는 개가 없어요.|We don't have a dog.|남성 4격 keinen.|Masculine accusative: keinen.
+A1|소유 대명사|Das ist ___ Mutter.|meine|mein|meinen|meinem|이분은 우리 어머니예요.|This is my mother.|여성 1격 meine.|Feminine nominative: meine.
+A1|소유 대명사|Ich besuche ___ Bruder.|meinen|mein|meine|meinem|형(남동생)을 만나러 가요.|I visit my brother.|남성 4격 meinen.|Masculine accusative: meinen.
+A1|소유 대명사|Anna sucht ___ Schlüssel.|ihren|sein|ihre|ihrem|안나는 (자기) 열쇠를 찾아요.|Anna is looking for her key.|여자 소유자 ihr- + 남성 4격 -en.|Female owner ihr- + masculine accusative -en.
+A1|3격 전치사|Ich fahre mit ___ Bus.|dem|den|der|das|버스를 타고 가요.|I go by bus.|mit는 3격: 남성 dem.|mit takes the dative: dem.
+A1|3격 전치사|Sie kommt aus ___ Schweiz.|der|die|das|den|그녀는 스위스에서 왔어요.|She comes from Switzerland.|die Schweiz는 관사가 있는 여성, aus + 3격 der.|die Schweiz keeps its article; dative der.
+A1|3격 전치사|Nach ___ Essen gehen wir spazieren.|dem|das|den|der|식사 후에 산책해요.|After the meal we go for a walk.|nach + 3격, 중성 dem.|nach + dative, neuter dem.
+A1|위치와 방향|Das Buch liegt auf ___ Tisch.|dem|den|der|das|책이 탁자 위에 있어요.|The book is on the table.|위치(wo)는 3격.|Location (wo) takes the dative.
+A1|위치와 방향|Ich gehe heute Abend ___ Kino.|ins|im|in|am|오늘 저녁에 영화 보러 가요.|I'm going to the cinema tonight.|방향(wohin)은 4격: in das = ins.|Direction: in das = ins.
+A1|위치와 방향|Die Kinder sind ___ Park.|im|ins|zum|in|아이들은 공원에 있어요.|The children are in the park.|위치 in + 3격 = im.|Location: in dem = im.
+A1|위치와 방향|Ich fahre ___ Wien.|nach|zu|bei|an|빈에 가요.|I'm going to Vienna.|관사 없는 도시·나라 방향은 nach.|Cities and countries without article take nach.
+A1|시간 전치사|Der Kurs beginnt ___ Montag.|am|im|um|zu|수업은 월요일에 시작해요.|The course starts on Monday.|요일은 am.|Days take am.
+A1|시간 전치사|Ich stehe ___ sieben Uhr auf.|um|am|im|in|7시에 일어나요.|I get up at seven.|시각은 um.|Clock times take um.
+A1|시간 전치사|___ Sommer schwimme ich oft.|Im|Am|Um|An|여름에는 자주 수영해요.|In summer I often swim.|계절·달은 im.|Seasons and months take im.
+A1|조동사|Ich ___ gut kochen.|kann|kannst|können|könnt|저는 요리를 잘해요.|I can cook well.|ich kann(어미 없음).|ich kann, no ending.
+A1|조동사|Du ___ jetzt schlafen.|musst|muss|müssen|müsst|너는 이제 자야 해.|You have to sleep now.|du musst.|du musst.
+A1|조동사|Er ___ Arzt werden.|will|willst|wollen|wollt|그는 의사가 되려고 해요.|He wants to become a doctor.|er will(어미 없음).|er will, no ending.
+A1|조동사 어순|Ich möchte Deutsch ___.|lernen|lerne|lernt|gelernt|독일어를 배우고 싶어요.|I'd like to learn German.|조동사 문장은 원형이 끝.|The infinitive goes to the end.
+A1|분리동사|Der Zug kommt um neun Uhr ___.|an|auf|ein|zu|기차는 9시에 도착해요.|The train arrives at nine.|ankommen(도착하다): an이 끝으로.|ankommen: an goes to the end.
+A1|분리동사|Ich rufe dich morgen ___.|an|mit|ein|um|내일 전화할게.|I'll call you tomorrow.|anrufen: 전화하다.|anrufen = to phone.
+A1|분리동사|Er steht jeden Tag früh ___.|auf|ab|ein|zu|그는 매일 일찍 일어나요.|He gets up early every day.|aufstehen: 일어나다.|aufstehen = get up.
+A1|어순|Heute ___ ich zu Hause.|bleibe|ich|bleiben|bleibst|오늘은 집에 있어요.|Today I'm staying at home.|부사가 앞에 와도 동사는 두 번째.|The verb stays in second position.
+A1|의문사|___ kommst du?|Woher|Wo|Wer|Was|어디에서 왔어?|Where do you come from?|출신·출발점은 woher.|Origin: woher.
+A1|의문사|___ ist dein Name?|Wie|Wer|Wo|Wann|이름이 뭐야?|What is your name?|이름은 wie로 물어요.|Names are asked with wie.
+A1|명령형|___ bitte langsam!|Sprechen Sie|Sie sprechen|Sprechst du|Spricht Sie|천천히 말씀해 주세요.|Please speak slowly.|존칭 명령은 동사 + Sie.|Formal imperative: verb + Sie.
+A1|명령형|___ mir bitte!|Hilf|Helf|Hilfst|Helfen|나 좀 도와줘!|Please help me!|helfen의 du 명령형은 Hilf.|du-imperative of helfen: Hilf.
+A1|복수|Ich habe zwei ___.|Brüder|Bruder|Bruders|Brüdern|저는 남자 형제가 둘이에요.|I have two brothers.|Bruder의 복수는 Brüder.|Plural of Bruder: Brüder.
+A1|복수|In der Klasse sind zwanzig ___.|Kinder|Kind|Kindes|Kindern|반에 아이가 스무 명 있어요.|There are twenty children in the class.|Kind의 복수는 Kinder.|Plural of Kind: Kinder.
+A1|3격 동사|Das Kleid gefällt ___.|mir|mich|ich|mein|그 원피스가 마음에 들어요.|I like the dress.|gefallen은 사람이 3격.|gefallen takes a dative person.
+A1|3격 동사|Ich danke ___ für die Hilfe.|dir|dich|du|dein|도와줘서 고마워.|Thank you for your help.|danken은 3격 지배.|danken takes the dative.
