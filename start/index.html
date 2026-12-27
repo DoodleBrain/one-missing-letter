@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A0 first steps: alphabet, numbers, little words · One Missing Letter</title>
+<link rel="canonical" href="https://doodlebrain.github.io/one-missing-letter/start/">
+<link rel="icon" href="../favicon.svg">
+<style>
+:root{--bg:#fff;--ink:#1a1517;--soft:#eee6e8;--key:#f5eef0;--acc:#dc143c;--ok:#157f3b}
+@media(prefers-color-scheme:dark){:root{--bg:#171315;--ink:#f3edef;--soft:#3a3135;--key:#262023;--acc:#ff5a75;--ok:#5fd08a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+main{max-width:460px;margin:0 auto;padding:62px 12px 24px}
+select,button{font:inherit;color:inherit;background:var(--key);border:2px solid var(--soft);border-radius:12px;min-height:48px;cursor:pointer}
+.top{display:flex;gap:8px;align-items:center;justify-content:space-between}select{padding:0 8px}
+#tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:6px 0}#tabs button{font-size:14px;padding:2px}
+[aria-pressed=true]{border-color:var(--acc);color:var(--acc);font-weight:700}
+h2{font-size:14px;margin:14px 0 4px;opacity:.75}
+.li{display:grid;grid-template-columns:minmax(64px,max-content) 1fr 28px;gap:10px;align-items:center;width:100%;text-align:left;padding:5px 10px;margin:4px 0}
+.li b{font-size:20px;overflow-wrap:anywhere}.li small{display:block;font-size:12px;opacity:.7}.li span{font-size:14px}
+.li.w{grid-template-columns:1fr 1fr 28px}.li.w b{font-size:17px}
+.card{border:2px solid var(--soft);border-radius:14px;padding:2px 6px;margin:8px 0}.card>.li{margin:0;border:0;background:transparent}
+.ex{display:grid;grid-template-columns:1fr 28px;gap:8px;align-items:center;width:100%;text-align:left;padding:4px 10px;margin:3px 0;background:var(--key);border:0}
+.ex b{display:block;font-size:16px;overflow-wrap:anywhere}.ex small{display:block;font-size:12.5px;opacity:.75}
+.note{font-size:13.5px;margin:2px 10px 6px}.rule h3{font-size:15px;margin:6px 10px 2px}
+#bar2{display:flex;gap:6px;justify-content:center}#bar2 button{padding:0 14px;font-size:14px}
+.hint{font-size:13px;opacity:.75;text-align:center;margin:6px 0}
+#q{text-align:center;min-height:64px;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:700;overflow-wrap:anywhere}
+#opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}#opts button{min-height:60px;font-size:17px;padding:4px;overflow-wrap:anywhere}
+#opts .good{border-color:var(--ok);color:var(--ok);font-weight:700}#opts .bad{border-color:var(--acc);text-decoration:line-through}
+#fb{text-align:center;font-size:14px;min-height:44px;margin-top:8px}
+.row{display:flex;gap:8px;justify-content:center;position:sticky;bottom:0;background:var(--bg);padding:4px 0}.row button{padding:0 20px}
+a.more{display:flex;align-items:center;justify-content:center;min-height:48px;color:inherit}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><b id="title"></b><select id="lang" aria-label="Language"></select></div>
+<div id="tabs" role="group"></div>
+<div id="view"></div>
+</main>
+<script src="../srs.js"></script>
+<script src="data.js"></script>
+<script src="ex-es.js"></script>
+<script src="ex-pl.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id),Q=new URLSearchParams(location.search);
+const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+let lang=A0[Q.get('l')]?Q.get('l'):'es';
+const ui=['ko','en'].includes(Q.get('ui'))?Q.get('ui'):(get('oml-home-ui')||((navigator.language||'').startsWith('ko')?'ko':'en'));
+const ko=ui==='ko',L=(en,k)=>ko?k:en;
+document.documentElement.lang=ui;
+let slow=false,tab=['abc','num','word','talk','quiz'].includes(Q.get('t'))?Q.get('t'):'abc',turn=0,cur=null,kind=0;
+const D=()=>A0[lang];
+const abc=()=>D().abc.map(r=>{const [c,n,kr,en,w,wk,we]=r.split('|');return {c,n,s:ko?(kr||en):en,w,m:ko?wk:we}});
+const pairs=s=>s.split('|').map(x=>x.split('='));
+const reading=(kr,word)=>lang==='el'?(ko?kr+' · ':'')+latin(word):lang==='ko'?kr:ko?kr:'';
+// Greek words are also shown in Latin letters
+const GR={α:'a',β:'v',γ:'gh',δ:'dh',ε:'e',ζ:'z',η:'i',θ:'th',ι:'i',κ:'k',λ:'l',μ:'m',ν:'n',ξ:'ks',ο:'o',π:'p',ρ:'r',σ:'s',ς:'s',τ:'t',υ:'i',φ:'f',χ:'h',ψ:'ps',ω:'o'};
+function latin(t){let s=t.toLowerCase().replace(/ού|ου/g,'u').replace(/εί|οί|ει|οι/g,'i').replace(/αί|αι/g,'e').replace(/αύ|αυ/g,'av').replace(/εύ|ευ/g,'ev').replace(/(^| )μπ/g,'$1b').replace(/(^| )ντ/g,'$1d').replace(/μπ/g,'mb').replace(/ντ/g,'nd').replace(/γκ|γγ/g,'ng').normalize('NFD').replace(/[̀-ͯ]/g,'');return [...s].map(c=>GR[c]||(c===';'?'?':c)).join('')}
+const words=()=>pairs(D().words).map(([w,r],i)=>({w,r:reading(r,w),g:MEANS[i][0],m:ko?MEANS[i][1]:MEANS[i][2]}));
+const nums=()=>pairs(D().nums).map(([w,r],i)=>({w,r:reading(r,w),n:NUMS[i]}));
+const voices=()=>window.speechSynthesis?speechSynthesis.getVoices():[];
+const voice=()=>voices().find(v=>v.lang.replace('_','-').toLowerCase().startsWith(lang));
+const canHear=()=>!!window.speechSynthesis&&(!voices().length||!!voice());
+function speak(t){if(!canHear())return;const u=new SpeechSynthesisUtterance(t.replace(/[…]/g,'').replace(' / ',', '));u.lang=D().tts;u.rate=slow?.5:.85;const v=voice();if(v)u.voice=v;speechSynthesis.cancel();speechSynthesis.speak(u)}
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e};
+function item(big,small,mean,say,cls){const b=el('button','li'+(cls?' '+cls:''));b.type='button';const a=el('b','',big);a.lang=lang;const m=el('span','',mean);if(small)m.appendChild(el('small','',small));b.append(a,m,el('span','',canHear()?'🔊':''));b.onclick=()=>speak(say);return b}
+const soundSay=x=>x.n&&x.n!=='—'&&lang!=='de'?x.n.split(' (')[0]+', '+x.w:x.w;
+const X=()=>(window.A0X||{})[lang];
+// one spoken line: text, reading and meaning
+function line(text,r,k,e){const b=el('button','ex');b.type='button';const d=el('span');const t=el('b','',text);t.lang=lang;d.append(t);const rd=reading(r,text);if(rd)d.append(el('small','',rd));d.append(el('small','',ko?k:e));b.append(d,el('span','',canHear()?'🔊':''));b.onclick=()=>speak(text);return b}
+const lines=s=>s.split('~').map(x=>line(...x.split('=')));
+function card(head,note,examples){const c=el('div','card');c.appendChild(head);if(note)c.appendChild(el('p','note',note));c.append(...examples);return c}
+function list(){
+  const v=$('view');v.innerHTML='';
+  if(!canHear())v.appendChild(el('p','hint',L('This device has no voice for this language. Install it in Settings → search “text-to-speech”.','이 기기에 이 언어의 음성이 없어요. 휴대폰 설정에서 "텍스트 음성 변환"을 검색해 음성 데이터를 설치해 주세요.')));
+  else{v.appendChild(el('p','hint',L('Tap any line to hear it, then repeat aloud.','어느 줄이든 눌러 듣고, 소리 내어 따라 해 보세요.')));
+    const bar=el('div');bar.id='bar2';const s=el('button','',L('🐢 Slow','🐢 느리게'));s.type='button';s.setAttribute('aria-pressed',slow);s.onclick=()=>{slow=!slow;s.setAttribute('aria-pressed',slow)};bar.appendChild(s);v.appendChild(bar)}
+  const x0=X();
+  if(tab==='talk'){
+    if(!x0){v.appendChild(el('p','hint',L('Phrases for this language are being prepared.','이 언어의 표현은 준비 중이에요.')));return}
+    for(const row of x0.talk.split('\n')){
+      if(row[0]==='#'){const [k,e]=row.slice(1).split('|');v.appendChild(el('h2','',ko?k:e));continue}
+      const [p,nk,ne,e1,e2]=row.split('|'),a=p.split('=');
+      v.appendChild(card(line(...a),ko?nk:ne,[...lines(e1),...lines(e2)]))}
+    return}
+  if(tab==='abc'&&x0){v.appendChild(el('h2','',L('How to read','읽는 법')));
+    for(const row of x0.rules.split('\n')){const [k,e,dk,de,ex]=row.split('|');const h=el('div','rule');h.appendChild(el('h3','',ko?k:e));v.appendChild(card(h,ko?dk:de,lines(ex)))}
+    v.appendChild(el('h2','',L('Alphabet','알파벳')))}
+  if(tab==='abc')for(const x of abc())v.appendChild(item(x.c,x.n==='—'?'':x.n,x.s+' · '+x.w+' '+x.m,soundSay(x)));
+  else if(tab==='num'){for(const x of nums())v.appendChild(item(String(x.n),x.r,x.w,x.w,'w'));const a=el('a','more',L('More numbers, time, money →','숫자·시간·돈 더 배우기 →'));if(lang!=='de'){a.href='../numbers/?l='+lang+'&ui='+ui;v.appendChild(a)}}
+  else{let g='';const ex=x0?x0.ex.split('\n'):[];words().forEach((x,i)=>{if(x.g!==g){g=x.g;v.appendChild(el('h2','',GROUPS[g][ko?0:1]))}const head=item(x.w,x.r,x.m,x.w,'w');v.appendChild(ex[i]?card(head,'',lines(ex[i])):head)})}
+}
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+// quiz pools: q = what is shown, a = the right choice, say = what is read aloud
+function pool(){
+  if(kind===0)return words().map(x=>({q:x.m,a:x.w,say:x.w,after:x.w+(x.r?' · '+x.r:'')+' = '+x.m}));
+  if(kind===1)return nums().map(x=>({q:String(x.n),a:x.w,say:x.w,after:x.n+' = '+x.w+(x.r?' · '+x.r:'')}));
+  if(kind===3)return X().talk.split('\n').filter(r=>r[0]!=='#').map(r=>{const [a,r1,k,e]=r.split('|')[0].split('=');return {q:ko?k:e,a,say:a,after:a+(reading(r1,a)?' · '+reading(r1,a):'')+' = '+(ko?k:e)}});
+  return abc().map(x=>({q:x.w+' · '+x.m,a:x.c,say:soundSay(x),after:x.c+' · '+x.s+' · '+x.w,letter:true}));
+}
+let run={},last='';
+function ask(){
+  const all=pool();let right;do{right=all[Math.floor(Math.random()*all.length)]}while(right.a===last);last=right.a;
+  const set=[right];for(const x of shuf(all)){if(set.length===4)break;if(!set.some(y=>y.a===x.a||y.q===x.q))set.push(x)}
+  // every other question is by ear: listen, then choose
+  const ear=canHear()&&turn++%2===1;cur={right,set:shuf(set),done:false};
+  $('fb').textContent='';$('next').hidden=true;$('again').hidden=true;
+  const q=$('q');q.textContent='';
+  if(ear){const h=el('button','',L('🔊 Listen','🔊 듣기'));h.id='ear';h.onclick=()=>speak(right.say);q.appendChild(h);speak(right.say)}
+  else{
+    // a letter must not be given away by its example word
+    q.textContent=right.letter?L('Which letter starts “','“')+right.q.split(' · ')[1]+L('”? (example word)','”를 뜻하는 낱말에 나오는 글자는?'):right.q;
+    q.style.fontSize=right.letter?'18px':''}
+  if(ear)q.style.fontSize='';
+  const o=$('opts');o.innerHTML='';
+  for(const x of cur.set){const b=el('button','',x.a);b.type='button';b.lang=lang;b.onclick=()=>{if(cur.done)return;cur.done=true;const ok=x===right;SRS.mark?.(Date.now(),ok);
+    [...o.children].forEach((c,i)=>{if(cur.set[i]===right)c.className='good'});if(!ok)b.className='bad';
+    run[kind]=ok?(run[kind]||0)+1:0;
+    $('fb').textContent=(ok?L('Right','맞았어요'):L('Not quite','아쉬워요'))+' · '+right.after+(run[kind]>1?' · '+L(run[kind]+' in a row',run[kind]+'번 연속'):'');
+    speak(right.say);$('next').hidden=false;$('again').hidden=!canHear()};o.appendChild(b)}
+}
+function quiz(){
+  const v=$('view');v.innerHTML='';
+  const k=el('div');k.id='kinds';k.style.cssText='display:flex;gap:4px;margin-bottom:4px';
+  if(kind===3&&!X())kind=0;
+  [L('Words','낱말'),L('Numbers','숫자'),L('Letters','글자'),...(X()?[L('Phrases','표현')]:[])].forEach((n,i)=>{const b=el('button','',n);b.type='button';b.style.flex='1';b.setAttribute('aria-pressed',i===kind);b.onclick=()=>{kind=i;quiz()};k.appendChild(b)});
+  const q=el('div');q.id='q';const o=el('div');o.id='opts';const fb=el('div');fb.id='fb';const row=el('div','row');
+  const again=el('button','','🔊');again.id='again';again.onclick=()=>speak(cur.right.say);const next=el('button','',L('Next →','다음 →'));next.id='next';next.onclick=ask;
+  row.append(again,next);v.append(k,q,o,fb,row);ask();
+}
+function render(){
+  $('title').textContent=L('A0 · First steps','A0 · 첫걸음');
+  $('lang').innerHTML=Object.entries(A0).map(([c,d])=>`<option value="${c}"${c===lang?' selected':''}>${d.name[1]}${ko?' · '+d.name[0]:''}</option>`).join('');
+  $('tabs').innerHTML='';
+  for(const [id,en,k] of [['abc','Letters','글자·읽기'],['num','Numbers','숫자'],['word','Words','낱말'],['talk','Phrases','표현'],['quiz','Quiz','퀴즈']]){const b=el('button','',L(en,k));b.type='button';b.dataset.t=id;b.setAttribute('aria-pressed',id===tab);b.onclick=()=>{tab=id;window.speechSynthesis?.cancel();render();scrollTo(0,0)};$('tabs').appendChild(b)}
+  tab==='quiz'?quiz():list();
+}
+$('lang').onchange=e=>{lang=e.target.value;run={};turn=0;history.replaceState(null,'','?l='+lang+'&ui='+ui);render()};
+if(window.speechSynthesis)speechSynthesis.onvoiceschanged=()=>{if(tab!=='quiz')list()};
+render();
+}
+</script>
+<script src="../voc.js" data-site="start" defer></script>
+<script data-goatcounter="https://doodlebrain.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
