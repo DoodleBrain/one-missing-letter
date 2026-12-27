@@ -45,7 +45,7 @@ A1|tener 표현|Mi hija ___ cinco años.|tiene|es|está|hay|딸은 다섯 살이
 A1|날씨|Hoy ___ calor.|hace|es|está|son|오늘은 더워요.|It is hot today.|날씨는 hace.|Weather: hace.
 A1|muy/mucho|La película es ___ larga.|muy|mucho|mucha|muchos|영화가 아주 길어요.|The film is very long.|형용사 앞에는 muy.|Muy before adjectives.
 A1|muy/mucho|Leo ___ libros.|muchos|muy|mucho|muchas|저는 책을 많이 읽어요.|I read a lot of books.|libros에 맞춰 muchos.|Muchos agrees with libros.
-A1|재귀|Yo ___ levanto a las siete.|me|te|se|nos|저는 7시에 일어나요.|I get up at seven.|1인칭 단수 재귀대명사 me.|Reflexive yo: me.
+A1|재귀|Yo ___ levanto a las siete.|me|mi|se|yo|저는 7시에 일어나요.|I get up at seven.|1인칭 단수 재귀대명사 me.|Reflexive yo: me.
 A1|재귀|¿Cómo ___ llamas?|te|me|se|os|이름이 뭐야?|What is your name?|tú의 재귀대명사 te.|Reflexive tú: te.
 A1|시각|Son ___ tres.|las|los|la|el|세 시예요.|It is three o'clock.|시각은 여성(horas) 복수 las.|Hours are feminine: las.
 A1|수·시각|La clase empieza ___ las nueve.|a|en|por|de|수업은 9시에 시작해요.|The class starts at nine.|시각 앞에는 a.|Clock times take a.
@@ -61,7 +61,7 @@ A2|단순과거|El año pasado ___ en Chile.|viví|vivo|viviré|vive|작년에 �
 A2|단순과거|Ella ___ una carta ayer.|escribió|escribe|escribí|escribirá|그녀는 어제 편지를 썼어요.|She wrote a letter yesterday.|3인칭 단수 -ió.|Third person: -ió.
 A2|단순과거|Mis amigos ___ a las diez.|llegaron|llegó|llegamos|llegasteis|친구들은 10시에 도착했어요.|My friends arrived at ten.|ellos는 -aron.|Ellos: -aron.
 A2|단순과거|¿A qué hora ___ tú?|volviste|volvisteis|volvió|volví|너 몇 시에 돌아왔어?|What time did you get back?|tú는 -iste.|Tú: -iste.
-A2|불규칙 과거|El sábado ___ una fiesta en casa.|hice|hací|haré|hago|토요일에 집에서 파티를 했어요.|On Saturday I had a party at home.|hacer 1인칭 과거 hice.|Hacer preterite: hice.
+A2|불규칙 과거|El sábado pasado ___ una fiesta en casa.|hice|hací|haré|hago|지난 토요일에 집에서 파티를 했어요.|Last Saturday I had a party at home.|hacer 1인칭 과거 hice.|Hacer preterite: hice.
 A2|불규칙 과거|No ___ venir porque estaba enfermo.|pude|podí|puedí|puedo|아파서 올 수 없었어요.|I couldn't come because I was ill.|poder 과거 pude.|Poder preterite: pude.
 A2|불규칙 과거|Ayer ___ mucho frío.|hizo|hació|hice|fue|어제는 아주 추웠어요.|It was very cold yesterday.|날씨 hacer의 3인칭 과거는 hizo.|Weather: hizo.
 A2|불완료과거|De niño ___ al fútbol todos los días.|jugaba|juego|jugaré|juegue|어렸을 때는 매일 축구를 했어요.|As a child I used to play football every day.|과거의 습관은 불완료과거.|Past habits take the imperfect.
@@ -105,7 +105,7 @@ A2|부정어|No tengo ___ problema.|ningún|ninguno|nada|nadie|아무 문제도 
 A2|também|Yo no bebo café. — Yo ___.|tampoco|también|no también|nunca no|저는 커피 안 마셔요. 저도요.|I don't drink coffee. Me neither.|부정에 동의는 tampoco.|Agreeing with a negative: tampoco.
 A2|muy/mucho|Hoy estoy ___ cansado.|muy|mucho|mucha|muchos|오늘 아주 피곤해요.|I am very tired today.|형용사 앞 muy.|Muy before adjectives.
 A2|형용사 위치|Es un ___ día.|buen|bueno|buena|bien|좋은 날이에요.|It is a good day.|남성 단수 명사 앞에서 buen.|Bueno becomes buen.
-A2|형용사 위치|Vivimos en el ___ piso.|tercer|tercero|tercera|tres de|우리는 3층에 살아요.|We live on the third floor.|남성 명사 앞에서 tercer.|Tercero becomes tercer.
+A2|형용사 위치|Vivimos en el ___ piso.|tercer|tercero|tercera|tres de|우리는 3층(한국식 4층)에 살아요.|We live on the third floor.|남성 명사 앞에서 tercer.|Tercero becomes tercer.
 A2|ser/estar|La sopa ya ___ fría.|está|es|hay|tiene|수프가 식었어요.|The soup is cold.|상태 변화의 결과는 estar.|A resulting state takes estar.
 A2|ser/estar|La boda ___ en una iglesia.|es|está|hay|tiene|결혼식은 성당에서 해요.|The wedding is in a church.|행사가 열리는 곳은 ser.|Where an event takes place: ser.
 A2|ser/estar|Mi hermano ___ muy listo.|es|son|hay|tiene|형은 아주 똑똑해요.|My brother is very clever.|ser listo 똑똑하다.|Ser listo means clever.
@@ -155,7 +155,7 @@ B1|과거 대조|Mientras yo ___, sonó el teléfono.|dormía|dormí|duermo|dorm
 B1|과거 대조|Estaba leyendo cuando ___ mi hermano.|llegó|llega|llegará|llegue|책을 읽는데 형이 왔어요.|I was reading when my brother arrived.|끼어든 사건은 단순과거.|The interrupting event takes the preterite.
 B1|과거 대조|El concierto ___ dos horas.|duró|dure|durando|durar|콘서트는 두 시간 걸렸어요.|The concert lasted two hours.|기간이 정해진 과거는 단순과거.|A bounded period takes the preterite.
 B1|불규칙 과거|Ayer me ___ una sorpresa.|dieron|daron|dan|darán|어제 깜짝 놀랄 일을 받았어요.|Yesterday they gave me a surprise.|dar 과거: di, diste, dio, dieron.|Dar preterite: dieron.
-B1|불규칙 과거|¿Dónde ___ las gafas? — En la mesa.|pusiste|poniste|ponisteis|pondrás|안경 어디 뒀어? 탁자에.|Where did you put the glasses? On the table.|poner 과거: puse, pusiste.|Poner preterite: pusiste.
+B1|불규칙 과거|¿Dónde ___ ayer las gafas? — En la mesa.|pusiste|poniste|ponisteis|pondrás|어제 안경 어디 뒀어? 탁자에.|Where did you put the glasses yesterday? On the table.|poner 과거: puse, pusiste.|Poner preterite: pusiste.
 B1|불규칙 과거|No ___ nada porque había ruido.|oí|oyí|oió|oigo|시끄러워서 아무것도 못 들었어요.|I heard nothing because of the noise.|oír 1인칭 과거 oí.|Oír preterite: oí.
 B1|현재완료 접속법|Me alegro de que ___ venido.|hayas|has|habrás|habías|와 줘서 기뻐.|I am glad you have come.|감정 + que + haya + 분사.|Perfect subjunctive: hayas.
 B1|간접화법|Dijo que ___ cansado.|estaba|esté|estar|estando|그는 피곤하다고 말했어요.|He said he was tired.|과거 전달에서는 불완료과거.|Reported speech after a past verb: imperfect.
@@ -171,7 +171,7 @@ B1|por/para|Cambié el coche ___ una moto.|por|para|de|a|차를 오토바이로 
 B1|llevar|___ una hora esperando.|Llevo|Llevo que|Hago|Tengo|한 시간째 기다리고 있어요.|I have been waiting for an hour.|llevar + 기간 + -ando.|Llevar + period + gerund.
 B1|seguir|¿Sigues ___ en Madrid?|viviendo|vivir|vivido|a vivir|아직 마드리드에 살아?|Do you still live in Madrid?|seguir + 현재분사 = 여전히.|Seguir + gerund: still.
 B1|acabar de|Acabo ___ llegar.|de|a|que|en|방금 도착했어요.|I have just arrived.|acabar de + 동사원형.|Acabar de + infinitive.
-B1|volver a|Volví ___ llamar.|a|de|que|por|다시 전화했어요.|I called again.|volver a + 동사원형.|Volver a + infinitive.
+B1|volver a|Volví ___ llamar.|a|en|que|por|다시 전화했어요.|I called again.|volver a + 동사원형.|Volver a + infinitive.
 B1|dejar de|He dejado ___ fumar.|de|a|que|en|담배를 끊었어요.|I have stopped smoking.|dejar de + 동사원형.|Dejar de + infinitive.
 B1|ponerse|Se puso ___ al oír la noticia.|nervioso|nerviosamente|nervios de|a nervioso|소식을 듣고 긴장했어요.|They got nervous on hearing the news.|ponerse + 형용사.|Ponerse + adjective.
 B1|al + 원형|___ salir, apaga la luz.|Al|A el|En el|Del|나갈 때 불 꺼.|When you leave, turn off the light.|al + 동사원형 = ~할 때.|Al + infinitive: when.
@@ -187,13 +187,13 @@ B1|비교|Tiene más ___ veinte años.|de|que|como|a|스무 살이 넘었어요.
 B1|quizás|Quizás ___ mañana, no estoy seguro.|vaya|fui|iba|ido|아마 내일 갈지도 몰라, 확실하지 않아.|Maybe I'll go tomorrow, I'm not sure.|불확실하면 quizás + 접속법.|Uncertainty: quizás + subjunctive.
 B1|mientras|Mientras no ___, no salgo.|pare de llover|para de llover|parará de llover|parar de llover|비가 그치기 전에는 안 나가.|I won't go out until it stops raining.|미래 조건의 mientras는 접속법.|Future condition: mientras + subjunctive.
 B1|hasta que|Espera aquí hasta que ___.|vuelva|vuelvo|volveré|volver|내가 돌아올 때까지 여기서 기다려.|Wait here until I come back.|미래의 hasta que는 접속법.|Future: hasta que + subjunctive.
-A2|단순과거|El lunes ___ a mi jefe.|llamé|llamo|llamaré|llame|월요일에 상사에게 전화했어요.|I called my boss on Monday.|끝난 일, 1인칭 -é.|Finished action: -é.
+A2|단순과거|El lunes pasado ___ a mi jefe.|llamé|llamo|llamaré|llame|지난 월요일에 상사에게 전화했어요.|I called my boss last Monday.|끝난 일, 1인칭 -é.|Finished action: -é.
 A2|단순과거|Nosotros ___ a las once anoche.|salimos|salemos|saldremos|salgamos|우리는 어젯밤 11시에 나갔어요.|We went out at eleven last night.|salir 과거 nosotros는 salimos.|Salir preterite: salimos.
 A2|불규칙 과거|¿Dónde ___ ayer?|estuviste|estaste|estás|estarás|어제 어디 있었어?|Where were you yesterday?|estar 과거는 estuve, estuviste.|Estar preterite: estuviste.
-A2|불규칙 과거|Mis padres ___ a verme el domingo.|vinieron|venieron|vienen|vendrán|부모님이 일요일에 나를 보러 오셨어요.|My parents came to see me on Sunday.|venir 과거는 vin-.|Venir preterite stem: vin-.
+A2|불규칙 과거|Mis padres ___ a verme el domingo pasado.|vinieron|venieron|vienen|vendrán|부모님이 지난 일요일에 나를 보러 오셨어요.|My parents came to see me last Sunday.|venir 과거는 vin-.|Venir preterite stem: vin-.
 A2|불규칙 과거|Ella me ___ la noticia.|dijo|decí|dició|diga|그녀가 나에게 그 소식을 말했어요.|She told me the news.|decir 과거 dij-.|Decir preterite stem: dij-.
 A2|철자 변화|Ayer ___ tarde al trabajo.|llegué|llegé|llego|llegue|어제 직장에 늦게 도착했어요.|I got to work late yesterday.|-gar 동사 1인칭 과거는 -gué.|-gar verbs: -gué.
-A2|불완료과거|Los veranos ___ a la playa.|íbamos|vamos|iremos|vayamos|여름마다 바닷가에 가곤 했어요.|In summers we used to go to the beach.|ir의 불완료과거 iba, íbamos.|Imperfect of ir: íbamos.
+A2|불완료과거|De niños, en verano ___ a la playa.|íbamos|vamos|iremos|vayamos|어렸을 때 우리는 여름에 바닷가에 가곤 했어요.|As children we used to go to the beach in summer.|ir의 불완료과거 iba, íbamos.|Imperfect of ir: íbamos.
 A2|불완료과거|Antes no ___ teléfonos móviles.|había|hubieron|habían|habrá|예전에는 휴대폰이 없었어요.|There were no mobile phones before.|존재의 haber는 복수라도 había.|Existential había stays singular.
 A2|목적대명사|¿Conoces a Marta? Sí, ___ conozco.|la|lo|les|se|마르타 알아? 응, 알아.|Do you know Marta? Yes, I know her.|여성 직접목적어 la.|Feminine object: la.
 A2|목적대명사|¿___ llamas esta noche? (a mí)|Me|Mí|Yo|Conmigo|오늘 밤에 전화할 거야?|Will you call me tonight?|동사 앞의 목적대명사는 me.|Object pronoun: me.
@@ -223,7 +223,7 @@ B1|접속법 현재|En cuanto ___ algo, te aviso.|sepa|sé|sabré|supe|뭔가 �
 B1|조건|Te presto el coche con tal de que ___ con cuidado.|conduzcas|conduces|conducir|conducirás|조심해서 운전한다면 차를 빌려줄게.|I'll lend you the car as long as you drive carefully.|con tal de que + 접속법.|Con tal de que + subjunctive.
 B1|조건|No iré a menos que me ___.|inviten|invitan|invitar|invitarán|초대받지 않으면 안 갈 거야.|I won't go unless they invite me.|a menos que + 접속법.|A menos que + subjunctive.
 B1|접속법 과거|Quería que me ___.|ayudaras|ayudes|ayudas|ayudar|네가 도와주길 바랐어.|I wanted you to help me.|주절이 과거면 접속법 과거.|Past main clause: past subjunctive.
-B1|가정미래|Dijo que ___ al día siguiente.|llamaría|llame|llama|llamando|다음 날 전화하겠다고 했어요.|They said they would call the next day.|과거에서 본 미래는 가정미래.|Future in the past: conditional.
+B1|가정미래|Dijo que ___ al día siguiente.|llamaría|llamar|llama|llamando|다음 날 전화하겠다고 했어요.|They said they would call the next day.|과거에서 본 미래는 가정미래.|Future in the past: conditional.
 B1|추측|¿Qué hora es? — ___ las dos.|Serán|Serías|Sean|Siendo|몇 시야? 두 시쯤 됐을걸.|What time is it? It's probably two.|미래형은 현재의 추측.|The future expresses a present guess.
 B1|미래|No ___ venir a la reunión mañana.|podré|poderé|pueda|pude|내일 회의에 못 올 거예요.|I won't be able to come tomorrow.|poder 미래 podr-.|Future stem: podr-.
 B1|미래|El tren ___ con retraso, dicen.|saldrá|salirá|saliera|salido|기차가 늦게 출발할 거래요.|They say the train will leave late.|salir 미래 saldr-.|Future stem: saldr-.

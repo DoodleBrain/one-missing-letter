@@ -1,0 +1,42 @@
+# 묶음id|묶음 ko|묶음 en|화자|대사|ko|en|설명 ko|설명 en
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Συγγνώμη, μπορείτε να μιλήσετε λίγο πιο αργά;|죄송한데 조금만 천천히 말씀해 주시겠어요?|Sorry, could you speak a bit more slowly?|처음 보는 사람에게는 μπορείτε(존댓말), 친구에게는 μπορείς.|Use μπορείτε with strangers, μπορείς with friends.
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Άλλη μια φορά, παρακαλώ.|한 번만 더요.|Once more, please.|가장 짧은 다시 말해 달라는 말이에요. Ορίστε; 라고만 해도 '네? 뭐라고요?'가 돼요.|The shortest way; a plain Ορίστε; also means "pardon?".
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Μαθαίνω ακόμα ελληνικά, έχετε λίγη υπομονή.|아직 그리스어를 배우는 중이니 조금만 기다려 주세요.|I'm still learning Greek, please bear with me.|먼저 말해 두면 상대가 속도를 늦추기 쉬워요.|Say it early so people slow down.
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Τι θα πει αυτή η λέξη;|그 단어는 무슨 뜻이에요?|What does that word mean?|Τι σημαίνει …;와 같은 뜻의 구어예요.|A spoken equivalent of Τι σημαίνει …;
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Δηλαδή πρέπει να έρθω την Πέμπτη, σωστά;|그러니까 목요일에 가면 되는 거죠?|So I should come on Thursday, right?|Δηλαδή …, σωστά; 로 이해한 것을 확인해요. 가운데만 바꿔 쓰세요.|Δηλαδή …, σωστά; checks what you understood.
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Μπορείτε να μου το γράψετε;|적어 주시겠어요?|Could you write it down for me?|숫자나 주소는 적어 달라고 하는 게 안전해요.|Safest for numbers and addresses.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|Y|Καλέσατε την εξυπηρέτηση πελατών. Η κλήση σας ηχογραφείται.|고객 센터입니다. 통화는 녹음됩니다.|You have reached customer service. Your call is being recorded.|녹음 안내는 빠르게 지나가요. ηχογραφείται만 들리면 녹음 안내예요.|Recording notice; listen for ηχογραφείται.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|Y|Για τεχνική υποστήριξη πατήστε ένα.|기술 지원은 1번을 누르세요.|For technical support press one.|πατήστε + 숫자가 핵심. 숫자만 잡으면 돼요.|Catch πατήστε plus the number.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|Y|Παρακαλώ περιμένετε στη γραμμή.|끊지 말고 기다려 주세요.|Please hold the line.|περιμένετε στη γραμμή = 대기하세요.|Means hold on.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|Y|Ονομάζομαι Ελένη, πώς μπορώ να σας βοηθήσω;|저는 엘레니입니다, 무엇을 도와드릴까요?|My name is Eleni, how can I help you?|상담원은 이름을 먼저 말해요. 뒤의 πώς μπορώ …이 질문이에요.|Agents give their name first.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|M|Καλημέρα σας, τηλεφωνώ για τον λογαριασμό μου.|안녕하세요, 제 요금 때문에 전화했어요.|Good morning, I'm calling about my bill.|τηλεφωνώ για + 용건으로 시작하면 돼요.|Start with τηλεφωνώ για + your reason.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|Y|Μπορώ να έχω τον αριθμό πελάτη σας;|고객 번호를 알려 주시겠어요?|May I have your customer number?|청구서에 있는 번호를 미리 준비해 두세요.|Have the number from your bill ready.
+net|전화: 인터넷 고장|Call: internet down|M|Από το πρωί δεν έχω ίντερνετ.|아침부터 인터넷이 안 돼요.|I've had no internet since this morning.|από + 시점 + 현재형: 지금도 계속.|Present tense for something still going on.
+net|전화: 인터넷 고장|Call: internet down|Y|Έχετε κάνει επανεκκίνηση στο ρούτερ;|공유기를 껐다 켜 보셨어요?|Have you restarted the router?|επανεκκίνηση(재부팅)를 들으면 껐다 켜라는 뜻이에요.|επανεκκίνηση means restart.
+net|전화: 인터넷 고장|Call: internet down|M|Ναι, δύο φορές, αλλά δεν άλλαξε τίποτα.|네, 두 번 했는데 그대로예요.|Yes, twice, but nothing changed.|이미 해 본 것을 말하면 다음 단계로 넘어가요.|Saying what you tried moves things on.
+net|전화: 인터넷 고장|Call: internet down|Y|Τι λαμπάκια ανάβουν;|어떤 불이 켜져 있나요?|Which lights are on?|λαμπάκι는 작은 표시등. 색을 말하면 돼요: κόκκινο, πράσινο.|Answer with colours: κόκκινο, πράσινο.
+net|전화: 인터넷 고장|Call: internet down|Y|Θα στείλουμε τεχνικό αύριο, από τις δέκα μέχρι τις δύο.|내일 10시에서 2시 사이에 기사를 보낼게요.|We'll send a technician tomorrow between ten and two.|από … μέχρι … 시간대를 잘 들으세요.|Listen for the time window.
+net|전화: 인터넷 고장|Call: internet down|M|Εντάξει, θα είμαι σπίτι.|좋아요, 집에 있을게요.|OK, I'll be home.|θα είμαι = 있을 거예요.|θα είμαι = I will be.
+doc|전화: 병원 예약|Call: doctor|M|Θα ήθελα να κλείσω ένα ραντεβού.|진료 예약을 하고 싶어요.|I'd like to make an appointment.|θα ήθελα가 가장 무난한 공손한 시작이에요.|Θα ήθελα is the safe polite opener.
+doc|전화: 병원 예약|Call: doctor|Y|Με ποιον γιατρό θέλετε;|어느 선생님께 보시겠어요?|Which doctor would you like?|이름을 모르면 Με όποιον είναι διαθέσιμος(가능한 분 아무나)라고 해요.|If unsure: Με όποιον είναι διαθέσιμος.
+doc|전화: 병원 예약|Call: doctor|Y|Έχουμε κενό την Τρίτη στις εντεκάμισι.|화요일 11시 반에 빈 시간이 있어요.|We have a slot on Tuesday at half past eleven.|κενό = 빈 시간. -μισι는 30분.|κενό = free slot; -μισι = half past.
+doc|전화: 병원 예약|Call: doctor|M|Γίνεται κάτι νωρίτερα; Πονάω αρκετά.|더 빨리 안 될까요? 꽤 아파요.|Is anything earlier possible? I'm in quite a bit of pain.|Γίνεται …; = 가능할까요?|Γίνεται …; = is it possible?
+doc|전화: 병원 예약|Call: doctor|Y|Φέρτε μαζί σας το ΑΜΚΑ.|AMKA(사회보장번호)를 가져오세요.|Bring your AMKA with you.|ΑΜΚΑ는 그리스 사회보장번호예요. 병원에서 자주 물어요.|AMKA is the Greek social security number.
+doc|전화: 병원 예약|Call: doctor|M|Ευχαριστώ, θα είμαι εκεί.|감사합니다, 갈게요.|Thank you, I'll be there.|짧게 확인하고 끊어요.|A short confirmation.
+post|전화: 택배 기사|Call: courier|Y|Έχω ένα δέμα για σας, είστε σπίτι;|택배가 있는데 집에 계세요?|I have a parcel for you, are you home?|기사는 인사 없이 바로 말하기도 해요. δέμα만 들리면 택배예요.|Couriers skip greetings; δέμα = parcel.
+post|전화: 택배 기사|Call: courier|M|Όχι, θα γυρίσω σε μισή ώρα.|아니요, 30분 뒤에 돌아와요.|No, I'll be back in half an hour.|σε μισή ώρα = 30분 뒤.|σε μισή ώρα = in half an hour.
+post|전화: 택배 기사|Call: courier|Y|Να το αφήσω στον διπλανό;|옆집에 맡길까요?|Shall I leave it with the neighbour?|Να + 동사 …; 는 '~할까요?'.|Να …; = shall I?
+post|전화: 택배 기사|Call: courier|M|Καλύτερα στο περίπτερο της γωνίας, αν γίνεται.|가능하면 모퉁이 키오스크에요.|Better at the corner kiosk, if possible.|αν γίνεται를 붙이면 부드러워져요.|αν γίνεται softens a request.
+post|전화: 택배 기사|Call: courier|Y|Έχει αντικαταβολή, δεκαοκτώ ευρώ.|착불 결제 18유로예요.|It's cash on delivery, eighteen euros.|αντικαταβολή = 받을 때 현금 결제.|αντικαταβολή = pay on delivery.
+bank|전화: 카드 분실|Call: lost card|M|Έχασα την κάρτα μου και θέλω να την ακυρώσω.|카드를 잃어버려서 정지하고 싶어요.|I've lost my card and want to cancel it.|급할 때는 Έχασα την κάρτα μου만 말해도 돼요.|In a hurry, just say Έχασα την κάρτα μου.
+bank|전화: 카드 분실|Call: lost card|Y|Πότε τη χρησιμοποιήσατε τελευταία φορά;|마지막으로 언제 쓰셨어요?|When did you last use it?|τελευταία φορά = 마지막으로.|τελευταία φορά = last time.
+bank|전화: 카드 분실|Call: lost card|M|Χθες το απόγευμα, στο σούπερ μάρκετ.|어제 오후에 마트에서요.|Yesterday afternoon at the supermarket.|때 + 장소 순으로 짧게.|Time, then place.
+bank|전화: 카드 분실|Call: lost card|Y|Για λόγους ασφαλείας, θα σας κάνω μερικές ερωτήσεις.|보안을 위해 몇 가지 여쭤볼게요.|For security reasons I'll ask you a few questions.|본인 확인 질문이 이어져요. PIN은 전화로 말하지 마세요.|Identity questions follow; never give your PIN by phone.
+bank|전화: 카드 분실|Call: lost card|Y|Η κάρτα μπλοκαρίστηκε.|카드가 정지됐습니다.|The card has been blocked.|μπλοκαρίστηκε = 막혔다(정지 완료).|The block is done.
+bank|전화: 카드 분실|Call: lost card|M|Πότε θα πάρω την καινούργια;|새 카드는 언제 받나요?|When will I get the new one?|την καινούργια(κάρτα)처럼 명사를 생략해요.|The noun κάρτα is left out.
+home|전화: 온수 고장|Call: no hot water|M|Δεν έχουμε ζεστό νερό από χθες.|어제부터 온수가 안 나와요.|We've had no hot water since yesterday.|집주인이나 기사에게 첫마디로 써요.|Opening line for a landlord or plumber.
+home|전화: 온수 고장|Call: no hot water|Y|Δοκιμάσατε τον θερμοσίφωνα;|온수기는 확인해 보셨어요?|Did you try the water heater?|그리스 집은 전기 온수기(θερμοσίφωνας) 스위치를 켜야 하는 경우가 많아요.|Greek homes often have a switched water heater.
+home|전화: 온수 고장|Call: no hot water|M|Ναι, είναι αναμμένος, αλλά τρέχει κρύο.|네, 켜져 있는데 찬물이 나와요.|Yes, it's on, but the water runs cold.|τρέχει κρύο = 찬물이 나온다.|τρέχει κρύο = it runs cold.
+home|전화: 온수 고장|Call: no hot water|Y|Θα περάσω το απόγευμα να το δω.|오후에 들러서 볼게요.|I'll drop by this afternoon to look.|θα περάσω = 들를게요.|θα περάσω = I'll drop by.
+home|전화: 온수 고장|Call: no hot water|M|Τι ώρα περίπου;|대략 몇 시에요?|Around what time?|περίπου = 대략.|περίπου = around.
+home|전화: 온수 고장|Call: no hot water|Y|Κατά τις έξι.|6시쯤이요.|Around six.|κατά τις + 시각 = ~시쯤.|κατά τις + hour = around.

@@ -35,6 +35,7 @@ a.more{display:flex;align-items:center;justify-content:center;min-height:48px;co
 </head>
 <body>
 <main>
+<a class="more" id="back"></a>
 <div class="top"><b id="title"></b><select id="lang" aria-label="Language"></select></div>
 <div id="tabs" role="group"></div>
 <div id="view"></div>
@@ -55,6 +56,9 @@ let lang=A0[Q.get('l')]?Q.get('l'):'es';
 const ui=['ko','en'].includes(Q.get('ui'))?Q.get('ui'):(get('oml-home-ui')||((navigator.language||'').startsWith('ko')?'ko':'en'));
 const ko=ui==='ko',L=(en,k)=>ko?k:en;
 document.documentElement.lang=ui;
+// the way back to the course the learner came from (its other levels)
+const HOME={es:{ko:'spanish-for-korean',en:'spanish-for-english'},pl:{ko:'polish',en:'polish'},el:{ko:'greek-for-korean'},it:{ko:'italian-for-korean',en:'italian-for-english'},ko:{en:'korean-for-english'}};
+const from=/^[a-z-]+$/.test(Q.get('from')||'')&&Q.get('from')!=='start'?Q.get('from'):'',first=lang;
 let slow=false,tab=['abc','num','word','talk','quiz'].includes(Q.get('t'))?Q.get('t'):'abc',turn=0,cur=null,kind=0;
 const D=()=>A0[lang];
 const abc=()=>D().abc.map(r=>{const [c,n,kr,en,w,wk,we]=r.split('|');return {c,n,s:ko?(kr||en):en,w,m:ko?wk:we}});
@@ -94,7 +98,7 @@ function list(){
     for(const row of x0.rules.split('\n')){const [k,e,dk,de,ex]=row.split('|');const h=el('div','rule');h.appendChild(el('h3','',ko?k:e));v.appendChild(card(h,ko?dk:de,lines(ex)))}
     v.appendChild(el('h2','',L('Alphabet','알파벳')))}
   if(tab==='abc')for(const x of abc())v.appendChild(item(x.c,x.n==='—'?'':x.n,x.s+' · '+x.w+' '+x.m,soundSay(x)));
-  else if(tab==='num'){for(const x of nums())v.appendChild(item(String(x.n),x.r,x.w,x.w,'w'));const a=el('a','more',L('More numbers, time, money →','숫자·시간·돈 더 배우기 →'));if(lang!=='de'){a.href='../numbers/?l='+lang+'&ui='+ui;v.appendChild(a)}}
+  else if(tab==='num'){for(const x of nums())v.appendChild(item(String(x.n),x.r,x.w,x.w,'w'));const a=el('a','more',L('More numbers, time, money →','숫자·시간·돈 더 배우기 →'));if(lang!=='de'){a.href='../numbers/?l='+lang+'&ui='+ui+(lang===first&&from?'&from='+from:'');v.appendChild(a)}}
   else{let g='';const ex=x0?x0.ex.split('\n'):[];words().forEach((x,i)=>{if(x.g!==g){g=x.g;v.appendChild(el('h2','',GROUPS[g][ko?0:1]))}const head=item(x.w,x.r,x.m,x.w,'w');v.appendChild(ex[i]?card(head,'',lines(ex[i])):head)})}
 }
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -138,11 +142,13 @@ function quiz(){
 function render(){
   $('title').textContent=L('A0 · First steps','A0 · 첫걸음');
   $('lang').innerHTML=Object.entries(A0).map(([c,d])=>`<option value="${c}"${c===lang?' selected':''}>${d.name[1]}${ko?' · '+d.name[0]:''}</option>`).join('');
+  const home=(lang===first&&from)||(HOME[lang]||{})[ui]||'';
+  $('back').href='../'+(home?home+'/':'');$('back').textContent=L('← Back to other levels','← 다른 레벨로 돌아가기');
   $('tabs').innerHTML='';
   for(const [id,en,k] of [['abc','Letters','글자·읽기'],['num','Numbers','숫자'],['word','Words','낱말'],['talk','Phrases','표현'],['quiz','Quiz','퀴즈']]){const b=el('button','',L(en,k));b.type='button';b.dataset.t=id;b.setAttribute('aria-pressed',id===tab);b.onclick=()=>{tab=id;window.speechSynthesis?.cancel();render();scrollTo(0,0)};$('tabs').appendChild(b)}
   tab==='quiz'?quiz():list();
 }
-$('lang').onchange=e=>{lang=e.target.value;run={};turn=0;history.replaceState(null,'','?l='+lang+'&ui='+ui);render()};
+$('lang').onchange=e=>{lang=e.target.value;run={};turn=0;history.replaceState(null,'','?l='+lang+'&ui='+ui+(from&&lang===first?'&from='+from:''));render()};
 if(window.speechSynthesis)speechSynthesis.onvoiceschanged=()=>{if(tab!=='quiz')list()};
 render();
 }
