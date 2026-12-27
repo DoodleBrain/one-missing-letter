@@ -570,6 +570,266 @@ collegare|łączyć
 caricare|ładować
 suggerire|sugerować
 discutere|dyskutować
+viaggio|podróż
+stazione|stacja
+biglietto|bilet
+aeroporto|lotnisko
+albergo|hotel
+ristorante|restauracja
+negozio|sklep
+farmacia|apteka
+ospedale|szpital
+banca|bank
+ufficio|biuro
+giardino|ogród
+montagna|góra
+spiaggia|plaża
+pioggia|deszcz
+neve|śnieg
+primavera|wiosna
+estate|lato
+autunno|jesień
+inverno|zima
+settimana|tydzień
+mese|miesiąc
+anno|rok
+mattina|rano
+sera|wieczór
+colazione|śniadanie
+pranzo|obiad
+cena|kolacja
+bicchiere|szklanka
+bottiglia|butelka
+valigia|walizka
+binario|peron; tor
+passaporto|paszport
+bolletta|rachunek (za media)
+affitto|czynsz
+medico|lekarz
+ricetta|recepta; przepis
+orario|rozkład godzin
+sciopero|strajk
+prenotazione|rezerwacja
+dogana|cło, odprawa celna
+volo|lot
+imbarco|wejście na pokład
+pernottamento|nocleg
+destinazione|cel podróży
+soggiorno di studio|wyjazd studyjny
+crociera|rejs
+ostello|schronisko młodzieżowe
+campeggio|kemping
+escursione|wycieczka piesza
+panorama|widok, panorama
+sentiero|ścieżka, szlak
+collina|wzgórze
+valle|dolina
+bosco|las
+costa|wybrzeże
+onda|fala
+sabbia|piasek
+scoglio|skała (nadmorska)
+ombrellone|parasol plażowy
+crema solare|krem z filtrem
+costume da bagno|strój kąpielowy
+zaino da viaggio|plecak podróżny
+guida turistica|przewodnik (książka)
+ufficio informazioni|punkt informacyjny
+tariffa|taryfa, opłata
+abbonamento|abonament, bilet okresowy
+multa|mandat
+casco|kask
+motorino|skuter
+ruota|koło
+freno|hamulec
+autostrada|autostrada
+pedaggio|opłata drogowa
+assicurazione|ubezpieczenie
+furto|kradzież
+denuncia|zgłoszenie, doniesienie
+carabiniere|karabinier
+ambasciata|ambasada
+visto|wiza
+frontiera|granica
+valuta|waluta
+mancia|napiwek
+camera doppia|pokój dwuosobowy
+reception|recepcja
+stagione|pora roku, sezon
+temperatura|temperatura
+nebbia|mgła
+temporale|burza
+fulmine|piorun
+arcobaleno|tęcza
+clima|klimat
+alba|świt
+tramonto|zachód słońca
+pomeriggio|popołudnie
+mezzanotte|północ
+data|data
+calendario|kalendarz
+agenda|terminarz, notes
+anticipo|zaliczka, wyprzedzenie
+ritardo|opóźnienie, spóźnienie
+durata|czas trwania
+secolo|wiek (stulecie)
+epoca|epoka
+passato|przeszłość
+futuro|przyszłość
+presente|teraźniejszość
+istante|chwila
+momento|moment
+periodo|okres
+semestre|semestr
+scadenza|termin
+appuntamento di lavoro|spotkanie służbowe
+curriculum|CV, życiorys
+assunzione|zatrudnienie
+dimissioni|rezygnacja (z pracy)
+pensione|emerytura
+contratto|umowa
+busta paga|pasek z wypłaty
+straordinario|nadgodziny
+mutuo|kredyt hipoteczny
+prestito|pożyczka
+risparmio|oszczędność
+bonifico|przelew
+tassa|opłata, podatek
+fattura|faktura
+sportello|okienko
+coda|kolejka, ogon
+salute mentale|zdrowie psychiczne
+sintomo|objaw
+cura|leczenie, opieka
+terapia|terapia
+pronto soccorso|SOR, izba przyjęć
+ambulanza|karetka
+incidente|wypadek
+frattura|złamanie
+gesso|gips, kreda
+vaccino|szczepionka
+gravidanza|ciąża
+dieta|dieta
+alimentazione|odżywianie
+digestione|trawienie
+respiro|oddech
+pelle|skóra
+osso|kość
+sangue|krew
+cuore|serce
+cervello|mózg
+polmone|płuco
+stomaco|żołądek
+ginocchio|kolano
+dito|palec
+spalla|ramię, bark
+collo|szyja
+gomito|łokieć
+caviglia|kostka (u nogi)
+unghia|paznokieć
+barba|broda, zarost
+trucco|makijaż, sztuczka
+parrucchiere|fryzjer
+taglio|cięcie, strzyżenie
+palazzo|budynek, pałac
+condominio|blok (wspólnota)
+amministratore|administrator, zarządca
+proprietario|właściciel
+inquilino|lokator
+caparra|kaucja, zadatek
+utenze|media (opłaty)
+mobile|mebel
+elettrodomestico|sprzęt AGD
+rubinetto|kran
+guasto|awaria
+idraulico|hydraulik
+elettricista|elektryk
+presa|gniazdko
+spina|wtyczka, kolec, ość
+lampadina|żarówka
+concerto|koncert
+spettacolo|przedstawienie
+teatro|teatr
+mostra|wystawa
+quadro|obraz
+opera|dzieło, opera
+romanzo|powieść
+autore|autor
+poesia|wiersz, poezja
+personaggio|postać
+trama|fabuła
+regista|reżyser
+attore|aktor
+strumento|instrument, narzędzie
+coro|chór
+allenamento|trening
+campionato|mistrzostwa, liga
+gara|zawody, wyścig
+tifoso|kibic
+passatempo|hobby, rozrywka
+fotografia|fotografia, zdjęcie
+volontariato|wolontariat
+abitudine alimentare|nawyk żywieniowy
+ingrediente|składnik
+impasto|ciasto (surowe)
+lievito|drożdże
+brodo|rosół, bulion
+padella|patelnia
+coperchio|pokrywka
+barattolo|słoik, puszka
+tovaglia|obrus
+tovagliolo|serwetka
+degustazione|degustacja
+allergene|alergen
+assaggio|próbka, kęs na spróbowanie
+connessione|połączenie (internetowe)
+rete|sieć
+allegato|załącznik
+tastiera|klawiatura
+stampante|drukarka
+caricabatterie|ładowarka
+batteria|bateria, perkusja
+applicazione|aplikacja, zastosowanie
+aggiornamento|aktualizacja
+profilo|profil
+utente|użytkownik
+privacy|prywatność
+diritto|prawo
+legge|ustawa, prawo
+cittadino|obywatel
+comune|urząd gminy, gmina
+residenza|miejsce zameldowania
+documento|dokument
+permesso|pozwolenie
+firma|podpis
+certificato|zaświadczenie
+ambulatorio|przychodnia, gabinet
+reparto|oddział, dział
+scaffale|półka, regał
+carrello|wózek
+sacchetto|torebka, reklamówka
+offerta|oferta, promocja
+garanzia|gwarancja
+rimborso|zwrot pieniędzy
+reclamo|reklamacja, skarga
+merce|towar
+misura|rozmiar, miara
+tessuto|tkanina
+lana|wełna
+cotone|bawełna
+pelliccia|futro
+cintura|pasek, pas
+cerniera|zamek błyskawiczny
+bottone|guzik
+macchia|plama
+lavanderia|pralnia
+scarpe da ginnastica|buty sportowe
+ciabatta|kapeć, ciabatta
+sandalo|sandał
+orecchino|kolczyk
+anello|pierścionek
+collana|naszyjnik
+portachiavi|brelok
 #P
 acqua frizzante|woda gazowana
 pane fresco|świeży chleb
@@ -1141,6 +1401,266 @@ collegare il computer|podłączyć komputer
 caricare il telefono|naładować telefon
 suggerire un'idea|podsunąć pomysł
 discutere di politica|dyskutować o polityce
+buon viaggio|szczęśliwej podróży
+alla stazione|na dworcu, na dworzec
+fare il biglietto|kupić bilet
+in aeroporto|na lotnisku
+in albergo|w hotelu
+cenare al ristorante|jeść kolację w restauracji
+un negozio di abbigliamento|sklep odzieżowy
+farmacia di turno|apteka dyżurna
+in ospedale|w szpitalu
+andare in banca|iść do banku
+ufficio postale|urząd pocztowy
+in giardino|w ogrodzie
+in montagna|w górach, w góry
+in spiaggia|na plaży
+sotto la pioggia|w deszczu
+un pupazzo di neve|bałwan
+in primavera|na wiosnę
+in estate|latem
+un giorno d'autunno|jesienny dzień
+d'inverno|zimą
+la settimana prossima|w przyszłym tygodniu
+al mese|miesięcznie
+buon anno|szczęśliwego Nowego Roku
+domani mattina|jutro rano
+buona sera|dobry wieczór
+fare colazione|jeść śniadanie
+a pranzo|na obiad
+invitare a cena|zaprosić na kolację
+bicchiere di carta|papierowy kubek
+in bottiglia|w butelce
+fare le valigie|pakować walizki
+al binario|na peronie
+rinnovare il passaporto|przedłużyć paszport
+pagare la bolletta|zapłacić rachunek
+pagare l'affitto|płacić czynsz
+andare dal medico|iść do lekarza
+seguire la ricetta|robić według przepisu
+in orario|punktualnie
+fare sciopero|strajkować
+su prenotazione|z rezerwacją
+passare la dogana|przejść odprawę celną
+un volo diretto|lot bezpośredni
+carta d'imbarco|karta pokładowa
+pernottamento e colazione|nocleg ze śniadaniem
+arrivare a destinazione|dotrzeć do celu
+fare un soggiorno di studio|pojechać na kurs językowy
+fare una crociera|popłynąć w rejs
+dormire in ostello|spać w hostelu
+andare in campeggio|jechać pod namiot
+fare un'escursione|wybrać się na wycieczkę
+godersi il panorama|podziwiać widok
+seguire il sentiero|iść szlakiem
+in cima alla collina|na szczycie wzgórza
+nella valle|w dolinie
+passeggiare nel bosco|spacerować po lesie
+lungo la costa|wzdłuż wybrzeża
+un'onda alta|wysoka fala
+castello di sabbia|zamek z piasku
+sugli scogli|na skałach
+sotto l'ombrellone|pod parasolem
+mettere la crema solare|posmarować się kremem
+portare il costume da bagno|zabrać strój kąpielowy
+preparare lo zaino da viaggio|spakować plecak
+comprare una guida turistica|kupić przewodnik
+chiedere all'ufficio informazioni|zapytać w informacji
+tariffa ridotta|bilet ulgowy (taryfa)
+fare l'abbonamento|kupić bilet okresowy
+prendere una multa|dostać mandat
+mettere il casco|założyć kask
+andare in motorino|jeździć skuterem
+ruota di scorta|koło zapasowe
+tirare il freno a mano|zaciągnąć hamulec ręczny
+prendere l'autostrada|wjechać na autostradę
+pagare il pedaggio|zapłacić za przejazd
+stipulare un'assicurazione|wykupić ubezpieczenie
+denunciare un furto|zgłosić kradzież
+sporgere denuncia|złożyć zawiadomienie
+chiamare i carabinieri|wezwać karabinierów
+rivolgersi all'ambasciata|zwrócić się do ambasady
+richiedere il visto|wystąpić o wizę
+attraversare la frontiera|przekroczyć granicę
+cambiare valuta|wymienić walutę
+lasciare la mancia|zostawić napiwek
+una camera doppia con bagno|pokój dwuosobowy z łazienką
+chiedere alla reception|zapytać w recepcji
+fuori stagione|poza sezonem
+la temperatura scende|temperatura spada
+c'è nebbia|jest mgła
+scoppia un temporale|zrywa się burza
+un fulmine a ciel sereno|jak grom z jasnego nieba
+i colori dell'arcobaleno|kolory tęczy
+cambiamento del clima|zmiana klimatu
+all'alba|o świcie
+al tramonto|o zachodzie słońca
+nel pomeriggio|po południu
+a mezzanotte|o północy
+data di scadenza|data ważności
+segnare sul calendario|zaznaczyć w kalendarzu
+in agenda|w planie
+in anticipo|wcześniej, z wyprzedzeniem
+scusarsi per il ritardo|przeprosić za spóźnienie
+la durata del viaggio|czas trwania podróży
+nel secolo scorso|w ubiegłym wieku
+all'epoca|w tamtym czasie
+in passato|w przeszłości
+in futuro|w przyszłości
+al presente|w czasie teraźniejszym
+in un istante|w mgnieniu oka
+in questo momento|w tej chwili
+un periodo difficile|trudny okres
+primo semestre|pierwszy semestr
+entro la scadenza|przed terminem
+fissare un appuntamento di lavoro|umówić spotkanie służbowe
+inviare il curriculum|wysłać CV
+lettera di assunzione|pismo o zatrudnieniu
+dare le dimissioni|złożyć wypowiedzenie
+andare in pensione|przejść na emeryturę
+contratto a tempo indeterminato|umowa na czas nieokreślony
+controllare la busta paga|sprawdzić pasek płacowy
+fare gli straordinari|robić nadgodziny
+accendere un mutuo|wziąć kredyt
+prendere in prestito|pożyczyć (od kogoś)
+conto di risparmio|konto oszczędnościowe
+fare un bonifico|zrobić przelew
+tasse universitarie|czesne
+emettere una fattura|wystawić fakturę
+allo sportello|w okienku
+fare la coda|stać w kolejce
+curare la salute mentale|dbać o zdrowie psychiczne
+avere dei sintomi|mieć objawy
+prendersi cura di|dbać o
+seguire una terapia|przechodzić terapię
+andare al pronto soccorso|jechać na SOR
+chiamare un'ambulanza|wezwać karetkę
+avere un incidente|mieć wypadek
+avere una frattura|mieć złamanie
+avere il gesso|mieć gips
+fare il vaccino|zaszczepić się
+durante la gravidanza|w ciąży
+essere a dieta|być na diecie
+un'alimentazione sana|zdrowe odżywianie
+aiutare la digestione|wspomagać trawienie
+trattenere il respiro|wstrzymać oddech
+la pelle secca|sucha skóra
+rompersi un osso|złamać sobie kość
+analisi del sangue|badanie krwi
+con tutto il cuore|z całego serca
+lavaggio del cervello|pranie mózgu
+a pieni polmoni|pełną piersią
+bruciore di stomaco|zgaga
+in ginocchio|na kolanach
+puntare il dito|wytykać palcem
+alzare le spalle|wzruszyć ramionami
+al collo|na szyi
+olio di gomito|wysiłek (dosł. olej z łokcia)
+slogarsi la caviglia|skręcić kostkę
+tagliarsi le unghie|obciąć paznokcie
+farsi la barba|golić się
+il trucco c'è|jest w tym trik
+andare dal parrucchiere|iść do fryzjera
+un taglio di capelli|strzyżenie włosów
+palazzo storico|zabytkowy budynek
+regole del condominio|regulamin wspólnoty
+amministratore di condominio|zarządca budynku
+il proprietario di casa|właściciel mieszkania
+nuovo inquilino|nowy lokator
+versare la caparra|wpłacić kaucję
+utenze incluse|z mediami
+montare un mobile|złożyć mebel
+elettrodomestici nuovi|nowe sprzęty
+chiudere il rubinetto|zakręcić kran
+segnalare un guasto|zgłosić awarię
+chiamare l'idraulico|wezwać hydraulika
+cercare un elettricista|szukać elektryka
+presa di corrente|gniazdko elektryczne
+staccare la spina|wyłączyć się (odpocząć)
+cambiare la lampadina|wymienić żarówkę
+andare a un concerto|iść na koncert
+assistere a uno spettacolo|obejrzeć przedstawienie
+andare a teatro|chodzić do teatru
+visitare una mostra|zwiedzić wystawę
+un quadro famoso|słynny obraz
+andare all'opera|iść do opery
+leggere un romanzo|czytać powieść
+il mio autore preferito|mój ulubiony autor
+recitare una poesia|recytować wiersz
+il personaggio principale|główna postać
+raccontare la trama|opowiedzieć fabułę
+un regista famoso|znany reżyser
+un attore bravo|dobry aktor
+suonare uno strumento|grać na instrumencie
+cantare nel coro|śpiewać w chórze
+andare agli allenamenti|chodzić na treningi
+vincere il campionato|wygrać mistrzostwo
+partecipare a una gara|wziąć udział w zawodach
+tifoso di calcio|kibic piłkarski
+il mio passatempo preferito|moje ulubione zajęcie
+corso di fotografia|kurs fotografii
+fare volontariato|działać jako wolontariusz
+cambiare abitudini alimentari|zmienić nawyki żywieniowe
+elenco degli ingredienti|lista składników
+lavorare l'impasto|wyrabiać ciasto
+lievito di birra|drożdże piwne
+in brodo|w rosole
+in padella|na patelni
+mettere il coperchio|przykryć pokrywką
+un barattolo di marmellata|słoik dżemu
+mettere la tovaglia|położyć obrus
+tovagliolo di carta|papierowa serwetka
+degustazione di vini|degustacja win
+lista degli allergeni|lista alergenów
+vuoi un assaggio?|chcesz spróbować?
+connessione a internet|połączenie z internetem
+in rete|w sieci
+in allegato|w załączniku
+tastiera italiana|włoska klawiatura
+accendere la stampante|włączyć drukarkę
+portare il caricabatterie|zabrać ładowarkę
+batteria scarica|rozładowana bateria
+installare un'applicazione|zainstalować aplikację
+fare un aggiornamento|zrobić aktualizację
+modificare il profilo|edytować profil
+nome utente|nazwa użytkownika
+informativa sulla privacy|informacja o prywatności
+avere il diritto di|mieć prawo do
+rispettare la legge|przestrzegać prawa
+cittadino italiano|obywatel włoski
+andare in comune|iść do urzędu
+cambiare residenza|zmienić adres zameldowania
+documento d'identità|dowód tożsamości
+permesso di soggiorno|karta pobytu
+mettere una firma|złożyć podpis
+certificato medico|zaświadczenie lekarskie
+in ambulatorio|w gabinecie
+il reparto di pediatria|oddział pediatryczny
+sullo scaffale|na półce
+carrello della spesa|wózek sklepowy
+sacchetto di plastica|reklamówka foliowa
+in offerta|w promocji
+in garanzia|na gwarancji
+chiedere il rimborso|zażądać zwrotu
+presentare un reclamo|złożyć reklamację
+cambiare la merce|wymienić towar
+su misura|na miarę
+un tessuto leggero|lekka tkanina
+di lana|wełniany
+di cotone|bawełniany
+cappotto di pelliccia|futrzany płaszcz
+allacciare la cintura|zapiąć pas
+chiudere la cerniera|zapiąć zamek
+attaccare un bottone|przyszyć guzik
+togliere una macchia|usunąć plamę
+portare in lavanderia|oddać do pralni
+un paio di scarpe da ginnastica|para butów sportowych
+in ciabatte|w kapciach
+un paio di sandali|para sandałów
+un paio di orecchini|para kolczyków
+anello di fidanzamento|pierścionek zaręczynowy
+una collana d'oro|złoty naszyjnik
+un portachiavi nuovo|nowy brelok
 #S
 Mi chiamo Anna e sono coreana.|Nazywam się Anna i jestem Koreanką.
 Abito a Seul con la mia famiglia.|Mieszkam w Seulu z rodziną.
@@ -1214,11 +1734,36 @@ Chi trova un amico trova un tesoro.|Kto znalazł przyjaciela, znalazł skarb.
 A caval donato non si guarda in bocca.|Darowanemu koniowi w zęby się nie zagląda.
 L'unione fa la forza.|W jedności siła.
 Sbagliando s'impara.|Człowiek uczy się na błędach.
-Chi la fa l'aspetti.|Kto czym wojuje, ten od tego ginie.
+Chi la fa l'aspetti.|Jak ty komu, tak on tobie.
 Non dire gatto se non ce l'hai nel sacco.|Nie mów „hop”, póki nie przeskoczysz.
 Tanto va la gatta al lardo che ci lascia lo zampino.|Póty dzban wodę nosi, póki mu się ucho nie urwie.
 Prevenire è meglio che curare.|Lepiej zapobiegać niż leczyć.
 Chi si accontenta gode.|Kto umie poprzestać na małym, ten szczęśliwy.
+Se l'avessi saputo, non sarei venuto.|Gdybym to wiedział, nie przyszedłbym.
+Temo che il volo venga annullato per lo sciopero.|Obawiam się, że lot zostanie odwołany z powodu strajku.
+Prima di firmare, conviene leggere attentamente il contratto.|Przed podpisaniem warto uważnie przeczytać umowę.
+Il proprietario ci ha assicurato che il riscaldamento sarebbe stato riparato.|Właściciel zapewnił nas, że ogrzewanie zostanie naprawione.
+Nel caso in cui non riceveste la conferma, scriveteci.|Gdybyście nie otrzymali potwierdzenia, napiszcie do nas.
+Abbiamo dovuto rimandare la partenza a causa della nebbia.|Z powodu mgły musieliśmy przełożyć wyjazd.
+Pur avendo poco tempo, ha voluto visitare il museo.|Choć miał mało czasu, chciał zwiedzić muzeum.
+Il medico mi ha consigliato di smettere di bere caffè la sera.|Lekarz poradził mi, żebym przestał pić kawę wieczorem.
+Vorrei sapere se la camera dia sul mare o sul cortile.|Chciałbym wiedzieć, czy pokój wychodzi na morze, czy na podwórko.
+Il museo, costruito nell'Ottocento, è stato restaurato di recente.|Muzeum, zbudowane w XIX wieku, niedawno odrestaurowano.
+Non appena avremo trovato un appartamento, vi inviteremo a cena.|Jak tylko znajdziemy mieszkanie, zaprosimy was na kolację.
+La maggior parte degli italiani fa le ferie ad agosto.|Większość Włochów bierze urlop w sierpniu.
+Mi dispiace che tu non possa partecipare alla riunione.|Szkoda, że nie możesz wziąć udziału w zebraniu.
+Più che un problema, direi che è un'opportunità.|Powiedziałbym, że to raczej szansa niż problem.
+Finché non avrò il permesso, non potrò lavorare.|Dopóki nie dostanę pozwolenia, nie będę mógł pracować.
+Si prega di lasciare il bagno come lo si è trovato.|Prosimy zostawić łazienkę w takim stanie, w jakim ją zastano.
+Che ne diresti di passare il fine settimana in montagna?|Co powiesz na weekend w górach?
+Non si può avere la botte piena e la moglie ubriaca.|Nie można mieć ciastka i zjeść ciastka.
+Chi non risica non rosica.|Kto nie ryzykuje, ten nie zyskuje.
+L'abito non fa il monaco.|Nie szata zdobi człowieka.
+Ride bene chi ride ultimo.|Ten się śmieje, kto się śmieje ostatni.
+Il diavolo fa le pentole ma non i coperchi.|Kłamstwo ma krótkie nogi.
+Moglie e buoi dei paesi tuoi.|Żonę i woły bierz z własnych stron.
+Quando il gatto non c'è, i topi ballano.|Gdy kota nie ma, myszy harcują.
+L'ospite è come il pesce: dopo tre giorni puzza.|Gość jak ryba: po trzech dniach zaczyna śmierdzieć.
 #EX
 Bevo un bicchiere d'acqua.|Piję szklankę wody.
 Compro il pane ogni mattina.|Codziennie rano kupuję chleb.
@@ -1790,6 +2335,266 @@ Il ponte serve a collegare le due rive.|Most łączy dwa brzegi.
 Ti aiuto a caricare le valigie.|Pomogę ci załadować walizki.
 Cosa mi puoi suggerire?|Co możesz mi zaproponować?
 Dobbiamo discutere.|Musimy porozmawiać.
+Il viaggio è stato lungo.|Podróż była długa.
+La stazione è molto affollata.|Dworzec jest bardzo zatłoczony.
+Il biglietto costa venti euro.|Bilet kosztuje dwadzieścia euro.
+L'aeroporto è lontano dal centro.|Lotnisko jest daleko od centrum.
+L'albergo è pulito e comodo.|Hotel jest czysty i wygodny.
+Questo ristorante è famoso.|Ta restauracja jest słynna.
+Il negozio chiude alle otto.|Sklep zamykają o ósmej.
+La farmacia è aperta di notte.|Apteka jest czynna w nocy.
+L'ospedale è vicino.|Szpital jest blisko.
+La banca apre alle otto e mezza.|Bank otwierają o wpół do dziewiątej.
+Il mio ufficio è piccolo.|Moje biuro jest małe.
+Il giardino è pieno di fiori.|Ogród jest pełen kwiatów.
+La montagna è coperta di neve.|Góra jest pokryta śniegiem.
+La spiaggia è di sabbia.|Plaża jest piaszczysta.
+La pioggia è forte.|Deszcz jest silny.
+La neve copre tutto.|Śnieg pokrywa wszystko.
+La primavera è la mia stagione preferita.|Wiosna to moja ulubiona pora roku.
+L'estate italiana è calda.|Włoskie lato jest gorące.
+In autunno cadono le foglie.|Jesienią spadają liście.
+L'inverno è rigido qui.|Zima jest tu surowa.
+La settimana è stata intensa.|Tydzień był intensywny.
+Il mese scorso ho traslocato.|W zeszłym miesiącu się przeprowadziłem.
+Quest'anno studio molto.|W tym roku dużo się uczę.
+Ieri mattina ho corso.|Wczoraj rano biegałem.
+La sera sono stanco.|Wieczorem jestem zmęczony.
+La colazione italiana è leggera.|Włoskie śniadanie jest lekkie.
+Il pranzo è pronto.|Obiad jest gotowy.
+La cena è alle otto.|Kolacja jest o ósmej.
+Il bicchiere è mezzo vuoto.|Szklanka jest w połowie pusta.
+La bottiglia è di vetro.|Butelka jest szklana.
+La valigia è troppo pesante.|Walizka jest za ciężka.
+Il treno parte dal binario tre.|Pociąg odjeżdża z peronu trzeciego.
+Il passaporto è scaduto.|Paszport jest nieważny.
+La bolletta della luce è alta.|Rachunek za prąd jest wysoki.
+L'affitto aumenta ogni anno.|Czynsz rośnie co roku.
+Il medico mi ha visitato.|Lekarz mnie zbadał.
+La ricetta è di mia nonna.|To przepis mojej babci.
+Qual è l'orario di apertura?|Jakie są godziny otwarcia?
+Domani c'è uno sciopero dei treni.|Jutro jest strajk kolei.
+Ho una prenotazione a nome Kim.|Mam rezerwację na nazwisko Kim.
+La dogana è affollata.|Na odprawie jest tłoczno.
+Il volo è in ritardo.|Lot jest opóźniony.
+L'imbarco comincia alle sette.|Wejście na pokład zaczyna się o siódmej.
+Il pernottamento costa troppo.|Nocleg jest za drogi.
+La destinazione è lontana.|Cel jest daleko.
+Il soggiorno di studio dura un mese.|Wyjazd studyjny trwa miesiąc.
+La crociera dura una settimana.|Rejs trwa tydzień.
+L'ostello è pulito.|Hostel jest czysty.
+Il campeggio è vicino al lago.|Kemping jest blisko jeziora.
+L'escursione è faticosa.|Wycieczka jest męcząca.
+Che bel panorama!|Co za widok!
+Il sentiero è ripido.|Szlak jest stromy.
+La collina è verde.|Wzgórze jest zielone.
+La valle è stretta.|Dolina jest wąska.
+Il bosco è silenzioso.|W lesie panuje cisza.
+La costa è rocciosa.|Wybrzeże jest skaliste.
+L'onda è forte.|Fala jest silna.
+La sabbia scotta.|Piasek parzy.
+Lo scoglio è scivoloso.|Skała jest śliska.
+L'ombrellone è giallo.|Parasol jest żółty.
+La crema solare è finita.|Krem z filtrem się skończył.
+Il costume da bagno è bagnato.|Strój kąpielowy jest mokry.
+Lo zaino da viaggio è pesante.|Plecak podróżny jest ciężki.
+La guida turistica è utile.|Przewodnik jest przydatny.
+L'ufficio informazioni è chiuso.|Informacja jest zamknięta.
+La tariffa è alta.|Opłata jest wysoka.
+L'abbonamento scade domani.|Bilet okresowy jutro traci ważność.
+La multa è cara.|Mandat jest drogi.
+Il casco è nero.|Kask jest czarny.
+Il motorino è rotto.|Skuter jest zepsuty.
+La ruota è sgonfia.|W kole zeszło powietrze.
+Il freno non funziona.|Hamulec nie działa.
+L'autostrada è a pagamento.|Autostrada jest płatna.
+Il pedaggio è caro.|Opłata jest wysoka.
+L'assicurazione copre tutto.|Ubezpieczenie pokrywa wszystko.
+C'è stato un furto.|Doszło do kradzieży.
+La denuncia è necessaria.|Zgłoszenie jest konieczne.
+Il carabiniere è gentile.|Karabinier jest miły.
+L'ambasciata è a Roma.|Ambasada jest w Rzymie.
+Il visto è valido un anno.|Wiza jest ważna rok.
+La frontiera è vicina.|Granica jest blisko.
+La valuta è l'euro.|Walutą jest euro.
+La mancia è di due euro.|Napiwek to dwa euro.
+La camera doppia è libera.|Pokój dwuosobowy jest wolny.
+La reception è aperta tutta la notte.|Recepcja jest czynna całą noc.
+La mia stagione preferita è l'autunno.|Moją ulubioną porą roku jest jesień.
+Che temperatura c'è?|Jaka jest temperatura?
+La nebbia è fitta.|Mgła jest gęsta.
+Il temporale è passato.|Burza przeszła.
+Ho visto un fulmine.|Widziałem piorun.
+C'è un arcobaleno.|Jest tęcza.
+Il clima è mite.|Klimat jest łagodny.
+L'alba è bellissima.|Świt jest przepiękny.
+Che bel tramonto!|Jaki piękny zachód słońca!
+Il pomeriggio è libero.|Popołudnie jest wolne.
+È già mezzanotte.|Jest już północ.
+Qual è la data di oggi?|Jaka jest dzisiaj data?
+Il calendario è sul muro.|Kalendarz wisi na ścianie.
+L'agenda è piena.|Terminarz jest pełny.
+Ho chiesto un anticipo.|Poprosiłem o zaliczkę.
+Il ritardo è di un'ora.|Opóźnienie wynosi godzinę.
+La durata è breve.|Czas trwania jest krótki.
+È passato un secolo.|Minęło sto lat.
+Era un'altra epoca.|To były inne czasy.
+Il passato non torna.|Przeszłość nie wraca.
+Il futuro è incerto.|Przyszłość jest niepewna.
+Vivi il presente.|Żyj teraźniejszością.
+Aspetta un istante.|Poczekaj chwilę.
+È il momento giusto.|To właściwy moment.
+È un periodo intenso.|To intensywny okres.
+Il semestre finisce a giugno.|Semestr kończy się w czerwcu.
+La scadenza è venerdì.|Termin mija w piątek.
+L'appuntamento di lavoro è alle tre.|Spotkanie jest o trzeciej.
+Il curriculum è aggiornato.|CV jest aktualne.
+L'assunzione è confermata.|Zatrudnienie jest potwierdzone.
+Le dimissioni sono state accettate.|Rezygnację przyjęto.
+La pensione è bassa.|Emerytura jest niska.
+Il contratto è scaduto.|Umowa wygasła.
+La busta paga è arrivata.|Pasek płacowy przyszedł.
+Lo straordinario è pagato.|Nadgodziny są płatne.
+Il mutuo dura venti anni.|Kredyt trwa dwadzieścia lat.
+Il prestito è piccolo.|Pożyczka jest mała.
+Il risparmio è importante.|Oszczędzanie jest ważne.
+Il bonifico è arrivato.|Przelew doszedł.
+C'è una tassa di soggiorno.|Jest opłata klimatyczna.
+La fattura è allegata.|Faktura jest w załączniku.
+Lo sportello chiude alle tredici.|Okienko zamykają o trzynastej.
+La coda è lunghissima.|Kolejka jest bardzo długa.
+La salute mentale conta.|Zdrowie psychiczne się liczy.
+Il sintomo è la febbre.|Objawem jest gorączka.
+La cura funziona.|Leczenie działa.
+La terapia è lunga.|Terapia jest długa.
+Il pronto soccorso è affollato.|Na SOR-ze jest tłoczno.
+L'ambulanza è arrivata.|Karetka przyjechała.
+C'è stato un incidente.|Zdarzył się wypadek.
+La frattura guarisce piano.|Złamanie goi się powoli.
+Il gesso è pesante.|Gips jest ciężki.
+Il vaccino è gratuito.|Szczepienie jest bezpłatne.
+La gravidanza va bene.|Ciąża przebiega dobrze.
+La dieta è varia.|Dieta jest urozmaicona.
+L'alimentazione è importante.|Odżywianie jest ważne.
+La digestione è lenta.|Trawienie jest powolne.
+Fai un bel respiro.|Weź głęboki oddech.
+Il divano è di pelle.|Kanapa jest ze skóry.
+Il cane ha un osso.|Pies ma kość.
+C'è sangue sulla mano.|Na ręce jest krew.
+Il cuore batte forte.|Serce mocno bije.
+Il cervello non si ferma.|Mózg nie odpoczywa.
+I polmoni sono sani.|Płuca są zdrowe.
+Ho lo stomaco vuoto.|Mam pusty żołądek.
+Mi fa male il ginocchio.|Boli mnie kolano.
+Mi sono tagliato un dito.|Skaleczyłem się w palec.
+Ho un dolore alla spalla.|Boli mnie bark.
+Il collo è rigido.|Mam sztywną szyję.
+Mi fa male il gomito.|Boli mnie łokieć.
+La caviglia è gonfia.|Kostka jest spuchnięta.
+L'unghia è rotta.|Paznokieć jest złamany.
+Mio padre ha la barba.|Mój ojciec ma brodę.
+Si toglie il trucco.|Zmywa makijaż.
+Il parrucchiere è bravo.|Fryzjer jest dobry.
+Il taglio è profondo.|Rana jest głęboka.
+Abito in un palazzo moderno.|Mieszkam w nowoczesnym budynku.
+Il condominio è grande.|Blok jest duży.
+L'amministratore risponde tardi.|Zarządca odpowiada z opóźnieniem.
+Il proprietario è gentile.|Właściciel jest miły.
+L'inquilino paga l'affitto.|Lokator płaci czynsz.
+La caparra è di un mese.|Kaucja to miesięczny czynsz.
+Le utenze sono alte.|Opłaty za media są wysokie.
+Il mobile è di legno.|Mebel jest drewniany.
+L'elettrodomestico è rotto.|Sprzęt jest zepsuty.
+Il rubinetto perde.|Kran cieknie.
+È un guasto serio.|To poważna awaria.
+L'idraulico arriva domani.|Hydraulik przyjdzie jutro.
+L'elettricista è bravo.|Elektryk zna się na rzeczy.
+La presa è rotta.|Gniazdko jest zepsute.
+Il pesce ha molte spine.|Ta ryba ma dużo ości.
+La lampadina è bruciata.|Żarówka się przepaliła.
+Il concerto è gratuito.|Koncert jest darmowy.
+Lo spettacolo comincia alle nove.|Przedstawienie zaczyna się o dziewiątej.
+Il teatro è pieno.|Teatr jest pełny.
+La mostra chiude domenica.|Wystawę zamykają w niedzielę.
+Il quadro è antico.|Obraz jest stary.
+È un'opera importante.|To ważne dzieło.
+Il romanzo è lungo.|Powieść jest długa.
+L'autore è italiano.|Autor jest Włochem.
+La poesia è breve.|Wiersz jest krótki.
+È un personaggio strano.|To dziwna postać.
+La trama è complicata.|Fabuła jest zawiła.
+La regista è giovane.|Reżyserka jest młoda.
+L'attore è simpatico.|Aktor jest sympatyczny.
+Lo strumento è delicato.|Narzędzie jest delikatne.
+Il coro è bravo.|Chór jest dobry.
+L'allenamento è duro.|Trening jest ciężki.
+Il campionato comincia ad agosto.|Liga zaczyna się w sierpniu.
+La gara è domani.|Zawody są jutro.
+I tifosi gridano.|Kibice krzyczą.
+È un bel passatempo.|To fajne hobby.
+La fotografia è vecchia.|Zdjęcie jest stare.
+Il volontariato aiuta molti.|Wolontariat pomaga wielu osobom.
+Ha un'abitudine alimentare strana.|Ma dziwny nawyk żywieniowy.
+L'ingrediente principale è il riso.|Głównym składnikiem jest ryż.
+L'impasto è morbido.|Ciasto jest miękkie.
+Il lievito è scaduto.|Drożdże są przeterminowane.
+Il brodo è caldo.|Rosół jest gorący.
+La padella scotta.|Patelnia parzy.
+Il coperchio è caldo.|Pokrywka jest gorąca.
+Il barattolo è vuoto.|Słoik jest pusty.
+La tovaglia è pulita.|Obrus jest czysty.
+Il tovagliolo è caduto.|Serwetka spadła.
+La degustazione è gratuita.|Degustacja jest bezpłatna.
+L'allergene è il glutine.|Alergenem jest gluten.
+Ne prendo solo un assaggio.|Wezmę tylko trochę na spróbowanie.
+La connessione è stabile.|Połączenie jest stabilne.
+La rete non funziona.|Sieć nie działa.
+L'allegato è troppo grande.|Załącznik jest za duży.
+La tastiera è rotta.|Klawiatura jest zepsuta.
+La stampante è senza carta.|W drukarce nie ma papieru.
+Dov'è il caricabatterie?|Gdzie jest ładowarka?
+Suona la batteria.|Gra na perkusji.
+L'applicazione è gratuita.|Aplikacja jest darmowa.
+L'aggiornamento è pesante.|Aktualizacja jest duża.
+Il profilo è privato.|Profil jest prywatny.
+L'utente è nuovo.|To nowy użytkownik.
+La privacy è un diritto.|Prywatność to prawo.
+Studia diritto.|Studiuje prawo.
+La legge è nuova.|Ta ustawa jest nowa.
+I cittadini votano.|Obywatele głosują.
+Il comune è piccolo.|Gmina jest mała.
+La residenza è a Milano.|Jest zameldowany w Mediolanie.
+I documenti sono pronti.|Dokumenty są gotowe.
+Con permesso.|Przepraszam (chcę przejść).
+La firma è illeggibile.|Podpis jest nieczytelny.
+Il certificato è valido.|Zaświadczenie jest ważne.
+L'ambulatorio apre alle nove.|Przychodnię otwierają o dziewiątej.
+Il reparto scarpe è al piano terra.|Dział obuwia jest na parterze.
+Lo scaffale è vuoto.|Półka jest pusta.
+Il carrello è pieno.|Wózek jest pełny.
+Vuole un sacchetto?|Chce pan reklamówkę?
+L'offerta è interessante.|Oferta jest ciekawa.
+C'è la garanzia di due anni.|Jest dwuletnia gwarancja.
+Il rimborso arriva in dieci giorni.|Zwrot przychodzi w dziesięć dni.
+Il reclamo è accettato.|Reklamacja przyjęta.
+La merce è arrivata.|Towar dotarł.
+Che misura è?|Jaki to rozmiar?
+Il tessuto è morbido.|Tkanina jest miękka.
+La lana pizzica.|Wełna gryzie.
+Il cotone è naturale.|Bawełna jest naturalna.
+La pelliccia è vera?|Czy to prawdziwe futro?
+La cintura è nera.|Pasek jest czarny.
+La cerniera è rotta.|Zamek jest zepsuty.
+Manca un bottone.|Brakuje guzika.
+C'è una macchia.|Jest plama.
+La lavanderia è aperta.|Pralnia jest otwarta.
+Le scarpe da ginnastica sono comode.|Buty sportowe są wygodne.
+La ciabatta è calda.|Ciabatta jest ciepła.
+Il sandalo è rotto.|Sandał się zepsuł.
+Ho perso un orecchino.|Zgubiłem kolczyk.
+L'anello è d'oro.|Pierścionek jest złoty.
+La collana è preziosa.|Naszyjnik jest cenny.
+Il portachiavi è in borsa.|Brelok jest w torbie.
 #PEX
 Per me acqua frizzante, grazie.|Dla mnie wodę gazowaną, dziękuję.
 C'è del pane fresco?|Jest świeży chleb?
@@ -2361,6 +3166,266 @@ Non riesco a collegare il computer alla rete.|Nie mogę podłączyć komputera d
 Stasera devo caricare il telefono.|Wieczorem muszę naładować telefon.
 Posso suggerire un'idea?|Czy mogę coś zaproponować?
 A tavola preferisco non discutere di politica.|Przy stole wolę nie dyskutować o polityce.
+Buon viaggio e scrivici!|Szczęśliwej podróży i napisz do nas!
+Ti vengo a prendere alla stazione.|Przyjadę po ciebie na dworzec.
+Bisogna fare il biglietto prima di salire.|Trzeba kupić bilet przed wejściem.
+Dobbiamo essere in aeroporto due ore prima.|Musimy być na lotnisku dwie godziny wcześniej.
+Lascio i bagagli in albergo.|Zostawię bagaże w hotelu.
+Per l'anniversario vogliamo cenare al ristorante.|Na rocznicę chcemy zjeść kolację w restauracji.
+Lavora in un negozio di abbigliamento.|Pracuje w sklepie odzieżowym.
+Di domenica cerca la farmacia di turno.|W niedzielę szukaj apteki dyżurnej.
+Mio nonno è ricoverato in ospedale.|Mój dziadek leży w szpitalu.
+Devo andare in banca a firmare.|Muszę iść do banku podpisać.
+L'ufficio postale è chiuso il pomeriggio.|Poczta jest po południu zamknięta.
+I bambini giocano in giardino.|Dzieci bawią się w ogrodzie.
+D'estate andiamo in montagna.|Latem jeździmy w góry.
+Passiamo la mattina in spiaggia.|Spędzamy ranek na plaży.
+Non voglio camminare sotto la pioggia.|Nie chcę iść w deszczu.
+I bambini fanno un pupazzo di neve.|Dzieci lepią bałwana.
+In primavera fioriscono gli alberi.|Wiosną kwitną drzewa.
+In estate le città si svuotano.|Latem miasta pustoszeją.
+È un bel giorno d'autunno.|To piękny jesienny dzień.
+D'inverno fa buio presto.|Zimą wcześnie się ściemnia.
+La settimana prossima vado a Napoli.|W przyszłym tygodniu jadę do Neapolu.
+L'affitto è di seicento euro al mese.|Czynsz wynosi sześćset euro miesięcznie.
+A mezzanotte diciamo: buon anno!|O północy mówimy: szczęśliwego Nowego Roku!
+Domani mattina ho un esame.|Jutro rano mam egzamin.
+Buona sera, avete un tavolo libero?|Dobry wieczór, jest wolny stolik?
+Non esco senza fare colazione.|Nie wychodzę bez śniadania.
+A pranzo mangio sempre in mensa.|Na obiad zawsze jem w stołówce.
+Voglio invitare a cena i vicini.|Chcę zaprosić sąsiadów na kolację.
+Alla festa usiamo bicchieri di carta.|Na imprezie używamy papierowych kubków.
+Compro l'acqua in bottiglia.|Kupuję wodę w butelkach.
+Stasera devo fare le valigie.|Wieczorem muszę się spakować.
+Ti aspetto al binario cinque.|Czekam na ciebie na peronie piątym.
+Devo rinnovare il passaporto prima del viaggio.|Muszę przedłużyć paszport przed podróżą.
+Puoi pagare la bolletta online.|Rachunek możesz zapłacić online.
+Bisogna pagare l'affitto entro il cinque.|Czynsz trzeba zapłacić do piątego.
+Se la febbre continua, devi andare dal medico.|Jeśli gorączka nie minie, idź do lekarza.
+Per il risotto basta seguire la ricetta.|Do risotta wystarczy trzymać się przepisu.
+Il treno è in orario.|Pociąg jest punktualny.
+Gli autisti hanno deciso di fare sciopero.|Kierowcy postanowili strajkować.
+La visita è solo su prenotazione.|Zwiedzanie tylko po rezerwacji.
+Ci vuole un'ora per passare la dogana.|Przejście przez odprawę trwa godzinę.
+Preferisco un volo diretto.|Wolę lot bezpośredni.
+Mi mostra la carta d'imbarco?|Pokaże mi pan kartę pokładową?
+Il prezzo include pernottamento e colazione.|Cena obejmuje nocleg ze śniadaniem.
+Siamo arrivati a destinazione.|Dotarliśmy do celu.
+Vorrei fare un soggiorno di studio in Italia.|Chciałbym pojechać na kurs do Włoch.
+I nonni vogliono fare una crociera.|Dziadkowie chcą popłynąć w rejs.
+Per risparmiare possiamo dormire in ostello.|Żeby oszczędzić, możemy spać w hostelu.
+D'estate ci piace andare in campeggio.|Latem lubimy jeździć pod namiot.
+Domenica vogliamo fare un'escursione.|W niedzielę chcemy się wybrać na wycieczkę.
+Fermiamoci, voglio godermi il panorama.|Zatrzymajmy się, chcę podziwiać widok.
+Basta seguire il sentiero segnato.|Wystarczy iść oznaczonym szlakiem.
+La villa è in cima alla collina.|Willa stoi na szczycie wzgórza.
+Il paese si trova nella valle.|Wieś leży w dolinie.
+È rilassante passeggiare nel bosco.|Spacer po lesie relaksuje.
+Viaggiamo lungo la costa.|Jedziemy wzdłuż wybrzeża.
+È arrivata un'onda alta.|Przyszła wysoka fala.
+I bambini fanno un castello di sabbia.|Dzieci budują zamek z piasku.
+Prendiamo il sole sugli scogli.|Opalamy się na skałach.
+Leggo sotto l'ombrellone.|Czytam pod parasolem.
+Prima di uscire devi mettere la crema solare.|Przed wyjściem posmaruj się kremem z filtrem.
+Non dimenticare di portare il costume da bagno.|Nie zapomnij zabrać stroju kąpielowego.
+Stasera devo preparare lo zaino da viaggio.|Wieczorem muszę spakować plecak.
+Prima di partire voglio comprare una guida turistica.|Przed wyjazdem chcę kupić przewodnik.
+Possiamo chiedere all'ufficio informazioni.|Możemy zapytać w informacji.
+Gli studenti pagano la tariffa ridotta.|Studenci płacą ulgową stawkę.
+Conviene fare l'abbonamento mensile.|Opłaca się kupić bilet miesięczny.
+Se parcheggi lì puoi prendere una multa.|Jeśli tam zaparkujesz, możesz dostać mandat.
+In moto è obbligatorio mettere il casco.|Na motorze kask jest obowiązkowy.
+A Napoli molti amano andare in motorino.|W Neapolu wielu lubi jeździć skuterem.
+C'è la ruota di scorta nel bagagliaio.|W bagażniku jest koło zapasowe.
+In salita devi tirare il freno a mano.|Na wzniesieniu zaciągnij hamulec ręczny.
+Per Roma conviene prendere l'autostrada.|Do Rzymu lepiej jechać autostradą.
+Al casello bisogna pagare il pedaggio.|Na bramkach trzeba zapłacić za przejazd.
+Prima di partire è bene stipulare un'assicurazione.|Przed wyjazdem warto się ubezpieczyć.
+Siamo andati a denunciare un furto.|Poszliśmy zgłosić kradzież.
+Devo sporgere denuncia alla polizia.|Muszę złożyć zawiadomienie na policji.
+In caso di pericolo puoi chiamare i carabinieri.|W razie niebezpieczeństwa możesz wezwać karabinierów.
+Se perdi il passaporto devi rivolgerti all'ambasciata.|Jeśli zgubisz paszport, zwróć się do ambasady.
+Per lavorare devi richiedere il visto.|Żeby pracować, musisz wystąpić o wizę.
+Per andare in Svizzera bisogna attraversare la frontiera.|Żeby jechać do Szwajcarii, trzeba przekroczyć granicę.
+In aeroporto puoi cambiare valuta.|Na lotnisku możesz wymienić walutę.
+In Italia non è obbligatorio lasciare la mancia.|We Włoszech napiwek nie jest obowiązkowy.
+Vorrei una camera doppia con bagno.|Chciałbym pokój dwuosobowy z łazienką.
+Puoi chiedere alla reception la password.|Możesz zapytać w recepcji o hasło.
+Viaggiare fuori stagione costa meno.|Podróże poza sezonem są tańsze.
+Di notte la temperatura scende molto.|W nocy temperatura mocno spada.
+A Milano c'è spesso nebbia.|W Mediolanie często jest mgła.
+Torniamo a casa prima che scoppi un temporale.|Wracajmy, zanim zerwie się burza.
+La notizia è stata un fulmine a ciel sereno.|Ta wiadomość była jak grom z jasnego nieba.
+Quali sono i colori dell'arcobaleno?|Jakie są kolory tęczy?
+Tutti parlano del cambiamento del clima.|Wszyscy mówią o zmianie klimatu.
+Ci siamo svegliati all'alba.|Obudziliśmy się o świcie.
+Passeggiamo al tramonto.|Spacerujemy o zachodzie słońca.
+Ti chiamo nel pomeriggio.|Zadzwonię po południu.
+Il treno arriva a mezzanotte.|Pociąg przyjeżdża o północy.
+Controlla la data di scadenza.|Sprawdź datę ważności.
+Devo segnare sul calendario la visita.|Muszę zaznaczyć wizytę w kalendarzu.
+Ho una riunione in agenda.|Mam w planie zebranie.
+Meglio arrivare in anticipo.|Lepiej przyjść wcześniej.
+Vorrei scusarmi per il ritardo.|Chciałbym przeprosić za spóźnienie.
+Qual è la durata del viaggio?|Jak długo trwa podróż?
+La chiesa è stata restaurata nel secolo scorso.|Kościół odrestaurowano w ubiegłym wieku.
+All'epoca non c'era internet.|W tamtym czasie nie było internetu.
+In passato la gente viaggiava meno.|Dawniej ludzie mniej podróżowali.
+In futuro vorrei vivere in campagna.|W przyszłości chciałbym mieszkać na wsi.
+Scrivi la frase al presente.|Napisz zdanie w czasie teraźniejszym.
+Tutto è cambiato in un istante.|Wszystko zmieniło się w mgnieniu oka.
+In questo momento non posso parlare.|W tej chwili nie mogę rozmawiać.
+Sto passando un periodo difficile.|Przechodzę trudny okres.
+Nel primo semestre ho tre esami.|W pierwszym semestrze mam trzy egzaminy.
+Devo finire entro la scadenza.|Muszę skończyć przed terminem.
+Devo fissare un appuntamento di lavoro.|Muszę umówić spotkanie służbowe.
+Domani devo inviare il curriculum.|Jutro muszę wysłać CV.
+Ho ricevuto la lettera di assunzione.|Dostałem pismo o zatrudnieniu.
+Ha deciso di dare le dimissioni.|Postanowił złożyć wypowiedzenie.
+Mio padre sta per andare in pensione.|Ojciec wkrótce przechodzi na emeryturę.
+Ha un contratto a tempo indeterminato.|Ma umowę na czas nieokreślony.
+Ogni mese è bene controllare la busta paga.|Dobrze co miesiąc sprawdzać pasek płacowy.
+Questo mese devo fare gli straordinari.|W tym miesiącu muszę robić nadgodziny.
+Per comprare casa devono accendere un mutuo.|Żeby kupić dom, muszą wziąć kredyt.
+Posso prendere in prestito il tuo libro?|Czy mogę pożyczyć twoją książkę?
+Ho aperto un conto di risparmio.|Otworzyłem konto oszczędnościowe.
+Posso fare un bonifico online.|Mogę zrobić przelew online.
+Le tasse universitarie sono care.|Opłaty za studia są wysokie.
+Chiediamo di emettere una fattura.|Prosimy o wystawienie faktury.
+Deve pagare allo sportello.|Musi pan zapłacić w okienku.
+Bisogna fare la coda per entrare.|Żeby wejść, trzeba stać w kolejce.
+È importante curare la salute mentale.|Ważne jest dbać o zdrowie psychiczne.
+Se continui ad avere dei sintomi, chiama il medico.|Jeśli objawy nie ustępują, zadzwoń do lekarza.
+Devi prenderti cura di te.|Musisz dbać o siebie.
+Deve seguire una terapia per un mese.|Musi przez miesiąc przechodzić terapię.
+Di notte bisogna andare al pronto soccorso.|W nocy trzeba jechać na SOR.
+In caso di incidente bisogna chiamare un'ambulanza.|W razie wypadku trzeba wezwać karetkę.
+Guida piano per non avere un incidente.|Jedź powoli, żeby nie mieć wypadku.
+Dopo la caduta sembra avere una frattura.|Po upadku wygląda na to, że ma złamanie.
+Devo avere il gesso per un mese.|Muszę nosić gips przez miesiąc.
+Domani vado a fare il vaccino.|Jutro idę się zaszczepić.
+Durante la gravidanza si consiglia di riposare.|W ciąży zaleca się odpoczynek.
+Non posso mangiare dolci, devo essere a dieta.|Nie mogę jeść słodyczy, muszę być na diecie.
+Per stare bene serve un'alimentazione sana.|Dla zdrowia potrzeba zdrowego odżywiania.
+Camminare può aiutare la digestione.|Spacer może wspomóc trawienie.
+Devo trattenere il respiro per la lastra.|Do prześwietlenia muszę wstrzymać oddech.
+D'inverno ho la pelle secca.|Zimą mam suchą skórę.
+Cadendo ci si può rompere un osso.|Przy upadku można złamać kość.
+Domani faccio le analisi del sangue.|Jutro robię badanie krwi.
+Ti ringrazio con tutto il cuore.|Dziękuję ci z całego serca.
+La pubblicità è un lavaggio del cervello.|Reklama to pranie mózgu.
+In montagna respiro a pieni polmoni.|W górach oddycham pełną piersią.
+Il caffè mi dà bruciore di stomaco.|Po kawie mam zgagę.
+Si è messo in ginocchio.|Ukląkł.
+Non è giusto puntare il dito.|Nie wypada wytykać palcem.
+Invece di rispondere si mette ad alzare le spalle.|Zamiast odpowiedzieć, wzrusza ramionami.
+Porta una sciarpa al collo.|Nosi szalik na szyi.
+Per pulire serve olio di gomito.|Do czyszczenia trzeba się przyłożyć.
+Attento a non slogarti la caviglia.|Uważaj, żeby nie skręcić kostki.
+Devo tagliarmi le unghie.|Muszę obciąć paznokcie.
+La mattina devo farmi la barba.|Rano muszę się ogolić.
+Sembra magia, ma il trucco c'è.|Wygląda jak magia, ale jest w tym trik.
+Sabato devo andare dal parrucchiere.|W sobotę muszę iść do fryzjera.
+Vorrei un taglio di capelli corto.|Poproszę krótkie strzyżenie.
+Il museo è in un palazzo storico.|Muzeum mieści się w zabytkowym budynku.
+Bisogna rispettare le regole del condominio.|Trzeba przestrzegać regulaminu wspólnoty.
+Chiamiamo l'amministratore di condominio.|Zadzwońmy do zarządcy budynku.
+Il proprietario di casa vuole aumentare l'affitto.|Właściciel chce podnieść czynsz.
+Al piano di sopra c'è un nuovo inquilino.|Piętro wyżej jest nowy lokator.
+Per bloccare la casa devi versare la caparra.|Żeby zarezerwować dom, musisz wpłacić kaucję.
+L'affitto è di ottocento euro, utenze incluse.|Czynsz to osiemset euro z mediami.
+Stasera devo montare un mobile.|Wieczorem muszę złożyć mebel.
+La cucina ha elettrodomestici nuovi.|W kuchni są nowe sprzęty AGD.
+Ricordati di chiudere il rubinetto.|Pamiętaj, żeby zakręcić kran.
+Dobbiamo segnalare un guasto all'ascensore.|Musimy zgłosić awarię windy.
+Il lavandino perde, devo chiamare l'idraulico.|Zlew cieknie, muszę wezwać hydraulika.
+Non c'è luce, devo cercare un elettricista.|Nie ma prądu, muszę znaleźć elektryka.
+Cerco una presa di corrente.|Szukam gniazdka.
+In vacanza voglio staccare la spina.|Na urlopie chcę się całkiem wyłączyć.
+Devo cambiare la lampadina in cucina.|Muszę wymienić żarówkę w kuchni.
+Sabato voglio andare a un concerto.|W sobotę chcę iść na koncert.
+Domani andiamo ad assistere a uno spettacolo.|Jutro idziemy na przedstawienie.
+La zia ama andare a teatro.|Ciocia lubi chodzić do teatru.
+Questo weekend vorrei visitare una mostra.|W ten weekend chciałbym zwiedzić wystawę.
+Agli Uffizi c'è un quadro famoso.|W Uffizi jest słynny obraz.
+Ai miei genitori piace andare all'opera.|Moi rodzice lubią chodzić do opery.
+In treno mi piace leggere un romanzo.|W pociągu lubię czytać powieść.
+Calvino è il mio autore preferito.|Calvino to mój ulubiony autor.
+I bambini devono recitare una poesia.|Dzieci muszą recytować wiersz.
+Il personaggio principale è un pescatore.|Główną postacią jest rybak.
+Non voglio raccontare la trama del film.|Nie chcę zdradzać fabuły filmu.
+Fellini è un regista famoso.|Fellini to znany reżyser.
+Non è facile trovare un attore bravo.|Niełatwo znaleźć dobrego aktora.
+Mi piacerebbe suonare uno strumento.|Chciałbym grać na instrumencie.
+Mia sorella vuole cantare nel coro.|Siostra chce śpiewać w chórze.
+Il martedì devo andare agli allenamenti.|We wtorki muszę chodzić na treningi.
+La squadra spera di vincere il campionato.|Drużyna liczy na mistrzostwo.
+Vorrei partecipare a una gara di corsa.|Chciałbym wziąć udział w biegu.
+Mio zio è un grande tifoso di calcio.|Mój wujek to wielki kibic piłki nożnej.
+Il giardinaggio è il mio passatempo preferito.|Ogrodnictwo to moje ulubione zajęcie.
+Seguo un corso di fotografia.|Chodzę na kurs fotografii.
+Nel tempo libero mi piace fare volontariato.|W wolnym czasie lubię być wolontariuszem.
+È difficile cambiare abitudini alimentari.|Trudno zmienić nawyki żywieniowe.
+Leggi l'elenco degli ingredienti.|Przeczytaj listę składników.
+Ora devi lavorare l'impasto.|Teraz trzeba wyrobić ciasto.
+Per la pizza serve il lievito di birra.|Do pizzy potrzebne są drożdże piwne.
+A Natale mangiamo i tortellini in brodo.|Na Boże Narodzenie jemy tortellini w rosole.
+Cuoci le verdure in padella.|Usmaż warzywa na patelni.
+Ricordati di mettere il coperchio.|Pamiętaj o przykryciu pokrywką.
+Compra un barattolo di marmellata.|Kup słoik dżemu.
+Aiutami a mettere la tovaglia.|Pomóż mi położyć obrus.
+Mi passi un tovagliolo di carta?|Podasz mi papierową serwetkę?
+Partecipiamo a una degustazione di vini.|Bierzemy udział w degustacji win.
+Il ristorante ha la lista degli allergeni.|W restauracji jest lista alergenów.
+È il mio sugo, vuoi un assaggio?|To mój sos, chcesz spróbować?
+Qui la connessione a internet è lenta.|Tutaj internet działa wolno.
+Ho trovato l'offerta in rete.|Znalazłem ofertę w internecie.
+Ti mando il documento in allegato.|Wyślę ci dokument w załączniku.
+Sul computer ho la tastiera italiana.|Mam w komputerze włoską klawiaturę.
+Prima di stampare devi accendere la stampante.|Przed drukowaniem włącz drukarkę.
+Non dimenticare di portare il caricabatterie.|Nie zapomnij zabrać ładowarki.
+Ho la batteria scarica.|Mam rozładowaną baterię.
+Devo installare un'applicazione per i mezzi.|Muszę zainstalować aplikację komunikacji miejskiej.
+Il telefono mi chiede di fare un aggiornamento.|Telefon prosi o aktualizację.
+Puoi modificare il profilo online.|Możesz edytować profil online.
+Scrivi il nome utente e la password.|Wpisz nazwę użytkownika i hasło.
+Leggi l'informativa sulla privacy.|Przeczytaj politykę prywatności.
+Ognuno deve avere il diritto di parlare.|Każdy powinien mieć prawo głosu.
+Bisogna rispettare la legge.|Trzeba przestrzegać prawa.
+Dopo anni è diventato cittadino italiano.|Po latach został obywatelem Włoch.
+Per la residenza devi andare in comune.|W sprawie meldunku idź do urzędu.
+Devo cambiare residenza dopo il trasloco.|Po przeprowadzce muszę się przemeldować.
+Mi mostra un documento d'identità?|Pokaże mi pan dowód tożsamości?
+Per vivere qui serve il permesso di soggiorno.|Żeby tu mieszkać, potrzeba karty pobytu.
+Qui deve mettere una firma.|Tu musi pan złożyć podpis.
+Per la palestra serve un certificato medico.|Na siłownię potrzeba zaświadczenia lekarskiego.
+Il medico riceve in ambulatorio.|Lekarz przyjmuje w gabinecie.
+Lavora nel reparto di pediatria.|Pracuje na oddziale pediatrycznym.
+Il latte è sullo scaffale in alto.|Mleko stoi na górnej półce.
+Prendi il carrello della spesa.|Weź wózek sklepowy.
+Non mi serve il sacchetto di plastica.|Nie potrzebuję foliówki.
+Il caffè oggi è in offerta.|Kawa jest dziś w promocji.
+La lavatrice è ancora in garanzia.|Pralka jest jeszcze na gwarancji.
+Il volo è annullato, voglio chiedere il rimborso.|Lot odwołano, chcę zwrotu pieniędzy.
+Voglio presentare un reclamo.|Chcę złożyć reklamację.
+Entro otto giorni si può cambiare la merce.|W ciągu ośmiu dni można wymienić towar.
+Il vestito è fatto su misura.|Garnitur jest szyty na miarę.
+La camicia è di un tessuto leggero.|Koszula jest z lekkiej tkaniny.
+Porto un maglione di lana.|Noszę wełniany sweter.
+Preferisco le magliette di cotone.|Wolę bawełniane koszulki.
+Non voglio un cappotto di pelliccia.|Nie chcę futrzanego płaszcza.
+In macchina devi allacciare la cintura.|W samochodzie zapnij pas.
+Puoi chiudere la cerniera del vestito?|Zapniesz mi zamek w sukience?
+Sai attaccare un bottone?|Umiesz przyszyć guzik?
+Non riesco a togliere una macchia di vino.|Nie mogę usunąć plamy z wina.
+Devo portare in lavanderia il cappotto.|Muszę oddać płaszcz do pralni.
+Compro un paio di scarpe da ginnastica.|Kupuję parę butów sportowych.
+Non uscire in ciabatte.|Nie wychodź w kapciach.
+D'estate porto un paio di sandali.|Latem noszę sandały.
+Mi regala un paio di orecchini.|Daje mi w prezencie kolczyki.
+Le ha regalato un anello di fidanzamento.|Podarował jej pierścionek zaręczynowy.
+La nonna ha una collana d'oro.|Babcia ma złoty naszyjnik.
+Mi ha regalato un portachiavi nuovo.|Podarował mi nowy brelok.
 #WHY
 acqua frizzante|acqua jest rodzaju żeńskiego; frizzante stoi po rzeczowniku i ma jedną formę dla obu rodzajów.
 pane fresco|pane jest rodzaju męskiego, więc fresco. del pane to „trochę chleba” (rodzajnik cząstkowy).
@@ -2932,6 +3997,266 @@ collegare il computer|rete = sieć.
 caricare il telefono|Mówi się też ricaricare.
 suggerire un'idea|suggerisco.
 discutere di politica|discutere di.
+buon viaggio|buono skraca się do buon.
+alla stazione|venire a prendere = przyjechać po kogoś.
+fare il biglietto|fare il biglietto = kupić bilet.
+in aeroporto|lontano da = daleko od.
+in albergo|Mówi się też hotel.
+cenare al ristorante|cenare = jeść kolację; pranzare = jeść obiad.
+un negozio di abbigliamento|abbigliamento = odzież.
+farmacia di turno|di turno = dyżurny.
+in ospedale|ricoverare = przyjąć do szpitala.
+andare in banca|a + bezokolicznik wyraża cel.
+ufficio postale|il pomeriggio = po południu (zwykle).
+in giardino|Bez rodzajnika: in giardino.
+in montagna|Zauważ: al mare, ale in montagna.
+in spiaggia|Liczba mnoga: spiagge.
+sotto la pioggia|sotto la pioggia = w deszczu.
+un pupazzo di neve|nevicare = padać (o śniegu).
+in primavera|Pory roku: in lub d'.
+in estate|svuotarsi = pustoszeć.
+un giorno d'autunno|d' = di.
+d'inverno|fa buio = robi się ciemno.
+la settimana prossima|prossimo stoi po rzeczowniku.
+al mese|al mese = na miesiąc.
+buon anno|quest'anno = questo anno.
+domani mattina|correre jako sport łączy się z avere.
+buona sera|Pisze się też buonasera.
+fare colazione|senza + bezokolicznik.
+a pranzo|mensa = stołówka.
+invitare a cena|invitare a + posiłek.
+bicchiere di carta|Liczba mnoga: bicchieri.
+in bottiglia|in bottiglia = butelkowany.
+fare le valigie|disfare = rozpakować.
+al binario|binario = tor / peron.
+rinnovare il passaporto|scadere łączy się z essere.
+pagare la bolletta|Rachunek w restauracji to conto.
+pagare l'affitto|entro = do (terminu).
+andare dal medico|se + tryb oznajmujący.
+seguire la ricetta|ricetta to także recepta.
+in orario|di apertura = otwarcia.
+fare sciopero|uno sciopero (s + spółgłoska).
+su prenotazione|a nome + nazwisko.
+passare la dogana|ci vuole = potrzeba (czasu).
+un volo diretto|diretto = bezpośredni.
+carta d'imbarco|d' = di.
+pernottamento e colazione|include = obejmuje.
+arrivare a destinazione|a destinazione bez rodzajnika.
+fare un soggiorno di studio|soggiorno to także salon.
+fare una crociera|volere + bezokolicznik.
+dormire in ostello|per + bezokolicznik wyraża cel.
+andare in campeggio|in campeggio bez rodzajnika.
+fare un'escursione|un' przed żeńską samogłoską.
+godersi il panorama|Rodzaj męski mimo -a.
+seguire il sentiero|basta + bezokolicznik.
+in cima alla collina|cima = szczyt.
+nella valle|trovarsi = znajdować się.
+passeggiare nel bosco|è + przymiotnik + bezokolicznik.
+lungo la costa|lungo jako przyimek.
+un'onda alta|un' + rzeczownik żeński.
+castello di sabbia|di + materiał.
+sugli scogli|sugli = su + gli.
+sotto l'ombrellone|-one tworzy zgrubienie.
+mettere la crema solare|Nakładać krem: mettere.
+portare il costume da bagno|da wyraża przeznaczenie.
+preparare lo zaino da viaggio|Przed z stoi lo.
+comprare una guida turistica|prima di + bezokolicznik.
+chiedere all'ufficio informazioni|informazioni to liczba mnoga.
+tariffa ridotta|ridotto = obniżony.
+fare l'abbonamento|conviene + bezokolicznik.
+prendere una multa|se + tryb oznajmujący.
+mettere il casco|è obbligatorio + bezokolicznik.
+andare in motorino|Mówi się in motorino.
+ruota di scorta|scorta = zapas.
+tirare il freno a mano|in salita = pod górę.
+prendere l'autostrada|conviene + bezokolicznik.
+pagare il pedaggio|casello = punkt poboru opłat.
+stipulare un'assicurazione|stipulare = zawrzeć umowę.
+denunciare un furto|andare a + bezokolicznik.
+sporgere denuncia|Stałe wyrażenie.
+chiamare i carabinieri|Numer alarmowy 112.
+rivolgersi all'ambasciata|rivolgersi a = zwrócić się do.
+richiedere il visto|Ta sama forma co visto (widziany).
+attraversare la frontiera|bisogna + bezokolicznik.
+cambiare valuta|cambio = kurs wymiany.
+lasciare la mancia|non è obbligatorio = nie jest obowiązkowe.
+una camera doppia con bagno|con + rzeczownik.
+chiedere alla reception|Zapożyczenie, nieodmienne.
+fuori stagione|fuori + rzeczownik = poza.
+la temperatura scende|scendere łączy się z essere.
+c'è nebbia|Pogoda: c'è + rzeczownik.
+scoppia un temporale|prima che + tryb łączący.
+un fulmine a ciel sereno|Idiom.
+i colori dell'arcobaleno|dell' = di + l'.
+cambiamento del clima|Rodzaj męski mimo -a.
+all'alba|all' = a + l'.
+al tramonto|al = a + il.
+nel pomeriggio|nel = in + il.
+a mezzanotte|Bez rodzajnika.
+data di scadenza|scadere = tracić ważność.
+segnare sul calendario|su + il = sul.
+in agenda|Bez rodzajnika.
+in anticipo|Przeciwieństwo: in ritardo.
+scusarsi per il ritardo|scusarsi per = przepraszać za.
+la durata del viaggio|del = di + il.
+nel secolo scorso|Strona bierna.
+all'epoca|c'era = imperfetto.
+in passato|Łączy się z imperfetto.
+in futuro|Tryb warunkowy dla marzeń.
+al presente|al + czas.
+in un istante|cambiare nieprzechodnie z essere.
+in questo momento|Znaczy „teraz”.
+un periodo difficile|stare + gerundium.
+primo semestre|primo, secondo semestre.
+entro la scadenza|entro = do.
+fissare un appuntamento di lavoro|fissare = ustalić.
+inviare il curriculum|Nieodmienne.
+lettera di assunzione|assumere = zatrudnić.
+dare le dimissioni|Zawsze liczba mnoga.
+andare in pensione|stare per = właśnie mieć.
+contratto a tempo indeterminato|determinato = na czas określony.
+controllare la busta paga|è bene + bezokolicznik.
+fare gli straordinari|Zwykle liczba mnoga.
+accendere un mutuo|Stałe wyrażenie.
+prendere in prestito|dare in prestito = pożyczać komuś.
+conto di risparmio|aperto od aprire.
+fare un bonifico|Potrzebny jest IBAN.
+tasse universitarie|Zwykle liczba mnoga.
+emettere una fattura|chiedere di.
+allo sportello|a + lo = allo.
+fare la coda|Mówi się też fare la fila.
+curare la salute mentale|mentale ma jedną formę.
+avere dei sintomi|dei = jakieś.
+prendersi cura di|prendersi cura di + dopełnienie.
+seguire una terapia|per + okres.
+andare al pronto soccorso|al = a + il.
+chiamare un'ambulanza|in caso di = w razie.
+avere un incidente|per non + bezokolicznik.
+avere una frattura|sembrare + bezokolicznik.
+avere il gesso|per + okres.
+fare il vaccino|andare a + bezokolicznik.
+durante la gravidanza|si consiglia = zaleca się.
+essere a dieta|a dieta bez rodzajnika.
+un'alimentazione sana|serve = potrzeba.
+aiutare la digestione|Bezokolicznik jako podmiot.
+trattenere il respiro|lastra = zdjęcie rentgenowskie.
+la pelle secca|secco = suchy.
+rompersi un osso|Liczba mnoga: le ossa.
+analisi del sangue|analisi się nie odmienia.
+con tutto il cuore|ringraziare = dziękować.
+lavaggio del cervello|Znaczenie przenośne.
+a pieni polmoni|Idiom.
+bruciore di stomaco|Przed st stoi lo.
+in ginocchio|Liczba mnoga: le ginocchia.
+puntare il dito|Liczba mnoga: le dita.
+alzare le spalle|mettersi a = zacząć.
+al collo|al = a + il.
+olio di gomito|Idiom.
+slogarsi la caviglia|attento a non = uważaj, żeby nie.
+tagliarsi le unghie|Zaimek zwrotny + bezokolicznik.
+farsi la barba|farsi la barba = golić się.
+il trucco c'è|Dwa znaczenia.
+andare dal parrucchiere|dal = da + il.
+un taglio di capelli|corto zgadza się z taglio.
+palazzo storico|storico = historyczny.
+regole del condominio|rispettare = przestrzegać.
+amministratore di condominio|di + rzeczownik.
+il proprietario di casa|volere + bezokolicznik.
+nuovo inquilino|di sopra = na górze.
+versare la caparra|versare = wpłacić.
+utenze incluse|incluse zgadza się z utenze.
+montare un mobile|i mobili = meble.
+elettrodomestici nuovi|Liczba mnoga na -ci.
+chiudere il rubinetto|ricordarsi di = pamiętać o.
+segnalare un guasto|all' = a + l'.
+chiamare l'idraulico|lavandino = umywalka, zlew.
+cercare un elettricista|-ista dla obu rodzajów.
+presa di corrente|corrente = prąd.
+staccare la spina|Idiom: odciąć się od pracy.
+cambiare la lampadina|in cucina = w kuchni.
+andare a un concerto|a + wydarzenie.
+assistere a uno spettacolo|uno przed sp.
+andare a teatro|a teatro bez rodzajnika.
+visitare una mostra|vorrei + bezokolicznik.
+un quadro famoso|a + gli = agli.
+andare all'opera|all' = a + l'.
+leggere un romanzo|in treno = w pociągu.
+il mio autore preferito|Rodzajnik + zaimek dzierżawczy.
+recitare una poesia|devono + bezokolicznik.
+il personaggio principale|principale = główny.
+raccontare la trama|del = di + il.
+un regista famoso|-ista dla obu rodzajów.
+un attore bravo|Forma żeńska: attrice.
+suonare uno strumento|uno przed str.
+cantare nel coro|nel = in + il.
+andare agli allenamenti|agli = a + gli.
+vincere il campionato|sperare di = mieć nadzieję.
+partecipare a una gara|a + wydarzenie.
+tifoso di calcio|tifare per = kibicować.
+il mio passatempo preferito|Rzeczownik na -aggio.
+corso di fotografia|seguire un corso = chodzić na kurs.
+fare volontariato|Bez rodzajnika.
+cambiare abitudini alimentari|Liczba mnoga: abitudini.
+elenco degli ingredienti|degli = di + gli.
+lavorare l'impasto|devi + bezokolicznik.
+lievito di birra|serve = potrzeba.
+in brodo|in brodo = w rosole.
+in padella|cuoci to rozkaz (tu).
+mettere il coperchio|ricordati di = pamiętaj o.
+un barattolo di marmellata|di + zawartość.
+mettere la tovaglia|aiutami a = pomóż mi.
+tovagliolo di carta|passare = podać.
+degustazione di vini|-zione rodzaj żeński.
+lista degli allergeni|degli = di + gli.
+vuoi un assaggio?|assaggiare = próbować.
+connessione a internet|-zione rodzaj żeński.
+in rete|in rete bez rodzajnika.
+in allegato|in allegato = w załączniku.
+tastiera italiana|sul = su + il.
+accendere la stampante|prima di + bezokolicznik.
+portare il caricabatterie|Nieodmienne.
+batteria scarica|scarico = rozładowany.
+installare un'applicazione|i mezzi = komunikacja miejska.
+fare un aggiornamento|chiedere di = prosić o.
+modificare il profilo|modificare = zmieniać.
+nome utente|scrivi to rozkaz (tu).
+informativa sulla privacy|sulla = su + la.
+avere il diritto di|diritto di + bezokolicznik.
+rispettare la legge|bisogna + bezokolicznik.
+cittadino italiano|diventare łączy się z essere.
+andare in comune|in comune znaczy też „wspólnie”.
+cambiare residenza|dopo + rzeczownik.
+documento d'identità|d' = di.
+permesso di soggiorno|serve = potrzeba.
+mettere una firma|deve = musi.
+certificato medico|serve = potrzeba.
+in ambulatorio|ricevere = przyjmować pacjentów.
+il reparto di pediatria|nel = in + il.
+sullo scaffale|sullo = su + lo.
+carrello della spesa|della = di + la.
+sacchetto di plastica|serve = potrzeba.
+in offerta|in offerta = w promocji.
+in garanzia|ancora = jeszcze.
+chiedere il rimborso|annullato = odwołany.
+presentare un reclamo|volere + bezokolicznik.
+cambiare la merce|si può = można.
+su misura|su misura = na miarę.
+un tessuto leggero|di + materiał.
+di lana|di + materiał.
+di cotone|di + materiał.
+cappotto di pelliccia|di + materiał.
+allacciare la cintura|cintura di sicurezza = pas bezpieczeństwa.
+chiudere la cerniera|del = di + il.
+attaccare un bottone|attaccare un bottone to też potocznie „zagadać kogoś”.
+togliere una macchia|riuscire a = zdołać.
+portare in lavanderia|in lavanderia = w pralni.
+un paio di scarpe da ginnastica|da wyraża przeznaczenie.
+in ciabatte|in + obuwie, ubranie.
+un paio di sandali|Liczba mnoga: sandali.
+un paio di orecchini|regalare = podarować.
+anello di fidanzamento|le = jej.
+una collana d'oro|d'oro = ze złota.
+un portachiavi nuovo|Nieodmienne.
 Mi chiamo Anna e sono coreana.|chiamarsi to czasownik zwrotny (mi chiamo). Narodowość zgadza się z płcią: coreano/coreana.
 Abito a Seul con la mia famiglia.|Przed nazwami miast stoi a. famiglia bierze rodzajnik: la mia famiglia.
 A che ora comincia la lezione?|O godzinę pyta się a che ora; podmiot może stać po czasowniku.
@@ -3009,3 +4334,28 @@ Non dire gatto se non ce l'hai nel sacco.|Przysłowie: nie świętuj przed czase
 Tanto va la gatta al lardo che ci lascia lo zampino.|Przysłowie. tanto … che = tak długo, że.
 Prevenire è meglio che curare.|Przysłowie. Bezokoliczniki porównuje się przez che.
 Chi si accontenta gode.|Przysłowie. accontentarsi = zadowalać się.
+Se l'avessi saputo, non sarei venuto.|Warunek nierealny w przeszłości: se + congiuntivo trapassato + condizionale passato.
+Temo che il volo venga annullato per lo sciopero.|temere che + tryb łączący; strona bierna z venire.
+Prima di firmare, conviene leggere attentamente il contratto.|conviene + bezokolicznik = warto.
+Il proprietario ci ha assicurato che il riscaldamento sarebbe stato riparato.|Przyszłość w mowie zależnej: condizionale passato w stronie biernej.
+Nel caso in cui non riceveste la conferma, scriveteci.|nel caso in cui + tryb łączący.
+Abbiamo dovuto rimandare la partenza a causa della nebbia.|a causa di = z powodu.
+Pur avendo poco tempo, ha voluto visitare il museo.|pur + gerundium = chociaż.
+Il medico mi ha consigliato di smettere di bere caffè la sera.|consigliare di + bezokolicznik.
+Vorrei sapere se la camera dia sul mare o sul cortile.|W pytaniu zależnym możliwy jest tryb łączący.
+Il museo, costruito nell'Ottocento, è stato restaurato di recente.|Równoważnik zdania z imiesłowem.
+Non appena avremo trovato un appartamento, vi inviteremo a cena.|Czas przyszły uprzedni.
+La maggior parte degli italiani fa le ferie ad agosto.|la maggior parte + czasownik w liczbie pojedynczej.
+Mi dispiace che tu non possa partecipare alla riunione.|Wyrażenie uczucia + che + tryb łączący.
+Più che un problema, direi che è un'opportunità.|più che = raczej niż.
+Finché non avrò il permesso, non potrò lavorare.|finché non + czas przyszły = dopóki nie.
+Si prega di lasciare il bagno come lo si è trovato.|si prega di = prosimy (w ogłoszeniach).
+Che ne diresti di passare il fine settimana in montagna?|che ne diresti di + bezokolicznik.
+Non si può avere la botte piena e la moglie ubriaca.|Przysłowie: nie da się mieć obu naraz.
+Chi non risica non rosica.|Przysłowie. risica = rischia.
+L'abito non fa il monaco.|Przysłowie: nie oceniaj po wyglądzie.
+Ride bene chi ride ultimo.|Przysłowie. ultimo = ostatni.
+Il diavolo fa le pentole ma non i coperchi.|Przysłowie: złe uczynki wychodzą na jaw.
+Moglie e buoi dei paesi tuoi.|Staroświeckie przysłowie.
+Quando il gatto non c'è, i topi ballano.|Przysłowie. c'è = jest.
+L'ospite è come il pesce: dopo tre giorni puzza.|Przysłowie. puzzare = śmierdzieć.
