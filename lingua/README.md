@@ -5,6 +5,7 @@
 - Study log (search, solve again) and record export/import (`OML1:` text) are in `template.html`; log entries only ever gain fields.
 - Grammar tab: practice, explanation and review test from the optional `<lang>_gq.tsv`; without it only the static explanation from `grammar.py` is shown.
 - Conversation tab from the optional `<lang>_talk.tsv`; not shown without it. Auto level and blanks-per-word settings work like the Polish app.
+- Italian: `italian-for-korean/` and `-english/` are built here once `lingua/it.tsv` exists (Polish also needs `lingua/it_pl.tsv`; until then by `italian/build.py`; run both). The record key stays `omli-<ui>`.
 - Build: `python3 lingua/build.py` (never edit the generated `*/index.html`).
 - Checks: `python lingua/check.py` (needs `pip install wordfreq`), then `node tests/smoke.js`.
 - Scheduled growth log: `lingua/LOG.md`.
