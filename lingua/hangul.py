@@ -1,11 +1,11 @@
-"""Rule-based Hangul reading hints for Spanish and Greek (approximate, for Korean learners)."""
+"""Rule-based Hangul reading hints for Spanish, Greek and Italian (approximate, for Korean learners)."""
 import unicodedata
 
 CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'
 JUNG = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ'
 JONG = ['', 'ㄱ', 'ㄲ', 'ㄳ', 'ㄴ', 'ㄵ', 'ㄶ', 'ㄷ', 'ㄹ', 'ㄺ', 'ㄻ', 'ㄼ', 'ㄽ', 'ㄾ', 'ㄿ', 'ㅀ', 'ㅁ', 'ㅂ', 'ㅄ', 'ㅅ', 'ㅆ', 'ㅇ']
-V = {'a': 'ㅏ', 'e': 'ㅔ', 'i': 'ㅣ', 'o': 'ㅗ', 'u': 'ㅜ'}
-GLIDE = {'a': 'ㅑ', 'e': 'ㅖ', 'i': 'ㅣ', 'o': 'ㅛ', 'u': 'ㅠ'}
+V = {'a': 'ㅏ', 'e': 'ㅔ', 'i': 'ㅣ', 'o': 'ㅗ', 'u': 'ㅜ', 'W': 'ㅟ'}
+GLIDE = {'a': 'ㅑ', 'e': 'ㅖ', 'i': 'ㅣ', 'o': 'ㅛ', 'u': 'ㅠ', 'W': 'ㅟ'}
 
 def compose(ph):
     """ph: list of vowels ('a'..), 'Y' (glide), or consonant jamo."""
@@ -25,19 +25,23 @@ def compose(ph):
                 i += 1
                 continue
         f = ''
-        if i < n and ph[i] in ('ㄴ', 'ㅁ', 'ㅇ', 'ㄹ'):
+        if i < n and ph[i] in ('ㄴ', 'ㅁ', 'ㅇ', 'ㄹ') and i not in getattr(ph, 'sep', ()):
             nxt = ph[i + 1] if i + 1 < n else None
             vowel_next = nxt in V or nxt == 'Y'
             if not vowel_next:
                 f = ph[i]; i += 1
             elif ph[i] == 'ㄹ' and ph[i] != 'r' and getattr(ph, 'lat', None) and i in ph.lat:
                 f = 'ㄹ'  # clear l between vowels is doubled: hola -> 올라
+        if not f and i < n and ph[i][0] == '=':  # first half of a doubled consonant
+            f = ph[i][1]; i += 1
         out.append(syl(c, v, f))
     return ''.join(out)
 
 class P(list):
     def __init__(self):
-        super().__init__(); self.lat = set()
+        super().__init__(); self.lat = set(); self.sep = set()
+    def r(self):  # an r that keeps its own syllable (Italian)
+        self.sep.add(len(self)); self.append('ㄹ')
     def l(self):
         self.lat.add(len(self)); self.append('ㄹ')
 
@@ -119,7 +123,76 @@ def el_word(w):
         i += 1
     return compose(p)
 
+def it_word(w):
+    """checked against the hand-written readings in italian/words.tsv"""
+    w = w.lower()
+    s = ''.join({'à': 'a', 'è': 'e', 'é': 'e', 'ì': 'i', 'í': 'i', 'ò': 'o', 'ó': 'o', 'ù': 'u', 'ú': 'u'}.get(c, c) for c in w)
+    stressed = {i for i, c in enumerate(w) if c in 'àèéìíòóùú'}
+    at = lambda k: s[k] if 0 <= k < len(s) else ''
+    vowel = lambda k: at(k) != '' and at(k) in 'aeiou'
+    # words where the i of -cia, -gia, -cie- is its own syllable
+    keep_i = w.endswith(('logia', 'rgia', 'magia', 'bugia', 'farmacia')) or w.startswith('societ')
+    p, i = P(), 0
+    while i < len(s):
+        c, nx = s[i], at(i + 1)
+        if c == 'c' and nx == 'q': pass  # acqua
+        elif c in V: p.append(c)
+        elif c == 's' and nx == 'c' and at(i + 2) in ('e', 'i'):  # sc(e,i): 셰, 시
+            p.append('ㅅ')
+            if at(i + 2) == 'i' and not (vowel(i + 3) and i + 2 not in stressed):
+                p.append('W'); i += 2
+            else:
+                p.append('Y'); i += 2 if at(i + 2) == 'i' else 1
+        elif c == 'g' and nx == 'l' and at(i + 2) == 'i':  # gli
+            p.l()
+            if vowel(i + 3): p.append('Y'); i += 2
+            else: i += 1
+        elif c == 'g' and nx == 'n': p += ['ㄴ', 'Y']; i += 1
+        elif c in 'cg':
+            double = nx == c
+            after = at(i + 1 + double)
+            soft = after in ('e', 'i')
+            jamo = ('ㅊ' if soft else 'ㄲ') if c == 'c' else ('ㅈ' if soft else 'ㄱ')
+            if double and p: p.append('=' + ('ㅅ' if soft or c == 'g' else 'ㄱ'))
+            p.append(jamo)
+            i += double
+            if after == 'h': i += 1
+            elif soft and after == 'i' and vowel(i + 2) and i + 1 not in stressed and not keep_i: i += 1  # silent i: gio, cia
+        elif c == 'q':
+            p.append('ㄲ')
+            if nx == 'u' and at(i + 2) == 'i': p.append('W'); i += 2
+        elif c == 'h': pass
+        elif c == 'z':
+            if nx == 'z':
+                if p: p.append('=ㅅ')
+                i += 1
+            p.append('ㅉ')
+        elif c == 'l':
+            if nx == 'l': i += 1
+            p.l()
+        elif c == 'r':
+            p.r()
+        elif c == 's':
+            if nx == 's':
+                if p: p.append('=ㅅ')
+                p.append('ㅅ'); i += 1
+            elif nx and nx in 'bdgvmnlr' or (vowel(i - 1) and vowel(i + 1)): p.append('ㅈ')
+            else: p.append('ㅅ')
+        elif c in 'ptkbdfvmnjwxy':
+            double = nx == c
+            if double and p:
+                if c in 'ptkbd': p.append('=' + dict(p='ㅂ', t='ㅅ', k='ㄱ', b='ㅂ', d='ㅅ')[c])
+                elif c in 'mn': p.append(dict(m='ㅁ', n='ㄴ')[c])
+            if c == 'n' and nx and nx in 'cgqk' and at(i + 2) not in ('e', 'i', 'n', 'h'): p.append('ㅇ')
+            elif c == 'x': p += ['ㄱ', 'ㅅ']
+            elif c in 'jy': p.append('Y' if vowel(i + 1) else 'i')
+            elif c == 'w': p.append('u')
+            else: p.append(dict(p='ㅃ', t='ㄸ', k='ㄲ', b='ㅂ', d='ㄷ', f='ㅍ', v='ㅂ', m='ㅁ', n='ㄴ')[c])
+            i += double
+        i += 1
+    return compose(p)
+
 def hangul(lang, text):
-    f = es_word if lang == 'es' else el_word
+    f = dict(es=es_word, el=el_word, it=it_word)[lang]
     words = [''.join(ch for ch in t if ch.isalpha() or unicodedata.combining(ch)) for t in text.split()]
     return ' '.join(f(x) for x in words if x)

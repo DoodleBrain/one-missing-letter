@@ -24,3 +24,13 @@ def el(ko):
         '<h2>동사 현재형</h2>', table(['', 'είμαι (~이다)', 'έχω (가지다)', 'μιλάω (말하다)'], ['나|είμαι|έχω|μιλάω', '너|είσαι|έχεις|μιλάς', '그/그녀|είναι|έχει|μιλάει', '우리|είμαστε|έχουμε|μιλάμε', '너희|είστε|έχετε|μιλάτε', '그들|είναι|έχουν|μιλάνε']),
         '<p>그리스어의 물음표는 ; 예요.</p>',
     ])
+
+def it(ko):
+    t = lambda a, b: a if ko else b
+    ex = ['Ho mangiato una pizza.|피자를 먹었어요.|I ate a pizza.', 'Maria è andata a Roma.|마리아는 로마에 갔어요.|Maria went to Rome.', 'I ragazzi sono arrivati.|아이들이 도착했어요.|The boys have arrived.', 'Mi sono svegliato alle sette.|7시에 깼어요.|I woke up at seven.']
+    return ''.join([
+        '<h2>passato prossimo: essere / avere</h2>',
+        f'<p>{t("대부분의 동사는 avere를 써요. andare·venire·arrivare 같은 이동 동사, 상태 변화, 재귀동사는 essere를 써요(camminare·viaggiare는 avere). essere를 쓰면 과거분사를 주어의 성·수에 맞춰요.", "Most verbs take avere. Verbs like andare, venire, arrivare, change of state and reflexive verbs take essere (but camminare, viaggiare take avere). With essere, the participle agrees with the subject.")}</p>',
+        table([t('예문', 'Example'), t('뜻', 'Meaning')], [f"{a}|{t(b, c)}" for a, b, c in (x.split('|') for x in ex)]),
+        f'<p>{t("흔한 실수", "Common mistake")}: Ho andato → Sono andato</p>',
+    ])

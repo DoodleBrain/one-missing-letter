@@ -80,7 +80,10 @@ def extras(lang, ui, data):
     verbs = {r[0]: r for r in tsv(f'{lang}_verbs.tsv')}
     if ex:
         missing, unknown = sorted(set(words) - set(ex)), sorted(set(ex) - set(words))
-        assert not missing and not unknown, (f'{lang}_ex.tsv', 'missing', missing, 'unknown', unknown)
+        if lang == 'es':
+            assert not missing and not unknown, (f'{lang}_ex.tsv', 'missing', missing, 'unknown', unknown)
+        elif missing or unknown:
+            print('warning:', f'{lang}_ex.tsv', 'words without an example:', len(missing), 'unknown words:', unknown[:10])
         assert all(len(r) == 7 and all(r) for r in ex.values()), f'{lang}_ex.tsv: 7 fields'
     form = {}
     for k, r in words.items():

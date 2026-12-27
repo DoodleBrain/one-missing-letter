@@ -1,9 +1,11 @@
 # Builds italian-for-{korean,polish,english}/index.html from template.html + words.tsv.
 # Run: python3 italian/build.py
-import json, pathlib, re
+import json, pathlib, re, sys
 
 d = pathlib.Path(__file__).parent
 root = d.parent
+sys.path.insert(0, str(d))
+from tips import TIPS
 BASE = 'https://doodlebrain.github.io/one-missing-letter/'
 # style is shared with the Korean pages
 STYLE = re.search(r'<style>.*?</style>', (root / 'korean/template.html').read_text(), re.S).group(0)
@@ -24,11 +26,7 @@ PAGES = {
             intro='이탈리아어 단어에서 빠진 글자를 골라요. 한 단어를 {n}번 푼 뒤 뜻과 발음이 나와요.', start='시작', round='{n}번째', ok='정답', was='정답은 {c}',
             score='{a} / {b} 정답', tipsHead='발음 팁', listen='듣기', nextWord='다음 단어', today='오늘 {n} / {g}', streak='{n}일 연속',
             goal='오늘 목표 {g}단어 달성!', combo='{n}번 연속', again='전에 틀렸던 단어', lvdone='{l}단계 완료: {t}단어를 모두 풀었어요.', nextLv='{l}단계로 가기',
-            tips=dict(double='겹자음: 같은 자음이 두 번이면 잠깐 멈췄다가 세게 내요. pala(삽)와 palla(공)는 다른 단어예요.',
-                gli='gli: "글리"가 아니라 "리"에 가까워요. 혀 가운데를 입천장에 붙여요.', gn='gn: "그ㄴ"이 아니라 "냐, 뇨"의 ㄴ 소리예요.',
-                sc='sc + e, i: "셰, 시"처럼 읽어요.', ch='ch, gh + e, i: h가 있으면 딱딱한 소리(께/끼, 게/기)예요.',
-                cg='c, g + e, i: 부드러운 소리(체/치, 제/지)예요. a, o, u 앞에서는 까/고처럼 읽어요.',
-                accent='악센트 부호가 있는 끝 글자는 그 음절을 세게 읽어요.', r='r: 혀끝을 굴리는 소리예요. 영어의 r과 달라요.'))),
+            tips=TIPS['ko'])),
     'pl': dict(dir='italian-for-polish', col=5, sub='Włoski · dla mówiących po polsku',
         title='Włoskie słówka: brakująca litera · dla Polaków',
         desc='Darmowa gra: wybierz brakującą literę we włoskim słowie. Znaczenie, wymowa, wskazówki, 210 słów w 6 poziomach. Bez rejestracji.',
@@ -38,11 +36,7 @@ PAGES = {
             intro='Wybierz brakującą literę we włoskim słowie. Każde słowo rozwiązujesz {n}×, potem zobaczysz znaczenie.', start='Start', round='Runda {n}', ok='Dobrze', was='Poprawnie: {c}',
             score='Dobrze: {a} z {b}', tipsHead='Wskazówki dźwiękowe', listen='Posłuchaj', nextWord='Następne słowo', today='Dziś {n} / {g}', streak='{n} dni z rzędu',
             goal='Cel dnia osiągnięty: {g} słów dzisiaj.', combo='{n} z rzędu', again='Słowo, w którym był błąd', lvdone='Poziom {l} ukończony: wszystkie {t} słów.', nextLv='Przejdź na poziom {l}',
-            tips=dict(double='Podwójne spółgłoski wymawia się wyraźnie dłużej: pala (łopata) i palla (piłka) to różne słowa.',
-                gli='gli: brzmi jak miękkie „li” (język przy podniebieniu), nie „gli”.', gn='gn: brzmi jak polskie „ń” (gnocchi – „niokki”).',
-                sc='sc + e, i: brzmi jak „sz” (scienza – „szjentsa”).', ch='ch, gh + e, i: twarde „k”, „g” (chiave – „kjawe”).',
-                cg='c, g + e, i: brzmią jak „cz”, „dż” (cena – „czena”, gelato – „dżelato”).',
-                accent='Litera z akcentem na końcu: akcent pada na ostatnią sylabę.', r='r: drżące, podobne do polskiego.'))),
+            tips=TIPS['pl'])),
     'en': dict(dir='italian-for-english', col=4, sub='Italian · for English speakers',
         title='Italian vocabulary game: one missing letter',
         desc='Free game: pick the missing letter of an Italian word. Meaning, pronunciation tips, 210 words in 6 levels. No sign-up.',
@@ -52,11 +46,7 @@ PAGES = {
             intro='Pick the missing letter in an Italian word. Each word is solved {n}×, then you see its meaning.', start='Start', round='Round {n}', ok='Correct', was='It was {c}',
             score='{a} / {b} correct', tipsHead='Sound tips', listen='Listen', nextWord='Next word', today='Today {n} / {g}', streak='{n} days in a row',
             goal='Daily goal reached: {g} words today.', combo='{n} in a row', again='A word you missed earlier', lvdone='Level {l} complete: all {t} words done.', nextLv='Go to level {l}',
-            tips=dict(double='Double consonants are held longer: pala (shovel) and palla (ball) are different words.',
-                gli='gli: close to the "lli" in "million", not a hard g.', gn='gn: like the "ny" in "canyon".',
-                sc='sc + e, i: sounds like "sh".', ch='ch, gh + e, i: hard sounds, like "k" and "g" in "kit", "get".',
-                cg='c, g + e, i: soft sounds, like "ch" in "chess" and "j" in "jet".',
-                accent='A final accented vowel carries the stress.', r='r: tapped or rolled with the tip of the tongue.'))),
+            tips=TIPS['en'])),
 }
 
 levels, lv = {}, None
@@ -70,7 +60,11 @@ for line in (d / 'words.tsv').read_text().splitlines():
         levels[lv].append(line.split('|'))
 
 tpl = (d / 'template.html').read_text()
+# once lingua/it.tsv exists, lingua/build.py builds the Korean and English pages (phrases, sentences, grammar)
+moved = ('ko', 'en') if (root / 'lingua' / 'it.tsv').exists() else ()
 for lang, P in PAGES.items():
+    if lang in moved:
+        continue
     W = {l: [dict(k=r[0], a=r[1], m=r[P['col']], **({'h': r[2]} if lang == 'ko' else {})) for r in rows] for l, rows in levels.items()}
     links = ' · '.join([f'<a href="../{q["dir"]}/">{n}</a>' for q, n in zip(PAGES.values(), ['한국어', 'Polski', 'English'])] + [f'<a href="../">{P["back"]}</a>'])
     rep = {'LANG': lang, 'TITLE': P['title'], 'DESC': P['desc'], 'URL': BASE + P['dir'] + '/', 'SUB': P['sub'], 'SAVED': P['saved'],

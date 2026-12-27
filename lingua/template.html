@@ -47,12 +47,12 @@ const L=/*L*/;
 const D=/*DATA*/;
 const G=/*QUIZ*/;
 const TALK=/*TALK*/;
-const KEY='oml-'+L.site,ADV=[0,1,1.5,2,3,5];
+const KEY=L.key||'oml-'+L.site,ADV=[0,1,1.5,2,3,5];
 const $=id=>document.getElementById(id);
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 let S={mode:'w',lv:'A1',rep:3,adv:0,bl:1,auto:true,log:{},cur:null,last:null};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
-const LVS=Object.keys(D.w);if(!D.w[S.lv])S.lv=LVS[0];
+const LVS=Object.keys(D.w);if(!D.w[S.lv])S.lv=LVS.find(l=>D.w[l].some(w=>w.k===S.last))||LVS[0];
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 let cur=S.cur,autoT=null;
 // grammar: practice and review test from the quiz data; hidden while there is none
@@ -115,9 +115,9 @@ function renderGram(){
   $('gx').hidden=v!=='x';
   $('gq').innerHTML=has?`<div class="ptop">${v==='q'?`<select data-glv aria-label="Level">${GL.map(l=>`<option${l===gLv()?' selected':''}>${l}</option>`).join('')}</select>`:''}<nav class="tabs">${['q','x','t'].map((k,i)=>`<button type="button" data-g="view" data-v="${k}" aria-pressed="${k===v}">${L.gp.views[i]}</button>`).join('')}</nav></div>`+(v==='q'?pracHTML():v==='t'?testHTML():''):'';
 }
-if(cur){cur.picked=null;if(cur.round>=cur.holes.length&&!cur.fin)cur=null}
+if(cur){cur.picked=null;if(!cur.holes||cur.round>=cur.holes.length&&!cur.fin)cur=S.cur=null} // a turn saved by an older version of the page is dropped
 const pool=()=>D[S.mode][S.lv]||[];
-const full=w=>w.a?w.a+' '+w.k:w.k;
+const full=w=>w.a?w.a+(w.a.endsWith("'")?'':' ')+w.k:w.k;
 function options(c){
   const cls=L.pools.find(p=>p.includes(c))||L.pools[2];
   const near=shuf([...new Set(L.groups.filter(g=>g.includes(c)).join(''))].filter(x=>x!==c)).slice(0,3);
@@ -128,7 +128,9 @@ const isL=c=>/\p{Ll}/u.test(c);
 function holesFor(k){
   const ch=[...k];
   if(S.mode==='w'){const idx=ch.map((c,j)=>j).filter(j=>isL(ch[j])),gs=groupOf(k);let out=[],bag=[];
-    for(let i=0;i<S.rep;i++){if(bag.length<gs)bag=shuf(idx);out.push(...bag.splice(0,gs).sort((a,b)=>a-b))}return out}
+    // Italian: double consonants and hard spellings are asked more often
+    const all=L.daily?idx.flatMap(i=>{const c=ch[i],n=ch[i+1]||' ';return c===ch[i-1]||c===n||c==='h'||(c==='g'&&'ln'.includes(n))||c>'z'?[i,i,i]:[i]}):idx;
+    for(let i=0;i<S.rep;i++){if(new Set(bag).size<gs)bag=shuf(all);const g=[];while(g.length<gs){const p=bag.pop();bag=bag.filter(x=>x!==p);g.push(p)}out.push(...g.sort((a,b)=>a-b))}return out}
   const words=[];let w=[];ch.forEach((c,i)=>{if(isL(c))w.push(i);else if(!/\p{L}/u.test(c)){if(w.length)words.push(w);w=[]}});if(w.length)words.push(w);
   return words.flatMap(x=>shuf(x).slice(0,Math.min(S.bl,Math.max(1,x.length-1)))).sort((a,b)=>a-b);
 }
@@ -138,35 +140,54 @@ const groupOf=k=>Math.max(1,Math.min(S.bl,[...k].filter(isL).length-2));
 const at=(mode,l)=>D[mode][l]||[];
 function pick(){
   clearTimeout(autoT);
-  const up=LVS[LVS.indexOf(S.lv)+1],probe=!!(S.auto&&S.streak>=3&&up&&at(S.mode,up).length),lv=probe?up:S.lv;
+  const up=LVS[LVS.indexOf(S.lv)+1],probe=!!(S.auto&&S.run>=3&&up&&at(S.mode,up).length),lv=probe?up:S.lv;
   const all=at(S.mode,lv);if(!all.length){cur=S.cur=null;render();return}
   let from=all.filter(w=>!S.log[w.k]&&w.k!==S.last);if(!from.length)from=all.filter(w=>w.k!==S.last);if(!from.length)from=all;
   const old=probe?null:SRS.choose(Object.values(D[S.mode]).flat().filter(w=>w.k!==S.last),w=>S.log[w.k]);
-  const w=old&&(all.every(w=>S.log[w.k])||Math.random()<.5)?old:from[Math.floor(Math.random()*from.length)];
-  start(w,w===old?LVS.find(l=>at(S.mode,l).includes(w)):lv,{probe});
+  const weak=L.daily&&!probe&&S.mode==='w'?all.filter(w=>S.log[w.k]?.m>0&&w.k!==S.last):[],again=weak.length>0&&Math.random()<.3;
+  const w=again?weak[Math.floor(Math.random()*weak.length)]:old&&(all.every(w=>S.log[w.k])||Math.random()<.5)?old:from[Math.floor(Math.random()*from.length)];
+  start(w,w===old&&!again?LVS.find(l=>at(S.mode,l).includes(w)):lv,{probe,weak:again});
 }
 // ask one item of the current tab
 function start(w,lv,more){
   clearTimeout(autoT);S.last=w.k;
   cur={w,mode:S.mode,lv,...more,holes:holesFor(w.k),gs:S.mode==='w'?groupOf(w.k):1,round:0,ok:0,picked:null,pass:0,tot:0};S.cur=cur;save();render();
 }
+// Italian extras kept from the earlier page: day streak and daily goal (S.day, S.streak), sound tips
+const dkey=(t=new Date())=>`${t.getFullYear()}-${t.getMonth()+1}-${t.getDate()}`;
+function countDay(){const d=dkey(),y=new Date();y.setDate(y.getDate()-1);
+  if(!S.day||S.day.d!==d){S.streak=(S.day&&S.day.d===dkey(y))?(S.streak||1)+1:1;S.day={d,n:0}}
+  S.day.n++;return S.day.n===L.daily}
+function tipsFor(k){
+  const t=[];
+  if(/(.)\1/.test(k))t.push('double');
+  if(/gli/.test(k))t.push('gli');
+  if(/gn/.test(k))t.push('gn');
+  if(/sc[ei]/.test(k))t.push('sc');
+  else if(/[cg]h[ei]/.test(k))t.push('ch');
+  else if(/[cg][ei]/.test(k))t.push('cg');
+  if(/[àèéìòù]/.test(k))t.push('accent');
+  if(/r/.test(k))t.push('r');
+  return t.slice(0,2);
+}
+let combo=0;
 function judge(){
   if(!S.auto||cur.again)return;
   const lv=cur.lv||S.lv;
   if(!cur.probe&&lv!==S.lv)return; // a review from another level does not move the level
   const tot=(cur.tot||0)+cur.holes.length,good=cur.ok===tot,bad=cur.ok*2<tot,i=LVS.indexOf(S.lv);
-  if(cur.probe){S.streak=0;
+  if(cur.probe){S.run=0;
     if(good){S.pw=(S.pw||0)+1;if(S.pw>=2){S.lv=lv;S.pw=S.wrong=0;cur.note=['nup',lv]}else cur.note=['nok',lv,S.pw]}
     else{S.pw=0;cur.note=['nno',lv,S.lv]}
   }else{
-    if(good){S.streak=(S.streak||0)+1;S.wrong=0}else{S.streak=0;S.wrong=bad?(S.wrong||0)+1:0}
+    if(good){S.run=(S.run||0)+1;S.wrong=0}else{S.run=0;S.wrong=bad?(S.wrong||0)+1:0}
     if(S.wrong>=3&&i>0){S.lv=LVS[i-1];S.wrong=S.pw=0;cur.note=['ndown',S.lv]}
   }
 }
 function badge(){
   const b=$('badge'),M=L.lvmsg;b.hidden=['g','r','c'].includes(S.mode)||!S.auto;if(b.hidden)return;
   const n=cur&&cur.fin&&cur.note,probe=!n&&cur&&cur.probe;
-  b.textContent=n?M[n[0]].replace('{l}',n[1]).replace(n[0]==='nno'?'{m}':'{n}',n[2]):probe?M.probe.replace('{l}',cur.lv):M.streak.replace('{n}',Math.min(S.streak||0,3));
+  b.textContent=n?M[n[0]].replace('{l}',n[1]).replace(n[0]==='nno'?'{m}':'{n}',n[2]):probe?M.probe.replace('{l}',cur.lv):M.streak.replace('{n}',Math.min(S.run||0,3));
   b.classList.toggle('hl',!!(n||probe));
 }
 function textHTML(hole,state){
@@ -199,18 +220,20 @@ function renderLog(){
 }
 function redo(k){const {sec,lv,w}=AT[k];S.mode=sec;start(w,lv,{again:true});document.querySelector('.play').scrollIntoView()}
 // moving the record to another device. Same entries, nothing added; pasted text is not trusted.
-const exportRecord=()=>'OML1:'+JSON.stringify({site:L.site,lv:S.lv,rep:S.rep,bl:S.bl,auto:S.auto,log:S.log,glog:S.glog});
+const exportRecord=()=>'OML1:'+JSON.stringify({site:L.site,lv:S.lv,rep:S.rep,bl:S.bl,auto:S.auto,log:S.log,glog:S.glog,day:S.day,streak:S.streak});
 function importRecord(text){
   const d=JSON.parse(text.trim().replace(/^OML1:/,''));
   if(!d||d.site!==L.site||!d.log||typeof d.log!=='object')throw 0;
   let n=0;
   for(const [src,dst,gram] of [[d.log,S.log],[d.glog||{},S.glog,true]])for(const [k,v] of Object.entries(src)){
     if(!v||typeof v!=='object'||k==='__proto__'||(gram&&!k.startsWith('g:')))continue;
-    const x={};for(const f of ['last','box','due','n','ok','first'])if(Number.isFinite(v[f]))x[f]=v[f];
+    const x={};for(const f of ['last','box','due','n','ok','first','m'])if(Number.isFinite(v[f]))x[f]=v[f];
+    if(v.done===true)x.done=true;
     if(gram&&/^[ABC][12]$/.test(v.l))x.l=v.l;
     const old=Object.hasOwn(dst,k)?dst[k]:null;
     if(!old||(x.last||0)>(old.last||0)){dst[k]=x;n++}
   }
+  if(L.daily&&d.day&&typeof d.day.d==='string'&&Number.isFinite(d.day.n)&&(!S.day||d.day.d!==S.day.d||d.day.n>S.day.n)){S.day={d:d.day.d,n:d.day.n};if(Number.isFinite(d.streak))S.streak=Math.max(S.streak||0,d.streak)}
   if(LVS.includes(d.lv))S.lv=d.lv;
   if([1,2,3].includes(d.rep))S.rep=d.rep;
   if([1,2,3].includes(d.bl))S.bl=d.bl;if(typeof d.auto==='boolean')S.auto=d.auto;
@@ -237,19 +260,22 @@ function render(){
   if(gm){op.hidden=true;return}
   $('lvls').innerHTML=LVS.map(l=>`<option value="${l}"${l===S.lv?' selected':''}>${l}</option>`).join('');
   $('rep').textContent=L.rep+' ×'+S.rep;$('bl').textContent=L.bl.replace('{n}',S.bl);$('auto').textContent=L.auto.replace('{v}',S.auto?L.on:L.off);$('auto').setAttribute('aria-pressed',!!S.auto);$('rep').hidden=false;$('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;
+  if(L.daily){const n=S.day&&S.day.d===dkey()?S.day.n:0;$('today').textContent=L.today.replace('{n}',n).replace('{g}',L.daily)+(n&&S.streak>1?' · '+L.days.replace('{n}',S.streak):'')}
   const all=pool(),kn=all.filter(w=>S.log[w.k]).length;
   $('learned').innerHTML=L.learned.replace('{l}',S.lv).replace('{k}',`<b>${kn}</b>`).replace('{t}',all.length);$('prog').style.width=(all.length?kn/all.length*100:0)+'%';
   if(!cur||cur.mode!==S.mode){op.hidden=true;st.innerHTML=`<p class="hint">${L.intro}</p><button class="go" id="b">${L.start}</button>`;$('b').onclick=pick;return}
   const w=cur.w;
   if(cur.fin){
     op.hidden=true;
-    st.innerHTML=`${cur.mode==='w'?`<div class="it big">${full(w)}</div>`:textHTML(-1)}<p class="rom">${w.i?`<span lang="el-fonipa">/${w.i}/</span><br><small>${w.h}</small>`:w.h}</p><p class="mean">${w.m}</p>${notes(w)}${more(w)}<p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',(cur.tot||0)+cur.holes.length)} · ${SRS.when(S.log[w.k])}</p><div class="row"><button class="ghost" id="sp">${L.listen}</button><button class="ghost" id="again">${L.redo}</button><button class="go" id="b">${L.nextWord}</button></div>`;
+    st.innerHTML=`${cur.mode==='w'?`<div class="it big">${full(w)}</div>`:textHTML(-1)}<p class="rom">${w.i?`<span lang="el-fonipa">/${w.i}/</span><br><small>${w.h}</small>`:w.h}</p><p class="mean">${w.m}</p>${notes(w)}${more(w)}<p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',(cur.tot||0)+cur.holes.length)} · ${SRS.when(S.log[w.k])}</p>${cur.lvdone?`<p class="mean">${L.lvdone.replace('{l}',cur.lvdone).replace('{t}',at('w',cur.lvdone).length)}</p>${LVS[LVS.indexOf(cur.lvdone)+1]?`<button type="button" class="go" id="nl">${L.nextLv.replace('{l}',LVS[LVS.indexOf(cur.lvdone)+1])}</button>`:''}`:''}${cur.goal?`<p class="mean">${L.goal.replace('{g}',L.daily)}</p>`:''}<div class="row"><button class="ghost" id="sp">${L.listen}</button><button class="ghost" id="again">${L.redo}</button><button class="go" id="b">${L.nextWord}</button></div>`;
+    if(L.tips&&cur.mode==='w'&&tipsFor(w.k).length)st.insertAdjacentHTML('beforeend',`<div class="more why"><h3>${L.tipsHead}</h3>${tipsFor(w.k).map(t=>`<p>${L.tips[t]}</p>`).join('')}</div>`);
+    if($('nl'))$('nl').onclick=()=>{S.lv=LVS[LVS.indexOf(cur.lvdone)+1];S.last=null;pick()};
     $('sp').onclick=()=>{clearTimeout(autoT);speak(full(w))};$('b').onclick=pick;$('again').onclick=()=>start(w,cur.lv,{again:true});
     st.querySelectorAll('.more button').forEach(x=>x.onclick=()=>{clearTimeout(autoT);speak(x.dataset.say)});return;
   }
   const hole=cur.holes[cur.round],c=[...w.k][hole],state=cur.picked==null?'q':(cur.picked===c?'ok':'no');
   const dots=cur.mode!=='w'&&S.rep>1?`<div class="round">${Array.from({length:S.rep},(_,i)=>`<b class="${i<=(cur.pass||0)?'on':''}"></b>`).join('')}</div>`:'';
-  st.innerHTML=`${dots}${textHTML(hole,state)}<p class="hint">${SRS.isDue(S.log[w.k])?SRS.tag()+' · ':''}${state==='q'?`${cur.round+1} / ${cur.holes.length}`:state==='ok'?L.ok:L.was.replace('{c}',c)}</p>`;
+  st.innerHTML=`${dots}${textHTML(hole,state)}<p class="hint">${SRS.isDue(S.log[w.k])?SRS.tag()+' · ':cur.weak?L.weak+' · ':''}${state==='q'?`${cur.round+1} / ${cur.holes.length}`:state==='ok'?L.ok+(L.daily&&combo>=3?' · '+L.combo.replace('{n}',combo):''):L.was.replace('{c}',c)}</p>`;
   op.hidden=false;
   if(state==='q'){if(cur.optsFor!==cur.round){cur.opts=options(c);cur.optsFor=cur.round}op.innerHTML=cur.opts.map(x=>`<button data-c="${x}">${x}</button>`).join('')}
   else op.querySelectorAll('button').forEach(b=>b.disabled=true);
@@ -281,15 +307,15 @@ $('gram').addEventListener('change',e=>{
 $('opts').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||!cur||cur.picked!=null||cur.fin)return;
   cur.picked=b.dataset.c;const right=cur.picked===[...cur.w.k][cur.holes[cur.round]],me=cur;
-  if(right)cur.ok++;
+  if(right){cur.ok++;combo++}else combo=0;
   render();
   const last=cur.round+1>=cur.holes.length;
-  setTimeout(()=>{if(cur!==me)return;cur.round++;cur.picked=null;if(cur.mode!=='w'&&cur.round>=cur.holes.length&&(cur.pass||0)+1<S.rep){cur.tot=(cur.tot||0)+cur.holes.length;cur.pass=(cur.pass||0)+1;cur.holes=holesFor(cur.w.k);cur.round=0;cur.optsFor=null}else if(cur.round>=cur.holes.length){cur.fin=1;const old=S.log[cur.w.k],asked=(cur.tot||0)+cur.holes.length;S.log[cur.w.k]={last:Date.now(),n:(old?.n||0)+asked,ok:(old?.ok||0)+cur.ok,...SRS.next(old,cur.ok===asked)};judge();if(S.adv)autoT=setTimeout(pick,S.adv*1000+((cur.w.e?1:0)+(cur.w.y?1:0))*3000)}save();render()},last?1000:right?500:1000);
+  setTimeout(()=>{if(cur!==me)return;cur.round++;cur.picked=null;if(cur.mode!=='w'&&cur.round>=cur.holes.length&&(cur.pass||0)+1<S.rep){cur.tot=(cur.tot||0)+cur.holes.length;cur.pass=(cur.pass||0)+1;cur.holes=holesFor(cur.w.k);cur.round=0;cur.optsFor=null}else if(cur.round>=cur.holes.length){cur.fin=1;const old=S.log[cur.w.k],asked=(cur.tot||0)+cur.holes.length,list=at(cur.mode,cur.lv||S.lv),before=list.filter(w=>S.log[w.k]).length;S.log[cur.w.k]={last:Date.now(),n:(old?.n||0)+asked,ok:(old?.ok||0)+cur.ok,...SRS.next(old,cur.ok===asked)};if(L.daily){Object.assign(S.log[cur.w.k],{done:true,m:cur.ok<asked?Math.min(3,(old?.m||0)+1):Math.max(0,(old?.m||0)-1)});cur.goal=countDay();cur.lvdone=cur.mode==='w'&&before<list.length&&list.every(w=>S.log[w.k])?cur.lv||S.lv:null}judge();if(S.adv&&!cur.lvdone)autoT=setTimeout(pick,S.adv*1000+((cur.w.e?1:0)+(cur.w.y?1:0))*3000)}save();render()},last?1000:right?500:1000);
 });
 $('modes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;clearTimeout(autoT);S.mode=b.dataset.m;S.cur=cur=null;save();render()});
-$('lvls').addEventListener('change',e=>{S.lv=e.target.value;S.streak=S.wrong=S.pw=0;S.cur=cur=null;clearTimeout(autoT);save();render()});
+$('lvls').addEventListener('change',e=>{S.lv=e.target.value;S.run=S.wrong=S.pw=0;S.cur=cur=null;clearTimeout(autoT);save();render()});
 $('bl').onclick=()=>{S.bl=S.bl%3+1;save();render()};
-$('auto').onclick=()=>{S.auto=!S.auto;S.streak=S.wrong=S.pw=0;save();render()};
+$('auto').onclick=()=>{S.auto=!S.auto;S.run=S.wrong=S.pw=0;save();render()};
 $('rep').onclick=()=>{S.rep=S.rep%3+1;save();render()};
 $('adv').onclick=()=>{S.adv=ADV[(ADV.indexOf(S.adv)+1)%ADV.length];if(!S.adv)clearTimeout(autoT);save();render()};
 $('stage').addEventListener('pointerdown',()=>{if(cur&&cur.fin)clearTimeout(autoT)});

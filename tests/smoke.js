@@ -214,4 +214,17 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     else{ok=tab===0&&!errs.length;why=JSON.stringify({tab,errs})}}
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL','lingua conversation '+(has?'tab':'hidden without data'),ok?'':why);if(!ok)fail++}
+  // Italian pages moved to the shared engine: a record saved by the old page is kept, listed and built on
+  for(const ui of ['korean','english']){if(!require('fs').readFileSync(path.join(root,'italian-for-'+ui,'index.html'),'utf8').includes('const D='))continue;
+  let ok=false,why='';
+  try{const p=await (await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));await p.route(/gc\.zgo\.at|fonts\./,r=>r.abort());
+    const key='omli-'+(ui==='korean'?'ko':'en'),old={lv:'3',rep:1,adv:0,mv:1,streak:4,day:{d:'2020-1-1',n:3},last:'cane',log:{cane:{m:2,done:true,box:1,due:1000,last:2000},gatto:{m:0,done:true,last:1000}},cur:{w:{k:'cane'},rounds:[0],round:0}};
+    await p.goto('file://'+path.join(root,'italian-for-'+ui,'index.html'));await p.evaluate(([k,o])=>localStorage.setItem(k,JSON.stringify(o)),[key,old]);await p.reload();
+    const get=()=>p.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
+    await p.click('#logh');const listed=await p.$$eval('#rows button',a=>a.length);
+    await p.click('#rows button[data-k="cane"]');await solve(p,key);const S=await get(),c=S.log.cane,g=S.log.gatto;
+    const tabs=await p.$$eval('#modes button',a=>a.length),wide=await p.evaluate(()=>document.documentElement.scrollWidth);
+    ok=listed===2&&c.done===true&&c.m===1&&c.box===2&&c.n>0&&g.m===0&&g.done===true&&g.last===1000&&S.day.n===1&&S.streak===1&&tabs>=4&&wide<=360&&!errs.length;why=JSON.stringify({listed,c,g,day:S.day,streak:S.streak,tabs,wide,errs})}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','italian-for-'+ui+' keeps the old record',ok?'':why);if(!ok)fail++}
   await b.close();process.exit(fail?1:0)})();
