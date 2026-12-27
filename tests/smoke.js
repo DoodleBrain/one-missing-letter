@@ -141,4 +141,77 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     ok=!bad.length&&went&&!errs.length;why=JSON.stringify({bad:bad.slice(0,3),went,errs})}
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL','A0 first steps',ok?'':why);if(!ok)fail++}
+  // features fed by optional data files: serve a built page with some data put in, so they are testable before the files exist
+  const withData=async(dir,change,quiz,talk)=>{const fs=require('fs'),html=fs.readFileSync(path.join(root,dir,'index.html'),'utf8').replace(/^const D=(.*);$/m,(_,j)=>{const D=JSON.parse(j);change(D);return 'const D='+JSON.stringify(D)+';'}).replace(/^const G=(.*);$/m,(m,j)=>quiz?'const G='+JSON.stringify(quiz)+';':m).replace(/^const TALK=(.*);$/m,(m,j)=>talk?'const TALK='+JSON.stringify(talk)+';':m);
+    const p=await (await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
+    await p.route('**/*',r=>{const u=new URL(r.request().url());if(u.host!=='oml.test')return r.abort();
+      if(u.pathname==='/'+dir+'/')return r.fulfill({contentType:'text/html; charset=utf-8',body:html});
+      const f=path.join(root,u.pathname);fs.existsSync(f)?r.fulfill({path:f}):r.fulfill({status:404,body:''})});
+    await p.goto('http://oml.test/'+dir+'/');return {p,errs}};
+  const solve=async(p,key)=>{let S=await p.evaluate(k=>JSON.parse(localStorage.getItem(k)),key),n=0;
+    while(!S.cur.fin&&n++<200){const c=[...S.cur.w.k][S.cur.holes[S.cur.round]],at=(S.cur.pass||0)+':'+S.cur.round;await p.click('#opts button[data-c="'+c+'"]');
+      await p.waitForFunction(([k,at])=>{const x=JSON.parse(localStorage.getItem(k)).cur;return x.fin||(x.pass||0)+':'+x.round!==at},[key,at]);S=await p.evaluate(k=>JSON.parse(localStorage.getItem(k)),key)}
+    return S};
+  for(const [m,has] of [['p',true],['p',false],['s',true]]){let ok=false,why='';
+  try{const {p,errs}=await withData('spanish-for-korean',D=>{for(const sec of ['p','s'])for(const w of Object.values(D[sec]).flat()){delete w.e;delete w.y;if(has){if(sec==='p')w.e=['Ejemplo <uno>.','예시'];w.y='설명 & 메모'}}});
+    await p.click('[data-m="'+m+'"]');await p.click('#b');await solve(p,'oml-es-ko');
+    const r=await p.evaluate(()=>({ex:document.querySelector('.ex b')?.textContent||'',y:document.querySelector('.why p')?.textContent||'',wide:document.documentElement.scrollWidth}));
+    ok=(has?r.y==='설명 & 메모'&&r.ex===(m==='p'?'Ejemplo <uno>.':''):!r.ex&&!r.y)&&r.wide<=360&&!errs.length;why=JSON.stringify({r,errs})}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','lingua '+m+' example and grammar note '+(has?'shown':'hidden without data'),ok?'':why);if(!ok)fail++}
+  // lingua study log: an old entry is listed and kept, an item can be searched and solved again, the record moves to an empty device
+  {let ok=false,why='';
+  try{const open=async()=>{const p=await (await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));await p.route(/gc\.zgo\.at|fonts\./,r=>r.abort());
+      await p.goto('file://'+path.join(root,'spanish-for-korean/index.html'));return {p,errs}};
+    const read=p=>p.evaluate(()=>JSON.parse(localStorage.getItem('oml-es-ko')));
+    const a=await open();await a.p.evaluate(()=>localStorage.setItem('oml-es-ko',JSON.stringify({mode:'w',lv:'A1',rep:1,log:{'un vaso de agua':{last:1000,box:2,due:2000}}})));await a.p.reload();
+    await a.p.click('#logh');await a.p.fill('#q','물 한');const found=await a.p.$$eval('#rows button',x=>x.length);
+    await a.p.click('#rows button');await solve(a.p,'oml-es-ko');await a.p.click('#again');const again=(await read(a.p)).cur;
+    const e=(await read(a.p)).log['un vaso de agua'];
+    await a.p.click('#mvh');await a.p.click('#mvc');const code=await a.p.inputValue('#mvt');
+    const n=await open();await n.p.click('#mvh');await n.p.fill('#mvt',code);await n.p.click('#mvi');await n.p.reload();const got=(await read(n.p)).log;
+    await n.p.click('#mvh');await n.p.fill('#mvt',code.replace('es-ko','el-ko'));await n.p.click('#mvi');const refused=(await n.p.textContent('#mvm')).includes('아니거나');
+    const wide=await n.p.evaluate(()=>document.documentElement.scrollWidth);
+    ok=found===1&&again.mode==='p'&&!again.fin&&e.n===4&&e.ok===4&&['last','box','due','n','ok'].every(f=>got['un vaso de agua'][f]===e[f])&&refused&&wide<=360&&!a.errs.length&&!n.errs.length;why=JSON.stringify({found,again:again.mode,e,got,refused,wide,errs:[a.errs,n.errs]})}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','lingua study log, redo, record moves',ok?'':why);if(!ok)fail++}
+  // grammar practice and review test; without questions the tab shows only the explanation
+  for(const n of [6,0]){let ok=false,why='';
+  try{const quiz={};if(n)quiz.A1=Array.from({length:n},(_,i)=>['ser','Yo ___ '+i+' <x>.','soy','eres','es','son','뜻 '+i,'설명 '+i]);
+    const {p,errs}=await withData('spanish-for-english',()=>{},n?quiz:{});await p.click('[data-m="g"]');
+    const tabs=await p.$$eval('[data-g="view"]',a=>a.length),shown=await p.isVisible('#gx');
+    if(n){
+      for(let i=0;i<3;i++){await p.click('.go4 [data-v="soy"]');await p.click('#gnext')}
+      await p.click('[data-g="view"][data-v="t"]');await p.click('[data-g="tnew"]');let asked=0;
+      while(await p.$('.go4')){asked++;await p.click('.go4 [data-v="eres"]');await p.click('#gnext')}
+      const rows=await p.$$eval('.tres',a=>a.length),log=await p.evaluate(()=>JSON.parse(localStorage.getItem('oml-es-en')).glog);
+      await p.click('#mvh');await p.click('#mvc');const code=await p.inputValue('#mvt');
+      await p.evaluate(()=>localStorage.clear());await p.reload();await p.click('#mvh');await p.fill('#mvt',code);await p.click('#mvi');
+      const back=await p.evaluate(()=>JSON.parse(localStorage.getItem('oml-es-en')).glog);
+      const wide=await p.evaluate(()=>document.documentElement.scrollWidth),keys=Object.keys(log);
+      ok=tabs===3&&!shown&&keys.length===3&&asked===3&&rows===3&&keys.every(k=>back[k]?.n===log[k].n&&back[k].due===log[k].due)&&wide<=360&&!errs.length;why=JSON.stringify({tabs,shown,asked,rows,keys:keys.length,wide,errs})}
+    else{ok=tabs===0&&shown&&!errs.length;why=JSON.stringify({tabs,shown,errs})}}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','lingua grammar '+(n?'practice and review test':'hidden without questions'),ok?'':why);if(!ok)fail++}
+  // lingua: blanks per word, and the level moving up after clean answers
+  {let ok=false,why='';
+  try{const {p,errs}=await withData('spanish-for-korean',()=>{});const get=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('oml-es-ko')));
+    await p.click('#bl');await p.click('#b');let S=await get();const gs=S.cur.gs,blanks=await p.$$eval('#stage .it b.blank, #stage .it b.later',a=>a.length),len=[...S.cur.w.k].filter(c=>/\p{Ll}/u.test(c)).length;
+    await solve(p,'oml-es-ko');let turns=1,probed=false,first=(await get()).lv;
+    while(turns<8){await p.click('#b');S=await get();probed=probed||S.cur.probe;await solve(p,'oml-es-ko');turns++}
+    S=await get();const wide=await p.evaluate(()=>document.documentElement.scrollWidth);
+    ok=gs===Math.max(1,Math.min(2,len-2))&&blanks===gs&&first==='A1'&&probed&&S.lv==='A2'&&wide<=360&&!errs.length;why=JSON.stringify({gs,blanks,len,first,probed,lv:S.lv,wide,errs})}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','lingua blanks setting and auto level',ok?'':why);if(!ok)fail++}
+  // conversation tab: only with data
+  for(const has of [true,false]){let ok=false,why='';
+  try{const talk=has?['one','two'].map(id=>({id,t:'묶음 '+id,l:[['Y','¿Hola <'+id+'>?','올라','안녕하세요?','메모'],['M','Sí.','시','네.','메모']]})):[];
+    const {p,errs}=await withData('greek-for-korean',()=>{},null,talk);
+    const tab=await p.$$eval('[data-m="c"]',a=>a.length);
+    if(has){await p.click('[data-m="c"]');await p.click('[data-set="two"]');const hidden=!(await p.isVisible('#talk .tl'));await p.click('#talk summary');
+      const line=await p.textContent('#talk .tl');await p.click('#talk [data-r="0.65"]');const game=await p.isVisible('#stage'),wide=await p.evaluate(()=>document.documentElement.scrollWidth);
+      ok=tab===1&&hidden&&line==='¿Hola <two>?'&&!game&&wide<=360&&!errs.length;why=JSON.stringify({tab,hidden,line,game,wide,errs})}
+    else{ok=tab===0&&!errs.length;why=JSON.stringify({tab,errs})}}
+  catch(e){why=e.message}
+  console.log(ok?'PASS':'FAIL','lingua conversation '+(has?'tab':'hidden without data'),ok?'':why);if(!ok)fail++}
   await b.close();process.exit(fail?1:0)})();

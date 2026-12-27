@@ -9,6 +9,68 @@ def tsv(name):
 def toks(text):
     return re.findall(r'[^\W\d_]+', text.lower())
 
+def rows(name, n):
+    """rows of an optional data file; a wrong line is reported and left out, a missing file gives nothing"""
+    out = []
+    for r in tsv(name):
+        if len(r) == n and all(x.strip() for x in r):
+            out.append([x.strip() for x in r])
+        else:
+            print('warning:', name, 'skipped line:', '|'.join(r))
+    return out
+
+def known(name, found, data, secs):
+    have = {r[0] for s in secs for rs in data[s].values() for r in rs}
+    for k in found:
+        if k not in have:
+            print('warning:', name, 'no such phrase or sentence:', k)
+
+def notes(lang, ui, data):
+    """shown after a phrase or sentence: {(sec, key): {'e': [example, meaning], 'y': grammar note}}"""
+    ko = ui == 'ko'
+    ex = {r[0]: [r[1], r[2 if ko else 3]] for r in rows(f'{lang}_pex.tsv', 4)}
+    why = {r[0]: r[1 if ko else 2] for r in rows(f'{lang}_why.tsv', 3)}
+    known(f'{lang}_pex.tsv', ex, data, 'p')
+    known(f'{lang}_why.tsv', why, data, 'ps')
+    out = {}
+    for sec in 'ps':
+        for rs in data[sec].values():
+            for r in rs:
+                n = {}
+                if sec == 'p' and r[0] in ex:
+                    n['e'] = ex[r[0]]
+                if r[0] in why:
+                    n['y'] = why[r[0]]
+                out[sec, r[0]] = n
+    return out
+
+def quiz(lang, ui):
+    """grammar questions by level: [topic, sentence with ___, answer, wrong, wrong, wrong, meaning, note]"""
+    ko = ui == 'ko'
+    out, seen = {}, set()
+    for r in rows(f'{lang}_gq.tsv', 11):
+        level, topic, s, opts = r[0], r[1], r[2], r[3:7]
+        if not re.fullmatch(r'[ABC][12]', level) or s.count('___') != 1 or len(set(opts)) != 4 or (s, opts[0]) in seen:
+            print('warning:', f'{lang}_gq.tsv', 'skipped question:', '|'.join(r[:4]))
+            continue
+        seen.add((s, opts[0]))
+        if not ko and re.search('[가-힣]', topic):
+            topic = ''  # a topic name written only in Korean is not shown on the English page
+        out.setdefault(level, []).append([topic, s, *opts, r[7 if ko else 8], r[9 if ko else 10]])
+    return {k: out[k] for k in sorted(out)}
+
+def talk(lang, ui, read=lambda s: ''):
+    """conversation sets in file order: [{id, t: title, l: [[who, line, reading, meaning, note]]}]"""
+    ko = ui == 'ko'
+    sets = {}
+    for r in rows(f'{lang}_talk.tsv', 9):
+        if r[3] not in ('M', 'Y'):
+            print('warning:', f'{lang}_talk.tsv', 'speaker must be M or Y:', '|'.join(r[:5]))
+            continue
+        s = sets.setdefault(r[0], dict(id=r[0], t=r[1 if ko else 2], l=[]))
+        s['l'].append([r[3], r[4], read(r[4]) if ko else '', r[5 if ko else 6], r[7 if ko else 8]])
+    return list(sets.values())
+
 def extras(lang, ui, data):
     """data: {sec: {level: rows}}; returns {(sec, key): [[label, text, meaning], ...]}"""
     ko = ui == 'ko'
