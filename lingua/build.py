@@ -22,6 +22,7 @@ STYLE = STYLE.replace('</style>', '''.it{display:flex;justify-content:center;max
 LANG = {
     'es': dict(tts='es-ES', pools=['aeiou', 'áéíóú', 'bcdfghjlmnprstvz'], groups=['bv', 'cszqk', 'gjh', 'lyr', 'nñm', 'dtpb', 'eiaou', 'éíáóú']),
     'it': dict(tts='it-IT', pools=['aeiou', 'àèéìòù', 'bcdfghlmnpqrstvz'], groups=['aeiou', 'àèéìòù', 'cgqkz', 'dtbp', 'vfbp', 'mnrl', 'szcx', 'hgcq', 'lrin'], daily=10),
+    'de': dict(tts='de-DE', pools=['aeiou', 'äöü', 'bcdfghklmnprstvwz'], groups=['aeiou', 'äöü', 'aä', 'oö', 'uü', 'bpdt', 'gkc', 'szßx', 'fvw', 'mnrl', 'eiy']),
     'el': dict(tts='el-GR', pools=['αεηιουω', 'άέήίόύώ', 'βγδζθκλμνπρστφχ'], groups=['ηιυε', 'οω', 'αε', 'ήίύέ', 'όώ', 'άέ', 'δθτ', 'βφπ', 'γχκ', 'λρ', 'μν', 'σςζξψ']),
 }
 KO = dict(tabs=dict(w='단어', p='구문', s='문장', g='문법', c='회화', r='발음'), rep='반복', more='이어서 배우기', ex='예문', why='문법 설명',
@@ -55,6 +56,9 @@ PAGES = [
     dict(dir='spanish-for-english', lang='es', ui='en', site='es-en', sub='Spanish · for English speakers', title='Spanish vocabulary game: one missing letter', desc='Free game: pick the missing letter in Spanish words, phrases and sentences. Meaning and grammar notes. No sign-up.'),
     dict(dir='greek-for-korean', lang='el', ui='ko', site='el-ko', sub='그리스어 · 한국어 사용자용', title='그리스어 단어 게임 (빠진 글자 하나) · 한국어 사용자용', desc='그리스어 단어·구문·문장에서 빠진 글자를 고르는 무료 게임. 뜻, 한글 발음, 알파벳과 격변화. 가입 없이.'),
 ]
+# German (for Korean speakers first) joins once its content file exists
+if (d / 'de.tsv').exists():
+    PAGES.append(dict(dir='german-for-korean', lang='de', ui='ko', site='de-ko', sub='독일어 · 한국어 사용자용', title='독일어 단어 게임 (빠진 글자 하나) · 한국어 사용자용', desc='독일어 단어·구문·문장에서 빠진 글자를 고르는 무료 게임. 뜻, 한글 발음, 문법. 가입 없이.'))
 # Italian joins once its content file exists. The pages keep their storage key (omli-<ui>), so old records stay.
 if (d / 'it.tsv').exists():
     PAGES += [

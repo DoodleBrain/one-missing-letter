@@ -34,3 +34,14 @@ def it(ko):
         table([t('예문', 'Example'), t('뜻', 'Meaning')], [f"{a}|{t(b, c)}" for a, b, c in (x.split('|') for x in ex)]),
         f'<p>{t("흔한 실수", "Common mistake")}: Ho andato → Sono andato</p>',
     ])
+
+def de(ko):
+    t = lambda a, b: a if ko else b
+    return ''.join([
+        f'<h2>{t("명사의 성과 정관사", "Gender and the definite article")}</h2>',
+        table(['', t('남성', 'masc.'), t('여성', 'fem.'), t('중성', 'neut.'), t('복수', 'plural')], [f'{t("1격 (주격)", "Nom.")}|der|die|das|die', f'{t("4격 (대격)", "Acc.")}|den|die|das|die', f'{t("3격 (여격)", "Dat.")}|dem|der|dem|den', f'{t("2격 (속격)", "Gen.")}|des|der|des|der']),
+        f'<p>{t("명사는 대문자로 쓰고, 관사와 함께 외워요.", "Nouns are written with a capital; learn each with its article.")}</p>',
+        f'<h2>{t("현재형", "Present tense")}</h2>',
+        table(['', 'machen', 'sein', 'haben'], ['ich|mache|bin|habe', 'du|machst|bist|hast', 'er / sie / es|macht|ist|hat', 'wir|machen|sind|haben', 'ihr|macht|seid|habt', 'sie / Sie|machen|sind|haben']),
+        f'<h2>{t("어순", "Word order")}</h2><p>{t("평서문에서 동사는 두 번째 자리에 와요. 종속절에서는 동사가 맨 끝에 와요.", "In a main clause the verb is in second place; in a subordinate clause it goes to the end.")}</p>',
+    ])

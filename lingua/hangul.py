@@ -1,11 +1,11 @@
-"""Rule-based Hangul reading hints for Spanish, Greek and Italian (approximate, for Korean learners)."""
+"""Rule-based Hangul reading hints for Spanish, Greek, Italian and German (approximate, for Korean learners)."""
 import unicodedata
 
 CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'
 JUNG = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ'
 JONG = ['', 'ㄱ', 'ㄲ', 'ㄳ', 'ㄴ', 'ㄵ', 'ㄶ', 'ㄷ', 'ㄹ', 'ㄺ', 'ㄻ', 'ㄼ', 'ㄽ', 'ㄾ', 'ㄿ', 'ㅀ', 'ㅁ', 'ㅂ', 'ㅄ', 'ㅅ', 'ㅆ', 'ㅇ']
-V = {'a': 'ㅏ', 'e': 'ㅔ', 'i': 'ㅣ', 'o': 'ㅗ', 'u': 'ㅜ', 'W': 'ㅟ'}
-GLIDE = {'a': 'ㅑ', 'e': 'ㅖ', 'i': 'ㅣ', 'o': 'ㅛ', 'u': 'ㅠ', 'W': 'ㅟ'}
+V = {'a': 'ㅏ', 'e': 'ㅔ', 'i': 'ㅣ', 'o': 'ㅗ', 'u': 'ㅜ', 'W': 'ㅟ', 'O': 'ㅚ', 'E': 'ㅓ'}
+GLIDE = {'a': 'ㅑ', 'e': 'ㅖ', 'i': 'ㅣ', 'o': 'ㅛ', 'u': 'ㅠ', 'W': 'ㅟ', 'O': 'ㅚ', 'E': 'ㅕ'}
 
 def compose(ph):
     """ph: list of vowels ('a'..), 'Y' (glide), or consonant jamo."""
@@ -20,7 +20,7 @@ def compose(ph):
         elif i < n and ph[i] in V:
             v = V[ph[i]]; i += 1
         else:  # consonant with no vowel
-            v = 'ㅣ' if c == 'ㅊ' else 'ㅡ'
+            v = 'ㅣ' if c == 'ㅊ' and i - 1 not in getattr(ph, 'eu', ()) else 'ㅡ'
             if c == 'ㅇ':
                 i += 1
                 continue
@@ -39,7 +39,7 @@ def compose(ph):
 
 class P(list):
     def __init__(self):
-        super().__init__(); self.lat = set(); self.sep = set()
+        super().__init__(); self.lat = set(); self.sep = set(); self.eu = set()
     def r(self):  # an r that keeps its own syllable (Italian)
         self.sep.add(len(self)); self.append('ㄹ')
     def l(self):
@@ -192,7 +192,73 @@ def it_word(w):
         i += 1
     return compose(p)
 
+def de_word(w):
+    """spelling rules only: compounds and loan words can come out wrong"""
+    s = w.lower()
+    at = lambda k: s[k] if 0 <= k < len(s) else ''
+    vowel = lambda k: at(k) != '' and at(k) in 'aeiouäöüy'
+    p, i = P(), 0
+    V1 = dict(a='a', e='e', i='i', o='o', u='u', ä='e', ö='O', ü='W', y='W')
+    while i < len(s):
+        c, nx = s[i], at(i + 1)
+        two, three = s[i:i + 2], s[i:i + 3]
+        end = i + 1 >= len(s)
+        if two == 'er' and not vowel(i + 2) and any(vowel(k) for k in range(i)): p.append('E'); i += 2  # aber: 아버
+        elif two == 'ig' and not vowel(i + 2) and i: p += ['i', 'ㅎ', 'i']; i += 2
+        elif two in ('ei', 'ai', 'ey', 'ay'): p += ['a', 'i']; i += 2
+        elif two in ('eu', 'äu'): p += ['o', 'i']; i += 2
+        elif two == 'ie': p.append('i'); i += 2
+        elif two in ('aa', 'ee', 'oo'): p.append(V1[c]); i += 2
+        elif c in V1:
+            p.append(V1[c]); i += 1
+            if at(i) == 'h' and not vowel(i + 1): i += 1  # long vowel: Uhr
+            elif at(i) == 'h' and i + 1 < len(s): i += 1  # silent h: sehen
+        elif three == 'sch':
+            p.append('ㅅ'); i += 3
+            if vowel(i):
+                if at(i) in 'aou' or s[i:i + 2] in ('ei', 'ai'): p.append('Y')
+                elif at(i) == 'e': p.append('Y')
+            else: p += ['Y', 'u']
+        elif c == 's' and nx in ('p', 't') and s[:i] in ('', 'ver', 'ge', 'be', 'auf', 'an', 'ab', 'aus', 'ein', 'vor', 'zu', 'ent', 'um', 'mit') and not s.startswith('gestern'): p += ['ㅅ', 'Y', 'u']; i += 1
+        elif two == 'ch':
+            back = i > 0 and s[i - 1] in 'aou'
+            if at(i + 2) == 's' and p: p += ['=ㄱ', 'ㅅ']; i += 3; continue
+            if i == 0 or at(i + 2) == 'r': p.append('ㅋ')
+            else: p += ['ㅎ'] if back or vowel(i + 2) else ['ㅎ', 'i']
+            i += 2
+        elif two == 'ck': p.append('ㅋ'); i += 2
+        elif two == 'ph': p.append('ㅍ'); i += 2
+        elif two == 'pf': p += ['ㅍ', 'ㅍ']; i += 2
+        elif two == 'qu': p += ['ㅋ', 'ㅂ']; i += 2
+        elif two == 'th': p.append('ㅌ'); i += 2
+        elif two == 'tz' or c == 'z': p.eu.add(len(p)); p.append('ㅊ'); i += 2 if two == 'tz' else 1 + (nx == 'z')
+        elif two == 'ng':
+            p.append('=ㅇ' if p else 'ㅇ'); i += 2
+            if at(i) in ('a', 'o'): p.append('ㄱ')
+        elif c == 'n' and nx == 'k' and p: p.append('=ㅇ'); i += 1
+        elif c == 'r':
+            # at the end of a word r sounds like 어: vier 피어, Uhr 우어
+            if end and (vowel(i - 1) or at(i - 1) == 'h' and vowel(i - 2)): p.append('E')
+            else: p.r()
+            i += 1 + (nx == 'r')
+        elif c == 's':
+            if nx == 's': p.append('ㅅ'); i += 2
+            else: p.append('ㅈ' if vowel(i + 1) else 'ㅅ'); i += 1
+        elif c == 'ß': p.append('ㅅ'); i += 1
+        elif c == 'l':
+            p.l(); i += 1 + (nx == 'l')
+        elif c == 'j': p.append('Y' if vowel(i + 1) else 'i'); i += 1
+        elif c in 'bdgptkfvwmnhxc':
+            final = end or (not vowel(i + 1) and nx not in 'rl' and nx != c and c in 'bdg')
+            j = dict(b='ㅂ', d='ㄷ', g='ㄱ', p='ㅍ', t='ㅌ', k='ㅋ', f='ㅍ', v='ㅍ', w='ㅂ', m='ㅁ', n='ㄴ', h='ㅎ', c='ㅋ')
+            if c == 'x': p += ['ㄱ', 'ㅅ']
+            else: p.append(dict(b='ㅍ', d='ㅌ', g='ㅋ').get(c, j[c]) if final else j[c])
+            i += 1 + (nx == c or (c == 'd' and nx == 't'))
+        else:
+            i += 1
+    return compose(p)
+
 def hangul(lang, text):
-    f = dict(es=es_word, el=el_word, it=it_word)[lang]
+    f = dict(es=es_word, el=el_word, it=it_word, de=de_word)[lang]
     words = [''.join(ch for ch in t if ch.isalpha() or unicodedata.combining(ch)) for t in text.split()]
     return ' '.join(f(x) for x in words if x)

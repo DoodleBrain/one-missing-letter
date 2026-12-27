@@ -18,6 +18,8 @@
 
 이탈리아어(ko·en 페이지): F1~F8 기능은 준비됨. `lingua/it.tsv`가 main에 들어간 뒤 `python3 italian/build.py && python3 lingua/build.py`를 실행해 페이지를 커밋하면 켜진다(기록 키 `omli-*` 유지). 폴란드어 화면은 내용 파일에 폴란드어 뜻이 없어 이전 페이지 그대로.
 
+독일어(한국어 화면): 엔진은 준비됨. `lingua/de.tsv`가 main에 들어간 뒤 `python3 lingua/build.py`로 `german-for-korean/`을 만들고, 같은 커밋에서 index·map·sitemap·sw.js에 항목을 넣는다(sitemap 검사가 요구함). 한글 발음은 철자 규칙 근사치(`start/data.js`의 57/60과 일치, 합성어·외래어는 틀릴 수 있음).
+
 ## 내용 목표 (폴란드어 실제 수)
 | 항목 | A1 | A2 | B1 | B2 | C1 | C2 |
 |---|---|---|---|---|---|---|
