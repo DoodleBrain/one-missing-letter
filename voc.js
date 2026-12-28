@@ -13,6 +13,8 @@ const site=(document.currentScript&&document.currentScript.dataset.site)||'unkno
 const NUMS={'en-ko':'ko','ru-ko':'ko','pl-ko':'ko','fr-ko':'ko','pl-ko-en':'pl','it-en':'it','it-ko':'it','it-pl':'it','es-en':'es','es-ko':'es','el-ko':'el'}[site];
 const numURL=NUMS&&new URL('numbers/',document.currentScript.src).href+'?l='+NUMS+(['es-ko','el-ko','it-ko'].includes(site)?'&ui=ko':'')+'&from='+(location.pathname.replace(/index\.html$/,'').split('/').filter(Boolean).pop()||'');
 const START=NUMS&&new URL('start/',document.currentScript.src).href+'?l='+NUMS+(['es-ko','el-ko','it-ko'].includes(site)?'&ui=ko':['en-ko','ru-ko','pl-ko','fr-ko','it-en','it-pl','es-en'].includes(site)?'&ui=en':'')+'&from='+(location.pathname.replace(/index\.html$/,'').split('/').filter(Boolean).pop()||'');
+// linked from the contact field, where personal data would be typed
+const PRIV=new URL('privacy/',document.currentScript.src).href;
 // touch targets of at least 48px on every page; the game card shrinks a little so the choices stay on the first screen
 const base=document.createElement('style');
 base.textContent=`button,select{min-height:48px!important}#home{display:flex!important;align-items:center;min-height:48px}#stage{min-height:min(46vh,460px)!important}.play #stage{min-height:0!important}.play{min-height:calc(100svh - 70px)!important}`;
@@ -49,6 +51,7 @@ ${CONFIG.endpoint||FORM.url?'':`<a href="https://github.com/${CONFIG.repo}/issue
 <div><div style="font-size:13px;margin-bottom:4px">Rating (optional)</div><div class="r" id="voc-r">${[1,2,3,4,5].map(n=>`<button type="button" data-n="${n}" aria-pressed="false">${n}</button>`).join('')}</div></div>
 <label>Message<textarea name="message" rows="5" maxlength="1500"></textarea></label></div>
 <label>${L('연락처 (선택, 답장을 원할 때만)','Contact (optional, only if you want a reply)')}<input type="text" name="contact" maxlength="120" autocomplete="off"></label>
+<a href="${PRIV}" target="_blank" rel="noopener">${L('개인정보 처리방침','Privacy policy')}</a>
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div id="voc-m" role="status"></div>
 <div class="a"><button type="button" id="voc-x" style="background:var(--soft,#eee);color:inherit">${L('닫기','Close')}</button><button type="submit" id="voc-s" style="background:var(--acc,#dc143c);color:#fff">${L('보내기','Send')}</button></div></form>`;
