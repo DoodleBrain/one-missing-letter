@@ -141,7 +141,7 @@ function quiz(){
 function render(){
   $('lang').innerHTML=Object.entries(A0).map(([c,d])=>`<option value="${c}"${c===lang?' selected':''}>${d.name[1]}${ko?' · '+d.name[0]:''}</option>`).join('');
   const home=(lang===first&&from)||(HOME[lang]||{})[ui]||'';
-  const levels=!home?[]:/^(korean|italian)-for-/.test(home)?['1','2','3','4','5','6']:/^spanish/.test(home)?['A1','A2','B1']:['A1','A2','B1','B2','C1','C2'];
+  const levels=!home?[]:/^(korean|italian)-for-/.test(home)?['1','2','3','4','5','6']:/^spanish/.test(home)?['A1','A2','B1','B2']:['A1','A2','B1','B2','C1','C2'];
   $('lvls').innerHTML=`<option value="A0">${L('A0 · First steps','A0 · 첫걸음')}</option>`+levels.map(v=>`<option value="${v}">${+v?L('Level ','레벨 ')+v:v}</option>`).join('');
   $('lvls').onchange=e=>{if(e.target.value!=='A0')location.href='../'+home+'/?lv='+e.target.value};
   $('tabs').innerHTML='';
