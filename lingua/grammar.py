@@ -24,3 +24,32 @@ def el(ko):
         '<h2>동사 현재형</h2>', table(['', 'είμαι (~이다)', 'έχω (가지다)', 'μιλάω (말하다)'], ['나|είμαι|έχω|μιλάω', '너|είσαι|έχεις|μιλάς', '그/그녀|είναι|έχει|μιλάει', '우리|είμαστε|έχουμε|μιλάμε', '너희|είστε|έχετε|μιλάτε', '그들|είναι|έχουν|μιλάνε']),
         '<p>그리스어의 물음표는 ; 예요.</p>',
     ])
+
+def it(ko):
+    t = lambda a, b: a if ko else b
+    ex = ['Ho mangiato una pizza.|피자를 먹었어요.|I ate a pizza.', 'Maria è andata a Roma.|마리아는 로마에 갔어요.|Maria went to Rome.', 'I ragazzi sono arrivati.|아이들이 도착했어요.|The boys have arrived.', 'Mi sono svegliato alle sette.|7시에 깼어요.|I woke up at seven.']
+    return ''.join([
+        '<h2>passato prossimo: essere / avere</h2>',
+        f'<p>{t("대부분의 동사는 avere를 써요. andare·venire·arrivare 같은 이동 동사, 상태 변화, 재귀동사는 essere를 써요(camminare·viaggiare는 avere). essere를 쓰면 과거분사를 주어의 성·수에 맞춰요.", "Most verbs take avere. Verbs like andare, venire, arrivare, change of state and reflexive verbs take essere (but camminare, viaggiare take avere). With essere, the participle agrees with the subject.")}</p>',
+        table([t('예문', 'Example'), t('뜻', 'Meaning')], [f"{a}|{t(b, c)}" for a, b, c in (x.split('|') for x in ex)]),
+        f'<p>{t("흔한 실수", "Common mistake")}: Ho andato → Sono andato</p>',
+    ])
+
+def de(ko):
+    t = lambda a, b: a if ko else b
+    return ''.join([
+        f'<h2>{t("명사의 성과 정관사", "Gender and the definite article")}</h2>',
+        table(['', t('남성', 'masc.'), t('여성', 'fem.'), t('중성', 'neut.'), t('복수', 'plural')], [f'{t("1격 (주격)", "Nom.")}|der|die|das|die', f'{t("4격 (대격)", "Acc.")}|den|die|das|die', f'{t("3격 (여격)", "Dat.")}|dem|der|dem|den', f'{t("2격 (속격)", "Gen.")}|des|der|des|der']),
+        f'<p>{t("명사는 대문자로 쓰고, 관사와 함께 외워요.", "Nouns are written with a capital; learn each with its article.")}</p>',
+        f'<h2>{t("현재형", "Present tense")}</h2>',
+        table(['', 'machen', 'sein', 'haben'], ['ich|mache|bin|habe', 'du|machst|bist|hast', 'er / sie / es|macht|ist|hat', 'wir|machen|sind|haben', 'ihr|macht|seid|habt', 'sie / Sie|machen|sind|haben']),
+        f'<h2>{t("어순", "Word order")}</h2><p>{t("평서문에서 동사는 두 번째 자리에 와요. 종속절에서는 동사가 맨 끝에 와요.", "In a main clause the verb is in second place; in a subordinate clause it goes to the end.")}</p>',
+    ])
+
+def it_pl():
+    return ''.join([
+        '<h2>passato prossimo: essere / avere</h2>',
+        '<p>Większość czasowników łączy się z avere. Czasowniki ruchu, takie jak andare, venire, arrivare, czasowniki zmiany stanu i zwrotne łączą się z essere (ale camminare, viaggiare z avere). Przy essere imiesłów zgadza się z podmiotem.</p>',
+        table(['Przykład', 'Znaczenie'], ['Ho mangiato una pizza.|Zjadłem pizzę.', 'Maria è andata a Roma.|Maria pojechała do Rzymu.', 'I ragazzi sono arrivati.|Chłopcy przyjechali.', 'Mi sono svegliato alle sette.|Obudziłem się o siódmej.']),
+        '<p>Częsty błąd: Ho andato → Sono andato</p>',
+    ])

@@ -14,24 +14,28 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 /*STYLE*/
-<style>.tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;margin:4px 0}.tabs button{min-height:36px;border:0;border-radius:10px;background:var(--soft);color:inherit;font:600 14px system-ui,sans-serif}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+<style>.setb{flex-wrap:wrap;gap:4px}.setb button{padding-left:6px;padding-right:6px}#badge{margin:2px 0;text-align:center}#badge[hidden]{display:none}#badge.hl{font-weight:700}.tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;margin:4px 0}.tabs button{min-height:36px;border:0;border-radius:10px;background:var(--soft);color:inherit;font:600 14px system-ui,sans-serif}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .it.sent{flex-wrap:wrap;gap:.2em .4em;display:flex;justify-content:center}.it .wd{display:inline-flex}.it.sent{font-weight:600}.it.sent b{min-width:0}.it.sent .wd{gap:0}.it.sent b.blank,.it.sent b.later{min-width:.6em}.it b.later{border-bottom:3px dashed currentColor;opacity:.35;min-width:.6em;margin:0 1px}
-.more{width:100%;text-align:left;margin:6px 0}.more h3{font-size:14px;margin:4px 0;opacity:.7}.more button{display:block;width:100%;text-align:left;background:var(--soft);color:inherit;border:0;border-radius:10px;padding:6px 10px;margin:4px 0;font:15px/1.4 system-ui,sans-serif}.more small{display:block;font-size:11px;opacity:.65}.more b{display:block}
-#gram,#pron{text-align:left;font-size:15px}#gram h2,#pron h2{font-size:18px;margin:14px 0 6px}#gram table,#pron table{width:100%;border-collapse:collapse;font-size:14px}#gram td,#gram th,#pron td,#pron th{padding:4px 3px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);text-align:left}#gram[hidden],#pron[hidden],.tabs[hidden],#setb[hidden],#stage[hidden],#foot[hidden],#bar[hidden]{display:none}</style>
+.more{width:100%;text-align:left;margin:6px 0}.more h3{font-size:14px;margin:4px 0;opacity:.7}.more button{display:block;width:100%;text-align:left;background:var(--soft);color:inherit;border:0;border-radius:10px;padding:6px 10px;margin:4px 0;font:15px/1.4 system-ui,sans-serif}.more small{display:block;font-size:11px;opacity:.65}.more b{display:block}.prac{display:flex;flex-direction:column;gap:8px;text-align:center}.pq{display:flex;justify-content:space-between;gap:8px;font-size:14px;opacity:.85;margin:0}.ptop{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.ptop .tabs{flex:1}.ptop select,.gsel{font:16px system-ui,sans-serif;padding:6px;border-radius:10px;border:1px solid #8886;background:var(--bg);color:inherit;max-width:100%}.gs{font:700 23px/1.5 system-ui,sans-serif;margin:4px 0;overflow-wrap:anywhere}.gs .gap{display:inline-block;min-width:2.4em;border:3px dashed var(--acc);border-radius:9px;line-height:1.2;color:var(--acc)}.gs .ok{color:var(--ok)}.gm{font-size:17px;margin:4px 0}.go4{display:grid;grid-template-columns:1fr 1fr;gap:8px}.go4 button{background:var(--soft);color:inherit;border:2px solid transparent;border-radius:12px;font:700 18px system-ui,sans-serif;min-height:56px;padding:6px;overflow-wrap:anywhere}.go4 [aria-pressed=true]{border-color:var(--ink)}.go4 button.ok{background:var(--ok);color:var(--bg)}.go4 button.no{background:var(--acc);color:#fff}.prac .go:disabled{opacity:.35}.tres{border-bottom:1px solid #8884;padding:6px 0}.tres .gs{font-size:18px}.rec{margin:8px 0;text-align:left}.rec summary{cursor:pointer;font-weight:600;padding:8px 0}.recf{display:grid;grid-template-columns:1fr auto;gap:6px}.rec input,.rec select,.rec textarea{box-sizing:border-box;width:100%;font:16px system-ui,sans-serif;padding:8px;border-radius:10px;border:1px solid #8886;background:var(--bg);color:inherit}.rec textarea{margin-top:6px}.rec .row{margin:4px 0}.more p{background:var(--soft);border-radius:10px;padding:8px 10px;margin:4px 0;font:15px/1.5 system-ui,sans-serif}
+#gram,#pron{text-align:left;font-size:15px}#gram h2,#pron h2{font-size:18px;margin:14px 0 6px}#gram table,#pron table{width:100%;border-collapse:collapse;font-size:14px}#gram td,#gram th,#pron td,#pron th{padding:4px 3px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);text-align:left}#gram[hidden],#pron[hidden],.tabs[hidden],#setb[hidden],#stage[hidden],#foot[hidden],#bar[hidden],#talk[hidden]{display:none}#talk{text-align:left}.sets{display:flex;flex-wrap:wrap;gap:4px}.sets button{min-height:36px;border:0;border-radius:10px;background:var(--soft);color:inherit;font:600 14px system-ui,sans-serif;padding:4px 10px}.sets button[aria-pressed=true]{background:var(--ink);color:var(--bg)}#talk article{border-bottom:1px solid #8884;padding:8px 0}#talk article p{margin:4px 0}#talk .tl{font:700 18px/1.4 system-ui,sans-serif}#talk summary{cursor:pointer;padding:8px 0}</style>
 </head>
 <body>
 <main>
   <div class="play">
   <header><h1><span style="display:block;font-size:.66em;font-weight:600;opacity:.75">Your Vocabulary:</span>One Missing Letter</h1><span class="note">/*SUB*/</span><div id="today" class="note"></div></header>
   <nav class="tabs" id="modes"></nav>
-  <div class="setb" id="setb"><select id="lvls" class="lvsel" aria-label="Level"></select><button class="ghost" id="rep"></button><button class="ghost" id="adv"></button></div>
+  <div class="setb" id="setb"><select id="lvls" class="lvsel" aria-label="Level"></select><button class="ghost" id="rep"></button><button class="ghost" id="bl"></button><button class="ghost" id="auto"></button><button class="ghost" id="adv"></button></div>
+  <p class="note" id="badge" role="status"></p>
   <section id="stage" aria-live="polite"></section>
   <div class="opts" id="opts" hidden></div>
   <div class="foot" id="foot"><div id="learned"></div></div>
   <div class="bar" id="bar"><i id="prog" style="width:0"></i></div>
-  <section id="gram" hidden>/*GRAM*/</section>
+  <section id="gram" hidden><div id="gq"></div><div id="gx">/*GRAM*/</div></section>
+  <section id="talk" hidden></section>
   <section id="pron" hidden>/*PRON*/</section>
   </div>
+  <details class="rec" id="logd"><summary id="logh"></summary><div class="recf"><input type="search" id="q"><select id="sort"></select></div><p class="note" id="logn"></p><div class="more" id="rows"></div></details>
+  <details class="rec" id="mvd"><summary id="mvh"></summary><p class="note" id="mvh1"></p><button class="ghost" id="mvc"></button><p class="note" id="mvh2"></p><div class="row"><button class="ghost" id="mvv"></button><button class="go" id="mvi"></button></div><textarea id="mvt" rows="3" aria-label="Record"></textarea><p class="note" id="mvm" role="status"></p></details>
   <p class="note">/*SAVED*/</p>
   <p class="note">/*NOTE*/</p>
   <p class="note">/*LINKS*/</p>
@@ -41,17 +45,79 @@
 {
 const L=/*L*/;
 const D=/*DATA*/;
-const KEY='oml-'+L.site,ADV=[0,1,1.5,2,3,5];
+const G=/*QUIZ*/;
+const TALK=/*TALK*/;
+const KEY=L.key||'oml-'+L.site,ADV=[0,1,1.5,2,3,5];
 const $=id=>document.getElementById(id);
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-let S={mode:'w',lv:'A1',rep:3,adv:0,log:{},cur:null,last:null};
+let S={mode:'w',lv:'A1',rep:3,adv:0,bl:1,auto:true,log:{},cur:null,last:null};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
-const LVS=Object.keys(D.w);if(!D.w[S.lv])S.lv=LVS[0];
+const LVS=Object.keys(D.w);if(!D.w[S.lv])S.lv=LVS.find(l=>D.w[l].some(w=>w.k===S.last))||LVS[0];
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 let cur=S.cur,autoT=null;
-if(cur){cur.picked=null;if(cur.round>=cur.holes.length&&!cur.fin)cur=null}
+// grammar: practice and review test from the quiz data; hidden while there is none
+const GL=Object.keys(G),gid=q=>'g:'+q[1]+'|'+q[2],GQS=GL.flatMap(l=>G[l]);
+if(!S.glog)S.glog={};
+let gq=null,gt=null,gn=0,gMiss=[];
+const gLv=()=>G[S.glv]?S.glv:G[S.lv]?S.lv:GL[0];
+const gTopics=()=>[...new Set(G[gLv()].map(q=>q[0]).filter(Boolean))];
+const gPool=()=>G[gLv()].filter(q=>!gTopics().includes(S.gk)||q[0]===S.gk);
+function recG(q,ok){
+  const id=gid(q),old=S.glog[id],now=Date.now();
+  if(!ok)gMiss.push({q,at:gn+4});
+  S.glog[id]={l:GL.find(l=>G[l].includes(q)),n:(old?.n||0)+1,ok:(old?.ok||0)+(ok?1:0),first:old?.first||now,last:now,...SRS.next(old||null,ok,now)};
+}
+const askG=q=>{gq={q,o:shuf(q.slice(2,6)),pick:null,tip:false}};
+function pickG(){
+  const pool=gPool(),e=q=>S.glog[gid(q)];gn++;
+  const m=gMiss.findIndex(x=>gn>=x.at&&pool.includes(x.q)); // a missed one comes back after three others
+  if(m>=0){askG(gMiss.splice(m,1)[0].q);return}
+  const rest=pool.filter(q=>q!==gq?.q),fresh=rest.filter(q=>!e(q)),old=rest.filter(e),any=a=>a[Math.floor(Math.random()*a.length)];
+  askG(fresh.length&&!(old.length>=3&&Math.random()<.4)?any(fresh):SRS.choose(old,e)||any(old)||pool[0]);
+}
+const gKnown=()=>GQS.filter(q=>S.glog[gid(q)]);
+function newTest(from){
+  const now=Date.now(),wt=q=>{const e=S.glog[gid(q)];return e?1+3*(1-e.ok/e.n)+(e.due<=now?2:0):2};
+  const qs=(from||gKnown()).map(q=>[Math.random()**(1/wt(q)),q]).sort((a,b)=>b[0]-a[0]).slice(0,10).map(([,q])=>({q,o:shuf(q.slice(2,6)),pick:null}));
+  gt=qs.length?{qs,i:0}:null;
+}
+const gline=(q,mid)=>esc(q[1]).replace('___',()=>mid);
+const gfull=q=>q[1].replace('___',()=>q[2]);
+const opt=(o,attr,cls)=>`<button type="button" data-g="${attr}" data-v="${esc(o)}" lang="${L.tts}" ${cls}>${esc(o)}</button>`;
+function pracHTML(){
+  const T=L.gp,lv=gLv(),topics=gTopics(),pool=gPool();
+  if(!gq||!pool.includes(gq.q))pickG();
+  const q=gq.q,done=gq.pick!=null,right=gq.pick===q[2];
+  const top=topics.length>1?`<select class="gsel" data-gk aria-label="${T.all}"><option value="">${T.all}</option>${topics.map(x=>`<option${x===S.gk?' selected':''}>${esc(x)}</option>`).join('')}</select>`:'';
+  return `<article class="prac">${top}<p class="note pq"><span>${T.ask}${done&&q[0]?' · '+esc(q[0]):''}</span><span>${T.done} <b>${pool.filter(x=>S.glog[gid(x)]).length}</b>/${pool.length}</span></p><p class="gs" lang="${L.tts}">${gline(q,done?`<b class="ok">${esc(q[2])}</b>`:'<b class="gap">?</b>')}</p>
+${done||gq.tip?`<p class="gm">${esc(q[6])}</p>`:`<button type="button" class="ghost" data-g="tip">${T.tip}</button>`}
+<div class="go4">${gq.o.map(o=>opt(o,'pick',done?`disabled class="${o===q[2]?'ok':o===gq.pick?'no':''}"`:'')).join('')}</div>
+${done?`<p class="note" role="status">${right?T.good:T.bad}</p><p class="gm">${esc(q[7])}</p><div class="row"><button type="button" class="ghost" data-say="${esc(gfull(q))}">${L.listen}</button><button type="button" class="ghost" data-g="redo">${L.redo}</button><button type="button" class="go" data-g="next" id="gnext">${T.next}</button></div>`:''}</article>`;
+}
+function testHTML(){
+  const T=L.gp,n=gKnown().length;
+  if(!gt)return `<article class="prac"><h3>${T.test}</h3><p>${n?T.about.replace('{n}',n).replace('{m}',Math.min(10,n)):T.none}</p><div class="row">${n?`<button type="button" class="go" data-g="tnew">${T.start}</button>`:`<button type="button" class="go" data-g="view" data-v="q">${T.toq}</button>`}</div></article>`;
+  const x=gt.qs[gt.i],N=gt.qs.length;
+  if(x)return `<article class="prac"><p class="note pq"><span>${T.ask}</span><span><b>${gt.i+1}</b>/${N}</span></p><p class="gs" lang="${L.tts}">${gline(x.q,'<b class="gap">?</b>')}</p>
+<div class="go4">${x.o.map(o=>opt(o,'tpick',`aria-pressed="${o===x.pick}"`)).join('')}</div><div class="row"><button type="button" class="go" data-g="tnext" id="gnext"${x.pick==null?' disabled':''}>${gt.i+1<N?T.next:T.see}</button></div></article>`;
+  const bad=gt.qs.filter(x=>x.pick!==x.q[2]);
+  return `<article class="prac"><h3 role="status">${T.result} ${N-bad.length} / ${N}</h3><div class="row">${bad.length?`<button type="button" class="ghost" data-g="tbad">${T.again}</button>`:''}<button type="button" class="go" data-g="tnew">${T.fresh}</button></div></article>`+
+    [...bad,...gt.qs.filter(x=>!bad.includes(x))].map(x=>{const q=x.q,ok=x.pick===q[2];return `<article class="tres"><p class="gs" lang="${L.tts}">${ok?'✓':'✗'} ${gline(q,`<b class="ok">${esc(q[2])}</b>`)}</p><p class="gm">${esc(q[6])}</p>${ok?'':`<p class="note">${T.yours}: <s lang="${L.tts}">${esc(x.pick)}</s></p><p>${esc(q[7])}</p>`}<button type="button" class="ghost" data-say="${esc(gfull(q))}">${L.listen}</button></article>`}).join('');
+}
+// conversation: hear their line first, say yours first; hidden while there is no data
+function renderTalk(){
+  const T=L.tk,set=TALK.find(x=>x.id===S.talk)||TALK[0];
+  $('talk').innerHTML=`<div class="sets">${TALK.map(x=>`<button type="button" data-set="${esc(x.id)}" aria-pressed="${x===set}">${esc(x.t)}</button>`).join('')}</div><p class="note">${T.intro}</p>`+
+    set.l.map(([who,line,read,mean,note],i)=>`<article><p>${who==='Y'?'👂 '+T.they:'🗣 '+esc(mean)}</p><div class="row"><button type="button" class="ghost" data-i="${i}" data-r="1.1">${T.fast}</button><button type="button" class="ghost" data-i="${i}" data-r="0.65">${T.slow}</button></div><details><summary>${T.show}</summary><p class="tl" lang="${L.tts}">${esc(line)}</p>${read?`<p class="note">${esc(read)}</p>`:''}${who==='Y'?`<p><b>${esc(mean)}</b></p>`:''}<p>💡 ${esc(note)}</p></details></article>`).join('');
+}
+function renderGram(){
+  const has=GL.length>0,v=has?S.gv||'q':'x';
+  $('gx').hidden=v!=='x';
+  $('gq').innerHTML=has?`<div class="ptop">${v==='q'?`<select data-glv aria-label="Level">${GL.map(l=>`<option${l===gLv()?' selected':''}>${l}</option>`).join('')}</select>`:''}<nav class="tabs">${['q','x','t'].map((k,i)=>`<button type="button" data-g="view" data-v="${k}" aria-pressed="${k===v}">${L.gp.views[i]}</button>`).join('')}</nav></div>`+(v==='q'?pracHTML():v==='t'?testHTML():''):'';
+}
+if(cur){cur.picked=null;if(!cur.holes||cur.round>=cur.holes.length&&!cur.fin)cur=S.cur=null} // a turn saved by an older version of the page is dropped
 const pool=()=>D[S.mode][S.lv]||[];
-const full=w=>w.a?w.a+' '+w.k:w.k;
+const full=w=>w.a?w.a+(w.a.endsWith("'")?'':' ')+w.k:w.k;
 function options(c){
   const cls=L.pools.find(p=>p.includes(c))||L.pools[2];
   const near=shuf([...new Set(L.groups.filter(g=>g.includes(c)).join(''))].filter(x=>x!==c)).slice(0,3);
@@ -61,64 +127,195 @@ function options(c){
 const isL=c=>/\p{Ll}/u.test(c);
 function holesFor(k){
   const ch=[...k];
-  if(S.mode==='w'){let out=[],bag=[];for(let i=0;i<S.rep;i++){if(!bag.length)bag=shuf(ch.map((c,j)=>j).filter(j=>isL(ch[j])));out.push(bag.pop())}return out}
+  if(S.mode==='w'){const idx=ch.map((c,j)=>j).filter(j=>isL(ch[j])),gs=groupOf(k);let out=[],bag=[];
+    // Italian: double consonants and hard spellings are asked more often
+    const all=L.daily?idx.flatMap(i=>{const c=ch[i],n=ch[i+1]||' ';return c===ch[i-1]||c===n||c==='h'||(c==='g'&&'ln'.includes(n))||c>'z'?[i,i,i]:[i]}):idx;
+    for(let i=0;i<S.rep;i++){if(new Set(bag).size<gs)bag=shuf(all);const g=[];while(g.length<gs){const p=bag.pop();bag=bag.filter(x=>x!==p);g.push(p)}out.push(...g.sort((a,b)=>a-b))}return out}
   const words=[];let w=[];ch.forEach((c,i)=>{if(isL(c))w.push(i);else if(!/\p{L}/u.test(c)){if(w.length)words.push(w);w=[]}});if(w.length)words.push(w);
-  return words.map(x=>x[Math.floor(Math.random()*x.length)]);
+  return words.flatMap(x=>shuf(x).slice(0,Math.min(S.bl,Math.max(1,x.length-1)))).sort((a,b)=>a-b);
 }
+// blanks shown together in one round of a word; at least two letters stay visible
+const groupOf=k=>Math.max(1,Math.min(S.bl,[...k].filter(isL).length-2));
+// auto level: after three clean answers in a row, try items one level up
+const at=(mode,l)=>D[mode][l]||[];
 function pick(){
   clearTimeout(autoT);
-  const all=pool();if(!all.length){cur=S.cur=null;render();return}
+  const up=LVS[LVS.indexOf(S.lv)+1],probe=!!(S.auto&&S.run>=3&&up&&at(S.mode,up).length),lv=probe?up:S.lv;
+  const all=at(S.mode,lv);if(!all.length){cur=S.cur=null;render();return}
   let from=all.filter(w=>!S.log[w.k]&&w.k!==S.last);if(!from.length)from=all.filter(w=>w.k!==S.last);if(!from.length)from=all;
-  const old=SRS.choose(Object.values(D[S.mode]).flat().filter(w=>w.k!==S.last),w=>S.log[w.k]);
-  const w=old&&(all.every(w=>S.log[w.k])||Math.random()<.5)?old:from[Math.floor(Math.random()*from.length)];S.last=w.k;
-  cur={w,mode:S.mode,holes:holesFor(w.k),round:0,ok:0,picked:null,pass:0,tot:0};S.cur=cur;save();render();
+  const old=probe?null:SRS.choose(Object.values(D[S.mode]).flat().filter(w=>w.k!==S.last),w=>S.log[w.k]);
+  const weak=L.daily&&!probe&&S.mode==='w'?all.filter(w=>S.log[w.k]?.m>0&&w.k!==S.last):[],again=weak.length>0&&Math.random()<.3;
+  const w=again?weak[Math.floor(Math.random()*weak.length)]:old&&(all.every(w=>S.log[w.k])||Math.random()<.5)?old:from[Math.floor(Math.random()*from.length)];
+  start(w,w===old&&!again?LVS.find(l=>at(S.mode,l).includes(w)):lv,{probe,weak:again});
+}
+// ask one item of the current tab
+function start(w,lv,more){
+  clearTimeout(autoT);S.last=w.k;
+  cur={w,mode:S.mode,lv,...more,holes:holesFor(w.k),gs:S.mode==='w'?groupOf(w.k):1,round:0,ok:0,picked:null,pass:0,tot:0};S.cur=cur;save();render();
+}
+// Italian extras kept from the earlier page: day streak and daily goal (S.day, S.streak), sound tips
+const dkey=(t=new Date())=>`${t.getFullYear()}-${t.getMonth()+1}-${t.getDate()}`;
+function countDay(){const d=dkey(),y=new Date();y.setDate(y.getDate()-1);
+  if(!S.day||S.day.d!==d){S.streak=(S.day&&S.day.d===dkey(y))?(S.streak||1)+1:1;S.day={d,n:0}}
+  S.day.n++;return S.day.n===L.daily}
+function tipsFor(k){
+  const t=[];
+  if(/(.)\1/.test(k))t.push('double');
+  if(/gli/.test(k))t.push('gli');
+  if(/gn/.test(k))t.push('gn');
+  if(/sc[ei]/.test(k))t.push('sc');
+  else if(/[cg]h[ei]/.test(k))t.push('ch');
+  else if(/[cg][ei]/.test(k))t.push('cg');
+  if(/[àèéìòù]/.test(k))t.push('accent');
+  if(/r/.test(k))t.push('r');
+  return t.slice(0,2);
+}
+let combo=0;
+function judge(){
+  if(!S.auto||cur.again)return;
+  const lv=cur.lv||S.lv;
+  if(!cur.probe&&lv!==S.lv)return; // a review from another level does not move the level
+  const tot=(cur.tot||0)+cur.holes.length,good=cur.ok===tot,bad=cur.ok*2<tot,i=LVS.indexOf(S.lv);
+  if(cur.probe){S.run=0;
+    if(good){S.pw=(S.pw||0)+1;if(S.pw>=2){S.lv=lv;S.pw=S.wrong=0;cur.note=['nup',lv]}else cur.note=['nok',lv,S.pw]}
+    else{S.pw=0;cur.note=['nno',lv,S.lv]}
+  }else{
+    if(good){S.run=(S.run||0)+1;S.wrong=0}else{S.run=0;S.wrong=bad?(S.wrong||0)+1:0}
+    if(S.wrong>=3&&i>0){S.lv=LVS[i-1];S.wrong=S.pw=0;cur.note=['ndown',S.lv]}
+  }
+}
+function badge(){
+  const b=$('badge'),M=L.lvmsg;b.hidden=['g','r','c'].includes(S.mode)||!S.auto;if(b.hidden)return;
+  const n=cur&&cur.fin&&cur.note,probe=!n&&cur&&cur.probe;
+  b.textContent=n?M[n[0]].replace('{l}',n[1]).replace(n[0]==='nno'?'{m}':'{n}',n[2]):probe?M.probe.replace('{l}',cur.lv):M.streak.replace('{n}',Math.min(S.run||0,3));
+  b.classList.toggle('hl',!!(n||probe));
 }
 function textHTML(hole,state){
-  const many=cur.mode!=='w',solved=new Set(many?cur.holes.slice(0,cur.round):[]);
+  const many=cur.mode!=='w',gs=cur.gs||1,from=many?0:cur.round-cur.round%gs,now=many?cur.holes:cur.holes.slice(from,from+gs),solved=new Set(cur.holes.slice(from,cur.round));
   let i=0;
   const words=cur.w.k.split(' ').map(word=>{const h=[...word].map(c=>{const n=i++;
       if(n===hole&&!cur.fin)return state==='q'?'<b class="blank">&nbsp;</b>':`<b class="${state}">${c}</b>`;
-      if(many&&!cur.fin&&cur.holes.includes(n)&&!solved.has(n))return '<b class="later">&nbsp;</b>';
+      if(!cur.fin&&now.includes(n)&&!solved.has(n))return '<b class="later">&nbsp;</b>';
       return `<b>${c}</b>`}).join('');i++;return `<span class="wd">${h}</span>`});
   const n=[...cur.w.k].length,fs=many?26:Math.max(18,Math.min(44,Math.floor((Math.min(innerWidth,560)-44-n*4)/n/.74)));
   return `<div class="it${many?' sent':''}" style="font-size:${fs}px">${words.join('')}</div>`;
 }
-const speak=t=>{try{const u=new SpeechSynthesisUtterance(t);u.lang=L.tts;u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch{}};
-const more=w=>w.x&&w.x.length?`<div class="more"><h3>${L.more}</h3>${w.x.map(([l,t,m])=>`<button type="button"><small>${l}</small><b lang="${L.tts}">${t}</b><span>${m}</span></button>`).join('')}</div>`:'';
+const speak=(t,rate=.9)=>{try{const u=new SpeechSynthesisUtterance(t);u.lang=L.tts;u.rate=rate;speechSynthesis.cancel();speechSynthesis.speak(u)}catch{}};
+const more=w=>w.x&&w.x.length?`<div class="more"><h3>${L.more}</h3>${w.x.map(([l,t,m])=>`<button type="button" data-say="${esc(t)}"><small>${l}</small><b lang="${L.tts}">${t}</b><span>${m}</span></button>`).join('')}</div>`:'';
+// example sentence and grammar note of a phrase or sentence, when the data has them
+const esc=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const notes=w=>(w.e?`<div class="more ex"><h3>${L.ex}</h3><button type="button" data-say="${esc(w.e[0])}"><b lang="${L.tts}">${esc(w.e[0])}</b><span>${esc(w.e[1])}</span></button></div>`:'')+(w.y?`<div class="more why"><h3>${L.why}</h3><p>${esc(w.y)}</p></div>`:'');
+// study log: every studied item with its meaning; tapping one asks it again
+const AT={};for(const sec of ['w','p','s'])for(const [lv,list] of Object.entries(D[sec]))for(const w of list)if(!Object.hasOwn(AT,w.k))AT[w.k]={sec,lv,w};
+const studied=()=>Object.keys(S.log).filter(k=>Object.hasOwn(AT,k));
+function renderLog(){
+  const keys=studied(),q=$('q').value.trim().toLowerCase(),o=$('sort').selectedIndex,e=k=>S.log[k],miss=k=>(e(k).n||0)-(e(k).ok||0);
+  $('logh').textContent=L.log+' ('+keys.length+')';
+  if(!$('logd').open)return;
+  const list=keys.filter(k=>!(cur&&!cur.fin&&cur.w.k===k)&&(!q||k.toLowerCase().includes(q)||AT[k].w.m.toLowerCase().includes(q)));
+  list.sort(o===1?(a,b)=>a.localeCompare(b,L.tts):o===2?(a,b)=>miss(b)-miss(a)||e(b).last-e(a).last:(a,b)=>(e(b).last||0)-(e(a).last||0));
+  $('logn').textContent=list.length?L.logHint:keys.length?L.nomatch:L.none;
+  $('rows').innerHTML=list.map(k=>{const {sec,lv,w}=AT[k],x=e(k),d=x.last?new Date(x.last):null;
+    return `<button type="button" data-k="${esc(k)}"><small>${lv} · ${L.tabs[sec]}${x.n?' · '+L.right.replace('{ok}',+x.ok||0).replace('{n}',+x.n):''}${d?` · ${d.getMonth()+1}/${d.getDate()}`:''}</small><b lang="${L.tts}">${esc(full(w))} ↻</b><span>${esc(w.m)}</span></button>`}).join('');
+}
+function redo(k){const {sec,lv,w}=AT[k];S.mode=sec;start(w,lv,{again:true});document.querySelector('.play').scrollIntoView()}
+// moving the record to another device. Same entries, nothing added; pasted text is not trusted.
+const exportRecord=()=>'OML1:'+JSON.stringify({site:L.site,lv:S.lv,rep:S.rep,bl:S.bl,auto:S.auto,log:S.log,glog:S.glog,day:S.day,streak:S.streak});
+function importRecord(text){
+  const d=JSON.parse(text.trim().replace(/^OML1:/,''));
+  if(!d||d.site!==L.site||!d.log||typeof d.log!=='object')throw 0;
+  let n=0;
+  for(const [src,dst,gram] of [[d.log,S.log],[d.glog||{},S.glog,true]])for(const [k,v] of Object.entries(src)){
+    if(!v||typeof v!=='object'||k==='__proto__'||(gram&&!k.startsWith('g:')))continue;
+    const x={};for(const f of ['last','box','due','n','ok','first','m'])if(Number.isFinite(v[f]))x[f]=v[f];
+    if(v.done===true)x.done=true;
+    if(gram&&/^[ABC][12]$/.test(v.l))x.l=v.l;
+    const old=Object.hasOwn(dst,k)?dst[k]:null;
+    if(!old||(x.last||0)>(old.last||0)){dst[k]=x;n++}
+  }
+  if(L.daily&&d.day&&typeof d.day.d==='string'&&Number.isFinite(d.day.n)&&(!S.day||d.day.d!==S.day.d||d.day.n>S.day.n)){S.day={d:d.day.d,n:d.day.n};if(Number.isFinite(d.streak))S.streak=Math.max(S.streak||0,d.streak)}
+  if(LVS.includes(d.lv))S.lv=d.lv;
+  if([1,2,3].includes(d.rep))S.rep=d.rep;
+  if([1,2,3].includes(d.bl))S.bl=d.bl;if(typeof d.auto==='boolean')S.auto=d.auto;
+  return n;
+}
+{const M=L.mv;for(const [id,k] of [['mvh','h'],['mvh1','from_'],['mvh2','to'],['mvc','c'],['mvv','v'],['mvi','i']])$(id).textContent=M[k];
+  const say=(k,n)=>{$('mvm').textContent=M[k].replace('{n}',n)},box=$('mvt');box.placeholder=M.ph;
+  $('mvc').onclick=async()=>{const n=Object.keys(S.log).length+Object.keys(S.glog).length;box.value=exportRecord();box.focus();box.select();
+    try{await navigator.clipboard.writeText(box.value);say('ok',n)}catch{say('sel',n)}};
+  $('mvv').onclick=async()=>{try{const t=await navigator.clipboard.readText();if(!t.trim().startsWith('OML1:')){say('bad',0);return}box.value=t;say('pasted',0)}catch{box.value='';box.focus();say('hold',0)}};
+  $('mvi').onclick=()=>{try{const n=importRecord(box.value);box.value='';clearTimeout(autoT);S.cur=cur=null;save();render();say('got',n)}catch{say('bad',0)}}}
+$('q').placeholder=L.q;$('q').setAttribute('aria-label',L.q);$('sort').innerHTML=L.sorts.map(x=>`<option>${x}</option>`).join('');
+$('q').oninput=renderLog;$('sort').onchange=renderLog;$('logd').addEventListener('toggle',renderLog);
+$('rows').addEventListener('click',e=>{const b=e.target.closest('button');if(b)redo(b.dataset.k)});
 function render(){
-  const op=$('opts'),st=$('stage'),pr=!!$('pron').innerHTML.trim(),rm=pr&&S.mode==='r',gm=S.mode==='g'||rm;
-  $('modes').innerHTML=(pr?['w','p','s','g','r']:['w','p','s','g']).map(m=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${L.tabs[m]}</button>`).join('');
+  renderLog();badge();
+  const op=$('opts'),st=$('stage'),pr=!!$('pron').innerHTML.trim(),rm=pr&&S.mode==='r',cm=S.mode==='c',gm=S.mode==='g'||rm||cm;
+  if(S.mode==='c'&&!TALK.length)S.mode='w';
+  $('modes').innerHTML=['w','p','s','g',...(TALK.length?['c']:[]),...(pr?['r']:[])].map(m=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${L.tabs[m]}</button>`).join('');
   $('gram').hidden=S.mode!=='g';$('pron').hidden=!rm;for(const id of ['setb','stage','foot','bar'])$(id).hidden=gm;
+  $('talk').hidden=!cm;
+  if(S.mode==='g')renderGram();
+  if(cm)renderTalk();
   if(gm){op.hidden=true;return}
   $('lvls').innerHTML=LVS.map(l=>`<option value="${l}"${l===S.lv?' selected':''}>${l}</option>`).join('');
-  $('rep').textContent=L.rep+' ×'+S.rep;$('rep').hidden=false;$('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;
+  $('rep').textContent=L.rep+' ×'+S.rep;$('bl').textContent=L.bl.replace('{n}',S.bl);$('auto').textContent=L.auto.replace('{v}',S.auto?L.on:L.off);$('auto').setAttribute('aria-pressed',!!S.auto);$('rep').hidden=false;$('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;
+  if(L.daily){const n=S.day&&S.day.d===dkey()?S.day.n:0;$('today').textContent=L.today.replace('{n}',n).replace('{g}',L.daily)+(n&&S.streak>1?' · '+L.days.replace('{n}',S.streak):'')}
   const all=pool(),kn=all.filter(w=>S.log[w.k]).length;
   $('learned').innerHTML=L.learned.replace('{l}',S.lv).replace('{k}',`<b>${kn}</b>`).replace('{t}',all.length);$('prog').style.width=(all.length?kn/all.length*100:0)+'%';
   if(!cur||cur.mode!==S.mode){op.hidden=true;st.innerHTML=`<p class="hint">${L.intro}</p><button class="go" id="b">${L.start}</button>`;$('b').onclick=pick;return}
   const w=cur.w;
   if(cur.fin){
     op.hidden=true;
-    st.innerHTML=`${cur.mode==='w'?`<div class="it big">${full(w)}</div>`:textHTML(-1)}<p class="rom">${w.i?`<span lang="el-fonipa">/${w.i}/</span><br><small>${w.h}</small>`:w.h}</p><p class="mean">${w.m}</p>${more(w)}<p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',(cur.tot||0)+cur.holes.length)} · ${SRS.when(S.log[w.k])}</p><div class="row"><button class="ghost" id="sp">${L.listen}</button><button class="go" id="b">${L.nextWord}</button></div>`;
-    $('sp').onclick=()=>{clearTimeout(autoT);speak(full(w))};$('b').onclick=pick;
-    st.querySelectorAll('.more button').forEach((x,k)=>x.onclick=()=>{clearTimeout(autoT);speak(w.x[k][1])});return;
+    st.innerHTML=`${cur.mode==='w'?`<div class="it big">${full(w)}</div>`:textHTML(-1)}<p class="rom">${w.i?`<span lang="el-fonipa">/${w.i}/</span><br><small>${w.h}</small>`:w.h}</p><p class="mean">${w.m}</p>${notes(w)}${more(w)}<p class="hint">${L.score.replace('{a}',cur.ok).replace('{b}',(cur.tot||0)+cur.holes.length)} · ${SRS.when(S.log[w.k])}</p>${cur.lvdone?`<p class="mean">${L.lvdone.replace('{l}',cur.lvdone).replace('{t}',at('w',cur.lvdone).length)}</p>${LVS[LVS.indexOf(cur.lvdone)+1]?`<button type="button" class="go" id="nl">${L.nextLv.replace('{l}',LVS[LVS.indexOf(cur.lvdone)+1])}</button>`:''}`:''}${cur.goal?`<p class="mean">${L.goal.replace('{g}',L.daily)}</p>`:''}<div class="row"><button class="ghost" id="sp">${L.listen}</button><button class="ghost" id="again">${L.redo}</button><button class="go" id="b">${L.nextWord}</button></div>`;
+    if(L.tips&&cur.mode==='w'&&tipsFor(w.k).length)st.insertAdjacentHTML('beforeend',`<div class="more why"><h3>${L.tipsHead}</h3>${tipsFor(w.k).map(t=>`<p>${L.tips[t]}</p>`).join('')}</div>`);
+    if($('nl'))$('nl').onclick=()=>{S.lv=LVS[LVS.indexOf(cur.lvdone)+1];S.last=null;pick()};
+    $('sp').onclick=()=>{clearTimeout(autoT);speak(full(w))};$('b').onclick=pick;$('again').onclick=()=>start(w,cur.lv,{again:true});
+    st.querySelectorAll('.more button').forEach(x=>x.onclick=()=>{clearTimeout(autoT);speak(x.dataset.say)});return;
   }
   const hole=cur.holes[cur.round],c=[...w.k][hole],state=cur.picked==null?'q':(cur.picked===c?'ok':'no');
   const dots=cur.mode!=='w'&&S.rep>1?`<div class="round">${Array.from({length:S.rep},(_,i)=>`<b class="${i<=(cur.pass||0)?'on':''}"></b>`).join('')}</div>`:'';
-  st.innerHTML=`${dots}${textHTML(hole,state)}<p class="hint">${SRS.isDue(S.log[w.k])?SRS.tag()+' · ':''}${state==='q'?`${cur.round+1} / ${cur.holes.length}`:state==='ok'?L.ok:L.was.replace('{c}',c)}</p>`;
+  st.innerHTML=`${dots}${textHTML(hole,state)}<p class="hint">${SRS.isDue(S.log[w.k])?SRS.tag()+' · ':cur.weak?L.weak+' · ':''}${state==='q'?`${cur.round+1} / ${cur.holes.length}`:state==='ok'?L.ok+(L.daily&&combo>=3?' · '+L.combo.replace('{n}',combo):''):L.was.replace('{c}',c)}</p>`;
   op.hidden=false;
   if(state==='q'){if(cur.optsFor!==cur.round){cur.opts=options(c);cur.optsFor=cur.round}op.innerHTML=cur.opts.map(x=>`<button data-c="${x}">${x}</button>`).join('')}
   else op.querySelectorAll('button').forEach(b=>b.disabled=true);
 }
+$('talk').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.set){S.talk=b.dataset.set;save();render()}
+  else{const set=TALK.find(x=>x.id===S.talk)||TALK[0];speak(set.l[+b.dataset.i][1],+b.dataset.r)}
+});
+$('gram').addEventListener('click',e=>{
+  const say=e.target.closest('[data-say]');if(say){speak(say.dataset.say);return}
+  const b=e.target.closest('[data-g]');if(!b)return;
+  const a=b.dataset.g,v=b.dataset.v;
+  if(a==='view')S.gv=v;
+  else if(a==='pick'){if(gq.pick!=null)return;gq.pick=v;recG(gq.q,v===gq.q[2])}
+  else if(a==='tip')gq.tip=true;
+  else if(a==='redo')askG(gq.q);
+  else if(a==='next')pickG();
+  else if(a==='tnew')newTest();
+  else if(a==='tbad')newTest(gt.qs.filter(x=>x.pick!==x.q[2]).map(x=>x.q));
+  else if(a==='tpick')gt.qs[gt.i].pick=v;
+  else if(a==='tnext'){const x=gt.qs[gt.i];if(x.pick==null)return;recG(x.q,x.pick===x.q[2]);gt.i++}
+  save();render();
+});
+$('gram').addEventListener('change',e=>{
+  if(e.target.matches('[data-glv]')){S.glv=e.target.value;S.gk=''}else if(e.target.matches('[data-gk]'))S.gk=e.target.value;else return;
+  gq=null;save();render();
+});
 $('opts').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||!cur||cur.picked!=null||cur.fin)return;
   cur.picked=b.dataset.c;const right=cur.picked===[...cur.w.k][cur.holes[cur.round]],me=cur;
-  if(right)cur.ok++;
+  if(right){cur.ok++;combo++}else combo=0;
   render();
   const last=cur.round+1>=cur.holes.length;
-  setTimeout(()=>{if(cur!==me)return;cur.round++;cur.picked=null;if(cur.mode!=='w'&&cur.round>=cur.holes.length&&(cur.pass||0)+1<S.rep){cur.tot=(cur.tot||0)+cur.holes.length;cur.pass=(cur.pass||0)+1;cur.holes=holesFor(cur.w.k);cur.round=0;cur.optsFor=null}else if(cur.round>=cur.holes.length){cur.fin=1;S.log[cur.w.k]={last:Date.now(),...SRS.next(S.log[cur.w.k],cur.ok===(cur.tot||0)+cur.holes.length)};if(S.adv)autoT=setTimeout(pick,S.adv*1000)}save();render()},last?1000:right?500:1000);
+  setTimeout(()=>{if(cur!==me)return;cur.round++;cur.picked=null;if(cur.mode!=='w'&&cur.round>=cur.holes.length&&(cur.pass||0)+1<S.rep){cur.tot=(cur.tot||0)+cur.holes.length;cur.pass=(cur.pass||0)+1;cur.holes=holesFor(cur.w.k);cur.round=0;cur.optsFor=null}else if(cur.round>=cur.holes.length){cur.fin=1;const old=S.log[cur.w.k],asked=(cur.tot||0)+cur.holes.length,list=at(cur.mode,cur.lv||S.lv),before=list.filter(w=>S.log[w.k]).length;S.log[cur.w.k]={last:Date.now(),n:(old?.n||0)+asked,ok:(old?.ok||0)+cur.ok,...SRS.next(old,cur.ok===asked)};if(L.daily){Object.assign(S.log[cur.w.k],{done:true,m:cur.ok<asked?Math.min(3,(old?.m||0)+1):Math.max(0,(old?.m||0)-1)});cur.goal=countDay();cur.lvdone=cur.mode==='w'&&before<list.length&&list.every(w=>S.log[w.k])?cur.lv||S.lv:null}judge();if(S.adv&&!cur.lvdone)autoT=setTimeout(pick,S.adv*1000+((cur.w.e?1:0)+(cur.w.y?1:0))*3000)}save();render()},last?1000:right?500:1000);
 });
 $('modes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;clearTimeout(autoT);S.mode=b.dataset.m;S.cur=cur=null;save();render()});
-$('lvls').addEventListener('change',e=>{S.lv=e.target.value;S.cur=cur=null;clearTimeout(autoT);save();render()});
+$('lvls').addEventListener('change',e=>{S.lv=e.target.value;S.run=S.wrong=S.pw=0;S.cur=cur=null;clearTimeout(autoT);save();render()});
+$('bl').onclick=()=>{S.bl=S.bl%3+1;save();render()};
+$('auto').onclick=()=>{S.auto=!S.auto;S.run=S.wrong=S.pw=0;save();render()};
 $('rep').onclick=()=>{S.rep=S.rep%3+1;save();render()};
 $('adv').onclick=()=>{S.adv=ADV[(ADV.indexOf(S.adv)+1)%ADV.length];if(!S.adv)clearTimeout(autoT);save();render()};
 $('stage').addEventListener('pointerdown',()=>{if(cur&&cur.fin)clearTimeout(autoT)});

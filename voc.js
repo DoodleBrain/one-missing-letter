@@ -11,8 +11,10 @@
 const site=(document.currentScript&&document.currentScript.dataset.site)||'unknown';
 // link from each language game to the numbers practice for its target language
 const NUMS={'en-ko':'ko','ru-ko':'ko','pl-ko':'ko','fr-ko':'ko','pl-ko-en':'pl','it-en':'it','it-ko':'it','it-pl':'it','es-en':'es','es-ko':'es','el-ko':'el'}[site];
-const numURL=NUMS&&new URL('numbers/',document.currentScript.src).href+'?l='+NUMS+(['es-ko','el-ko','it-ko'].includes(site)?'&ui=ko':'');
-const START=NUMS&&new URL('start/',document.currentScript.src).href+'?l='+NUMS+(['es-ko','el-ko','it-ko'].includes(site)?'&ui=ko':['en-ko','ru-ko','pl-ko','fr-ko','it-en','it-pl','es-en'].includes(site)?'&ui=en':'');
+const numURL=NUMS&&new URL('numbers/',document.currentScript.src).href+'?l='+NUMS+(['es-ko','el-ko','it-ko'].includes(site)?'&ui=ko':'')+'&from='+(location.pathname.replace(/index\.html$/,'').split('/').filter(Boolean).pop()||'');
+const START=NUMS&&new URL('start/',document.currentScript.src).href+'?l='+NUMS+(['es-ko','el-ko','it-ko'].includes(site)?'&ui=ko':['en-ko','ru-ko','pl-ko','fr-ko','it-en','it-pl','es-en'].includes(site)?'&ui=en':'')+'&from='+(location.pathname.replace(/index\.html$/,'').split('/').filter(Boolean).pop()||'');
+// linked from the contact field, where personal data would be typed
+const PRIV=new URL('privacy/',document.currentScript.src).href;
 // touch targets of at least 48px on every page; the game card shrinks a little so the choices stay on the first screen
 const base=document.createElement('style');
 base.textContent=`button,select{min-height:48px!important}#home{display:flex!important;align-items:center;min-height:48px}#stage{min-height:min(46vh,460px)!important}.play #stage{min-height:0!important}.play{min-height:calc(100svh - 70px)!important}`;
@@ -28,6 +30,7 @@ const FORM=window.VOC_FORM||{url:'https://docs.google.com/forms/d/e/1FAIpQLSciu1
 const CONFIG={endpoint:KEY?'https://api.web3forms.com/submit':'',accessKey:KEY,repo:'doodlebrain/one-missing-letter'};
 const TYPES=[['praise','Praise'],['suggestion','Suggestion'],['complaint','Complaint'],['bug','Bug / error'],['content','Wrong word / meaning'],['other','Other']];
 const css=`#voc-b{position:absolute;${site==='home'?'left':'right'}:12px;top:${site==='home'?14:6}px;z-index:5;background:var(--ink,#111);color:var(--bg,#fff);border:0;border-radius:999px;padding:10px 16px;font:600 14px system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 8px #0004}
+@media(max-width:359px){#voc-b{font-size:12px;padding:10px 8px}}
 #voc-d{border:0;border-radius:16px;padding:16px;width:min(92vw,420px);background:var(--bg,#fff);color:var(--ink,#111)}#voc-d::backdrop{background:#0006}
 #voc-d form{display:flex;flex-direction:column;gap:10px;font:15px system-ui,sans-serif}#voc-d label{display:flex;flex-direction:column;gap:4px;font-size:13px}
 #voc-d select,#voc-d textarea,#voc-d input[type=text]{font:inherit;padding:8px;border-radius:10px;border:2px solid var(--soft,#ddd);background:var(--key,#fff);color:inherit}
@@ -49,6 +52,7 @@ ${CONFIG.endpoint||FORM.url?'':`<a href="https://github.com/${CONFIG.repo}/issue
 <div><div style="font-size:13px;margin-bottom:4px">Rating (optional)</div><div class="r" id="voc-r">${[1,2,3,4,5].map(n=>`<button type="button" data-n="${n}" aria-pressed="false">${n}</button>`).join('')}</div></div>
 <label>Message<textarea name="message" rows="5" maxlength="1500"></textarea></label></div>
 <label>${L('연락처 (선택, 답장을 원할 때만)','Contact (optional, only if you want a reply)')}<input type="text" name="contact" maxlength="120" autocomplete="off"></label>
+<a href="${PRIV}" target="_blank" rel="noopener">${L('개인정보 처리방침','Privacy policy')}</a>
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div id="voc-m" role="status"></div>
 <div class="a"><button type="button" id="voc-x" style="background:var(--soft,#eee);color:inherit">${L('닫기','Close')}</button><button type="submit" id="voc-s" style="background:var(--acc,#dc143c);color:#fff">${L('보내기','Send')}</button></div></form>`;
@@ -91,17 +95,21 @@ $('#voc-f').addEventListener('submit',async e=>{
 });
 const n=numURL&&document.createElement('a');
 if(n){n.id='num-b';n.href=numURL;n.textContent='123';n.setAttribute('aria-label',L('숫자 공부','Numbers practice'));
-  n.style.cssText='position:absolute;left:96px;top:6px;z-index:5;min-width:52px;min-height:48px;display:flex;align-items:center;justify-content:center;border:2px solid #8886;border-radius:999px;color:inherit;text-decoration:none;font:700 14px system-ui,sans-serif';document.body.appendChild(n)}
+  n.style.cssText='position:absolute;left:92px;top:6px;z-index:5;min-width:48px;min-height:48px;display:flex;align-items:center;justify-content:center;border:2px solid #8886;border-radius:999px;color:inherit;text-decoration:none;font:700 14px system-ui,sans-serif';document.body.appendChild(n)}
 // A0 (alphabet, first words): a button, and the first entry of the level list
 const a0=START&&document.createElement('a');
 if(a0){a0.id='a0-b';a0.href=START;a0.textContent='A0';a0.setAttribute('aria-label',L('첫걸음: 알파벳과 기본어','First steps: letters and basic words'));
-  a0.style.cssText=n.style.cssText;a0.style.left='156px';document.body.appendChild(a0)}
+  a0.style.cssText=n.style.cssText;a0.style.left='144px';document.body.appendChild(a0)}
 const sel=START&&document.getElementById('lvls'),addA0=()=>{if(sel&&!sel.querySelector('[value="A0"]'))sel.insertBefore(new Option('A0','A0'),sel.firstChild)};
-const goA0=e=>{if(e.target===sel&&sel.value==='A0'){e.stopImmediatePropagation();location.href=START}};
+const goA0=e=>{if(e.target===sel&&sel.value==='A0'){e.stopImmediatePropagation();const was=[...sel.options].find(o=>o.defaultSelected);if(was)sel.value=was.value;location.href=START}};
 const mo=sel&&new MutationObserver(addA0);
 if(sel){addA0();mo.observe(sel,{childList:true});document.addEventListener('change',goA0,true)}
 return()=>{st.remove();b.remove();d.remove();if(n)n.remove();if(a0)a0.remove();if(mo){mo.disconnect();document.removeEventListener('change',goA0,true)}};
 };
 let off=mount();
+// a level picked on the A0 page: set it through the course's own level list, as if picked there
+const url=new URL(location.href),want=url.searchParams.get('lv'),list=document.getElementById('lvls');
+if(want&&list&&site!=='start'){url.searchParams.delete('lv');history.replaceState(history.state,'',url);
+  if(want!=='A0'&&want!==list.value&&[...list.options].some(o=>o.value===want)){list.value=want;list.dispatchEvent(new Event('change',{bubbles:true}))}}
 addEventListener('oml-ui',()=>{off();off=mount()});
 })();
