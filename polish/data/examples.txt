@@ -1797,3 +1797,43 @@ walczyć z prokrastynacją|Jak walczysz z prokrastynacją?|미루는 버릇은 �
 skutki prokrastynacji|Siedzę w nocy nad raportem, oto skutki prokrastynacji.|밤에 보고서를 쓰고 있어요, 미룬 대가죠.|I'm up at night with a report, such are the effects of procrastination.
 walka z obskurantyzmem|Dobra szkoła to najlepsza walka z obskurantyzmem.|좋은 학교가 무지에 맞서는 최선의 방법이에요.|A good school is the best way to fight obscurantism.
 średniowieczny obskurantyzm|Zakaz czytania książek? To średniowieczny obskurantyzm!|책을 못 읽게 한다고요? 중세 같은 몽매함이네요!|A ban on reading books? That's medieval obscurantism!
+odebrać paczkę|Muszę dzisiaj odebrać paczkę.|오늘 소포를 찾아야 해요.|I have to collect a parcel today.
+wysłać paczkę|Chcę wysłać paczkę do Korei.|한국으로 소포를 보내고 싶어요.|I want to send a parcel to Korea.
+biała koperta|Potrzebuję białej koperty.|흰 봉투가 필요해요.|I need a white envelope.
+włożyć do koperty|Proszę włożyć dokumenty do koperty.|서류를 봉투에 넣어 주세요.|Please put the documents in an envelope.
+najbliższy bankomat|Gdzie jest najbliższy bankomat?|가장 가까운 현금 인출기가 어디예요?|Where is the nearest cash machine?
+wypłacić z bankomatu|Muszę wypłacić pieniądze z bankomatu.|인출기에서 돈을 찾아야 해요.|I need to get money from a cash machine.
+peron drugi|Pociąg odjeżdża z peronu drugiego.|기차는 2번 승강장에서 출발해요.|The train leaves from platform two.
+czekać na peronie|Czekam na ciebie na peronie.|승강장에서 너를 기다리고 있어.|I'm waiting for you on the platform.
+mieć katar|Od wczoraj mam katar.|어제부터 콧물이 나요.|I've had a runny nose since yesterday.
+krople na katar|Poproszę krople na katar.|콧물 약 주세요.|Nose drops, please.
+wyrzucić śmieci|Możesz wyrzucić śmieci?|쓰레기 좀 버려 줄래?|Can you take out the rubbish?
+kosz na śmieci|Gdzie jest kosz na śmieci?|쓰레기통이 어디예요?|Where is the rubbish bin?
+wysyłać wiadomości|Nie lubię wysyłać wiadomości w nocy.|밤에 메시지 보내는 건 안 좋아해요.|I don't like sending messages at night.
+wysyłać zdjęcia|Mama lubi wysyłać zdjęcia kotów.|엄마는 고양이 사진 보내는 걸 좋아해요.|Mum likes sending cat photos.
+odbierać telefon|Szef nie lubi odbierać telefonu po pracy.|상사는 퇴근 후 전화 받는 걸 싫어해요.|The boss doesn't like answering the phone after work.
+odbierać dzieci|Muszę odbierać dzieci o czwartej.|4시에 아이들을 데리러 가야 해요.|I have to pick up the children at four.
+sprawdzać pocztę|Rano zawsze lubię sprawdzać pocztę.|저는 아침에 늘 메일 확인하는 걸 좋아해요.|I always like checking my mail in the morning.
+sprawdzać godzinę|Nie musisz ciągle sprawdzać godziny.|계속 시간 확인 안 해도 돼.|You don't have to keep checking the time.
+parkować przed domem|Czy można parkować przed domem?|집 앞에 주차해도 돼요?|Can one park in front of the house?
+parkować na ulicy|Nie wolno parkować na tej ulicy.|이 길에는 주차하면 안 돼요.|You mustn't park on this street.
+wpłacić kaucję|Trzeba wpłacić kaucję przed odbiorem kluczy.|열쇠 받기 전에 보증금을 내야 해요.|You have to pay the deposit before getting the keys.
+zwrot kaucji|Kiedy dostanę zwrot kaucji?|보증금은 언제 돌려받나요?|When will I get the deposit back?
+umowa najmu|Podpisaliśmy umowę najmu na rok.|1년 임대차 계약을 했어요.|We signed a one-year rental agreement.
+okres najmu|Okres najmu kończy się w czerwcu.|임대 기간은 6월에 끝나요.|The rental period ends in June.
+włączyć ogrzewanie|Zimno mi, włącz ogrzewanie.|추워, 난방 좀 켜.|I'm cold, turn on the heating.
+koszty ogrzewania|Koszty ogrzewania znowu wzrosły.|난방비가 또 올랐어요.|Heating costs have gone up again.
+składka zdrowotna|Składka zdrowotna jest odejmowana z pensji.|건강 보험료는 월급에서 빠져요.|The health contribution comes out of the salary.
+opłacać składkę|Muszę sam opłacać składkę.|보험료를 직접 내야 해요.|I have to pay the contribution myself.
+brać nadgodziny|W grudniu często biorę nadgodziny.|12월에는 자주 초과 근무를 해요.|I often work overtime in December.
+płatne nadgodziny|Czy tu są płatne nadgodziny?|여기는 초과 근무 수당이 있나요?|Is overtime paid here?
+roczna premia|Roczna premia przyjdzie w styczniu.|연말 상여금은 1월에 들어와요.|The annual bonus comes in January.
+dostać premię|Udało mi się dostać premię!|상여금을 받게 됐어!|I managed to get a bonus!
+obecny pracodawca|Mój obecny pracodawca jest w porządku.|지금 고용주는 괜찮은 편이에요.|My current employer is all right.
+zaświadczenie od pracodawcy|Potrzebne jest zaświadczenie od pracodawcy.|고용주의 증명서가 필요해요.|A certificate from the employer is needed.
+zezwolenie na pracę|Czekam na zezwolenie na pracę.|취업 허가를 기다리고 있어요.|I'm waiting for a work permit.
+ubiegać się o zezwolenie|Gdzie można ubiegać się o zezwolenie?|허가는 어디서 신청하나요?|Where can one apply for a permit?
+odprawa bagażowa|Odprawa bagażowa zaczyna się o ósmej.|수하물 수속은 8시에 시작해요.|Baggage check-in starts at eight.
+odprawa online|Odprawa online jest szybsza.|온라인 체크인이 더 빨라요.|Online check-in is quicker.
+dzienna dawka|Jaka jest dzienna dawka?|하루 복용량이 얼마예요?|What is the daily dose?
+przekroczyć dawkę|Nie wolno przekroczyć dawki.|복용량을 넘기지 마세요.|Please do not exceed the dose.
