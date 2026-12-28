@@ -72,8 +72,20 @@ const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.ra
 const day=(add=0)=>{const x=new Date();return new Date(x.getFullYear(),x.getMonth(),x.getDate()+add).getTime()};
 let S={lv:1,seen:{},mode:'w',ui:{ko:'ko',pl:'pl'}[(navigator.language||'').slice(0,2)]||'en',rep:3,adv:0,log:{}},cur=null,autoT=null,waitT=null;
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
+const plain=o=>o&&typeof o==='object'&&!Array.isArray(o);
+if(!plain(S.log))S.log={};if(!plain(S.seen))S.seen={};
 // a record saved under an older text moves to today's text; nothing is deleted
-for(const [a,b] of Object.entries(DATA.renamed))if(S.log[a]&&!S.log[b])S.log[b]=S.log[a];
+function rename(){for(const [a,b] of Object.entries(DATA.renamed))if(S.log[a]&&!S.log[b])S.log[b]=S.log[a]}
+rename();
+// add records from a copy or another open tab; for the same item the later review date wins
+function mergeLog(log){
+  let n=0;
+  if(plain(log))for(const [k,e] of Object.entries(log)){
+    if(!/^(kr:)?[wpsy]:/.test(k)||!plain(e)||!Number.isFinite(e.due)||!Number.isInteger(e.box)||e.box<0||e.box>=DAYS.length)continue;
+    n++;if(!S.log[k]||e.due>S.log[k].due)S.log[k]={box:e.box,due:e.due,...(e.m?{m:1}:{})};
+  }
+  rename();return n;
+}
 // three rounds per word is the default (owner's decision; applied once to saved settings)
 if(!S.r3){S.rep=3;S.r3=1}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
@@ -106,11 +118,12 @@ function steps(item){
   return Array.from({length:S.rep},()=>{if(!bag.length)bag=shuf(at);return {...bag.pop(),text:item.k,part:item}});
 }
 // three levels per tab, by the difficulty estimate from build.py
-const levelOf=all=>[...all].sort((a,b)=>a.d-b.d).filter((x,i)=>Math.floor(i*3/all.length)===S.lv-1);
+const missed=all=>all.filter(x=>S.log[id(x)]?.m);
+const levelOf=all=>S.lv===4?missed(all):[...all].sort((a,b)=>a.d-b.d).filter((x,i)=>Math.floor(i*3/all.length)===S.lv-1);
 const X={
- ko:{level:'{n}단계',sub:'영어 · 한국어 사용자용',today:'오늘 {n} / 10',orig:'원문',home:'⌂ 메인',nat:'1. 사용 언어',tgt:'2. 배울 언어',target:'영어',desc:'단어 · 구문 · 문장 · 기도문 · 3단계',begin:'시작 →',tag:'빠진 글자 하나씩, 성경으로 언어를 배워요.',cont:'이어하기',how:'이렇게 해요',steps:['글자 하나가 빠진 단어나 문장이 나와요.','빠진 글자를 골라요. 단어는 여러 번 연속으로 나와요.','다 풀면 뜻과 성경 원문을 보여줘요.'],know:'알아 두세요',facts:['가입 없이 쓰고, 진행 상황은 이 기기에만 저장돼요.','영어 본문은 World English Bible(퍼블릭 도메인)이에요.','한국어·폴란드어 번역은 AI가 했고 원어민 감수를 받지 않았어요.']},
- en:{level:'Level {n}',sub:'Korean · for English speakers',today:'Today {n} / 10',orig:'Texts',home:'⌂ Home',nat:'1. I speak',tgt:'2. I want to learn',target:'Korean',desc:'Words · phrases · sentences · prayers · 3 levels',begin:'Start →',tag:'Learn a language from the Bible, one missing letter at a time.',cont:'Continue',how:'How it works',steps:['A word or sentence appears with one letter missing.','Pick the missing letter. A word comes several times in a row.','Then you see the meaning and the source verse.'],know:'Good to know',facts:['No sign-up. Progress is saved only on this device.','The English is the World English Bible (public domain).','The Korean and Polish translations are by AI and not reviewed by a native speaker.']},
- pl:{level:'Poziom {n}',sub:'Angielski · dla mówiących po polsku',today:'Dziś {n} / 10',orig:'Źródła',home:'⌂ Home',nat:'1. Mój język',tgt:'2. Chcę się uczyć',target:'Angielski',desc:'Słowa · zwroty · zdania · modlitwy · 3 poziomy',begin:'Start →',tag:'Ucz się języka z Biblii, po jednej brakującej literze.',cont:'Kontynuuj',how:'Jak to działa',steps:['Pojawia się słowo lub zdanie bez jednej litery.','Wybierz brakującą literę. Słowo pojawia się kilka razy z rzędu.','Potem zobaczysz znaczenie i werset źródłowy.'],know:'Warto wiedzieć',facts:['Bez rejestracji. Postępy są zapisane tylko na tym urządzeniu.','Tekst angielski to World English Bible (domena publiczna).','Tłumaczenia koreańskie i polskie wykonała AI; nie sprawdził ich native speaker.']}};
+ ko:{level:'{n}단계',missed:'틀린 것 {n}',rec:['내 기록 {n}개','기록 복사','여기에 기록을 붙여 넣으세요','기록 넣기','기록 지우기','정말 지우기 (되돌릴 수 없어요)','복사했어요. 다른 기기의 이 칸에 붙여 넣으세요.','자동 복사가 안 돼요. 칸의 글을 직접 복사하세요.','{n}개를 넣었어요. 있던 기록은 그대로예요.','기록 형식이 아니에요. 바뀐 것은 없어요.','이 기기의 기록을 지웠어요.'],sub:'영어 · 한국어 사용자용',today:'오늘 {n} / 10',orig:'원문',home:'⌂ 메인',nat:'1. 사용 언어',tgt:'2. 배울 언어',target:'영어',desc:'단어 · 구문 · 문장 · 기도문 · 3단계',begin:'시작 →',tag:'빠진 글자 하나씩, 성경으로 언어를 배워요.',cont:'이어하기',how:'이렇게 해요',steps:['글자 하나가 빠진 단어나 문장이 나와요.','빠진 글자를 골라요. 단어는 여러 번 연속으로 나와요.','다 풀면 뜻과 성경 원문을 보여줘요.'],know:'알아 두세요',facts:['가입 없이 쓰고, 진행 상황은 이 기기에만 저장돼요.','영어 본문은 World English Bible(퍼블릭 도메인)이에요.','한국어·폴란드어 번역은 AI가 했고 원어민 감수를 받지 않았어요.']},
+ en:{level:'Level {n}',missed:'Missed {n}',rec:['My records: {n}','Copy records','Paste records here','Add records','Delete records','Really delete (cannot be undone)','Copied. Paste it in this box on the other device.','Copying was refused. Copy the text in the box yourself.','{n} records added. Existing ones are kept.','This is not a record text. Nothing was changed.','The records on this device were deleted.'],sub:'Korean · for English speakers',today:'Today {n} / 10',orig:'Texts',home:'⌂ Home',nat:'1. I speak',tgt:'2. I want to learn',target:'Korean',desc:'Words · phrases · sentences · prayers · 3 levels',begin:'Start →',tag:'Learn a language from the Bible, one missing letter at a time.',cont:'Continue',how:'How it works',steps:['A word or sentence appears with one letter missing.','Pick the missing letter. A word comes several times in a row.','Then you see the meaning and the source verse.'],know:'Good to know',facts:['No sign-up. Progress is saved only on this device.','The English is the World English Bible (public domain).','The Korean and Polish translations are by AI and not reviewed by a native speaker.']},
+ pl:{level:'Poziom {n}',missed:'Błędne {n}',rec:['Moje postępy: {n}','Kopiuj postępy','Wklej postępy tutaj','Dodaj postępy','Usuń postępy','Na pewno usuń (nieodwracalne)','Skopiowano. Wklej tekst w tym polu na drugim urządzeniu.','Kopiowanie się nie udało. Skopiuj tekst z pola ręcznie.','Dodano: {n}. Dotychczasowe postępy zostały.','To nie jest tekst z postępami. Nic nie zmieniono.','Postępy na tym urządzeniu zostały usunięte.'],sub:'Angielski · dla mówiących po polsku',today:'Dziś {n} / 10',orig:'Źródła',home:'⌂ Home',nat:'1. Mój język',tgt:'2. Chcę się uczyć',target:'Angielski',desc:'Słowa · zwroty · zdania · modlitwy · 3 poziomy',begin:'Start →',tag:'Ucz się języka z Biblii, po jednej brakującej literze.',cont:'Kontynuuj',how:'Jak to działa',steps:['Pojawia się słowo lub zdanie bez jednej litery.','Wybierz brakującą literę. Słowo pojawia się kilka razy z rzędu.','Potem zobaczysz znaczenie i werset źródłowy.'],know:'Warto wiedzieć',facts:['Bez rejestracji. Postępy są zapisane tylko na tym urządzeniu.','Tekst angielski to World English Bible (domena publiczna).','Tłumaczenia koreańskie i polskie wykonała AI; nie sprawdził ich native speaker.']}};
 const NAT=[['en','English'],['ko','한국어'],['pl','Polski']];
 const todayKey=()=>new Date().toDateString(),todayN=()=>S.day&&S.day.d===todayKey()?S.day.n:0;
 let view='home';
@@ -132,12 +145,30 @@ function textHTML(step,state){
 }
 function pick(){
   clearTimeout(autoT);clearTimeout(waitT);
-  const every=data()[S.mode],last=cur&&cur.item,others=levelOf(every).filter(x=>x!==last);
+  const every=data()[S.mode],last=cur&&cur.item;
+  if(S.lv===4&&!missed(every).length)S.lv=1;
+  let others=levelOf(every).filter(x=>x!==last);if(!others.length)others=levelOf(every);
   const due=every.filter(x=>x!==last&&isDue(S.log[id(x)])).sort((a,b)=>S.log[id(a)].due-S.log[id(b)].due).slice(0,5);
   const fresh=others.filter(x=>!S.log[id(x)]);
-  const from=due.length&&(!fresh.length||Math.random()<.5)?due:fresh.length?fresh:others;
+  const from=S.lv===4?others:due.length&&(!fresh.length||Math.random()<.5)?due:fresh.length?fresh:others;
   const item=from[Math.floor(Math.random()*from.length)];
-  cur={item,steps:steps(item),round:0,ok:0,miss:[],picked:null,opts:null,fin:false,review:isDue(S.log[id(item)])};render();
+  cur={item,steps:steps(item),round:0,ok:0,miss:[],picked:null,opts:null,fin:false,review:isDue(S.log[id(item)])};keep();render();
+}
+// the open question is kept, so a reload or a visit to the main page goes on where it stopped
+function keep(){
+  S.cur=cur&&!cur.fin?{ui:S.ui,mode:S.mode,k:cur.item.k,round:cur.round,ok:cur.ok,miss:cur.miss.map(s=>cur.steps.indexOf(s)),
+    st:cur.steps.map(s=>[s.hole,s.c,s.kind||'',cur.item.parts?cur.item.parts.indexOf(s.part):0])}:null;
+  save();
+}
+function resume(){
+  const o=S.cur;if(!o||o.ui!==S.ui||o.mode!==S.mode)return null;
+  try{
+    const item=data()[o.mode].find(x=>x.k===o.k),st=o.st.map(([hole,c,kind,p])=>{const part=item.parts?item.parts[p]:item;
+      if(!holesAt(part.k,hole).some(h=>h.c===c&&(h.kind||'')===kind))throw 0;
+      return {hole,c,...(kind?{kind}:{}),text:part.k,part}});
+    if(!(o.round<st.length))throw 0;
+    return {item,steps:st,round:o.round,ok:o.ok,miss:o.miss.map(i=>st[i]),picked:null,opts:null,fin:false,review:isDue(S.log[id(item)])};
+  }catch{S.cur=null;return null}
 }
 const bare=t=>t.replace(/[“”‘’ ]/g,'');
 const mark=(text,k)=>{const i=text.search(new RegExp(/^[a-z]+$/i.test(k)?`\\b${k}\\b`:k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'i'));return i<0?text:text.slice(0,i)+'<mark>'+text.slice(i,i+k.length)+'</mark>'+text.slice(i+k.length)};
@@ -158,9 +189,33 @@ function drawHome(){
   <section class="card pick"><h2>${H.nat}</h2><div class="chips" id="native">${NAT.map(([k,l])=>chip(k,l,k===S.ui)).join('')}</div>
   <h2>${H.tgt}</h2><div class="chips">${chip(S.ui,H.target,true)}</div><p class="desc">${H.desc}</p><a class="start" id="start" href="#${S.ui}" data-go="${S.ui}">${H.begin}</a></section>
   <details class="card"><summary>${H.how}</summary><ol>${H.steps.map(t=>`<li>${t}</li>`).join('')}</ol></details>
-  <details class="card"><summary>${H.know}</summary><ul>${H.facts.map(t=>`<li>${t}</li>`).join('')}</ul></details>
+  <details class="card" id="know"><summary>${H.know}</summary><ul>${H.facts.map(t=>`<li>${t}</li>`).join('')}</ul>
+  <h2 id="recn"></h2><textarea id="rect" rows="3" placeholder="${H.rec[2]}" aria-label="${H.rec[2]}" autocomplete="off" spellcheck="false"></textarea>
+  <div class="chips"><button data-r="copy">${H.rec[1]}</button><button data-r="add">${H.rec[3]}</button><button data-r="del">${H.rec[4]}</button></div><p class="tag" id="recm" role="status"></p></details>
   <footer>${APP_NAME}</footer>`;
+  recCount();
 }
+const recCount=()=>{$('recn').textContent=X[S.ui].rec[0].replace('{n}',Object.keys(S.log).length)};
+// my records: copy to another device, add, delete. Everything stays in this browser.
+function records(b){
+  const M=X[S.ui].rec,box=$('rect'),say=t=>{$('recm').textContent=t},sure=b.dataset.sure;
+  for(const x of document.querySelectorAll('[data-r=del]')){x.textContent=M[4];delete x.dataset.sure}
+  if(b.dataset.r==='copy'){
+    box.value='LW1:'+JSON.stringify({log:S.log});box.select();
+    const no=()=>say(M[7]);try{navigator.clipboard.writeText(box.value).then(()=>say(M[6]),no)}catch{no()}
+  }else if(b.dataset.r==='add'){
+    let n=0;try{const t=box.value.trim();if(t.startsWith('LW1:'))n=mergeLog(JSON.parse(t.slice(4)).log)}catch{}
+    if(n){save();box.value='';recCount()}say(n?M[8].replace('{n}',n):M[9]);
+  }else if(!sure){b.dataset.sure=1;b.textContent=M[5];say('')}
+  else{wipe();try{localStorage.removeItem(KEY)}catch{}box.value='';recCount();say(M[10])}
+}
+const wipe=()=>{S.log={};S.seen={};S.cur=null;delete S.day};
+// two open tabs must not overwrite each other's records
+addEventListener('storage',e=>{
+  if(e.key!==KEY)return;
+  if(!e.newValue)wipe();else try{const o=JSON.parse(e.newValue);mergeLog(o.log);if(o.day&&o.day.d===todayKey()&&o.day.n>todayN())S.day=o.day}catch{}
+  if(view==='home')recCount();
+});
 function render(){
   const game=view==='game',L=T[S.ui],H=X[S.ui],op=$('opts'),st=$('stage');
   document.documentElement.lang=S.ui;document.title=APP_NAME;
@@ -177,11 +232,14 @@ function render(){
     st.innerHTML=`<p class="ref">${L.from} <a href="${SRC}" target="_blank" rel="noopener">${SRC.slice(8)}</a></p>${Object.entries(L.tabs).map(([m,t])=>`<details><summary>${t} (${data()[m].length})</summary>${m==='y'?data().y.map(y=>`<h3>${y.k} · ${y[S.ui]}</h3>${y.parts.map(row).join('')}`).join(''):data()[m].map(row).join('')}</details>`).join('')}`;
     return;
   }
-  $('lvls').innerHTML=[1,2,3].map(n=>`<option value="${n}"${n===S.lv?' selected':''}>${H.level.replace('{n}',n)}</option>`).join('');
+  const bad=missed(data()[S.mode]).length;if(S.lv===4&&!bad&&!cur)S.lv=1;
+  if(!cur)cur=resume();
+  const lvName=n=>n===4?H.missed.replace('{n}',bad):H.level.replace('{n}',n);
+  $('lvls').innerHTML=[1,2,3,...(bad||S.lv===4?[4]:[])].map(n=>`<option value="${n}"${n===S.lv?' selected':''}>${lvName(n)}</option>`).join('');
   $('rep').textContent=L.rep+' ×'+S.rep;$('rep').hidden=S.mode!=='w';
   $('adv').textContent=S.adv?L.next.replace('{n}',S.adv):L.nextTap;
   const all=levelOf(data()[S.mode]),kn=all.filter(x=>S.log[id(x)]).length;
-  $('learned').textContent=H.level.replace('{n}',S.lv)+' · '+L.learned.replace('{k}',kn).replace('{t}',all.length);$('prog').style.width=kn/all.length*100+'%';
+  $('learned').textContent=S.lv===4?lvName(4):lvName(S.lv)+' · '+L.learned.replace('{k}',kn).replace('{t}',all.length);$('prog').style.width=(S.lv===4?0:kn/all.length*100)+'%';
   if(!cur){op.hidden=true;st.innerHTML=`<p class="hint">${L.intro}</p><button class="go" id="b">${L.start}</button>${kr()?guideHTML():''}`;$('b').onclick=pick;return}
   const x=cur.item;
   if(cur.fin){
@@ -205,8 +263,8 @@ $('opts').addEventListener('click',e=>{
   if(right)cur.ok++;else cur.miss.push(step);
   render();
   waitT=setTimeout(()=>{cur.round++;cur.picked=cur.opts=null;
-    if(cur.round>=cur.steps.length){cur.fin=true;S.log[id(cur.item)]=schedule(S.log[id(cur.item)],cur.ok===cur.steps.length);S.day={d:todayKey(),n:todayN()+1};S.seen[S.ui]=1;save();if(S.adv)autoT=setTimeout(pick,S.adv*1000)}
-    render()},right?700:1200);
+    if(cur.round>=cur.steps.length){cur.fin=true;{const {m,...e}=schedule(S.log[id(cur.item)],!cur.miss.length);S.log[id(cur.item)]=cur.miss.length?{...e,m:1}:e}S.day={d:todayKey(),n:todayN()+1};S.seen[S.ui]=1;if(S.adv)autoT=setTimeout(pick,S.adv*1000)}
+    keep();render()},right?700:1200);
 });
 // keyboard: 1-4 pick a letter, Enter or space goes on
 addEventListener('keydown',e=>{
@@ -227,10 +285,11 @@ addEventListener('hashchange',()=>route(location.hash.slice(1)));
 $('home').onclick=e=>{e.preventDefault();goTo('home')};
 $('homev').addEventListener('click',e=>{
   const a=e.target.closest('[data-go]');if(a){e.preventDefault();goTo(a.dataset.go);return}
+  const r=e.target.closest('[data-r]');if(r){records(r);return}
   const b=e.target.closest('[data-n]');if(b){S.ui=b.dataset.n;save();render()}
 });
 $('modes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;reset();S.mode=b.dataset.m;save();render()});
-$('lvls').onchange=()=>{reset();S.lv=+$('lvls').value;save();render()};
+$('lvls').onchange=()=>{reset();S.cur=null;S.lv=+$('lvls').value;save();render()};
 $('rep').onclick=()=>{S.rep=S.rep%3+1;save();render()};
 $('adv').onclick=()=>{S.adv=ADV[(ADV.indexOf(S.adv)+1)%ADV.length];if(!S.adv)clearTimeout(autoT);save();render()};
 $('stage').addEventListener('pointerdown',()=>{if(cur&&cur.fin)clearTimeout(autoT)});

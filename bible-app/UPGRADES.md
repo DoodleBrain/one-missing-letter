@@ -1,7 +1,7 @@
 # Upgrade log and plan
 
 Every round: look for problems first (screens, texts, play), fix the most useful ones, then
-`build.py`, `verify.py`, `node test.js`, every puzzle on a 360x640 screen, commit to `new/bible`, update the shared page.
+`build.py`, `verify.py`, `node test.js`, `node test-records.js`, every puzzle on a 360x640 screen, commit to `new/bible`, update the shared page.
 Keep "하나님" and three rounds per word (반복 ×3) as the default (owner's decisions). No main, no pull request, no trackers, payment or donation code.
 Saved study records must keep working (keys `w:` `p:` `s:` `y:` and `kr:...` in `lumen-words`): the text is the key,
 so after changing English phrases or Korean texts run `build.py`, `renames.py`, `build.py` (fills `renamed.tsv`).
@@ -26,7 +26,15 @@ so after changing English phrases or Korean texts run `build.py`, `renames.py`, 
   (texts from the owner's korean-for-english game).
 - `renames.py` keeps study records when texts change; tested with records of two older versions.
 
-## Plan (change it when something more important turns up)
-1. 12-26: done.
-2. 12-27: done.
-3. 12-28: study records: move to another device (export/import), delete my data, list of missed items, resume after reload; full final check.
+## 2026-12-28 (3/3, last scheduled round)
+- Missed items: an extra entry in the level menu, only while there are any.
+- An open question is kept over a reload or a visit to the main page (field `cur`, on the device only).
+- My records, inside "알아 두세요": copy, add on another device (nothing is overwritten by older data), delete (two taps).
+- Two open tabs no longer overwrite each other's records. `test-records.js` covers all of this.
+
+## Open
+1. Compare the Korean and Polish lines with the published Catholic Bibles; so far only from memory.
+2. Native review of Korean and Polish. All meanings are AI-written.
+3. The WEB here is the standard edition from a third-party copy; the Catholic edition and the original were not reachable.
+4. Real phones, speech and screen readers were not tried. No legal or GDPR review was made.
+5. Prayers outside the Bible (Leo XIII, Newman, Merry del Val) need a source that can be fetched.
