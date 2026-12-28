@@ -1,5 +1,5 @@
 // Offline support: pages are fetched from the network when possible, otherwise from this device's copy.
-const V='oml-v29';
+const V='oml-v30';
 const FILES=['./','srs.js','voc.js','favicon.svg','favicon-32.png','apple-touch-icon.png','icon-192.png','icon-512.png','icon-maskable-512.png','privacy/','map/','numbers/','numbers/read.js','numbers/app.js','start/','start/data.js','start/ex-es.js','start/ex-pl.js','start/ex-el.js','start/ex-it.js','start/ex-de.js','start/ex-ko.js','manifest.webmanifest','polish/','mock-test/','polish/manifest.webmanifest','hanja/',
   ...['english','russian','polish','french'].map(x=>`korean-for-${x}/`),...['korean','polish','english'].map(x=>`italian-for-${x}/`),'spanish-for-korean/','spanish-for-english/','greek-for-korean/'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));

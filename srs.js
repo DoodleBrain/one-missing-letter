@@ -56,3 +56,32 @@ const SRS=(()=>{
     a.style.cssText='display:block;width:max-content;margin:6px 0 0 10px;padding:6px 14px;border:1px solid #8886;border-radius:999px;font:600 14px system-ui,sans-serif;color:inherit;text-decoration:none';
     label();new MutationObserver(label).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});const n=document.createElement('nav');n.setAttribute('aria-label','Home');n.append(a);document.body.prepend(n)});
 })();
+
+/* Gender badge for nouns, shown next to the meaning after a word is solved.
+   lang: target language; a: article (for Polish the part-of-speech letter m f n p). */
+(()=>{
+const words=s=>new Set(s.split(';'));
+// German "die" nouns that only exist in the plural
+const DE_PL=words('Eltern;Großeltern;Geschwister;Ferien;Leute;Kosten;Nebenkosten;Schulden;Umgangsformen;Lebensmittel;Möbel;Einnahmen;Ausgaben;Daten;Medien;Unterlagen;Kenntnisse;Öffnungszeiten;Lebenshaltungskosten;Spesen;Gebühren');
+// Italian l' hides the gender: listed one by one, an unlisted word gets no badge
+const IT_F=words('acqua;arancia;uva;insalata;ora;isola;erba;età;azienda;acciuga;allergia;uscita;università;estate;escursione;onda;autostrada;assicurazione;ambasciata;alba;agenda;epoca;assunzione;ambulanza;alimentazione;unghia;opera;abitudine alimentare;applicazione;offerta;amicizia;abitudine;esperienza;ipotesi;indagine;impresa;economia;uguaglianza;opinione');
+const IT_M=words('amico;occhio;uomo;orecchio;olio;armadio;orologio;agosto;autobus;aereo;indirizzo;albero;animale;uccello;euro;asciugamano;uovo;ombrello;appartamento;ascensore;incrocio;angolo;arrivo;impiegato;operaio;infermiere;antipasto;aglio;aceto;esame;errore;esercizio;ingresso;asilo;aeroporto;albergo;ospedale;ufficio;autunno;inverno;anno;affitto;orario;imbarco;ostello;ombrellone;ufficio informazioni;abbonamento;arcobaleno;anticipo;istante;appuntamento di lavoro;incidente;osso;amministratore;inquilino;elettrodomestico;idraulico;elettricista;autore;attore;allenamento;ingrediente;impasto;allergene;assaggio;allegato;aggiornamento;ambulatorio;orecchino;anello;esempio;appuntamento;approccio;ambito;aspetto;argomento;aumento;investimento;obbligo;accordo;impegno;ambiente;obiettivo;atteggiamento');
+const IT_B=words('autista;ospite;utente');
+function of(lang,a,w){ // [gender, plural, note] or null
+  if(lang==='pl')return {m:['m'],f:['f'],n:['n'],p:['',1]}[a]||null;
+  if(lang==='es')return a==='el'?(w==='agua'||w==='aula'||w==='águila'||w==='alma'||w==='área'||w==='arma'||w==='hambre'?['f',0,'el']:['m']):{la:['f'],los:['m',1],las:['f',1]}[a]||null;
+  if(lang==='el')return {'ο':['m'],'η':['f'],'το':['n'],'τα':['n',1],'οι':[/οι$/.test(w)?'m':'f',1]}[a]||null;
+  if(lang==='de')return a==='die'?(DE_PL.has(w)?['',1]:['f']):{der:['m'],das:['n']}[a]||null;
+  if(lang==='it')return a==="l'"?(IT_F.has(w)?['f']:IT_M.has(w)?['m']:IT_B.has(w)?['mf']:null):{il:['m'],lo:['m'],la:['f'],i:['m',1],gli:['m',1],le:['f',1]}[a]||null;
+  return null;
+}
+const T={ko:{m:'남성 명사',f:'여성 명사',n:'중성 명사',mf:'남성·여성 명사','':'명사',pl:' · 복수',el:' (단수 앞에는 el)'},
+  pl:{m:'rodzaj męski',f:'rodzaj żeński',n:'rodzaj nijaki',mf:'męski i żeński','':'rzeczownik',pl:' · l. mn.',el:' (z rodzajnikiem el)'},
+  en:{m:'masculine noun',f:'feminine noun',n:'neuter noun',mf:'masculine or feminine noun','':'noun',pl:' · plural',el:' (takes el in the singular)'}};
+window.GENDER=(lang,a,w,ui)=>{
+  const g=of(lang,a,w);if(!g)return '';
+  const t=T[ui||document.documentElement.lang]||T.en;
+  if(!document.getElementById('gcss')){const s=document.createElement('style');s.id='gcss';s.textContent='.gd{display:inline-block;margin-left:8px;padding:1px 9px;border:2px solid currentColor;border-radius:999px;font:700 13px/1.5 system-ui,sans-serif;vertical-align:middle;white-space:nowrap}.gd.m{color:#1d5fd1}.gd.f{color:#c2185b}.gd.n{color:#157f3b}@media(prefers-color-scheme:dark){.gd.m{color:#7fb0ff}.gd.f{color:#ff7eb0}.gd.n{color:#5fd08a}}';document.head.appendChild(s)}
+  return `<span class="gd ${g[0]}">${t[g[0]]}${g[1]?t.pl:''}${g[2]?t[g[2]]:''}</span>`;
+};
+})();
