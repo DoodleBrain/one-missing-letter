@@ -410,6 +410,16 @@ cuscino|poduszka
 coperta|koc
 tenda|zasłona, namiot
 tappeto|dywan
+ciotola|miska
+vassoio|taca
+spugna|gąbka
+secchio|wiadro
+scopa|miotła
+detersivo|detergent, płyn
+cartolina|pocztówka
+francobollo|znaczek
+busta|koperta, torebka
+ragno|pająk
 mangiare|jeść
 bere|pić
 dormire|spać
@@ -570,6 +580,16 @@ collegare|łączyć
 caricare|ładować
 suggerire|sugerować
 discutere|dyskutować
+zanzara|komar
+ape|pszczoła
+formica|mrówka
+farfalla|motyl
+cerotto|plaster
+termometro|termometr
+starnuto|kichnięcie
+brivido|dreszcz
+nausea|mdłości
+cantina|piwnica
 viaggio|podróż
 stazione|stacja
 biglietto|bilet
@@ -830,6 +850,16 @@ orecchino|kolczyk
 anello|pierścionek
 collana|naszyjnik
 portachiavi|brelok
+soffitta|strych
+pianerottolo|półpiętro, podest
+citofono|domofon
+cancello|brama, furtka
+ringhiera|poręcz, balustrada
+mittente|nadawca
+destinatario|adresat, odbiorca
+raccomandata|list polecony
+timbro|pieczątka, stempel
+ricevuta|pokwitowanie, potwierdzenie
 salute|zdrowie
 pensiero|myśl
 ricordo|wspomnienie
@@ -1741,6 +1771,16 @@ sul cuscino|na poduszce
 sotto la coperta|pod kocem
 in tenda|w namiocie
 sul tappeto|na dywanie
+una ciotola di riso|miska ryżu
+sul vassoio|na tacy
+una spugna pulita|czysta gąbka
+un secchio d'acqua|wiadro wody
+con la scopa|miotłą
+detersivo per i piatti|płyn do naczyń
+mandare una cartolina|wysłać pocztówkę
+un francobollo per l'estero|znaczek zagraniczny
+in una busta|w kopercie
+avere paura dei ragni|bać się pająków
 mangiare fuori|jeść na mieście
 offrire da bere|postawić drinka
 andare a dormire|iść spać
@@ -1901,6 +1941,16 @@ collegare il computer|podłączyć komputer
 caricare il telefono|naładować telefon
 suggerire un'idea|podsunąć pomysł
 discutere di politica|dyskutować o polityce
+una puntura di zanzara|ukąszenie komara
+essere punto da un'ape|zostać użądlonym przez pszczołę
+pieno di formiche|pełen mrówek
+una farfalla colorata|kolorowy motyl
+mettere un cerotto|nakleić plaster
+misurare con il termometro|mierzyć termometrem
+fare uno starnuto|kichnąć
+avere i brividi|mieć dreszcze
+avere la nausea|mieć mdłości
+in cantina|w piwnicy
 buon viaggio|szczęśliwej podróży
 alla stazione|na dworcu, na dworzec
 fare il biglietto|kupić bilet
@@ -2161,6 +2211,16 @@ un paio di orecchini|para kolczyków
 anello di fidanzamento|pierścionek zaręczynowy
 una collana d'oro|złoty naszyjnik
 un portachiavi nuovo|nowy brelok
+in soffitta|na strychu
+sul pianerottolo|na klatce, na podeście
+rispondere al citofono|odebrać domofon
+davanti al cancello|przed bramą
+appoggiarsi alla ringhiera|opierać się o poręcz
+il nome del mittente|nazwisko nadawcy
+l'indirizzo del destinatario|adres odbiorcy
+spedire una raccomandata|wysłać list polecony
+mettere un timbro|przybić pieczątkę
+conservare la ricevuta|zachować potwierdzenie
 in buona salute|w dobrym zdrowiu
 il pensiero di|myśl o
 in ricordo di|ku pamięci
@@ -3228,6 +3288,16 @@ Il cuscino è morbido.|Poduszka jest miękka.
 La coperta è calda.|Koc jest ciepły.
 La tenda è chiusa.|Zasłona jest zasłonięta.
 Il tappeto è nuovo.|Dywan jest nowy.
+La ciotola è piena.|Miska jest pełna.
+Il vassoio è di legno.|Taca jest drewniana.
+La spugna è bagnata.|Gąbka jest mokra.
+Il secchio è rosso.|Wiadro jest czerwone.
+La scopa è dietro la porta.|Miotła stoi za drzwiami.
+Compro il detersivo.|Kupuję detergent.
+La cartolina è bella.|Pocztówka jest ładna.
+Il francobollo costa poco.|Znaczek jest tani.
+La busta è chiusa.|Koperta jest zaklejona.
+C'è un ragno sul muro.|Na ścianie jest pająk.
 Mangiamo insieme stasera.|Zjedzmy dziś razem kolację.
 Bisogna bere molta acqua.|Trzeba pić dużo wody.
 Stanotte non ho potuto dormire.|Tej nocy nie mogłem spać.
@@ -3388,6 +3458,16 @@ Il ponte serve a collegare le due rive.|Most łączy dwa brzegi.
 Ti aiuto a caricare le valigie.|Pomogę ci załadować walizki.
 Cosa mi puoi suggerire?|Co możesz mi zaproponować?
 Dobbiamo discutere.|Musimy porozmawiać.
+Una zanzara non mi fa dormire.|Komar nie daje mi spać.
+L'ape vola sul fiore.|Pszczoła lata nad kwiatem.
+Una formica cammina sul tavolo.|Po stole chodzi mrówka.
+La farfalla è leggera.|Motyl jest lekki.
+Hai un cerotto?|Masz plaster?
+Il termometro segna trentotto.|Termometr wskazuje trzydzieści osiem.
+Lo starnuto è forte.|Kichnięcie jest głośne.
+Sento un brivido di freddo.|Czuję dreszcz z zimna.
+La nausea passa presto.|Mdłości szybko mijają.
+La cantina è fredda.|W piwnicy jest zimno.
 Il viaggio è stato lungo.|Podróż była długa.
 La stazione è molto affollata.|Dworzec jest bardzo zatłoczony.
 Il biglietto costa venti euro.|Bilet kosztuje dwadzieścia euro.
@@ -3648,6 +3728,16 @@ Ho perso un orecchino.|Zgubiłem kolczyk.
 L'anello è d'oro.|Pierścionek jest złoty.
 La collana è preziosa.|Naszyjnik jest cenny.
 Il portachiavi è in borsa.|Brelok jest w torbie.
+La soffitta è piena di scatole.|Strych jest pełen pudeł.
+Il pianerottolo è buio.|Na podeście jest ciemno.
+Il citofono non funziona.|Domofon nie działa.
+Il cancello è chiuso.|Brama jest zamknięta.
+La ringhiera è di ferro.|Poręcz jest żelazna.
+Il mittente è sconosciuto.|Nadawca jest nieznany.
+Il destinatario non c'è.|Adresata nie ma.
+È arrivata una raccomandata.|Przyszedł list polecony.
+Manca il timbro.|Brakuje pieczątki.
+Mi dà la ricevuta?|Dostanę pokwitowanie?
 La salute è la cosa più importante.|Zdrowie jest najważniejsze.
 È stato un pensiero gentile.|To był miły gest.
 Ho un bel ricordo di quell'estate.|Mam miłe wspomnienie z tamtego lata.
@@ -4559,6 +4649,16 @@ Il gatto appoggia la testa sul cuscino.|Kot kładzie głowę na poduszce.
 Sto sotto la coperta a leggere.|Czytam pod kocem.
 D'estate dormiamo in tenda.|Latem śpimy w namiocie.
 Il bambino gioca sul tappeto.|Dziecko bawi się na dywanie.
+Mangio una ciotola di riso.|Jem miskę ryżu.
+Le tazze sono sul vassoio.|Kubki stoją na tacy.
+Mi serve una spugna pulita.|Potrzebuję czystej gąbki.
+Porto un secchio d'acqua.|Niosę wiadro wody.
+Pulisco il pavimento con la scopa.|Zamiatam podłogę miotłą.
+È finito il detersivo per i piatti.|Skończył się płyn do naczyń.
+Ti voglio mandare una cartolina da Roma.|Chcę ci wysłać pocztówkę z Rzymu.
+Vorrei un francobollo per l'estero.|Poproszę znaczek na zagranicę.
+Metto la lettera in una busta.|Wkładam list do koperty.
+Mia sorella dice di avere paura dei ragni.|Siostra mówi, że boi się pająków.
 Nel fine settimana ci piace mangiare fuori.|W weekendy lubimy jeść na mieście.
 Vorrei offrire da bere a tutti.|Chciałbym wszystkim postawić drinka.
 Sono stanco, voglio andare a dormire.|Jestem zmęczony, chcę iść spać.
@@ -4719,6 +4819,16 @@ Non riesco a collegare il computer alla rete.|Nie mogę podłączyć komputera d
 Stasera devo caricare il telefono.|Wieczorem muszę naładować telefon.
 Posso suggerire un'idea?|Czy mogę coś zaproponować?
 A tavola preferisco non discutere di politica.|Przy stole wolę nie dyskutować o polityce.
+Ho una puntura di zanzara sul braccio.|Mam na ręce ukąszenie komara.
+Mio figlio ha paura di essere punto da un'ape.|Syn boi się, że użądli go pszczoła.
+Il balcone è pieno di formiche.|Balkon jest pełen mrówek.
+Ho visto una farfalla colorata in giardino.|Widziałem w ogrodzie kolorowego motyla.
+Devo mettere un cerotto sul dito.|Muszę nakleić plaster na palec.
+La febbre si può misurare con il termometro.|Gorączkę można zmierzyć termometrem.
+Con la polvere mi viene da fare uno starnuto.|Od kurzu chce mi się kichać.
+Stasera comincio ad avere i brividi.|Wieczorem zaczynam mieć dreszcze.
+In macchina mi capita di avere la nausea.|W samochodzie zdarza mi się mieć mdłości.
+Le bottiglie di vino sono in cantina.|Butelki wina są w piwnicy.
 Buon viaggio e scrivici!|Szczęśliwej podróży i napisz do nas!
 Ti vengo a prendere alla stazione.|Przyjadę po ciebie na dworzec.
 Bisogna fare il biglietto prima di salire.|Trzeba kupić bilet przed wejściem.
@@ -4979,6 +5089,16 @@ Mi regala un paio di orecchini.|Daje mi w prezencie kolczyki.
 Le ha regalato un anello di fidanzamento.|Podarował jej pierścionek zaręczynowy.
 La nonna ha una collana d'oro.|Babcia ma złoty naszyjnik.
 Mi ha regalato un portachiavi nuovo.|Podarował mi nowy brelok.
+Ho trovato vecchie foto in soffitta.|Znalazłem na strychu stare zdjęcia.
+Ho incontrato il vicino sul pianerottolo.|Spotkałem sąsiada na klatce schodowej.
+Puoi rispondere al citofono?|Możesz odebrać domofon?
+Ti aspetto davanti al cancello.|Czekam na ciebie przed bramą.
+È pericoloso appoggiarsi alla ringhiera.|Niebezpiecznie jest opierać się o balustradę.
+Sulla busta manca il nome del mittente.|Na kopercie brakuje nazwiska nadawcy.
+Controlla l'indirizzo del destinatario.|Sprawdź adres odbiorcy.
+Devo spedire una raccomandata.|Muszę wysłać list polecony.
+L'impiegato deve mettere un timbro sul modulo.|Urzędnik musi przybić pieczątkę na formularzu.
+È importante conservare la ricevuta.|Ważne jest zachować potwierdzenie.
 Mio nonno è ancora in buona salute.|Dziadek wciąż jest w dobrym zdrowiu.
 Il pensiero di partire mi mette ansia.|Myśl o wyjeździe mnie niepokoi.
 Hanno piantato un albero in ricordo di lui.|Zasadzili drzewo ku jego pamięci.
@@ -5890,6 +6010,16 @@ sul cuscino|su + il = sul.
 sotto la coperta|stare a + bezokolicznik.
 in tenda|tenda to zasłona albo namiot.
 sul tappeto|Liczba mnoga: tappeti.
+una ciotola di riso|di + zawartość.
+sul vassoio|su + il = sul.
+una spugna pulita|mi serve = potrzebuję.
+un secchio d'acqua|d' = di.
+con la scopa|con określa narzędzie.
+detersivo per i piatti|per wyraża przeznaczenie.
+mandare una cartolina|da + miejsce = z.
+un francobollo per l'estero|per + cel.
+in una busta|in + rodzajnik.
+avere paura dei ragni|dei = di + i.
 mangiare fuori|fuori znaczy „poza domem”.
 offrire da bere|da + bezokolicznik = coś do (zrobienia).
 andare a dormire|andare a + bezokolicznik.
@@ -6050,6 +6180,16 @@ collegare il computer|rete = sieć.
 caricare il telefono|Mówi się też ricaricare.
 suggerire un'idea|suggerisco.
 discutere di politica|discutere di.
+una puntura di zanzara|puntura = ukąszenie.
+essere punto da un'ape|da wprowadza sprawcę w stronie biernej.
+pieno di formiche|pieno di + liczba mnoga.
+una farfalla colorata|colorato = kolorowy.
+mettere un cerotto|Nakleić: mettere.
+misurare con il termometro|si può + bezokolicznik.
+fare uno starnuto|mi viene da + bezokolicznik = zbiera mi się na.
+avere i brividi|Zwykle liczba mnoga.
+avere la nausea|mi capita di = zdarza mi się.
+in cantina|in cantina bez rodzajnika.
 buon viaggio|buono skraca się do buon.
 alla stazione|venire a prendere = przyjechać po kogoś.
 fare il biglietto|fare il biglietto = kupić bilet.
@@ -6310,6 +6450,16 @@ un paio di orecchini|regalare = podarować.
 anello di fidanzamento|le = jej.
 una collana d'oro|d'oro = ze złota.
 un portachiavi nuovo|Nieodmienne.
+in soffitta|in soffitta bez rodzajnika.
+sul pianerottolo|su + il = sul.
+rispondere al citofono|rispondere a + dopełnienie.
+davanti al cancello|davanti a + il = al.
+appoggiarsi alla ringhiera|è pericoloso + bezokolicznik.
+il nome del mittente|del = di + il.
+l'indirizzo del destinatario|Od destinare = przeznaczać.
+spedire una raccomandata|Skrót od lettera raccomandata.
+mettere un timbro|Przybić: mettere.
+conservare la ricevuta|Od ricevere.
 in buona salute|Salute! to także toast.
 il pensiero di|di + bezokolicznik.
 in ricordo di|in ricordo di + osoba.
