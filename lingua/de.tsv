@@ -638,6 +638,9 @@ Unternehmen|das|기업|company
 Mitarbeiter|der|직원|employee
 Gehaltserhöhung|die|급여 인상|pay rise
 Teilzeit|die|시간제 근무|part-time work
+Stimmung|die|기분, 분위기|mood, atmosphere
+Absage|die|거절 통지, 취소|rejection, cancellation
+Öffnungszeiten|die|영업시간|opening hours
 #W B2
 Herausforderung|die|도전, 난제|challenge
 Voraussetzung|die|전제 조건|prerequisite
@@ -901,6 +904,15 @@ Grundlage|die|기초, 근거|basis
 Vorbild|das|본보기, 롤모델|role model
 Leidenschaft|die|열정|passion
 Ehrgeiz|der|야망, 의욕|ambition
+Stromausfall|der|정전|power cut
+Warteschlange|die|대기 줄|queue
+Fundbüro|das|분실물 센터|lost property office
+Ratenzahlung|die|할부|payment by instalments
+Kundendienst|der|고객 서비스|customer service
+Zustellung|die|배달|delivery
+Wartezeit|die|대기 시간|waiting time
+Wohngemeinschaft|die|셰어하우스, 공동 주거|shared flat
+Mülltrennung|die|쓰레기 분리배출|waste separation
 #W C1
 Abwägung|die|비교 형량, 저울질|weighing up
 Ansatz|der|접근법, 단초|approach
@@ -2043,6 +2055,9 @@ ein großes Unternehmen||대기업|a large company
 neue Mitarbeiter einstellen||새 직원을 뽑다|to hire new staff
 um eine Gehaltserhöhung bitten||급여 인상을 요청하다|to ask for a raise
 in Teilzeit arbeiten||시간제로 일하다|to work part-time
+gute Stimmung||좋은 분위기|a good atmosphere
+eine Absage bekommen||거절 통지를 받다|to be turned down
+außerhalb der Öffnungszeiten||영업시간 외에|outside opening hours
 #P B2
 eine Herausforderung annehmen||도전을 받아들이다|to accept a challenge
 unter der Voraussetzung||~라는 전제하에|on the assumption that
@@ -2305,6 +2320,15 @@ auf der Grundlage||~를 바탕으로|on the basis of
 ein Vorbild sein||본보기가 되다|to set an example
 mit Leidenschaft||열정을 다해|passionately
 aus Ehrgeiz||야망 때문에|out of ambition
+bei Stromausfall||정전 시에|in a power cut
+in der Warteschlange||대기 줄에서|in the queue
+im Fundbüro nachfragen||분실물 센터에 문의하다|to ask at lost property
+in Raten zahlen||할부로 내다|to pay in instalments
+den Kundendienst anrufen||고객 서비스에 전화하다|to ring customer service
+bei der Zustellung||배달 시에|on delivery
+eine lange Wartezeit||긴 대기 시간|a long wait
+in eine Wohngemeinschaft ziehen||셰어하우스로 이사하다|to move into a shared flat
+auf Mülltrennung achten||분리배출에 신경 쓰다|to take care to separate waste
 #P C1
 nach Abwägung aller Argumente||모든 논거를 따져 본 뒤|after weighing all arguments
 ein vielversprechender Ansatz||유망한 접근법|a promising approach
