@@ -119,7 +119,9 @@ def el_word(w):
         elif c in 'αεηιουω': p.append(dict(α='a', ε='e', η='i', ι='i', ο='o', υ='i', ω='o')[c])
         else:
             j = dict(β='ㅂ', γ='ㄱ', δ='ㄷ', ζ='ㅈ', θ='ㅆ', κ='ㄲ', μ='ㅁ', ν='ㄴ', π='ㅃ', ρ='ㄹ', σ='ㅅ', τ='ㄸ', φ='ㅍ', χ='ㅎ').get(c)
-            if j and not (i and s[i - 1] == c and c != 'γ'): p.append(j)
+            if j and not (i and s[i - 1] == c and c != 'γ'):
+                if c == 'ρ': p.r()  # ρ keeps its own syllable: κάρτα 까르따, not 깔따
+                else: p.append(j)
         i += 1
     return compose(p)
 
