@@ -51,9 +51,9 @@ Not from a published Bible; not reviewed by a native speaker.
   181 entries of the repository's `korean/words.tsv`, which does not cover every case.
 
 ## Checks
-- `python3 verify.py`: every entry (638, both directions) is compared with the cited verse again; also quote marks and ko/pl fields.
-- `node test.js`: plays all four tabs in all three language directions. In the app, "원문 전체 / Źródła" lists every entry with its full verse.
-- Not checked: the JSON copy against the eBible.org original; translations by a native speaker.
+- `python3 verify.py`: every entry (694, both directions) is compared with its verse or book excerpt again; also quote marks and ko/pl fields.
+- `node test.js`: plays all four tabs in all three language directions. In the app, "원문 / Źródła" lists every entry with its full verse.
+- Not checked: translations by a native speaker; the Wikisource pages against the printed books.
 - Wrong-letter choices that would spell another word found in the downloaded WEB books are not offered;
   a letter that spells a word outside those books can still appear (the meaning is shown as a hint).
 - Share file: `python3 bundle.py out.html`.
