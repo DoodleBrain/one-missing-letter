@@ -1,0 +1,401 @@
+# level|topic|sentence with ___|answer|wrong|wrong|wrong|ko|en|ko note|en note
+A1|관사|Ho ___ gatto.|un|uno|una|un'|고양이 한 마리가 있어요.|I have a cat.|남성 명사 gatto에는 un.|gatto is masculine: un.
+A1|관사|Vorrei ___ mela.|una|un|uno|il|사과 하나 주세요.|I'd like an apple.|여성 명사에는 una.|Feminine nouns take una.
+A1|관사|Mio cugino è ___ studente.|uno|un|una|un'|내 사촌은 학생이에요.|My cousin is a student.|s+자음 앞 남성은 uno.|Masculine before s + consonant: uno.
+A1|관사|___ zaino è pesante.|Lo|Il|La|L'|배낭이 무거워요.|The backpack is heavy.|z 앞 남성 정관사는 lo.|Before z: lo.
+A1|관사|___ casa è grande.|La|Il|Lo|I|집이 커요.|The house is big.|casa는 여성이라 la.|casa is feminine: la.
+A1|관사|___ libri sono sul tavolo.|I|Gli|Le|Il|책들이 탁자 위에 있어요.|The books are on the table.|자음으로 시작하는 남성 복수는 i.|Masculine plural before a consonant: i.
+A1|관사|___ studenti sono in classe.|Gli|I|Le|Lo|학생들이 교실에 있어요.|The students are in class.|s+자음 앞 남성 복수는 gli.|Masculine plural before s + consonant: gli.
+A1|관사|___ chiavi sono in tasca.|Le|I|La|Gli|열쇠는 주머니에 있어요.|The keys are in the pocket.|여성 복수는 le.|Feminine plural: le.
+A1|관사|___ acqua è fredda.|L'|La|Il|Lo|물이 차가워요.|The water is cold.|모음 앞에서는 l'.|Before a vowel: l'.
+A1|형용사|La zuppa è ___.|calda|caldo|caldi|calde|수프가 뜨거워요.|The soup is hot.|zuppa(여성 단수)에 맞춰 calda.|Agrees with feminine zuppa.
+A1|형용사|I ragazzi sono ___.|simpatici|simpatico|simpatiche|simpatica|그 소년들은 호감형이에요.|The boys are nice.|남성 복수는 simpatici.|Masculine plural: simpatici.
+A1|형용사|Le scarpe sono ___.|nuove|nuovi|nuova|nuovo|신발이 새것이에요.|The shoes are new.|scarpe는 여성 복수라 nuove.|scarpe is feminine plural: nuove.
+A1|형용사|Mio nonno è ___.|vecchio|vecchia|vecchi|vecchie|할아버지는 연세가 많으세요.|My grandfather is old.|남성 단수 vecchio.|Masculine singular: vecchio.
+A1|essere|Io ___ coreano.|sono|sei|è|siamo|저는 한국 사람이에요.|I'm Korean.|io → sono.|io takes sono.
+A1|essere|Tu ___ molto gentile.|sei|sono|è|siete|너는 아주 친절해.|You are very kind.|tu → sei.|tu takes sei.
+A1|essere|Noi ___ a casa.|siamo|siete|sono|sei|우리는 집에 있어요.|We are at home.|noi → siamo.|noi takes siamo.
+A1|essere|Voi ___ pronti?|siete|siamo|sono|sei|너희 준비됐어?|Are you ready?|voi → siete.|voi takes siete.
+A1|essere|Marco ___ medico.|è|sono|sei|siete|마르코는 의사예요.|Marco is a doctor.|3인칭 단수 è.|Third person singular: è.
+A1|avere|Io ___ due fratelli.|ho|hai|ha|hanno|저는 형제가 둘 있어요.|I have two brothers.|io → ho.|io takes ho.
+A1|avere|Tu ___ fame?|hai|ho|ha|avete|배고파?|Are you hungry?|배고픔은 avere: hai fame.|Hunger uses avere: hai fame.
+A1|avere|Lei ___ vent'anni.|ha|è|ho|hai|그녀는 스무 살이에요.|She is twenty.|나이는 avere: ha.|Age uses avere.
+A1|avere|Noi ___ una macchina rossa.|abbiamo|avete|hanno|ho|우리는 빨간 차가 있어요.|We have a red car.|noi → abbiamo.|noi takes abbiamo.
+A1|avere|I bambini ___ sonno.|hanno|sono|ha|avete|아이들이 졸려요.|The children are sleepy.|졸음은 avere sonno, 복수는 hanno.|avere sonno; plural hanno.
+A1|현재형 -are|Io ___ italiano.|studio|studi|studia|studiano|저는 이탈리아어를 공부해요.|I study Italian.|-are 동사 io는 -o.|-are verbs: io ends in -o.
+A1|현재형 -are|Noi ___ al parco.|giochiamo|giocate|giocano|gioco|우리는 공원에서 놀아요.|We play in the park.|noi는 -iamo, g 소리 유지.|noi ends in -iamo.
+A1|현재형 -are|Loro ___ a Milano.|abitano|abita|abitiamo|abitate|그들은 밀라노에 살아요.|They live in Milan.|loro는 -ano.|-are verbs: loro ends in -ano.
+A1|현재형 -ere|Tu ___ molti libri.|leggi|leggo|legge|leggete|너는 책을 많이 읽어.|You read a lot of books.|-ere 동사 tu는 -i.|-ere verbs: tu ends in -i.
+A1|현재형 -ere|Paolo ___ una lettera.|scrive|scrivi|scrivo|scrivono|파올로는 편지를 써요.|Paolo is writing a letter.|3인칭 단수 -e.|Third singular ends in -e.
+A1|현재형 -ire|Io ___ sempre con la finestra aperta.|dormo|dormi|dorme|dormono|저는 늘 창문을 열고 자요.|I always sleep with the window open.|-ire 동사 io는 -o.|-ire verbs: io ends in -o.
+A1|현재형 -ire|Il treno ___ alle otto.|parte|parto|parti|partono|기차는 8시에 떠나요.|The train leaves at eight.|3인칭 단수 parte.|Third singular: parte.
+A1|현재형 -isc-|Io non ___ la domanda.|capisco|capite|capisce|capiamo|질문이 이해 안 돼요.|I don't understand the question.|capire는 -isc-: capisco.|capire inserts -isc-: capisco.
+A1|불규칙|Oggi io ___ al mercato.|vado|va|vai|andiamo|오늘 저는 시장에 가요.|Today I'm going to the market.|andare의 io형은 vado.|andare: io vado.
+A1|불규칙|Che cosa ___ tu la sera?|fai|fa|faccio|fanno|저녁에 뭐 해?|What do you do in the evening?|fare의 tu형은 fai.|fare: tu fai.
+A1|불규칙|Loro ___ alle sette.|vengono|viene|veniamo|venite|그들은 7시에 와요.|They come at seven.|venire의 loro형은 vengono.|venire: loro vengono.
+A1|조동사|___ un caffè, per favore.|Vorrei|Vorresti|Vuole|Volete|커피 한 잔 주세요.|I'd like a coffee, please.|vorrei는 공손한 주문 표현.|vorrei is the polite way to order.
+A1|piacere|Mi ___ il gelato.|piace|piacciono|piaccio|piaci|저는 젤라토가 좋아요.|I like ice cream.|단수면 piace.|Singular subject: piace.
+A1|piacere|Mi ___ i gatti.|piacciono|piace|piaccio|piacete|저는 고양이가 좋아요.|I like cats.|복수면 piacciono.|Plural subject: piacciono.
+A1|전치사|Vado ___ Roma.|a|in|da|di|로마에 가요.|I'm going to Rome.|도시 앞에는 a.|Cities take a.
+A1|전치사|Abito ___ Italia.|in|a|al|di|이탈리아에 살아요.|I live in Italy.|나라 앞에는 in.|Countries take in.
+A1|전치사|Il treno arriva ___ stazione.|alla|al|allo|ai|기차가 역에 도착해요.|The train arrives at the station.|a + la = alla.|a + la = alla.
+A1|전치사|Il libro è ___ tavolo.|sul|sulla|sullo|sui|책이 탁자 위에 있어요.|The book is on the table.|su + il = sul.|su + il = sul.
+A1|전치사|Ceno ___ miei genitori.|dai|dal|dagli|da|부모님 댁에서 저녁을 먹어요.|I have dinner at my parents'.|da + i = dai.|da + i = dai.
+A1|부정|Io ___ mangio carne.|non|no|niente|né|저는 고기를 안 먹어요.|I don't eat meat.|부정은 동사 앞 non.|Negate with non before the verb.
+A1|의문사|___ ti chiami?|Come|Che cosa|Dove|Quanto|이름이 뭐야?|What's your name?|이름은 come ti chiami.|Ask a name with come.
+A1|의문사|___ abiti?|Dove|Come|Chi|Quale|어디 살아?|Where do you live?|장소는 dove.|Place: dove.
+A1|의문사|___ costa questa borsa?|Quanto|Quanti|Quale|Chi|이 가방 얼마예요?|How much is this bag?|값은 quanto costa.|Price: quanto costa.
+A1|c'è / ci sono|In camera ___ due letti.|ci sono|c'è|sono|è|방에 침대가 두 개 있어요.|There are two beds in the room.|복수는 ci sono.|Plural: ci sono.
+A1|c'è / ci sono|Nel frigorifero ___ del latte.|c'è|ci sono|ha|sono|냉장고에 우유가 좀 있어요.|There is some milk in the fridge.|단수·셀 수 없는 것은 c'è.|Singular or uncountable: c'è.
+A1|소유|Questa è ___ madre.|mia|la mia|mio|il mio|이분은 제 어머니예요.|This is my mother.|가족 단수에는 관사 없이 mia.|No article with a singular family noun.
+A1|소유|Questi sono ___ amici.|i miei|il mio|le mie|mio|이 사람들은 제 친구들이에요.|These are my friends.|amici 앞에는 i miei.|amici takes i miei.
+A2|근과거 avere|Ieri ___ mangiato una pizza.|ho|sono|sto|è|어제 피자를 먹었어요.|Yesterday I ate a pizza.|대부분의 타동사는 avere + 과거분사.|Most transitive verbs form the past with avere.
+A2|근과거 avere|Tu ___ visto quel film?|hai|sei|è|ho|그 영화 봤어?|Have you seen that film?|대부분의 타동사는 avere + 과거분사.|Most transitive verbs form the past with avere.
+A2|근과거 avere|Marco ___ comprato una macchina.|ha|è|hai|sono|마르코는 차를 샀어요.|Marco bought a car.|대부분의 타동사는 avere + 과거분사.|Most transitive verbs form the past with avere.
+A2|근과거 avere|Noi ___ finito i compiti.|abbiamo|siamo|avete|hanno|우리는 숙제를 끝냈어요.|We've finished our homework.|대부분의 타동사는 avere + 과거분사.|Most transitive verbs form the past with avere.
+A2|근과거 avere|Voi ___ dormito bene?|avete|siete|abbiamo|hanno|잘 잤어?|Did you sleep well?|대부분의 타동사는 avere + 과거분사.|Most transitive verbs form the past with avere.
+A2|근과거 avere|I miei genitori ___ telefonato stamattina.|hanno|sono|ha|avete|부모님이 오늘 아침 전화하셨어요.|My parents phoned this morning.|대부분의 타동사는 avere + 과거분사.|Most transitive verbs form the past with avere.
+A2|근과거 essere|Anna è ___ a Roma.|andata|andato|andati|andate|안나는 로마에 갔어요.|Anna went to Rome.|이동·상태 변화 동사는 essere, 과거분사는 주어에 맞춰요.|Verbs of motion or change take essere and the participle agrees.
+A2|근과거 essere|I ragazzi sono ___ tardi.|arrivati|arrivato|arrivata|arrivate|남자아이들은 늦게 도착했어요.|The boys arrived late.|이동·상태 변화 동사는 essere, 과거분사는 주어에 맞춰요.|Verbs of motion or change take essere and the participle agrees.
+A2|근과거 essere|Le mie amiche sono ___ ieri.|partite|partiti|partita|partito|내 여자 친구들은 어제 떠났어요.|My (female) friends left yesterday.|이동·상태 변화 동사는 essere, 과거분사는 주어에 맞춰요.|Verbs of motion or change take essere and the participle agrees.
+A2|근과거 essere|Mio padre ___ uscito presto.|è|ha|sono|hanno|아버지는 일찍 나가셨어요.|My father went out early.|이동·상태 변화 동사는 essere, 과거분사는 주어에 맞춰요.|Verbs of motion or change take essere and the participle agrees.
+A2|근과거 essere|Noi ___ tornati a casa alle dieci.|siamo|abbiamo|siete|hanno|우리는 10시에 집에 돌아왔어요.|We got home at ten.|이동·상태 변화 동사는 essere, 과거분사는 주어에 맞춰요.|Verbs of motion or change take essere and the participle agrees.
+A2|근과거 essere|La lettera è ___ oggi.|arrivata|arrivato|arrivati|arrivate|편지는 오늘 왔어요.|The letter arrived today.|이동·상태 변화 동사는 essere, 과거분사는 주어에 맞춰요.|Verbs of motion or change take essere and the participle agrees.
+A2|과거분사 불규칙|Ho ___ una lettera.|scritto|scrivuto|scriso|scriverato|편지를 썼어요.|I wrote a letter.|자주 쓰는 동사의 불규칙 과거분사예요.|Common irregular past participles.
+A2|과거분사 불규칙|Hai ___ la finestra?|aperto|aprito|apruto|apresto|창문 열었어?|Did you open the window?|자주 쓰는 동사의 불규칙 과거분사예요.|Common irregular past participles.
+A2|과거분사 불규칙|Abbiamo ___ un caffè.|preso|prenduto|prendato|presto|커피를 마셨어요.|We had a coffee.|자주 쓰는 동사의 불규칙 과거분사예요.|Common irregular past participles.
+A2|과거분사 불규칙|Che cosa hai ___?|detto|dicito|diciuto|dito|뭐라고 했어?|What did you say?|자주 쓰는 동사의 불규칙 과거분사예요.|Common irregular past participles.
+A2|과거분사 불규칙|Ho ___ la porta.|chiuso|chiuduto|chiudato|chiusto|문을 닫았어요.|I closed the door.|자주 쓰는 동사의 불규칙 과거분사예요.|Common irregular past participles.
+A2|과거분사 불규칙|Cosa avete ___ ieri?|fatto|facito|faciuto|fato|어제 뭐 했어?|What did you do yesterday?|자주 쓰는 동사의 불규칙 과거분사예요.|Common irregular past participles.
+A2|과거분사 불규칙|Ho ___ il giornale.|letto|leggiuto|leggito|lesso|신문을 읽었어요.|I read the newspaper.|자주 쓰는 동사의 불규칙 과거분사예요.|Common irregular past participles.
+A2|과거분사 불규칙|Dove hai ___ le chiavi?|messo|mettuto|mettito|misso|열쇠를 어디에 뒀어?|Where did you put the keys?|자주 쓰는 동사의 불규칙 과거분사예요.|Common irregular past participles.
+A2|반과거|Da piccolo ___ sempre al parco.|giocavo|giocherò|gioco|giocherei|어릴 때 늘 공원에서 놀았어요.|As a child I always played in the park.|과거의 습관·상태·배경은 반과거.|The imperfect expresses habit, state and background.
+A2|반과거|Quando ___ giovane, la nonna cantava.|era|è|sarà|sarebbe|할머니는 젊었을 때 노래하곤 했어요.|When she was young, grandma used to sing.|과거의 습관·상태·배경은 반과거.|The imperfect expresses habit, state and background.
+A2|반과거|Mentre ___ la TV, ha suonato il telefono.|guardavo|guarderò|guardo|guarderei|TV를 보고 있는데 전화가 울렸어요.|While I was watching TV, the phone rang.|과거의 습관·상태·배경은 반과거.|The imperfect expresses habit, state and background.
+A2|반과거|Da bambini, ogni estate noi ___ al mare.|andavamo|andremo|andiamo|andate|여름마다 우리는 바다에 가곤 했어요.|Every summer we used to go to the sea.|과거의 습관·상태·배경은 반과거.|The imperfect expresses habit, state and background.
+A2|반과거|Prima io ___ molto caffè.|bevevo|berrò|berrei|bevi|전에는 커피를 많이 마셨어요.|I used to drink a lot of coffee.|과거의 습관·상태·배경은 반과거.|The imperfect expresses habit, state and background.
+A2|재귀동사|Io ___ vergogno un po'.|mi|ti|si|ci|저는 조금 부끄러워요.|I'm a bit embarrassed.|재귀대명사는 주어에 맞춰 mi, ti, si, ci, vi, si.|Reflexive pronouns match the subject.
+A2|재귀동사|Tu ___ arrabbi troppo spesso.|ti|mi|si|vi|너는 너무 자주 화를 내.|You get angry too often.|재귀대명사는 주어에 맞춰 mi, ti, si, ci, vi, si.|Reflexive pronouns match the subject.
+A2|재귀동사|Marco ___ lamenta sempre.|si|mi|ti|ci|마르코는 늘 불평해요.|Marco is always complaining.|재귀대명사는 주어에 맞춰 mi, ti, si, ci, vi, si.|Reflexive pronouns match the subject.
+A2|재귀동사|Noi ___ alziamo presto.|ci|si|vi|mi|우리는 일찍 일어나요.|We get up early.|재귀대명사는 주어에 맞춰 mi, ti, si, ci, vi, si.|Reflexive pronouns match the subject.
+A2|재귀동사|Voi ___ fidate di lui?|vi|ci|si|ti|너희는 그를 믿어?|Do you trust him?|재귀대명사는 주어에 맞춰 mi, ti, si, ci, vi, si.|Reflexive pronouns match the subject.
+A2|재귀동사|Ieri mi ___ addormentato presto.|sono|ho|è|hai|어제 일찍 잠들었어요.|I fell asleep early yesterday.|재귀대명사는 주어에 맞춰 mi, ti, si, ci, vi, si.|Reflexive pronouns match the subject.
+A2|직접목적 대명사|Il libro? ___ leggo stasera.|Lo|La|Li|Le|그 책? 오늘 저녁에 읽을게.|The book? I'll read it tonight.|lo, la, li, le는 명사의 성·수에 맞춰 동사 앞에 둬요.|lo, la, li, le agree with the noun and precede the verb.
+A2|직접목적 대명사|La torta? ___ preparo io.|La|Lo|Le|Li|케이크? 내가 만들게.|The cake? I'll make it.|lo, la, li, le는 명사의 성·수에 맞춰 동사 앞에 둬요.|lo, la, li, le agree with the noun and precede the verb.
+A2|직접목적 대명사|I biglietti? ___ compro online.|Li|Le|Lo|La|표? 온라인으로 살게.|The tickets? I'll buy them online.|lo, la, li, le는 명사의 성·수에 맞춰 동사 앞에 둬요.|lo, la, li, le agree with the noun and precede the verb.
+A2|직접목적 대명사|Le chiavi? Non ___ trovo.|le|li|la|lo|열쇠? 못 찾겠어.|The keys? I can't find them.|lo, la, li, le는 명사의 성·수에 맞춰 동사 앞에 둬요.|lo, la, li, le agree with the noun and precede the verb.
+A2|직접목적 대명사|Marco, ___ chiamo domani.|ti|gli|ci|si|마르코, 내일 전화할게.|Marco, I'll call you tomorrow.|lo, la, li, le는 명사의 성·수에 맞춰 동사 앞에 둬요.|lo, la, li, le agree with the noun and precede the verb.
+A2|간접목적 대명사|Telefono a Luca: ___ telefono stasera.|gli|lo|le|la|루카에게 오늘 저녁 전화해요.|I'll phone him this evening.|'…에게'는 gli(그), le(그녀), mi, ti.|To him / her: gli / le.
+A2|간접목적 대명사|Scrivo a Maria: ___ scrivo una mail.|le|la|gli|lo|마리아에게 메일을 써요.|I'm writing her an email.|'…에게'는 gli(그), le(그녀), mi, ti.|To him / her: gli / le.
+A2|간접목적 대명사|___ piace la musica, signora?|Le|La|Gli|Si|음악 좋아하세요, 부인?|Do you like music, madam?|'…에게'는 gli(그), le(그녀), mi, ti.|To him / her: gli / le.
+A2|간접목적 대명사|Ai bambini regalo un libro: ___ regalo un libro.|gli|le|li|la|아이들에게 책을 선물해요.|I give them a book.|'…에게'는 gli(그), le(그녀), mi, ti.|To him / her: gli / le.
+A2|ne와 ci|Quante mele vuoi? ___ voglio due.|Ne|Ci|Le|Li|사과 몇 개 줄까? 두 개.|How many apples? I'll have two.|ne = 그중·그것에 대해, ci = 거기.|ne = of it / them; ci = there.
+A2|ne와 ci|Vai a Roma? Sì, ___ vado domani.|ci|ne|lo|gli|로마에 가? 응, 내일 가.|Going to Rome? Yes, I'm going there tomorrow.|ne = 그중·그것에 대해, ci = 거기.|ne = of it / them; ci = there.
+A2|ne와 ci|Hai del latte? No, non ___ ho più.|ne|ci|lo|la|우유 있어? 아니, 이제 없어.|Got any milk? No, none left.|ne = 그중·그것에 대해, ci = 거기.|ne = of it / them; ci = there.
+A2|전치사 관사|La porta ___ camera è chiusa.|della|del|dello|dei|방문이 닫혀 있어요.|The bedroom door is closed.|전치사와 정관사는 합쳐져요(di+il=del 등).|Prepositions fuse with the article.
+A2|전치사 관사|Il nome ___ studente è Ivan.|dello|del|della|dei|그 학생 이름은 이반이에요.|The student's name is Ivan.|전치사와 정관사는 합쳐져요(di+il=del 등).|Prepositions fuse with the article.
+A2|전치사 관사|Le chiavi sono ___ borsa.|nella|nel|nello|nei|열쇠는 가방 안에 있어요.|The keys are in the bag.|전치사와 정관사는 합쳐져요(di+il=del 등).|Prepositions fuse with the article.
+A2|전치사 관사|Vengo ___ ufficio.|dall'|dal|dalla|dallo|사무실에서 오는 길이에요.|I'm coming from the office.|전치사와 정관사는 합쳐져요(di+il=del 등).|Prepositions fuse with the article.
+A2|전치사 관사|Andiamo ___ stadio.|allo|al|alla|agli|경기장에 가요.|Let's go to the stadium.|전치사와 정관사는 합쳐져요(di+il=del 등).|Prepositions fuse with the article.
+A2|전치사 관사|I fiori sono ___ vasi.|nei|nel|negli|nelle|꽃은 화병들에 있어요.|The flowers are in the vases.|전치사와 정관사는 합쳐져요(di+il=del 등).|Prepositions fuse with the article.
+A2|전치사 선택|Studio italiano ___ due anni.|da|per la|in|a|이탈리아어를 2년째 공부해요.|I've been studying Italian for two years.|동사·표현마다 정해진 전치사가 있어요.|Fixed prepositions.
+A2|전치사 선택|Il treno arriva ___ dieci minuti.|tra|da|a|su|기차는 10분 후에 도착해요.|The train arrives in ten minutes.|동사·표현마다 정해진 전치사가 있어요.|Fixed prepositions.
+A2|전치사 선택|Vado ___ dottore.|dal|nel|al di|sul|의사에게 가요.|I'm going to the doctor's.|동사·표현마다 정해진 전치사가 있어요.|Fixed prepositions.
+A2|전치사 선택|Andiamo in centro ___ autobus.|in|a|su|da|버스로 시내에 가요.|We go to town by bus.|동사·표현마다 정해진 전치사가 있어요.|Fixed prepositions.
+A2|전치사 선택|Il regalo è ___ te.|per|a|da|in|선물은 너를 위한 거야.|The present is for you.|동사·표현마다 정해진 전치사가 있어요.|Fixed prepositions.
+A2|전치사 선택|Ho voglia ___ un gelato.|di|a|da|per|젤라토가 먹고 싶어요.|I fancy an ice cream.|동사·표현마다 정해진 전치사가 있어요.|Fixed prepositions.
+A2|비교급|Milano è ___ grande di Bergamo.|più|molto|tanto|troppo|밀라노는 베르가모보다 커요.|Milan is bigger than Bergamo.|più / meno … di, 최상급은 il più ….|Comparatives with più / meno … di.
+A2|비교급|Il treno è più veloce ___ autobus.|dell'|che|come|quanto|기차는 버스보다 빨라요.|The train is faster than the bus.|più / meno … di, 최상급은 il più ….|Comparatives with più / meno … di.
+A2|비교급|Questa pizza è la ___ buona della città.|più|meno di|molto|tanto|이 피자가 도시에서 제일 맛있어요.|This is the best pizza in town.|più / meno … di, 최상급은 il più ….|Comparatives with più / meno … di.
+A2|비교급|Mio fratello è alto ___ me.|quanto|di|che di|più|형은 저만큼 커요.|My brother is as tall as me.|più / meno … di, 최상급은 il più ….|Comparatives with più / meno … di.
+A2|단순미래|Domani ___ a casa.|sarò|ero|sono stato|fossi|내일 집에 있을 거예요.|Tomorrow I'll be at home.|미래형: parlerò, sarò, avrò.|Future tense forms.
+A2|단순미래|L'anno prossimo ___ in Italia.|andremo|andavamo|siamo andati|andassimo|내년에 이탈리아에 갈 거예요.|Next year we'll go to Italy.|미래형: parlerò, sarò, avrò.|Future tense forms.
+A2|단순미래|Fra un anno loro ___ una casa nuova.|avranno|avevano|hanno avuto|avessero|1년 뒤에 그들은 새집이 생길 거예요.|In a year they'll have a new house.|미래형: parlerò, sarò, avrò.|Future tense forms.
+A2|단순미래|Tu cosa ___ da grande?|farai|facevi|hai fatto|facessi|커서 뭐 할 거야?|What will you do when you grow up?|미래형: parlerò, sarò, avrò.|Future tense forms.
+A2|단순미래|Stasera ___ fare la spesa.|dovrò|doverò|dovré|devrò|오늘 저녁에 장을 봐야 할 거예요.|I'll have to do the shopping tonight.|미래형: parlerò, sarò, avrò.|Future tense forms.
+A2|조건법 현재|___ un cappuccino, grazie.|Vorrei|Volevo stato|Vorrò|Volessi|카푸치노 한 잔 주세요.|I'd like a cappuccino, please.|공손한 부탁과 바람은 조건법.|The conditional softens requests and wishes.
+A2|조건법 현재|Scusi, ___ aiutarmi?|potrebbe|potessi|potuto|potendo|실례지만 도와주실 수 있을까요?|Could you help me, please?|공손한 부탁과 바람은 조건법.|The conditional softens requests and wishes.
+A2|조건법 현재|Mi ___ vivere al mare.|piacerebbe|piacessi|piaciuto|piacendo|바닷가에 살고 싶어요.|I'd love to live by the sea.|공손한 부탁과 바람은 조건법.|The conditional softens requests and wishes.
+A2|조건법 현재|___ essere più attento.|Dovresti|Dovessi|Dovuto|Dovendo|더 주의해야 할 것 같아.|You should be more careful.|공손한 부탁과 바람은 조건법.|The conditional softens requests and wishes.
+A2|명령형 tu|Marco, ___ la finestra!|apri|apra|aprire|aperto|마르코, 창문 열어!|Marco, open the window!|-are 동사 tu 명령은 -a, -ere/-ire는 -i.|tu imperative: -a for -are, -i for -ere and -ire.
+A2|명령형 tu|___ qui, per favore.|Aspetta|Aspettare di|Aspetti tu|Aspettato|여기서 기다려 줘.|Wait here, please.|-are 동사 tu 명령은 -a, -ere/-ire는 -i.|tu imperative: -a for -are, -i for -ere and -ire.
+A2|명령형 tu|Non ___ tardi!|fare|fai|fa|fatto|늦지 마!|Don't be late!|-are 동사 tu 명령은 -a, -ere/-ire는 -i.|tu imperative: -a for -are, -i for -ere and -ire.
+A2|명령형 tu|___ tutta la verdura!|Mangia|Mangi tu|Mangiato|Mangiando|채소 다 먹어!|Eat all your vegetables!|-are 동사 tu 명령은 -a, -ere/-ire는 -i.|tu imperative: -a for -are, -i for -ere and -ire.
+A2|stare + 제룬디오|Che cosa stai ___?|facendo|facente|fatto|fare|뭐 하는 중이야?|What are you doing?|지금 하는 중: stare + -ando/-endo.|Progressive: stare + gerund.
+A2|stare + 제룬디오|Sto ___ un libro.|leggendo|leggere|letto|leggente|책을 읽는 중이에요.|I'm reading a book.|지금 하는 중: stare + -ando/-endo.|Progressive: stare + gerund.
+A2|stare + 제룬디오|I bambini stanno ___.|dormendo|dormito|dormire|dormenti|아이들은 자고 있어요.|The children are sleeping.|지금 하는 중: stare + -ando/-endo.|Progressive: stare + gerund.
+A2|부분관사|Vorrei ___ pane.|del|della|dei|delle|빵 좀 주세요.|I'd like some bread.|'약간의·몇몇'은 del, della, dei, delle, degli.|Partitive: del, della, dei, delle, degli.
+A2|부분관사|Ho comprato ___ mele.|delle|dei|degli|del|사과 몇 개를 샀어요.|I bought some apples.|'약간의·몇몇'은 del, della, dei, delle, degli.|Partitive: del, della, dei, delle, degli.
+A2|부분관사|In piazza ci sono ___ studenti.|degli|dei|delle|del|광장에 학생들이 좀 있어요.|There are some students in the square.|'약간의·몇몇'은 del, della, dei, delle, degli.|Partitive: del, della, dei, delle, degli.
+A2|부정 표현|Non ho ___ visto Venezia.|mai|niente|nessuno|nulla|베네치아를 한 번도 본 적 없어요.|I've never seen Venice.|non … mai / niente / nessuno / più.|Double negatives are standard.
+A2|부정 표현|Non c'è ___ in casa.|nessuno|qualcuno di|ognuno|niente di|집에 아무도 없어요.|There's nobody at home.|non … mai / niente / nessuno / più.|Double negatives are standard.
+A2|부정 표현|Non ho mangiato ___.|niente|nessuno|mai più di|qualche|아무것도 안 먹었어요.|I haven't eaten anything.|non … mai / niente / nessuno / più.|Double negatives are standard.
+A2|부정 표현|Non fumo ___.|più|niente di|nessuno|qualche|이제 담배 안 피워요.|I don't smoke any more.|non … mai / niente / nessuno / più.|Double negatives are standard.
+A2|già / ancora|Il treno è ___ partito, l'abbiamo perso.|già|ancora|mai|sempre no|기차는 벌써 떠났어요.|The train has already left.|già = 이미, ancora = 아직.|già = already; ancora = still / yet.
+A2|già / ancora|Non ho ___ finito, aspetta.|ancora|già|mai più|appena|아직 안 끝났어, 기다려.|I haven't finished yet.|già = 이미, ancora = 아직.|già = already; ancora = still / yet.
+A2|의문사|___ preferisci, il rosso o il bianco?|Quale|Che cosa di|Quanto|Chi|빨간색과 흰색 중 뭐가 좋아?|Which do you prefer, red or white?|quale, quanto, da quanto, con chi.|Question words.
+A2|의문사|___ anni hai?|Quanti|Quanto|Quante|Quale|몇 살이야?|How old are you?|quale, quanto, da quanto, con chi.|Question words.
+A2|의문사|___ sorelle hai?|Quante|Quanti|Quanta|Quale|자매가 몇 명이야?|How many sisters do you have?|quale, quanto, da quanto, con chi.|Question words.
+A2|의문사|Con ___ vai al cinema?|chi|che cosa di|quale è|quanto|누구랑 영화 보러 가?|Who are you going to the cinema with?|quale, quanto, da quanto, con chi.|Question words.
+A2|관계대명사 che|La ragazza ___ parla è mia cugina.|che|chi|cui|quale|말하고 있는 여자가 내 사촌이에요.|The girl who is speaking is my cousin.|che는 주어·목적어를 받는 관계대명사.|che is the basic relative pronoun.
+A2|si 비인칭|In Italia si ___ molta pasta.|mangia|mangiano|mangiamo|mangi|이탈리아에서는 파스타를 많이 먹어요.|In Italy people eat a lot of pasta.|si + 3인칭 = 일반적인 '사람들이', 명사가 복수면 동사도 복수.|Impersonal si; the verb agrees with a plural noun.
+A2|si 비인칭|Qui si ___ biglietti.|vendono|vende|vendiamo|vendete|여기서 표를 팔아요.|Tickets are sold here.|si + 3인칭 = 일반적인 '사람들이', 명사가 복수면 동사도 복수.|Impersonal si; the verb agrees with a plural noun.
+A2|sapere / conoscere|___ Roma molto bene.|Conosco|So|Sapevo di|Sappio|저는 로마를 아주 잘 알아요.|I know Rome very well.|sapere는 사실·방법, conoscere는 사람·장소를 알 때.|sapere: facts and skills; conoscere: people and places.
+A2|sapere / conoscere|___ nuotare.|So|Conosco|Sapo|Conoscio|저는 수영할 줄 알아요.|I can swim.|sapere는 사실·방법, conoscere는 사람·장소를 알 때.|sapere: facts and skills; conoscere: people and places.
+A2|조동사 + 원형|Non posso ___ stasera.|venire|vengo|venuto|venendo|오늘 저녁에는 못 가요.|I can't come tonight.|potere, volere, dovere 뒤에는 원형.|Modals take the infinitive.
+A2|조동사 + 원형|Devi ___ di più.|dormire|dormi|dormito|dormendo|너는 잠을 더 자야 해.|You need to sleep more.|potere, volere, dovere 뒤에는 원형.|Modals take the infinitive.
+A2|소유격|Anna e ___ amici sono simpatici.|i suoi|le sue|il suo|i sui|안나와 그녀의 친구들은 호감형이에요.|Anna and her friends are nice.|소유사는 소유물의 성·수에 맞춰요.|Possessives agree with the thing owned.
+A2|소유격|Ragazzi, questa è ___ classe.|la vostra|il vostro|i vostri|le vostre|얘들아, 여기가 너희 교실이야.|Kids, this is your classroom.|소유사는 소유물의 성·수에 맞춰요.|Possessives agree with the thing owned.
+A2|qualche / alcuni|Ho ___ amico a Milano.|qualche|alcuni|alcune|molti|밀라노에 친구가 몇 명 있어요.|I have a few friends in Milan.|qualche + 단수, alcuni/alcune + 복수.|qualche takes a singular noun; alcuni a plural.
+A2|qualche / alcuni|___ ragazze studiano qui.|Alcune|Qualche|Alcuni|Ogni|몇몇 여학생이 여기서 공부해요.|Some girls study here.|qualche + 단수, alcuni/alcune + 복수.|qualche takes a singular noun; alcuni a plural.
+A2|perché / quindi|Sono stanco, ___ vado a letto.|quindi|perché|mentre|sebbene|피곤해서 자러 가요.|I'm tired, so I'm going to bed.|perché는 이유, quindi는 결과.|perché gives the reason, quindi the result.
+B1|접속법 현재|Penso che lui ___ ragione.|abbia|ha avuto da|avrà di|avendo|그의 말이 맞는 것 같아.|I think he's right.|penso che, spero che 뒤에는 접속법.|After penso che / spero che use the subjunctive.
+B1|접속법 현재|Spero che tu ___ bene.|stia|stai di|stare|stato|잘 지내길 바라.|I hope you're well.|penso che, spero che 뒤에는 접속법.|After penso che / spero che use the subjunctive.
+B1|접속법 현재|Credo che loro ___ a casa.|siano|essere|stati|essendo|그들은 집에 있는 것 같아.|I think they're at home.|penso che, spero che 뒤에는 접속법.|After penso che / spero che use the subjunctive.
+B1|접속법 현재|Voglio che tu ___ subito.|venga|venire|venuto|venendo|지금 바로 오면 좋겠어.|I want you to come now.|penso che, spero che 뒤에는 접속법.|After penso che / spero che use the subjunctive.
+B1|접속법 현재|È importante che voi ___ la verità.|diciate|dire|detto|dicendo|너희가 진실을 말하는 게 중요해.|It's important that you tell the truth.|penso che, spero che 뒤에는 접속법.|After penso che / spero che use the subjunctive.
+B1|접속법 현재|Bisogna che io ___ presto.|parta|partire|partito|partendo|나는 일찍 떠나야 해.|I need to leave early.|penso che, spero che 뒤에는 접속법.|After penso che / spero che use the subjunctive.
+B1|접속법 현재|Dubito che lei ___ la risposta.|sappia|sapere|saputo|sapendo|그녀가 답을 알지 의문이야.|I doubt she knows the answer.|penso che, spero che 뒤에는 접속법.|After penso che / spero che use the subjunctive.
+B1|접속법 현재|Sono felice che tu ___ qui.|sia|essere|stato|essendo|네가 여기 있어서 기뻐.|I'm happy you're here.|penso che, spero che 뒤에는 접속법.|After penso che / spero che use the subjunctive.
+B1|접속법 현재|Spero che domani ___ bel tempo.|faccia|fare|fatto|facendo|내일 날씨가 좋길.|I hope the weather is nice tomorrow.|penso che, spero che 뒤에는 접속법.|After penso che / spero che use the subjunctive.
+B1|접속법 현재|Credo che il film ___ alle nove.|cominci|cominciare|cominciato|cominciando|영화는 9시에 시작하는 것 같아.|I think the film starts at nine.|penso che, spero che 뒤에는 접속법.|After penso che / spero che use the subjunctive.
+B1|접속법 접속사|Esco, sebbene ___ freddo.|faccia|fa|farà|fare|춥지만 나간다.|I'm going out although it's cold.|benché, sebbene, prima che, affinché 뒤에는 접속법.|benché, sebbene, prima che, affinché take the subjunctive.
+B1|접속법 접속사|Telefonami prima che io ___.|parta|parto|partirò|partire|내가 떠나기 전에 전화해.|Call me before I leave.|benché, sebbene, prima che, affinché 뒤에는 접속법.|benché, sebbene, prima che, affinché take the subjunctive.
+B1|접속법 접속사|Parla piano affinché tutti ___.|capiscano|capiscono|capiranno|capire|모두 이해하도록 천천히 말해.|Speak slowly so that everyone understands.|benché, sebbene, prima che, affinché 뒤에는 접속법.|benché, sebbene, prima che, affinché take the subjunctive.
+B1|접속법 접속사|Benché ___ stanco, continua a lavorare.|sia|è|sarà|essere|그는 피곤해도 계속 일해.|Although he's tired, he keeps working.|benché, sebbene, prima che, affinché 뒤에는 접속법.|benché, sebbene, prima che, affinché take the subjunctive.
+B1|조건문 현실|Se piove, ___ a casa.|resto|restando|restassi|restato|비가 오면 집에 있어.|If it rains, I stay home.|현실 가정: se + 직설법, 결과는 현재·미래.|Real conditions use the indicative.
+B1|조건문 현실|Se avrò tempo, ti ___.|chiamerò|chiamassi|avrei chiamato|chiamando|시간이 있으면 전화할게.|If I have time, I'll call you.|현실 가정: se + 직설법, 결과는 현재·미래.|Real conditions use the indicative.
+B1|조건문 가정|Se ___ ricco, viaggerei sempre.|fossi|sarei|sono stato|sia|부자라면 늘 여행할 텐데.|If I were rich, I'd always travel.|se + 접속법 반과거 → 조건법 현재.|se + imperfect subjunctive, then conditional.
+B1|조건문 가정|Se ___ tempo, studierei di più.|avessi|avrei|ho avuto|abbia|시간이 있으면 더 공부할 텐데.|If I had time, I'd study more.|se + 접속법 반과거 → 조건법 현재.|se + imperfect subjunctive, then conditional.
+B1|조건문 가정|Se potessi, ___ in Italia.|vivrei|vivessi|vivo stato|viva|할 수 있다면 이탈리아에 살 텐데.|If I could, I'd live in Italy.|se + 접속법 반과거 → 조건법 현재.|se + imperfect subjunctive, then conditional.
+B1|조건문 가정|Se tu venissi, ___ felice.|sarei|fossi|fui stato|sia|네가 온다면 기쁠 텐데.|If you came, I'd be happy.|se + 접속법 반과거 → 조건법 현재.|se + imperfect subjunctive, then conditional.
+B1|과거 가정|Se avessi studiato, ___ l'esame.|avrei superato|supererò|avessi superato|superavo già|공부했더라면 합격했을 텐데.|If I had studied, I'd have passed.|se + 접속법 대과거 → 조건법 과거.|se + pluperfect subjunctive, then past conditional.
+B1|과거 가정|Se ___ prima, avremmo preso il treno.|fossimo partiti|partiremo|saremmo partiti|partivamo mai|일찍 떠났으면 기차를 탔을 텐데.|If we'd left earlier, we'd have caught the train.|se + 접속법 대과거 → 조건법 과거.|se + pluperfect subjunctive, then past conditional.
+B1|대과거|Quando sono arrivato, il film ___ già cominciato.|era|ha|sarà|sia|도착했을 때 영화는 이미 시작했어.|When I arrived, the film had already started.|과거의 과거: avevo/ero + 과거분사.|Pluperfect for earlier past.
+B1|대과거|Non trovavo le chiavi che ___ lasciato lì.|avevo|ho avuto|avrò|abbia|거기 두었던 열쇠를 못 찾았어.|I couldn't find the keys I had left there.|과거의 과거: avevo/ero + 과거분사.|Pluperfect for earlier past.
+B1|대과거|Lei ___ già uscita quando ho telefonato.|era|aveva|è stata|sarà|전화했을 때 그녀는 이미 나갔어.|She had already gone out when I phoned.|과거의 과거: avevo/ero + 과거분사.|Pluperfect for earlier past.
+B1|전미래|Quando ___ mangiato, usciremo.|avremo|siamo|saremo|avremmo|먹고 나면 나갈 거야.|When we've eaten, we'll go out.|미래의 완료: avrò / sarò + 과거분사.|Future perfect.
+B1|전미래|Appena ___ arrivato, ti scrivo.|sarò|avrò|sono stato|sarei|도착하는 대로 쓸게.|As soon as I've arrived, I'll write.|미래의 완료: avrò / sarò + 과거분사.|Future perfect.
+B1|조건법 과거|___ voluto venire, ma lavoravo.|Avrei|Avrò|Ho avuto|Avessi|가고 싶었지만 일했어.|I would have liked to come, but I was working.|과거의 바람·유감: avrei / sarei + 과거분사.|Past conditional for regrets.
+B1|조건법 과거|Ti ___ chiamato, ma il telefono era scarico.|avrei|sarei|abbia|avessi|전화했을 텐데 배터리가 없었어.|I would have called, but my phone was dead.|과거의 바람·유감: avrei / sarei + 과거분사.|Past conditional for regrets.
+B1|결합 대명사|Il libro? ___ presto domani.|Te lo|Ti lo|Lo ti|Te la|책? 내일 빌려줄게.|The book? I'll lend it to you tomorrow.|me lo, te la, glielo: 간접 + 직접.|Combined pronouns.
+B1|결합 대명사|La foto? ___ mando stasera.|Te la|Ti la|La ti|Te lo|사진? 오늘 밤 보낼게.|The photo? I'll send it to you tonight.|me lo, te la, glielo: 간접 + 직접.|Combined pronouns.
+B1|결합 대명사|Il pacco è per Anna: ___ porto io.|glielo|le lo|lo le|gliela|소포는 안나 거야. 내가 가져다줄게.|The parcel is for Anna; I'll take it to her.|me lo, te la, glielo: 간접 + 직접.|Combined pronouns.
+B1|결합 대명사|Le chiavi? Le ho date a Marco: ___ ho date ieri.|gliele|gli le|le gli|glieli|열쇠는 어제 마르코에게 줬어.|I gave him the keys yesterday.|me lo, te la, glielo: 간접 + 직접.|Combined pronouns.
+B1|ci / ne 동사|Per arrivare ___ un'ora.|ci vuole|ci vogliono|lo vuole|ne vuole|도착하는 데 한 시간 걸려.|It takes an hour to get there.|ci vuole, ci metto, me ne vado.|Pronominal verbs with ci / ne.
+B1|ci / ne 동사|Per cucinare bene ___ molti anni.|ci vogliono|ci vuole|li vogliono|ne vuole|요리를 잘하려면 여러 해 걸려.|It takes many years to cook well.|ci vuole, ci metto, me ne vado.|Pronominal verbs with ci / ne.
+B1|ci / ne 동사|Ci ___ dieci minuti per arrivare a scuola.|metto|voglio|prendo di|faccio di|나는 학교까지 10분 걸려.|I take ten minutes to get to school.|ci vuole, ci metto, me ne vado.|Pronominal verbs with ci / ne.
+B1|ci / ne 동사|È tardi, me ___ vado.|ne|ci|lo|la|늦었으니 갈게.|It's late, I'm off.|ci vuole, ci metto, me ne vado.|Pronominal verbs with ci / ne.
+B1|ci / ne 동사|Non ce la ___ più.|faccio|metto|vado|prendo|더는 못 하겠어.|I can't manage any more.|ci vuole, ci metto, me ne vado.|Pronominal verbs with ci / ne.
+B1|관계대명사 cui|La ragazza con ___ parlo è greca.|cui|che|chi|quale|내가 얘기하는 여자는 그리스인이야.|The girl I'm talking to is Greek.|전치사 뒤에는 cui.|Use cui after prepositions.
+B1|관계대명사 cui|Il motivo per ___ sono qui è semplice.|cui|che|chi|quale|내가 여기 온 이유는 간단해.|The reason I'm here is simple.|전치사 뒤에는 cui.|Use cui after prepositions.
+B1|관계대명사 cui|L'amico ___ casa dormo si chiama Ugo.|nella cui|che|nel che|chi|내가 집에서 자는 친구는 우고야.|The friend in whose house I sleep is Ugo.|전치사 뒤에는 cui.|Use cui after prepositions.
+B1|관계대명사 cui|___ studia impara.|Chi|Che|Cui|Quale|공부하는 사람은 배워.|Whoever studies learns.|chi = …하는 사람. 앞에 받는 명사가 없어요.|chi = whoever; it needs no noun before it.
+B1|수동태|La cena ___ preparata da mio padre.|viene|ha|fa|sta|저녁은 아버지가 차려.|Dinner is made by my father.|essere / venire + 과거분사.|Passive: essere / venire + participle.
+B1|수동태|Il ponte è stato ___ nel 1900.|costruito|costruita|costruendo|costruire|그 다리는 1900년에 지어졌어.|The bridge was built in 1900.|essere / venire + 과거분사.|Passive: essere / venire + participle.
+B1|수동태|Le lettere sono state ___ ieri.|spedite|spediti|spedito|spedita|편지들은 어제 발송됐어.|The letters were sent yesterday.|essere / venire + 과거분사.|Passive: essere / venire + participle.
+B1|si 복합|Ieri si ___ mangiato bene.|è|ha|era di|sono|어제 잘 먹었지.|We ate well yesterday.|si의 복합 시제는 essere.|Compound tenses with si take essere.
+B1|간접화법|Ha detto che ___ stanco.|era|sarebbe stato di|fosse già|essendo|그는 피곤하다고 했어.|He said he was tired.|과거 전달: disse che + 반과거/대과거.|Reported speech.
+B1|간접화법|Mi ha detto che ___ venuto il giorno dopo.|sarebbe|sia|fosse stato|essendo|그는 다음 날 오겠다고 했어.|He said he'd come the next day.|과거 전달: disse che + 반과거/대과거.|Reported speech.
+B1|간접화법|Mi ha chiesto se ___ aiutarlo.|potevo|potendo|posso di|potuto|그는 도와줄 수 있냐고 물었어.|He asked if I could help him.|과거 전달: disse che + 반과거/대과거.|Reported speech.
+B1|명령형 lei|Signora, ___ pure.|entri|entra di|entrare|entrando|부인, 들어오세요.|Do come in, madam.|존칭 명령은 접속법 형태.|Formal imperative uses the subjunctive.
+B1|명령형 lei|Signor Rossi, ___ qui, per favore.|firmi|firmare|firmato|firmando|로시 씨, 여기 서명해 주세요.|Mr Rossi, sign here, please.|존칭 명령은 접속법 형태.|Formal imperative uses the subjunctive.
+B1|명령형 lei|Non si ___!|preoccupi|preoccupare|preoccupato|preoccupando|걱정 마세요!|Don't worry!|존칭 명령은 접속법 형태.|Formal imperative uses the subjunctive.
+B1|명령형 + 대명사|Il conto? ___ tu!|Pagalo|Lo paga di|Paghilo|Pagala|계산? 네가 해!|The bill? You pay it!|tu 명령에는 대명사가 뒤에 붙어요.|Pronouns attach to the tu imperative.
+B1|명령형 + 대명사|___ la verità.|Dimmi|Mi di'|Dicimi|Mi dici di|진실을 말해 줘.|Tell me the truth.|tu 명령에는 대명사가 뒤에 붙어요.|Pronouns attach to the tu imperative.
+B1|명령형 + 대명사|Alzati e ___ le mani.|lavati|ti lavi di|lavarti|lavato|일어나서 손 씻어.|Get up and wash your hands.|tu 명령에는 대명사가 뒤에 붙어요.|Pronouns attach to the tu imperative.
+B1|제룬디오 용법|___ si impara.|Sbagliando|Sbagliato|Sbagliare di|Sbaglia|실수하며 배워.|You learn by making mistakes.|제룬디오(-ando/-endo)는 방법이나 때를 나타내요.|The gerund shows manner or time.
+B1|제룬디오 용법|___ a casa, ho visto Luca.|Tornando|Tornato di|Tornare|Torna|집에 오다가 루카를 봤어.|On the way home I saw Luca.|제룬디오(-ando/-endo)는 방법이나 때를 나타내요.|The gerund shows manner or time.
+B1|da / per / durante|Aspetto ___ mezz'ora.|da|durante|tra|in|30분째 기다려.|I've been waiting for half an hour.|da = 계속, per = 기간, durante = …동안.|da, per and durante.
+B1|da / per / durante|___ le vacanze leggo molto.|Durante|Da|Mentre|Tra di|휴가 동안 책을 많이 읽어.|During the holidays I read a lot.|da = 계속, per = 기간, durante = …동안.|da, per and durante.
+B1|da / per / durante|___ leggevo, pioveva.|Mentre|Durante|Per|Da|읽는 동안 비가 왔어.|While I was reading, it rained.|da = 계속, per = 기간, durante = …동안.|da, per and durante.
+B1|비교 di / che|È più simpatico ___ intelligente.|che|di|come|quanto|그는 똑똑하기보다 호감형이야.|He is nicer than he is clever.|같은 대상의 두 속성·장소 비교는 che.|Use che between two qualities or phrases.
+B1|비교 di / che|Piove più a Genova ___ a Bari.|che|di|come|quanto|바리보다 제노바에 비가 많이 와.|It rains more in Genoa than in Bari.|같은 대상의 두 속성·장소 비교는 che.|Use che between two qualities or phrases.
+B1|비교 di / che|È meglio ___ quanto pensassi.|di|che|come|da|생각보다 나아.|It's better than I thought.|같은 대상의 두 속성·장소 비교는 che.|Use che between two qualities or phrases.
+B1|최상급 불규칙|Questo vino è ___ di quello.|migliore|più buonissimo|meglio più|ottimissimo|이 와인이 저것보다 좋아.|This wine is better than that one.|migliore, peggiore, maggiore.|Irregular comparatives.
+B1|최상급 불규칙|Canta ___ di me.|meglio|migliore|più bene|buono|그는 나보다 노래를 잘해.|He sings better than me.|migliore, peggiore, maggiore.|Irregular comparatives.
+B1|최상급 불규칙|Oggi il tempo è ___ di ieri.|peggiore|più cattivissimo|peggio più|malissimo|오늘 날씨는 어제보다 나빠.|The weather is worse today than yesterday.|migliore, peggiore, maggiore.|Irregular comparatives.
+B1|부정대명사|C'è ___ alla porta.|qualcuno|qualche|alcuno di|ognuni|문에 누가 왔어.|There's someone at the door.|qualcuno, qualcosa, ognuno, chiunque.|Indefinite pronouns.
+B1|부정대명사|Vuoi ___ da bere?|qualcosa|qualche|alcuna|ogni|뭐 마실래?|Would you like something to drink?|qualcuno, qualcosa, ognuno, chiunque.|Indefinite pronouns.
+B1|부정대명사|___ può farlo.|Chiunque|Qualunque|Qualche|Ogni|누구든 할 수 있어.|Anyone can do it.|qualcuno, qualcosa, ognuno, chiunque.|Indefinite pronouns.
+B1|부정대명사|___ giorno imparo qualcosa.|Ogni|Tutti|Ognuno|Alcuni|매일 뭔가 배워.|Every day I learn something.|qualcuno, qualcosa, ognuno, chiunque.|Indefinite pronouns.
+B1|riuscire / essere capace|Non riesco ___ dormire.|a|di|da|per|잠을 못 자겠어.|I can't get to sleep.|riuscire a, essere capace di.|riuscire a; essere capace di.
+B1|riuscire / essere capace|È capace ___ tutto.|di|a|da|per|그는 뭐든 할 수 있어.|He's capable of anything.|riuscire a, essere capace di.|riuscire a; essere capace di.
+B1|동사 + 전치사|Cerco ___ capire.|di|a|da|per la|이해하려고 해.|I'm trying to understand.|cercare di, cominciare a, smettere di, imparare a.|Verbs with di / a.
+B1|동사 + 전치사|Ho cominciato ___ lavorare.|a|di|da|su|일하기 시작했어.|I've started working.|cercare di, cominciare a, smettere di, imparare a.|Verbs with di / a.
+B1|동사 + 전치사|Ho smesso ___ fumare.|di|a|da|su|담배를 끊었어.|I've stopped smoking.|cercare di, cominciare a, smettere di, imparare a.|Verbs with di / a.
+B1|동사 + 전치사|Ti aiuto ___ portare le borse.|a|di|da|su|가방 드는 거 도와줄게.|I'll help you carry the bags.|cercare di, cominciare a, smettere di, imparare a.|Verbs with di / a.
+B1|동사 + 전치사|Mi sono dimenticato ___ chiamare.|di|a|da|su|전화하는 걸 잊었어.|I forgot to call.|cercare di, cominciare a, smettere di, imparare a.|Verbs with di / a.
+B1|시간 표현|Sono arrivato due giorni ___.|fa|prima di|tra|da|이틀 전에 도착했어.|I arrived two days ago.|fa = …전, tra = …후.|fa = ago; tra = in.
+B1|시간 표현|Parto ___ una settimana.|tra|fa|da|durante|1주일 후에 떠나.|I'm leaving in a week.|fa = …전, tra = …후.|fa = ago; tra = in.
+B1|시간 표현|È il giorno ___ sono nato.|in cui|che di|chi|quale|내가 태어난 날이야.|It's the day I was born.|fa = …전, tra = …후.|fa = ago; tra = in.
+B1|부사|Parla ___, non sento.|più forte|più fortemente di|fortissima|forti|더 크게 말해, 안 들려.|Speak louder, I can't hear.|-mente 부사와 bene/male.|Adverbs.
+B1|부사|Guida ___, per favore.|piano|piana|piani|piane|천천히 운전해 줘.|Drive slowly, please.|-mente 부사와 bene/male.|Adverbs.
+B1|부사|Ha risposto ___.|gentilmente|gentile mente|gentilamente|gentilemente|그는 친절하게 대답했어.|He answered kindly.|-mente 부사와 bene/male.|Adverbs.
+B1|부사|Sto ___, grazie.|bene|buono|buona|bello|잘 지내, 고마워.|I'm well, thanks.|-mente 부사와 bene/male.|Adverbs.
+B1|접속사|Volevo uscire, ___ pioveva.|però|perché di|quindi di|perciò|나가려 했지만 비가 왔어.|I wanted to go out, but it was raining.|però, quindi, mentre, invece.|Linking words.
+B1|접속사|Lui lavora, ___ lei studia.|mentre|durante|perciò di|finché non|그는 일하고 그녀는 공부해.|He works while she studies.|però, quindi, mentre, invece.|Linking words.
+B1|접속사|Aspetta qui ___ non torno.|finché|mentre di|quando che|perciò|내가 돌아올 때까지 여기 있어.|Wait here until I come back.|però, quindi, mentre, invece.|Linking words.
+B1|부정 né|Non bevo ___ vino né birra.|né|o|e non|ma|와인도 맥주도 안 마셔.|I drink neither wine nor beer.|né … né = …도 …도 아니다.|né … né.
+B1|감탄·강조|___ bello!|Che|Quale di|Quanto di|Cosa di|정말 예쁘다!|How lovely!|quanto, che.|Exclamations.
+B1|감탄·강조|___ mi manchi!|Quanto|Quale|Chi|Cui|네가 정말 그리워!|How I miss you!|quanto, che.|Exclamations.
+B1|조동사 과거|Sono ___ partire presto.|dovuto|dovere|devo|dovendo|일찍 떠나야 했어.|I had to leave early.|원형이 essere 동사면 essere도 가능.|Modals take essere with essere verbs.
+B1|조동사 과거|Non ho ___ venire.|potuto|potere|posso|potendo|못 갔어.|I couldn't come.|원형이 essere 동사면 essere도 가능.|Modals take essere with essere verbs.
+B1|ne 부분|Quanti fratelli hai? ___ ho due.|Ne|Ci|Li|Lo|형제가 몇이야? 둘 있어.|How many brothers? I have two.|ne는 수량의 대상.|ne stands for the thing counted.
+B1|ne 부분|Hai parlato del viaggio? Sì, ___ ho parlato.|ne|ci|lo|la|여행 얘기했어? 응, 했어.|Did you talk about the trip? Yes, I did.|ne는 수량의 대상.|ne stands for the thing counted.
+B1|appena / già|Ho ___ finito di mangiare: un minuto fa.|appena|ancora mai|fra|tra|방금 끝냈어.|I've just finished.|근과거 사이에 appena, già, mai.|Adverbs sit between auxiliary and participle.
+B1|appena / già|Hai ___ visto un film italiano?|mai|niente|nessuno|più di|이탈리아 영화 본 적 있어?|Have you ever seen an Italian film?|근과거 사이에 appena, già, mai.|Adverbs sit between auxiliary and participle.
+B1|volerci / metterci|Quanto tempo ci ___ tu per venire?|metti|vuole|vogliono|vuoi|너는 오는 데 얼마나 걸려?|How long does it take you to come?|metterci는 사람이 주어.|metterci takes a person as subject.
+B1|che congiunzione|So che Marco ___ a Torino.|abita|abitare|abitato|abitando|마르코가 토리노에 사는 걸 알아.|I know Marco lives in Turin.|che + 직설법(사실).|che with the indicative for facts.
+B1|come se|Parla come se ___ tutto.|sapesse|sa|saprà|sapere|그는 다 아는 것처럼 말해.|He talks as if he knew everything.|come se + 접속법 반과거.|come se takes the imperfect subjunctive.
+B1|magari|Magari ___ vacanza!|fosse|è|sarà|essere|휴가라면 좋겠다!|If only it were a holiday!|magari + 접속법 = …면 좋겠다.|magari + subjunctive expresses a wish.
+B2|접속법 반과거|Credevo che lui ___ in ufficio.|fosse|sia|era stato da|essere|그가 사무실에 있는 줄 알았어.|I thought he was in the office.|주절이 과거면 종속절은 접속법 반과거.|Past main clause takes the imperfect subjunctive.
+B2|접속법 반과거|Volevo che tu ___ con me.|venissi|venga|vieni|verrai|네가 나랑 같이 가길 바랐어.|I wanted you to come with me.|주절이 과거면 종속절은 접속법 반과거.|Past main clause takes the imperfect subjunctive.
+B2|접속법 반과거|Speravo che non ___.|piovesse|piova|piove|pioverà|비가 안 오길 바랐어.|I hoped it wouldn't rain.|주절이 과거면 종속절은 접속법 반과거.|Past main clause takes the imperfect subjunctive.
+B2|접속법 반과거|Era necessario che tutti ___ il modulo.|compilassero|compilino|compilano|compileranno|모두 서류를 써야 했어.|Everyone had to fill in the form.|주절이 과거면 종속절은 접속법 반과거.|Past main clause takes the imperfect subjunctive.
+B2|접속법 대과거|Pensavo che tu ___ già partito.|fossi|avessi|sia|eri stato da|네가 이미 떠난 줄 알았어.|I thought you had already left.|이미 끝난 일은 avessi / fossi + 과거분사.|Earlier events take the pluperfect subjunctive.
+B2|접속법 대과거|Non sapevo che lei ___ quel lavoro.|avesse lasciato|abbia lasciato|ha lasciato da|lasciasse già|그녀가 그 일을 그만둔 줄 몰랐어.|I didn't know she had left that job.|이미 끝난 일은 avessi / fossi + 과거분사.|Earlier events take the pluperfect subjunctive.
+B2|과거 가정문|Se tu me l'avessi detto, ti ___ aiutato.|avrei|avessi|avrò|sarei|말했더라면 도왔을 텐데.|If you'd told me, I'd have helped.|se + 대과거 접속법 → 조건법 과거.|Third conditional.
+B2|과거 가정문|Se non ___ piovuto, saremmo andati al mare.|fosse|avrebbe|sarebbe|era|비가 안 왔다면 바다에 갔을 거야.|If it hadn't rained, we'd have gone to the sea.|se + 대과거 접속법 → 조건법 과거.|Third conditional.
+B2|혼합 가정|Se avessi studiato medicina, ora ___ medico.|sarei|fossi|ero|sia|의학을 공부했다면 지금 의사일 텐데.|If I'd studied medicine, I'd be a doctor now.|과거 조건 → 현재 결과.|Mixed conditional.
+B2|수동 venire / andare|Questo modulo ___ compilato entro venerdì.|va|viene da|ha|è stato di|이 서류는 금요일까지 작성해야 해.|This form must be filled in by Friday.|andare + 과거분사 = …되어야 한다.|andare + participle means must be done.
+B2|수동 venire / andare|La porta ___ chiusa ogni sera dal custode.|viene|va a|ha|sta|문은 매일 저녁 관리인이 닫아.|The door is closed every evening by the caretaker.|andare + 과거분사 = …되어야 한다.|andare + participle means must be done.
+B2|수동 시제|La strada ___ riaperta la settimana prossima.|sarà|è stata|era|fosse|도로는 다음 주에 다시 열릴 거야.|The road will reopen next week.|essere의 시제가 바뀌어요.|The tense of essere changes.
+B2|수동 시제|Credo che la lettera sia già ___.|stata spedita|stato spedito|spedendo|spedire|편지는 이미 보냈을 거야.|I think the letter has already been sent.|essere의 시제가 바뀌어요.|The tense of essere changes.
+B2|si passivante|In questo negozio si ___ solo prodotti locali.|vendono|vende|vendiamo|venduto|이 가게는 지역 상품만 팔아.|This shop sells only local products.|si + 동사는 명사에 일치.|The verb agrees with the noun.
+B2|si passivante|In Italia non si ___ molto la mancia.|usa|usano|usiamo|usati|이탈리아는 팁을 잘 안 써.|Tipping isn't much used in Italy.|si + 동사는 명사에 일치.|The verb agrees with the noun.
+B2|간접화법|Disse che ___ il giorno dopo.|sarebbe tornato|tornerà|torni|torna già|그는 다음 날 돌아오겠다고 했어.|He said he'd come back the next day.|dire che + 시제 일치.|Sequence of tenses.
+B2|간접화법|Mi chiese dove ___ la banca.|fosse|sarà|sia stato|essere|은행이 어디냐고 물었어.|He asked where the bank was.|dire che + 시제 일치.|Sequence of tenses.
+B2|간접화법|Il capo ci ha detto di ___ presto.|venire|veniamo|veniate|venuti|상사가 일찍 오라고 했어.|The boss told us to come early.|dire che + 시제 일치.|Sequence of tenses.
+B2|il quale|Ho parlato con il direttore, ___ mi ha rassicurato.|il quale|la quale|cui|chi|책임자와 얘기했고 그가 안심시켜 줬어.|I spoke to the director, who reassured me.|il quale = che / cui의 격식형.|Formal relative pronoun.
+B2|il quale|Le ragioni per ___ ho rifiutato sono molte.|le quali|i quali|la quale|chi|거절한 이유는 많아.|The reasons for which I refused are many.|il quale = che / cui의 격식형.|Formal relative pronoun.
+B2|il cui|È uno scrittore ___ libri sono famosi.|i cui|il cui|che i|dei quali i suoi|그는 책이 유명한 작가야.|He is a writer whose books are famous.|il cui = 소유의 관계사.|cui with article shows possession.
+B2|결합 대명사 ne|Di vino, ___ porto due bottiglie.|te ne|ti ne|ne ti|te lo|와인은 두 병 가져다줄게.|I'll bring you two bottles of wine.|me ne, te ne.|Combined pronouns with ne.
+B2|재귀 결합|Alle undici loro ___ sono andati.|se ne|si ne|ne si|ci ne|그들은 11시에 가 버렸어.|They left at eleven.|se ne andare: me ne vado.|andarsene.
+B2|farsela / cavarsela|In cucina me la ___ abbastanza bene.|cavo|faccio di|riesco a|metto|요리는 꽤 하는 편이야.|I manage quite well in the kitchen.|cavarsela = 그럭저럭 해내다.|cavarsela means to manage.
+B2|prima che / prima di|Prima di ___, spegni la luce.|uscire|esci|uscendo|che esci|나가기 전에 불 꺼.|Before leaving, turn off the light.|주어가 같으면 prima di + 원형.|Same subject: prima di + infinitive.
+B2|prima che / prima di|Vorrei salutarti prima che tu ___.|parta|parti già|partirai|partire|떠나기 전에 인사하고 싶어.|I'd like to say goodbye before you leave.|주어가 같으면 prima di + 원형.|Same subject: prima di + infinitive.
+B2|dopo + 원형 과거|Dopo ___ mangiato, siamo usciti.|aver|avere di|essendo|che|먹고 나서 나갔어.|After eating, we went out.|dopo aver / essere + 과거분사.|dopo takes the past infinitive.
+B2|dopo + 원형 과거|Dopo ___ arrivata, ha chiamato.|essere|aver|avendo|che|도착한 뒤 그녀는 전화했어.|After arriving, she called.|dopo aver / essere + 과거분사.|dopo takes the past infinitive.
+B2|pur / anche se|Anche se ___ stanco, vengo.|sono|sia|fossi stato|essere|피곤해도 갈게.|Even if I'm tired, I'll come.|pur + 제룬디오, anche se + 직설법.|pur + gerund; anche se + indicative.
+B2|pur / anche se|Pur ___ straniero, parla benissimo.|essendo|essere|stato|sia|외국인인데도 말을 아주 잘해.|Although a foreigner, he speaks very well.|pur + 제룬디오, anche se + 직설법.|pur + gerund; anche se + indicative.
+B2|a meno che|Andiamo a piedi, a meno che non ___.|piova|piove|pioverà|piovere|비만 안 오면 걸어가자.|Let's walk, unless it rains.|a meno che (non) + 접속법.|a meno che takes the subjunctive.
+B2|purché|Puoi uscire, purché ___ presto.|torni|torni tu di|tornerai|tornare|일찍 돌아오기만 하면 나가도 돼.|You may go out as long as you come back early.|purché = …하기만 하면.|purché means provided that.
+B2|chiunque / qualunque|Chiunque ___ può partecipare.|voglia|vuole di|vorrà a|volere|원하는 누구든 참여할 수 있어.|Anyone who wishes may take part.|접속법을 써요.|These take the subjunctive.
+B2|chiunque / qualunque|Qualunque cosa ___, ti sostengo.|succeda|succede di|succedere|successo|무슨 일이 있어도 널 응원해.|Whatever happens, I support you.|접속법을 써요.|These take the subjunctive.
+B2|il più … che|È il film più bello che ___ mai visto.|abbia|ho avuto da|avrò|avendo|내가 본 영화 중 최고야.|It's the best film I've ever seen.|최상급 + che + 접속법.|Superlative + che + subjunctive.
+B2|avere bisogno|Ho bisogno ___ una mano.|di|a|da|per|도움이 필요해.|I need a hand.|avere bisogno di.|avere bisogno di.
+B2|da + 원형|Ho molto ___ fare.|da|di|a|per|할 일이 많아.|I have a lot to do.|qualcosa da fare.|something to do.
+B2|fare + infinito|Ho fatto ___ la macchina dal meccanico.|riparare|riparata|riparando|riparo|정비사에게 차를 고치게 했어.|I had the mechanic repair the car.|남에게 시키기: fare + 원형 + a.|Causative fare.
+B2|lasciare + infinito|I genitori non lo lasciano ___ da solo.|uscire|esce|uscito|uscendo|부모는 그를 혼자 나가게 하지 않아.|His parents don't let him go out alone.|…하게 놔두다.|let someone do.
+B2|avverbi: mica|Non è ___ facile!|mica|niente|nessuno|alcuno|전혀 쉽지 않아!|It's not easy at all!|mica = 전혀 … 아니.|mica stresses negation (spoken).
+B2|magari|___ vengo domani, non sono sicuro.|Magari|Sebbene|Affinché|Purché|아마 내일 갈지도, 확실치 않아.|Maybe I'll come tomorrow, not sure.|magari = 아마; 감탄은 접속법.|magari.
+B2|anzi|Non è brutto, ___ è molto carino.|anzi|invece di|però di|sebbene|못생기기는커녕 아주 귀여워.|He's not ugly; in fact he's very cute.|anzi = 오히려.|anzi = rather, in fact.
+B2|perciò / siccome|___ era tardi, abbiamo preso un taxi.|Siccome|Quindi|Perciò|Però|늦어서 택시를 탔어.|As it was late, we took a taxi.|siccome은 문장 앞에서 이유.|siccome introduces a reason.
+B2|insomma|___, vieni o non vieni?|Insomma|Sebbene|Affinché|Qualora|그래서, 올 거야 말 거야?|So, are you coming or not?|allora, insomma 담화표지.|Discourse markers.
+B2|qualora|Qualora ___ problemi, chiamateci.|aveste|avete da|avrete|avere|문제가 있으면 전화 주세요.|Should you have problems, call us.|qualora = 만일(격식) + 접속법.|qualora = should, formal.
+B2|trapassato con dopo che|Dopo che ___ finito, se ne andò.|ebbe|abbia|avrà|avendo|끝낸 뒤 그는 가 버렸어.|After he had finished, he left.|dopo che + 시제 일치.|dopo che + pluperfect.
+B2|과거분사 일치|Le rose? Le ho ___ ieri.|comprate|comprato|comprata|comprati|장미는 어제 샀어.|The roses? I bought them yesterday.|직접목적 대명사와 과거분사 일치.|Participle agrees with a preceding object pronoun.
+B2|과거분사 일치|La torta? L'ho ___ io.|fatta|fatto|fatti|fatte|케이크? 내가 만들었어.|The cake? I made it.|직접목적 대명사와 과거분사 일치.|Participle agrees with a preceding object pronoun.
+B2|nonostante che|Nonostante ___ tardi, lavora ancora.|sia|è già di|sarà|essere|늦었는데도 아직 일해.|Although it's late, he's still working.|nonostante (che) + 접속법.|nonostante che takes the subjunctive.
+B2|essere in grado di|Non sono in grado ___ rispondere.|di|a|da|per|대답할 수 없어.|I'm not able to answer.|essere in grado di = 할 수 있다.|essere in grado di = be able to.
+C1|per quanto|Per quanto ___, non ci riesco.|provi|provo di|proverò di|provare|아무리 해도 안 돼.|However hard I try, I can't.|per quanto + 접속법.|per quanto takes the subjunctive.
+C1|보도 조건법|Secondo la stampa, il ministro ___ dimissioni.|avrebbe dato le|abbia dato le|dando le|desse le|언론에 따르면 장관이 사임했다고 해.|According to the press, the minister has reportedly resigned.|확인 안 된 정보는 조건법.|Conditional for unconfirmed reports.
+C1|una volta|Una volta ___ la scuola, partirò.|finita|finito|finiti|finire|학교가 끝나면 떠날 거야.|Once school is over, I'll leave.|una volta + 과거분사.|una volta + participle.
+C1|absolute participle|___ i compiti, uscì a giocare.|Finiti|Finito|Finita|Finendo di|숙제를 끝내고 놀러 나갔어.|Homework done, he went out to play.|과거분사 절대 구문.|Absolute participle.
+C1|gerundio composto|___ studiato molto, superò l'esame.|Avendo|Essendo|Aver|Avuto|공부를 많이 해서 합격했어.|Having studied hard, he passed.|avendo / essendo + 과거분사.|Compound gerund.
+C1|non è che|Non è che io ___ contrario, ma...|sia|sono di|sarò|essere|내가 반대하는 건 아니지만….|It's not that I'm against it, but...|non è che + 접속법.|non è che takes the subjunctive.
+C1|il fatto che|Il fatto che lui ___ tardi mi preoccupa.|sia|essere|stato|essendo|그가 늦는 게 걱정돼.|The fact that he's late worries me.|il fatto che + 접속법.|il fatto che takes the subjunctive.
+C1|come se|Parlava come se ___ tutto.|avesse visto|abbia visto|ha visto|vedrebbe|다 본 것처럼 말했어.|He spoke as if he'd seen it all.|come se + 접속법 대과거.|come se + pluperfect subjunctive.
+C1|senza che|È uscito senza che nessuno se ne ___.|accorgesse|accorge|accorgerà|accorgendo|아무도 모르게 나갔어.|He left without anyone noticing.|senza che + 접속법.|senza che takes the subjunctive.
+C1|prima che 과거|Se n'è andato prima che io ___ parlare.|potessi|posso|potrò|potrei|내가 말하기 전에 가 버렸어.|He left before I could speak.|prima che + 접속법 반과거.|prima che + imperfect subjunctive.
+C1|affinché 과거|Parlò piano affinché tutti ___.|capissero|capiscono|capiranno|capirebbero|모두 알아듣게 천천히 말했어.|He spoke slowly so all would understand.|affinché + 접속법 반과거.|affinché in the past.
+C1|magari 과거|Magari ___ ascoltato!|avessi|avrei|ho|avrò|들었더라면!|If only I had listened!|magari + 접속법 대과거 = …였더라면.|magari + pluperfect subjunctive.
+C1|dubitare|Dubito che ___ capito.|abbiano|hanno di|avranno di|avere|그들이 이해했을지 의문이야.|I doubt they understood.|dubitare che + 접속법 과거.|dubitare che + past subjunctive.
+C1|관계절 접속법|Cerco qualcuno che ___ parlare coreano.|sappia|sa di|saprà di|sapere|한국어 할 줄 아는 사람을 찾아.|I'm looking for someone who speaks Korean.|불확실한 선행사는 접속법.|Indefinite antecedent takes the subjunctive.
+C1|l'unico che|È l'unico che mi ___ capire.|sappia|sapere|sapendo|saputo|나를 이해할 줄 아는 유일한 사람이야.|He's the only one who understands me.|l'unico che + 접속법.|l'unico che takes the subjunctive.
+C1|il che|Non ha risposto, ___ mi preoccupa.|il che|che il|la quale|cui|답이 없어서 걱정돼.|He didn't reply, which worries me.|il che = 앞 문장 전체.|il che refers back to a clause.
+C1|il quale 전치사|Il collega ___ ho scritto è in ferie.|al quale|che|il quale|di cui|내가 메일 보낸 동료는 휴가 중이야.|The colleague I wrote to is on leave.|a cui = al quale.|a cui / al quale.
+C1|di cui|Il film ___ parlavi è uscito.|di cui|che|a cui|il quale|네가 말하던 영화가 개봉했어.|The film you mentioned is out.|di cui = …에 대해/의.|di cui.
+C1|cui 소유|Una scrittrice ___ opera è nota.|la cui|il cui|i cui|che la|작품이 알려진 작가야.|A writer whose work is known.|la cui = whose.|la cui.
+C1|nominalizzazione|L'___ scelto presto è stato utile.|aver|avendo|avuto|avesse|일찍 고른 게 도움이 됐어.|Having chosen early helped.|l'aver + 과거분사.|Nominal infinitive.
+C1|fare passivo|Mi sono fatto ___ i capelli.|tagliare|tagliato|tagliando|taglio|머리를 잘랐어(맡겨서).|I had my hair cut.|farsi + 원형.|farsi + infinitive.
+C1|lasciarsi|Non lasciarti ___ dalla paura.|bloccare|bloccato|bloccando|blocca|두려움에 막히지 마.|Don't let fear stop you.|lasciarsi + 원형.|lasciarsi + infinitive.
+C1|essere da|È una cosa ___ non fare.|da|a|di|per|하지 말아야 할 일이야.|That's something not to do.|da + 원형 = …해야 할.|da + infinitive.
+C1|andare + pp|La domanda ___ presentata online.|va|viene a|è di|sta da|신청은 온라인으로 해야 해.|The application must be submitted online.|andare + 과거분사 = must be.|andare + participle.
+C1|rimanere pp|Sono rimasto ___.|sorpreso|sorprendere|sorprendendo|sorpresa di|놀랐어.|I was surprised.|rimanere + 과거분사.|rimanere + participle.
+C1|volerci passato|Ci sono ___ tre ore.|volute|voluto|volete|vogliono|3시간이 걸렸어.|It took three hours.|volerci의 과거.|volerci in past.
+C1|metterci passato|Ci ho ___ un'ora.|messo|messa|metto|mettuto|1시간 걸렸어.|It took me an hour.|metterci의 과거.|metterci in past.
+C1|andarsene|Me ___ sono andato presto.|ne|la|ci|lo|일찍 갔어.|I left early.|me ne sono andato.|andarsene in past.
+C1|farcela|Ce ___ fatta!|l'ho|lo ho di|ne ho|mi ho|해냈어!|I made it!|ce l'ho fatta.|farcela.
+C1|prendersela|Non te la ___!|prendere|prendi di|preso|prendo|삐치지 마!|Don't take it personally!|prendersela = 삐치다.|prendersela.
+C1|smetterla|___ di urlare!|Smettila|Smettilo|Smettiti|Smetti la|소리 지르지 마!|Stop shouting!|smetterla = 그만하다.|smetterla.
+C1|tempo 접속|Non appena ___, ti chiamerò.|sarò arrivato|arrivassi|sia arrivato|arrivando|도착하자마자 전화할게.|As soon as I arrive, I'll call.|non appena + 전미래.|non appena.
+C1|quand'anche|Se anche ___ ragione, non cambierei idea.|avesse|ha di|avrà di|avere|그가 옳다 해도 생각 안 바꿔.|Even if he were right, I wouldn't change my mind.|se anche + 접속법 반과거.|se anche.
+C1|essere sul punto|Ero sul punto ___ uscire.|di|a|da|per|막 나가려던 참이었어.|I was about to go out.|essere sul punto di.|essere sul punto di.
+C1|stare per 과거|Stavo per ___, ma hai chiamato.|dormire|dormito|dormendo|dormo|자려던 참에 네가 전화했어.|I was about to sleep when you called.|stavo per + 원형.|stavo per.
+C1|continuare a|Continua ___ piovere.|a|di|da|per|비가 계속 와.|It keeps raining.|continuare a.|continuare a.
+C1|finire per|Ha finito ___ accettare.|per|a|da|in|결국 받아들였어.|He ended up accepting.|finire per = 결국 …하다.|finire per.
+C1|tardare a|Non tarderà ___ arrivare.|ad|di|da|per|곧 도착할 거야.|It won't be long arriving.|non tardare a.|tardare a.
+C1|evitare|Evita ___ fumare in casa.|di|a|da|per|집에서 담배 피우지 마.|Avoid smoking at home.|evitare di.|evitare di.
+C1|rinunciare|Ho rinunciato ___ partire.|a|di|da|su|떠나는 걸 포기했어.|I gave up leaving.|rinunciare a.|rinunciare a.
+C1|contare su|Conto ___ te.|su di|a|di|da|너만 믿어.|I'm counting on you.|contare su.|contare su.
+C1|appassionarsi|Si è appassionato ___ teatro.|al|del|dal|nel|연극에 빠졌어.|He got keen on theatre.|appassionarsi a.|appassionarsi a.
+C1|secondo me|___ me, hai ragione.|Secondo|Per di|In|A secondo|내 생각엔 네가 맞아.|In my view you're right.|secondo + 대명사.|secondo + pronoun.
+C1|entro / fino a|Devi consegnare ___ venerdì.|entro|fino a|tra|in fino|금요일까지 제출해.|Hand it in by Friday.|entro = 마감, fino a = 지속.|entro vs fino a.
+C1|entro / fino a|Resto qui ___ venerdì.|fino a|entro|fra di|da fino|금요일까지 여기 있어.|I'm staying until Friday.|entro = 마감, fino a = 지속.|entro vs fino a.
+C1|nonostante + nome|___ la pioggia, è venuto.|Nonostante|Sebbene|Benché|Affinché|비에도 불구하고 왔어.|Despite the rain he came.|nonostante + 명사.|nonostante + noun.
+C1|a causa / grazie|___ al tuo aiuto, ho finito.|Grazie|A causa|Per colpa|Malgrado|네 도움 덕에 끝냈어.|Thanks to your help I finished.|grazie a = 덕분에.|grazie a vs a causa di.
+C1|tanto che|Era ___ stanco che si addormentò.|così|molto di|troppo da|più|너무 피곤해서 잠들었어.|He was so tired he fell asleep.|tanto … che = 너무 …해서.|so … that.
+C1|troppo per|È troppo tardi ___ uscire.|per|a|di|che|나가기엔 너무 늦었어.|It's too late to go out.|troppo … per.|too … to.
+C1|ne ~ di|Della riforma? Non ___ so nulla.|ne|ci|lo|la|개혁? 아무것도 몰라.|The reform? I know nothing about it.|ne = di + 내용.|ne replaces di phrases.
+C2|si 비인칭 접속법|Che lo si ___ o no, è così.|voglia|vuole di|vorrà|volendo|원하든 말든 그래.|Like it or not, it's so.|si + 접속법.|Impersonal si with subjunctive.
+C2|tanto vale|Tanto vale ___ subito.|partire|partito|partendo|parta|차라리 바로 떠나는 게 낫지.|You might as well leave now.|tanto vale + 원형.|tanto vale + infinitive.
+C2|ne va di|Ne ___ della nostra credibilità.|va|è di|ha|viene di|우리 신뢰가 걸려 있어.|Our credibility is at stake.|ne va di = 걸려 있다.|ne va di.
+C2|ben venga|Ben ___ le critiche, se costruttive.|vengano|vengono di|venire|venuto|건설적이면 비판은 환영.|Constructive criticism is welcome.|ben venga(접속법).|ben venga.
+C2|fermo restando|Fermo restando che ___ ragione, discutiamo.|hai|avessi|avere|avuto|네 말이 옳은 건 두고 논의하자.|Granting you're right, let's discuss.|fermo restando che + 직설법.|fermo restando che.
+C2|qualora|Qualora ___ necessario, interverremo.|fosse|sarebbe|sarà stato|essendo|필요하면 개입하겠습니다.|Should it be necessary, we'll intervene.|qualora + 접속법 반과거.|qualora + imperfect subjunctive.
+C2|a prescindere|A prescindere ___ risultato, sono contento.|dal|al|nel|sul|결과와 상관없이 만족해.|Regardless of the result, I'm happy.|a prescindere da.|a prescindere da.
+C2|lungi da|Lungi dal ___, peggiorò la situazione.|migliorare|migliorato|migliorando|migliori|개선하기는커녕 악화시켰어.|Far from improving it, he made it worse.|lungi da + 원형.|lungi da + infinitive.
+C2|pur di|Farebbe di tutto pur di ___.|vincere|vinto|vincendo|vinca|이기려고라면 뭐든 할 거야.|He'd do anything just to win.|pur di + 원형 = …하려고라면.|pur di + infinitive.
+C2|per quanto se ne dica|Per quanto se ne ___, non è vero.|dica|dice di|dirà di|dicendo|뭐라 하든 사실이 아니야.|Whatever people say, it's untrue.|접속법.|subjunctive.
+C2|quand'anche|Quand'anche ___ vero, non cambierebbe nulla.|fosse|è di|sarà|essere|설령 사실이라도 달라질 건 없어.|Even if true, nothing would change.|quand'anche + 접속법.|quand'anche.
+C2|come vi pare|Chiamatelo come vi ___.|pare|parete|parrete di|parso|마음대로 부르세요.|Call it what you like.|격식 표현.|formal.
+C2|sembrare + pp|Sembra che il problema ___ risolto.|sia stato|è stato di|essere|stando|문제는 해결된 것 같아.|It seems the problem has been solved.|sembrare + 접속법.|sembra che + subjunctive.
+C2|non fa che|Non fa che ___.|lamentarsi|si lamenta|lamentandosi|lamentato|불평만 해.|All he does is complain.|non fa che + 원형.|non fa che + infinitive.
+C2|a forza di|A forza di ___, mi sono convinto.|sentirlo|sentito|sentendo|sento|자꾸 들으니 납득됐어.|Hearing it so often, I was convinced.|a forza di + 원형.|a forza di.
+C2|ammesso che|Ammesso che ___, chi paga?|accetti|accetta di|accetterà|accettare|수락한다 치면 누가 내?|Assuming he agrees, who pays?|ammesso che + 접속법.|ammesso che.
+C2|salvo che|Vengo, salvo che ___ impegni.|abbia|ho|avrò di|avere|일정이 없으면 갈게.|I'll come unless I have commitments.|salvo che + 접속법.|salvo che.
+C2|basta che|Basta che tu ___ puntuale.|sia|sei|sarai|essere|시간만 지키면 돼.|Just be on time.|basta che + 접속법.|basta che.
+C2|non che|Non che mi ___, ma è strano.|dispiaccia|dispiace di|dispiacerà|dispiacere|싫다는 건 아닌데 이상해.|Not that I mind, but it's odd.|non che + 접속법.|non che + subjunctive.
+C2|per … che|Per bravo che ___, non basta.|sia|è|sarà|essere|아무리 잘해도 부족해.|However good he is, it's not enough.|per + 형용사 + che + 접속법.|per … che.
+C2|a meno di|A meno di ___ il treno, arriviamo in tempo.|perdere|perso|perdendo|perda|기차만 안 놓치면 제시간이야.|Unless we miss the train, we'll be on time.|a meno di + 원형.|a meno di.
+C2|pena|Consegnare entro oggi, ___ l'esclusione.|pena|pur|mentre|sebbene|오늘까지 안 내면 제외.|Submit today or be excluded.|pena + 명사 = 안 그러면.|pena = or else.
+C2|dovere supposizione|___ essere uscito: la luce è spenta.|Deve|Devi di|Dovuto|Dovendo|나갔나 봐, 불이 꺼져 있어.|He must have gone out.|dovere = 추측.|dovere for guesses.
+C2|futuro di dubbio|Che ore ___?|saranno|sarebbero stati|fossero|siano state|몇 시쯤 됐을까?|What time could it be?|미래형 = 추측.|future expresses conjecture.
+C2|condizionale di cortesia|Direi che ___ il caso di fermarsi.|sarebbe|sia stato di|fosse|essendo|멈추는 게 맞을 것 같아.|I'd say it's time to stop.|조건법으로 의견을 부드럽게 말해요.|The conditional softens an opinion.
+C2|stile nominale|Come ___ detto, rinviamo.|già|ancora|mai|mica|앞서 말한 대로 미룹니다.|As already said, we postpone.|come + 과거분사.|come + participle.
+C2|sia … sia|Sia tu ___ lui siete invitati.|sia|né|ma|o sia di|너도 그도 초대받았어.|Both you and he are invited.|sia … sia = …든 …든.|sia … sia.
+C2|né … né|Non ha né soldi ___ tempo.|né|o|e|ma|돈도 시간도 없어.|He has neither money nor time.|부정 일치.|né … né.
+C2|piuttosto che|Piuttosto che ___, resto a casa.|uscire|esco|uscendo|uscito|나가느니 집에 있을래.|I'd rather stay in than go out.|piuttosto che + 원형.|piuttosto che.
+C2|al punto che|Era felice, al punto che ___.|pianse|piangesse di|pianga|piangere|너무 기뻐 울었어.|So happy he cried.|al punto che + 직설법.|al punto che.
+C2|non appena|Non appena ___ i soldi, te li rendo.|avrò|avessi avuto|abbia avuto di|avendo|돈 생기는 대로 갚을게.|I'll repay as soon as I have the money.|접속법·직설법.|non appena.
+C2|il cui + prep|La legge, ___ applicazione si discute, è nuova.|sulla cui|che sulla|dove cui|quale cui|적용을 두고 논의하는 법은 새 법이야.|The law whose application is debated is new.|sulla cui.|preposition + cui.
+C2|trarre|Non ___ conclusioni affrettate.|trarre|traendo di|tratto|trae di|성급히 결론 내지 마.|Don't jump to conclusions.|trarre → traggo.|trarre.
+C2|porre|La domanda è stata ___ male.|posta|porta|porsa|ponuta|질문이 잘못 제기됐어.|The question was put badly.|porre → posto.|porre participle.
+C2|condurre|L'indagine è stata ___ bene.|condotta|conducuta|condurita|condusa|조사는 잘 진행됐어.|The inquiry was well conducted.|condotto.|condurre participle.
+C2|rimanere passato remoto|Rimase ___ dalle sue parole.|colpito|colpire|colpendo|colpisce|그의 말에 충격을 받았어.|He was struck by her words.|rimasi.|passato remoto.
+C2|passato remoto essere|Dante ___ un grande poeta.|fu|fosse|sia|sarebbe|단테는 위대한 시인이었어.|Dante was a great poet.|fui, fu.|passato remoto of essere.
+C2|passato remoto avere|Galileo ___ problemi con la Chiesa.|ebbe|abbia|avesse|avendo|갈릴레이는 교회와 갈등이 있었어.|Galileo had trouble with the Church.|ebbe.|passato remoto of avere.
+C2|passato remoto fare|Colombo ___ quattro viaggi.|fece|fesse|facesse|faccia|콜럼버스는 네 번 항해했어.|Columbus made four voyages.|fece.|fece.
+C2|passato remoto vedere|Lo ___ e non lo dimenticò.|vide|vedde di|veda|vedendo|그를 보았고 잊지 않았어.|He saw him and never forgot.|vide.|vide.
+C2|passato remoto nascere|Verdi ___ nel 1813.|nacque|nascette di|nasca|nascendo|베르디는 1813년에 태어났어.|Verdi was born in 1813.|nacque.|nacque.
+C2|passato remoto scrivere|Manzoni ___ I promessi sposi.|scrisse|scriveva di|scriva|scrivendo|만초니는 『약혼자들』을 썼어.|Manzoni wrote The Betrothed.|scrisse.|scrisse.
+C2|trapassato remoto|Appena ___ finito, se ne andò.|ebbe|abbia|avrà|avendo|끝내자마자 갔어.|No sooner had he finished than he left.|appena ebbe + pp.|trapassato remoto.
+C2|ci attualizzante|Le chiavi? Ce le ___ io.|ho|sono|abbia|avendo|열쇠? 내가 있어.|The keys? I've got them.|averci 구어.|ci with avere (spoken).
+C2|ne pleonastico|Di libri, ne ___ tanti.|ho|sono|abbia|avendo|책은 많아.|Books, I have plenty.|dislocazione.|dislocation.
+C2|dislocazione|Il pane, ___ compro io.|lo|la|li|ne|빵은 내가 살게.|The bread, I'll buy it.|직접목적 앞이동.|left dislocation.
+C2|frase scissa|È Marco ___ ha chiamato.|che|chi|cui|quale|전화한 건 마르코야.|It's Marco who called.|è … che.|cleft sentence.
+C2|il quale plurale|Gli studenti, molti dei ___ lavorano, studiano la sera.|quali|cui|che|chi|학생 중 다수는 일해서 밤에 공부해.|Students, many of whom work, study at night.|i quali.|i quali.
+C2|avverbio di frase|___, pioverà domani.|Presumibilmente|Presumibile|Presunto|Presumere|아마 내일 비가 올 거야.|Presumably it will rain tomorrow.|presumibilmente.|sentence adverbs.
+C2|registro formale|La prego di ___ quanto prima.|rispondere|risponde|risposto|rispondendo|조속히 회신 부탁드립니다.|Please reply as soon as possible.|La prego di.|formal request.

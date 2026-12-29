@@ -1,0 +1,2893 @@
+# word|article|ko|en   sections: #W words, #P phrases, #S sentences, then level
+#W A1
+acqua|l'|물|water
+pane|il|빵|bread
+casa|la|집|house; home
+amico|l'|친구|friend
+scuola|la|학교|school
+libro|il|책|book
+gatto|il|고양이|cat
+cane|il|개|dog
+latte|il|우유|milk
+caffè|il|커피|coffee
+mela|la|사과|apple
+sole|il|해, 태양|sun
+mare|il|바다|sea
+fiore|il|꽃|flower
+mano|la|손|hand
+occhio|l'|눈|eye
+mamma|la|엄마|mom
+papà|il|아빠|dad
+nome|il|이름|name
+giorno|il|날, 하루|day
+notte|la|밤|night
+oggi||오늘|today
+domani||내일|tomorrow
+sì||네|yes
+grazie||고마워요|thank you
+ciao||안녕|hi; bye
+uno||하나|one
+due||둘|two
+tre||셋|three
+rosso||빨간|red
+uomo|l'|남자|man
+donna|la|여자|woman
+ragazzo|il|소년, 청년|boy; young man
+ragazza|la|소녀, 젊은 여자|girl; young woman
+signore|il|(남성 존칭) 선생님, 신사|sir; gentleman
+signora|la|(여성 존칭) 부인, 여사|madam; lady
+persona|la|사람|person
+gente|la|사람들|people
+padre|il|아버지|father
+madre|la|어머니|mother
+genitori|i|부모님|parents
+marito|il|남편|husband
+moglie|la|아내|wife
+figlia|la|딸|daughter
+zio|lo|삼촌|uncle
+zia|la|이모, 고모|aunt
+cugino|il|사촌|cousin
+testa|la|머리|head
+faccia|la|얼굴|face
+capello|il|머리카락|hair
+bocca|la|입|mouth
+naso|il|코|nose
+orecchio|l'|귀|ear
+dente|il|이, 치아|tooth
+piede|il|발|foot
+gamba|la|다리|leg
+braccio|il|팔|arm
+pancia|la|배|tummy, belly
+frutta|la|과일|fruit
+verdura|la|채소|vegetables
+arancia|l'|오렌지|orange
+banana|la|바나나|banana
+limone|il|레몬|lemon
+fragola|la|딸기|strawberry
+uva|l'|포도|grapes
+patata|la|감자|potato
+cipolla|la|양파|onion
+insalata|l'|샐러드, 양상추|salad; lettuce
+riso|il|쌀, 밥|rice
+pasta|la|파스타|pasta
+pizza|la|피자|pizza
+sale|il|소금|salt
+olio|l'|기름, 올리브유|oil
+burro|il|버터|butter
+miele|il|꿀|honey
+biscotto|il|쿠키|biscuit, cookie
+cioccolato|il|초콜릿|chocolate
+torta|la|케이크, 파이|cake
+panino|il|샌드위치, 작은 빵|sandwich; roll
+prosciutto|il|햄, 프로슈토|ham
+vino|il|포도주, 와인|wine
+birra|la|맥주|beer
+succo|il|주스|juice
+tè|il|차|tea
+tazza|la|컵, 찻잔|cup
+pentola|la|냄비|pot
+frigorifero|il|냉장고|fridge
+forno|il|오븐|oven
+stanza|la|방|room
+soggiorno|il|거실|living room
+corridoio|il|복도|corridor
+scala|la|계단, 사다리|stairs; ladder
+tetto|il|지붕|roof
+muro|il|벽|wall
+divano|il|소파|sofa
+armadio|l'|옷장|wardrobe
+specchio|lo|거울|mirror
+lampada|la|램프, 전등|lamp
+luce|la|빛, 전등|light
+telefono|il|전화|phone
+computer|il|컴퓨터|computer
+televisione|la|텔레비전|television
+orologio|l'|시계|watch, clock
+penna|la|펜|pen
+matita|la|연필|pencil
+quaderno|il|공책|notebook
+foglio|il|종이 한 장|sheet of paper
+zaino|lo|배낭|backpack
+classe|la|학급, 교실|class
+lezione|la|수업|lesson
+compito|il|숙제|homework
+studente|lo|학생|student
+maestro|il|(초등) 선생님|teacher (primary)
+professore|il|교수, 선생님|professor, teacher
+parola|la|단어|word
+frase|la|문장|sentence
+lingua|la|언어, 혀|language; tongue
+numero|il|숫자, 번호|number
+quattro||넷|four
+cinque||다섯|five
+sei||여섯|six
+sette||일곱|seven
+otto||여덟|eight
+nove||아홉|nine
+dieci||열|ten
+primo||첫 번째|first
+lunedì|il|월요일|Monday
+martedì|il|화요일|Tuesday
+mercoledì|il|수요일|Wednesday
+giovedì|il|목요일|Thursday
+venerdì|il|금요일|Friday
+sabato|il|토요일|Saturday
+domenica|la|일요일|Sunday
+gennaio|il|1월|January
+marzo|il|3월|March
+maggio|il|5월|May
+agosto|l'|8월|August
+dicembre|il|12월|December
+ora|l'|시간, 시|hour; time
+minuto|il|분|minute
+adesso||지금|now
+ieri||어제|yesterday
+presto||일찍, 곧|early; soon
+tardi||늦게|late
+mezzogiorno|il|정오|noon
+fine settimana|il|주말|weekend
+bianco||흰|white
+nero||검은|black
+blu||파란|blue
+verde||초록|green
+giallo||노란|yellow
+grigio||회색|grey
+colore|il|색|colour
+nuovo||새|new
+vecchio||오래된, 늙은|old
+giovane||젊은|young
+buono||좋은, 맛있는|good
+cattivo||나쁜|bad
+caldo||뜨거운, 더운|hot
+freddo||차가운, 추운|cold
+alto||키 큰, 높은|tall; high
+basso||낮은, 키 작은|low; short
+lungo||긴|long
+corto||짧은|short
+pieno||가득 찬|full
+vuoto||빈|empty
+molto||많이, 아주|very; a lot
+poco||조금, 적게|little, few
+troppo||너무|too much
+bagaglio|il|짐, 수하물|luggage
+macchina|la|자동차, 기계|car; machine
+autobus|l'|버스|bus
+bicicletta|la|자전거|bicycle
+aereo|l'|비행기|plane
+metro|la|지하철|metro
+fermata|la|정류장|stop
+via|la|길, 거리|street
+indirizzo|l'|주소|address
+posta|la|우체국, 우편|post; post office
+chiesa|la|교회, 성당|church
+cinema|il|영화관, 영화|cinema
+parco|il|공원|park
+museo|il|박물관|museum
+mercato|il|시장|market
+supermercato|il|슈퍼마켓|supermarket
+bar|il|카페 겸 바|bar, café
+centro|il|중심, 시내|centre
+paese|il|나라, 마을|country; village
+mondo|il|세계|world
+natura|la|자연|nature
+albero|l'|나무|tree
+erba|l'|풀|grass
+cielo|il|하늘|sky
+stella|la|별|star
+luna|la|달|moon
+vento|il|바람|wind
+nuvola|la|구름|cloud
+fiume|il|강|river
+lago|il|호수|lake
+isola|l'|섬|island
+animale|l'|동물|animal
+uccello|l'|새|bird
+cavallo|il|말|horse
+mucca|la|젖소|cow
+maiale|il|돼지|pig; pork
+pollo|il|닭, 닭고기|chicken
+vestito|il|옷, 원피스|dress; suit
+maglietta|la|티셔츠|T-shirt
+pantaloni|i|바지|trousers
+camicia|la|셔츠|shirt
+cappotto|il|코트|coat
+giacca|la|재킷|jacket
+cappello|il|모자|hat
+calzino|il|양말|sock
+guanto|il|장갑|glove
+sciarpa|la|목도리|scarf
+occhiali|gli|안경|glasses
+tasca|la|주머니|pocket
+portafoglio|il|지갑|wallet
+carta|la|종이, 카드|paper; card
+prezzo|il|가격|price
+conto|il|계산서|bill
+euro|l'|유로|euro
+saluto|il|인사|greeting
+favore|il|부탁, 호의|favour
+scusa|la|사과, 미안|apology; sorry
+prego||천만에요, 어서|you're welcome; go ahead
+buongiorno||안녕하세요(아침·낮)|good morning
+buonasera||안녕하세요(저녁)|good evening
+arrivederci||안녕히 계세요/가세요|goodbye
+spazzolino|lo|칫솔|toothbrush
+sapone|il|비누|soap
+asciugamano|l'|수건|towel
+doccia|la|샤워|shower
+piano|il|층, 계획, 피아노|floor; plan; piano
+gioco|il|놀이, 게임|game
+palla|la|공|ball
+musica|la|음악|music
+canzone|la|노래|song
+film|il|영화|film
+foto|la|사진|photo
+festa|la|파티, 축제|party; holiday
+regalo|il|선물|present
+compleanno|il|생일|birthday
+età|l'|나이|age
+nazione|la|나라, 국가|nation
+italiano||이탈리아어, 이탈리아의|Italian
+coreano||한국어, 한국의|Korean
+spesa|la|장보기, 지출|shopping; expense
+vacanza|la|휴가, 방학|holiday
+#W A2
+famiglia|la|가족|family
+fratello|il|형제|brother
+sorella|la|자매|sister
+bambino|il|아이|child
+città|la|도시|city
+strada|la|길|street; road
+treno|il|기차|train
+chiave|la|열쇠|key
+finestra|la|창문|window
+porta|la|문|door
+tavolo|il|탁자|table
+sedia|la|의자|chair
+letto|il|침대|bed
+scarpa|la|신발|shoe
+borsa|la|가방|bag
+formaggio|il|치즈|cheese
+pesce|il|생선|fish
+carne|la|고기|meat
+uovo|l'|달걀|egg
+zucchero|lo|설탕|sugar
+pomodoro|il|토마토|tomato
+gelato|il|아이스크림|ice cream
+cucina|la|부엌; 요리|kitchen; cooking
+bagno|il|욕실, 화장실|bathroom
+lavoro|il|일|work; job
+soldi|i|돈|money
+tempo|il|시간; 날씨|time; weather
+grande||큰|big
+piccolo||작은|small
+bello||예쁜, 멋진|beautiful
+nonno|il|할아버지|grandfather
+nonna|la|할머니|grandmother
+figlio|il|아들|son
+piazza|la|광장|square
+piatto|il|접시; 요리|plate; dish
+forchetta|la|포크|fork
+coltello|il|칼|knife
+cucchiaio|il|숟가락|spoon
+camera|la|방, 침실|room; bedroom
+ombrello|l'|우산|umbrella
+appartamento|l'|아파트|flat, apartment
+ascensore|l'|엘리베이터|lift
+riscaldamento|il|난방|heating
+lavatrice|la|세탁기|washing machine
+lavastoviglie|la|식기세척기|dishwasher
+pulizie|le|청소|cleaning
+spazzatura|la|쓰레기|rubbish
+vicino di casa|il|이웃|neighbour
+quartiere|il|동네, 지역|neighbourhood
+periferia|la|교외, 변두리|suburbs
+incrocio|l'|교차로|crossroads
+semaforo|il|신호등|traffic light
+marciapiede|il|인도|pavement
+ponte|il|다리|bridge
+angolo|l'|모퉁이|corner
+destra|la|오른쪽|right
+sinistra|la|왼쪽|left
+autista|l'|운전사|driver
+patente|la|운전면허|driving licence
+traffico|il|교통, 교통 체증|traffic
+parcheggio|il|주차(장)|parking; car park
+benzina|la|휘발유|petrol
+partenza|la|출발|departure
+arrivo|l'|도착|arrival
+coincidenza|la|환승편, 우연|connection; coincidence
+posto|il|자리, 장소|seat; place
+mestiere|il|직업, 일|trade, job
+collega|il|직장 동료|colleague
+capo|il|상사|boss
+riunione|la|회의|meeting
+stipendio|lo|월급|salary
+colloquio|il|면접, 면담|interview
+azienda|l'|회사|company
+impiegato|l'|사무직원|office worker, clerk
+operaio|l'|노동자, 직공|worker
+infermiere|l'|간호사|nurse
+cuoco|il|요리사|cook
+cameriere|il|웨이터|waiter
+commesso|il|점원|shop assistant
+taglia|la|사이즈|size
+sconto|lo|할인|discount
+saldi|i|세일|sales
+cassa|la|계산대|till, checkout
+scontrino|lo|영수증|receipt
+resto|il|거스름돈, 나머지|change; rest
+contanti|i|현금|cash
+bancomat|il|현금인출기, 직불카드|cash machine; debit card
+menù|il|메뉴|menu
+antipasto|l'|전채|starter
+contorno|il|곁들임 채소|side dish
+dolce|il|디저트|dessert
+zuppa|la|수프|soup
+sugo|il|파스타 소스|sauce
+acciuga|l'|안초비|anchovy
+fungo|il|버섯|mushroom
+aglio|l'|마늘|garlic
+aceto|l'|식초|vinegar
+farina|la|밀가루|flour
+pesca|la|복숭아, 낚시|peach; fishing
+piscina|la|수영장|swimming pool
+palestra|la|헬스장|gym
+squadra|la|팀|team
+partita|la|경기|match
+gita|la|당일 나들이|trip, outing
+febbre|la|열|fever
+raffreddore|il|감기|cold
+tosse|la|기침|cough
+dolore|il|통증|pain
+schiena|la|등, 허리|back
+gola|la|목(구멍)|throat
+medicina|la|약, 의학|medicine
+pastiglia|la|알약|tablet, pill
+visita|la|진료, 방문|appointment; visit
+dentista|il|치과 의사|dentist
+ferita|la|상처|wound
+allergia|l'|알레르기|allergy
+sonno|il|잠|sleep
+sete|la|갈증|thirst
+fame|la|배고픔|hunger
+lettera|la|편지, 글자|letter
+messaggio|il|메시지|message
+notizia|la|소식|news
+giornale|il|신문|newspaper
+sito|il|웹사이트|website
+password|la|비밀번호|password
+schermo|lo|화면|screen
+corso|il|강좌|course
+esame|l'|시험|exam
+voto|il|점수, 성적|mark, grade
+errore|l'|실수, 오류|mistake
+significato|il|의미|meaning
+dizionario|il|사전|dictionary
+pagina|la|페이지|page
+esercizio|l'|연습, 운동|exercise
+ferie|le|휴가(직장)|leave, holidays
+mappa|la|지도|map
+turista|il|관광객|tourist
+guida|la|가이드, 안내서|guide
+ingresso|l'|입구, 입장료|entrance; admission
+uscita|l'|출구|exit
+camerino|il|탈의실|fitting room
+gonna|la|치마|skirt
+stivale|lo|부츠|boot
+asilo|l'|유치원, 어린이집|nursery school
+università|l'|대학|university
+biblioteca|la|도서관|library
+libreria|la|서점, 책장|bookshop; bookcase
+panetteria|la|빵집|bakery
+gelateria|la|아이스크림 가게|ice-cream shop
+macelleria|la|정육점|butcher's
+pasticceria|la|제과점|pastry shop
+salone|il|응접실, 거실|lounge, hall
+ospite|l'|손님|guest
+compagno|il|친구(반·동료), 동반자|classmate; partner
+fidanzato|il|약혼자, 남자친구|fiancé; boyfriend
+matrimonio|il|결혼, 결혼식|wedding; marriage
+cuscino|il|베개, 쿠션|pillow; cushion
+coperta|la|담요|blanket
+tenda|la|커튼, 텐트|curtain; tent
+tappeto|il|양탄자, 러그|rug
+ciotola|la|사발, 볼|bowl
+vassoio|il|쟁반|tray
+spugna|la|스펀지|sponge
+secchio|il|양동이|bucket
+scopa|la|빗자루|broom
+detersivo|il|세제|detergent
+cartolina|la|엽서|postcard
+francobollo|il|우표|stamp
+busta|la|봉투|envelope; bag
+ragno|il|거미|spider
+#W B1
+mangiare||먹다|to eat
+bere||마시다|to drink
+dormire||자다|to sleep
+parlare||말하다|to speak
+leggere||읽다|to read
+scrivere||쓰다|to write
+andare||가다|to go
+venire||오다|to come
+vedere||보다|to see
+sentire||듣다; 느끼다|to hear; to feel
+capire||이해하다|to understand
+volere||원하다|to want
+potere||할 수 있다|to be able to
+dovere||해야 한다|to have to
+sapere||알다|to know (a fact)
+conoscere||(사람·곳을) 알다|to know (a person)
+comprare||사다|to buy
+pagare||지불하다|to pay
+aspettare||기다리다|to wait
+chiedere||묻다; 부탁하다|to ask
+aprire||열다|to open
+chiudere||닫다|to close
+lavorare||일하다|to work
+studiare||공부하다|to study
+giocare||놀다; 경기하다|to play
+cercare||찾다|to look for
+trovare||발견하다|to find
+prendere||잡다, 타다|to take
+mettere||놓다|to put
+piacere||마음에 들다|to be liked (I like)
+arrivare||도착하다|to arrive
+partire||출발하다|to leave
+uscire||나가다|to go out
+entrare||들어가다|to enter
+tornare||돌아오다|to return
+vendere||팔다|to sell
+scegliere||고르다|to choose
+dimenticare||잊다|to forget
+ricordare||기억하다|to remember
+chiamare||부르다; 전화하다|to call
+accettare||받아들이다|to accept
+rifiutare||거절하다|to refuse
+aiutare||돕다|to help
+cominciare||시작하다|to begin
+finire||끝내다|to finish
+continuare||계속하다|to continue
+smettere||그만두다|to stop
+provare||시도하다, 입어 보다|to try
+riuscire||해내다|to manage
+decidere||결정하다|to decide
+sperare||바라다|to hope
+pensare||생각하다|to think
+credere||믿다, 생각하다|to believe
+sembrare||…처럼 보이다|to seem
+diventare||…이 되다|to become
+rimanere||남다|to stay, remain
+restare||머물다|to stay
+passare||지나다, 보내다|to pass; to spend
+cambiare||바꾸다|to change
+perdere||잃다, 놓치다|to lose; to miss
+vincere||이기다|to win
+salire||올라가다, 타다|to go up; get on
+scendere||내려가다, 내리다|to go down; get off
+correre||달리다|to run
+camminare||걷다|to walk
+nuotare||수영하다|to swim
+ballare||춤추다|to dance
+cantare||노래하다|to sing
+ridere||웃다|to laugh
+piangere||울다|to cry
+sorridere||미소 짓다|to smile
+gridare||소리치다|to shout
+ascoltare||듣다|to listen
+guardare||보다|to look, watch
+mostrare||보여 주다|to show
+spiegare||설명하다|to explain
+imparare||배우다|to learn
+insegnare||가르치다|to teach
+ripetere||반복하다|to repeat
+rispondere||대답하다|to answer
+domandare||묻다|to ask
+raccontare||이야기하다|to tell
+salutare||인사하다|to greet
+invitare||초대하다|to invite
+festeggiare||축하하다|to celebrate
+prenotare||예약하다|to book
+annullare||취소하다|to cancel
+spedire||부치다, 보내다|to send
+ricevere||받다|to receive
+firmare||서명하다|to sign
+compilare||작성하다|to fill in
+controllare||확인하다|to check
+riparare||수리하다|to repair
+pulire||청소하다|to clean
+cucinare||요리하다|to cook
+tagliare||자르다|to cut
+lavare||씻다, 빨다|to wash
+vestirsi||옷을 입다|to get dressed
+svegliarsi||잠에서 깨다|to wake up
+alzarsi||일어나다|to get up
+riposare||쉬다|to rest
+divertirsi||즐기다|to have fun
+arrabbiarsi||화내다|to get angry
+preoccuparsi||걱정하다|to worry
+sposarsi||결혼하다|to get married
+nascere||태어나다|to be born
+crescere||자라다|to grow
+morire||죽다|to die
+vivere||살다|to live
+abitare||거주하다|to reside
+traslocare||이사하다|to move house
+affittare||임대하다|to rent
+guidare||운전하다|to drive
+parcheggiare||주차하다|to park
+attraversare||건너다|to cross
+girare||돌다, 돌아다니다|to turn; go around
+seguire||따라가다, 수강하다|to follow
+fermare||세우다|to stop
+portare||가져가다, 착용하다|to bring, wear
+lasciare||남기다, 두다|to leave
+rompere||깨다|to break
+usare||사용하다|to use
+funzionare||작동하다|to work
+costare||값이 …이다|to cost
+bastare||충분하다|to be enough
+mancare||부족하다, 그립다|to be missing
+mandare||보내다|to send
+ordinare||주문하다|to order
+consigliare||추천하다, 조언하다|to recommend
+promettere||약속하다|to promise
+permettere||허락하다|to allow
+evitare||피하다|to avoid
+migliorare||나아지다, 향상하다|to improve
+aumentare||증가하다, 올리다|to increase
+diminuire||줄다|to decrease
+risparmiare||절약하다|to save
+spendere||쓰다(돈)|to spend money
+guadagnare||벌다|to earn
+prestare||빌려주다|to lend
+restituire||돌려주다|to give back
+regalare||선물하다|to give as a present
+organizzare||준비하다, 조직하다|to organise
+partecipare||참여하다|to take part
+incontrare||만나다|to meet
+accompagnare||함께 가다, 바래다주다|to accompany
+raggiungere||도달하다, 합류하다|to reach
+sbagliare||틀리다|to get wrong
+correggere||고치다|to correct
+tradurre||번역하다|to translate
+disegnare||그리다|to draw
+suonare||연주하다, 울리다|to play (music); ring
+accendere||켜다|to switch on
+spegnere||끄다|to switch off
+scaricare||내려받다|to download
+salvare||저장하다, 구하다|to save
+cancellare||지우다, 취소하다|to delete
+collegare||연결하다|to connect
+caricare||충전하다, 싣다|to charge; load
+suggerire||제안하다|to suggest
+discutere||토론하다|to discuss
+zanzara|la|모기|mosquito
+ape|l'|벌|bee
+formica|la|개미|ant
+farfalla|la|나비|butterfly
+cerotto|il|반창고|plaster
+termometro|il|체온계, 온도계|thermometer
+starnuto|lo|재채기|sneeze
+brivido|il|오한, 전율|shiver
+nausea|la|메스꺼움|nausea
+cantina|la|지하실, 와인 저장고|cellar
+#W B2
+viaggio|il|여행|trip
+stazione|la|역|station
+biglietto|il|표|ticket
+aeroporto|l'|공항|airport
+albergo|l'|호텔|hotel
+ristorante|il|식당|restaurant
+negozio|il|가게|shop
+farmacia|la|약국|pharmacy
+ospedale|l'|병원|hospital
+banca|la|은행|bank
+ufficio|l'|사무실|office
+giardino|il|정원|garden
+montagna|la|산|mountain
+spiaggia|la|해변|beach
+pioggia|la|비|rain
+neve|la|눈(雪)|snow
+primavera|la|봄|spring
+estate|l'|여름|summer
+autunno|l'|가을|autumn
+inverno|l'|겨울|winter
+settimana|la|주|week
+mese|il|달, 월|month
+anno|l'|해, 년|year
+mattina|la|아침|morning
+sera|la|저녁|evening
+colazione|la|아침 식사|breakfast
+pranzo|il|점심|lunch
+cena|la|저녁 식사|dinner
+bicchiere|il|유리잔|glass
+bottiglia|la|병(容器)|bottle
+valigia|la|여행 가방|suitcase
+binario|il|승강장, 선로|platform; track
+passaporto|il|여권|passport
+bolletta|la|공과금 고지서|utility bill
+affitto|l'|집세, 임대료|rent
+medico|il|의사|doctor
+ricetta|la|처방전; 조리법|prescription; recipe
+orario|l'|시간표|timetable
+sciopero|lo|파업|strike
+prenotazione|la|예약|booking
+dogana|la|세관|customs
+volo|il|비행편|flight
+imbarco|l'|탑승|boarding
+pernottamento|il|숙박|overnight stay
+destinazione|la|목적지|destination
+soggiorno di studio|il|어학·연수 체류|study stay
+crociera|la|크루즈|cruise
+ostello|l'|호스텔|hostel
+campeggio|il|캠핑장, 캠핑|campsite; camping
+escursione|l'|소풍, 트레킹|excursion, hike
+panorama|il|전망|view, panorama
+sentiero|il|오솔길, 등산로|path
+collina|la|언덕|hill
+valle|la|계곡|valley
+bosco|il|숲|wood, forest
+costa|la|해안|coast
+onda|l'|파도|wave
+sabbia|la|모래|sand
+scoglio|lo|바위(바닷가)|rock
+ombrellone|l'|파라솔|beach umbrella
+crema solare|la|선크림|sunscreen
+costume da bagno|il|수영복|swimsuit
+zaino da viaggio|lo|여행 배낭|travel backpack
+guida turistica|la|관광 안내서|guidebook
+ufficio informazioni|l'|안내소|information office
+tariffa|la|요금|fare, rate
+abbonamento|l'|정기권, 구독|season ticket; subscription
+multa|la|벌금|fine
+casco|il|헬멧|helmet
+motorino|il|스쿠터|scooter
+ruota|la|바퀴|wheel
+freno|il|브레이크|brake
+autostrada|l'|고속도로|motorway
+pedaggio|il|통행료|toll
+assicurazione|l'|보험|insurance
+furto|il|도난|theft
+denuncia|la|신고서|report (police)
+carabiniere|il|(이탈리아) 헌병 경찰|carabiniere
+ambasciata|l'|대사관|embassy
+visto|il|비자|visa
+frontiera|la|국경|border
+valuta|la|통화|currency
+mancia|la|팁|tip
+camera doppia|la|2인실|double room
+reception|la|프런트|reception
+stagione|la|계절|season
+temperatura|la|기온|temperature
+nebbia|la|안개|fog
+temporale|il|뇌우|thunderstorm
+fulmine|il|번개|lightning
+arcobaleno|l'|무지개|rainbow
+clima|il|기후|climate
+alba|l'|새벽, 일출|dawn
+tramonto|il|해질녘|sunset
+pomeriggio|il|오후|afternoon
+mezzanotte|la|자정|midnight
+data|la|날짜|date
+calendario|il|달력|calendar
+agenda|l'|수첩, 일정표|diary
+anticipo|l'|선불, 일찍 옴|advance
+ritardo|il|지연|delay
+durata|la|기간|duration
+secolo|il|세기|century
+epoca|l'|시대|era
+passato|il|과거|past
+futuro|il|미래|future
+presente|il|현재|present
+istante|l'|순간|instant
+momento|il|순간|moment
+periodo|il|기간, 시기|period
+semestre|il|학기, 반년|semester
+scadenza|la|마감|deadline
+appuntamento di lavoro|l'|업무 약속|business appointment
+curriculum|il|이력서|CV
+assunzione|l'|채용|hiring
+dimissioni|le|사직|resignation
+pensione|la|연금, 은퇴|pension; retirement
+contratto|il|계약|contract
+busta paga|la|급여 명세서|payslip
+straordinario|lo|초과근무|overtime
+mutuo|il|주택 대출|mortgage
+prestito|il|대출, 빌림|loan
+risparmio|il|저축|saving
+bonifico|il|계좌이체|bank transfer
+tassa|la|세금, 요금|tax, fee
+fattura|la|청구서, 영수증(세금)|invoice
+sportello|lo|창구|counter
+coda|la|줄, 꼬리|queue; tail
+salute mentale|la|정신 건강|mental health
+sintomo|il|증상|symptom
+cura|la|치료, 돌봄|cure; care
+terapia|la|치료(법)|therapy
+pronto soccorso|il|응급실|emergency room
+ambulanza|l'|구급차|ambulance
+incidente|l'|사고|accident
+frattura|la|골절|fracture
+gesso|il|깁스, 분필|plaster cast; chalk
+vaccino|il|백신|vaccine
+gravidanza|la|임신|pregnancy
+dieta|la|식단, 다이어트|diet
+alimentazione|l'|식생활|nutrition
+digestione|la|소화|digestion
+respiro|il|숨|breath
+pelle|la|피부, 가죽|skin; leather
+osso|l'|뼈|bone
+sangue|il|피|blood
+cuore|il|심장, 마음|heart
+cervello|il|뇌|brain
+polmone|il|폐|lung
+stomaco|lo|위|stomach
+ginocchio|il|무릎|knee
+dito|il|손가락|finger
+spalla|la|어깨|shoulder
+collo|il|목|neck
+gomito|il|팔꿈치|elbow
+caviglia|la|발목|ankle
+unghia|l'|손톱|nail
+barba|la|수염|beard
+trucco|il|화장, 속임수|make-up; trick
+parrucchiere|il|미용사|hairdresser
+taglio|il|자름, 커트|cut
+palazzo|il|건물, 궁전|building; palace
+condominio|il|공동주택|apartment block
+amministratore|l'|관리인|administrator
+proprietario|il|집주인, 소유주|owner, landlord
+inquilino|l'|세입자|tenant
+caparra|la|보증금|deposit
+utenze|le|공과금|utilities
+mobile|il|가구|piece of furniture
+elettrodomestico|l'|가전제품|appliance
+rubinetto|il|수도꼭지|tap
+guasto|il|고장|breakdown
+idraulico|l'|배관공|plumber
+elettricista|l'|전기 기사|electrician
+presa|la|콘센트|socket
+spina|la|플러그, 가시|plug; thorn
+lampadina|la|전구|light bulb
+concerto|il|콘서트|concert
+spettacolo|lo|공연|show
+teatro|il|극장|theatre
+mostra|la|전시회|exhibition
+quadro|il|그림|painting
+opera|l'|작품, 오페라|work; opera
+romanzo|il|소설|novel
+autore|l'|작가, 저자|author
+poesia|la|시|poem, poetry
+personaggio|il|등장인물, 유명인|character
+trama|la|줄거리|plot
+regista|il|감독|director
+attore|l'|배우|actor
+strumento|lo|악기, 도구|instrument, tool
+coro|il|합창단|choir
+allenamento|l'|훈련, 연습|training
+campionato|il|리그, 선수권|championship
+gara|la|경주, 시합|race, competition
+tifoso|il|팬|fan
+passatempo|il|취미|pastime
+fotografia|la|사진(촬영)|photography; photo
+volontariato|il|자원봉사|volunteering
+abitudine alimentare|l'|식습관|eating habit
+ingrediente|l'|재료|ingredient
+impasto|l'|반죽|dough
+lievito|il|효모, 베이킹파우더|yeast
+brodo|il|육수|broth
+padella|la|프라이팬|frying pan
+coperchio|il|뚜껑|lid
+barattolo|il|병(통조림)|jar, tin
+tovaglia|la|식탁보|tablecloth
+tovagliolo|il|냅킨|napkin
+degustazione|la|시음, 시식|tasting
+allergene|l'|알레르겐|allergen
+assaggio|l'|맛보기|taste
+connessione|la|연결(인터넷)|connection
+rete|la|망, 그물|network; net
+allegato|l'|첨부파일|attachment
+tastiera|la|키보드|keyboard
+stampante|la|프린터|printer
+caricabatterie|il|충전기|charger
+batteria|la|배터리, 드럼|battery; drums
+applicazione|l'|앱, 적용|app; application
+aggiornamento|l'|업데이트|update
+profilo|il|프로필|profile
+utente|l'|사용자|user
+privacy|la|개인정보 보호|privacy
+diritto|il|권리, 법|right; law
+legge|la|법|law
+cittadino|il|시민|citizen
+comune|il|시청, 시·군|town hall; municipality
+residenza|la|거주(지)|residence
+documento|il|서류, 신분증|document; ID
+permesso|il|허가, 체류증|permission; permit
+firma|la|서명|signature
+certificato|il|증명서|certificate
+ambulatorio|l'|진료소|clinic
+reparto|il|병동, 매장 구역|ward; department
+scaffale|lo|선반|shelf
+carrello|il|카트|trolley
+sacchetto|il|봉지|bag
+offerta|l'|행사, 제안|offer
+garanzia|la|보증|guarantee
+rimborso|il|환불|refund
+reclamo|il|불만 접수|complaint
+merce|la|상품|goods
+misura|la|치수, 조치|size, measure
+tessuto|il|천|fabric
+lana|la|양모|wool
+cotone|il|면|cotton
+pelliccia|la|모피|fur
+cintura|la|벨트|belt
+cerniera|la|지퍼|zip
+bottone|il|단추|button
+macchia|la|얼룩|stain
+lavanderia|la|세탁소|laundry
+scarpe da ginnastica|le|운동화|trainers
+ciabatta|la|슬리퍼, 치아바타 빵|slipper; ciabatta
+sandalo|il|샌들|sandal
+orecchino|l'|귀걸이|earring
+anello|l'|반지|ring
+collana|la|목걸이|necklace
+portachiavi|il|열쇠고리|key ring
+soffitta|la|다락방|attic
+pianerottolo|il|층계참|landing
+citofono|il|인터폰|entry phone
+cancello|il|대문, 철문|gate
+ringhiera|la|난간|railing
+mittente|il|보내는 사람|sender
+destinatario|il|받는 사람|recipient
+raccomandata|la|등기 우편|registered letter
+timbro|il|도장, 소인|stamp, postmark
+ricevuta|la|영수증, 수령증|receipt
+#W C1
+salute|la|건강|health
+pensiero|il|생각|thought
+ricordo|il|기억, 추억|memory
+speranza|la|희망|hope
+paura|la|두려움|fear
+gioia|la|기쁨|joy
+amicizia|l'|우정|friendship
+domanda|la|질문|question
+risposta|la|대답|answer
+esempio|l'|예, 본보기|example
+problema|il|문제|problem
+soluzione|la|해결책|solution
+scelta|la|선택|choice
+abitudine|l'|습관|habit
+appuntamento|l'|약속(만남)|appointment
+esperienza|l'|경험|experience
+successo|il|성공|success
+sbaglio|lo|실수|mistake
+consiglio|il|조언|advice
+vicino||가까운|near
+lontano||먼|far
+veloce||빠른|fast
+lento||느린|slow
+facile||쉬운|easy
+difficile||어려운|difficult
+tranquillo||조용한, 평온한|calm
+stanco||피곤한|tired
+felice||행복한|happy
+sempre||항상|always
+spesso||자주|often
+consapevole||알고 있는, 의식하는|aware
+disponibile||시간이 되는, 협조적인|available
+affidabile||믿을 만한|reliable
+coerente||일관된|consistent
+opportuno||적절한|appropriate
+indispensabile||필수적인|indispensable
+superfluo||불필요한|superfluous
+efficace||효과적인|effective
+efficiente||효율적인|efficient
+accurato||정확한, 꼼꼼한|accurate, careful
+vago||모호한|vague
+esplicito||명시적인|explicit
+implicito||암묵적인|implicit
+lieve||가벼운, 경미한|slight
+grave||심각한|serious
+urgente||긴급한|urgent
+provvisorio||임시의|temporary
+definitivo||최종적인|final
+precedente||이전의|previous
+successivo||그다음의|following
+complessivo||전체의|overall
+approfondito||심층적인|in-depth
+impegnativo||힘이 드는|demanding
+promettente||유망한|promising
+diffuso||널리 퍼진|widespread
+raro||드문|rare
+autentico||진짜의|authentic
+approccio|l'|접근법|approach
+ambito|l'|분야, 영역|field, sphere
+aspetto|l'|측면, 외모|aspect; appearance
+punto di vista|il|관점|point of view
+dibattito|il|토론, 논쟁|debate
+polemica|la|논란|controversy
+argomento|l'|주제, 논거|topic; argument
+ipotesi|l'|가설|hypothesis
+conclusione|la|결론|conclusion
+premessa|la|전제, 서두|premise
+conseguenza|la|결과|consequence
+contesto|il|맥락|context
+tendenza|la|경향|trend
+fenomeno|il|현상|phenomenon
+criterio|il|기준|criterion
+strategia|la|전략|strategy
+risorsa|la|자원|resource
+fonte|la|원천, 출처|source
+dato|il|데이터|data, fact
+indagine|l'|조사|survey, investigation
+sondaggio|il|여론조사|poll
+percentuale|la|비율|percentage
+calo|il|감소|drop
+aumento|l'|증가, 인상|increase
+crisi|la|위기|crisis
+settore|il|부문, 업계|sector
+impresa|l'|기업, 위업|company; feat
+dirigente|il|임원|manager, executive
+dipendente|il|직원|employee
+libero professionista|il|프리랜서, 자영 전문직|freelancer
+trattativa|la|협상|negotiation
+sindacato|il|노동조합|trade union
+concorrenza|la|경쟁|competition
+guadagno|il|수익|earnings
+bilancio|il|예산, 결산|budget, balance
+investimento|l'|투자|investment
+valore|il|가치|value
+rischio|il|위험|risk
+vantaggio|il|이점|advantage
+svantaggio|lo|불이익|disadvantage
+limite|il|한계, 제한|limit
+obbligo|l'|의무|obligation
+divieto|il|금지|ban
+accordo|l'|합의|agreement
+disaccordo|il|불일치|disagreement
+compromesso|il|타협|compromise
+pretesa|la|요구, 과도한 기대|claim, demand
+impegno|l'|노력, 약속|commitment, effort
+sforzo|lo|애씀|effort
+affrontare||맞서다, 다루다|to face
+approfondire||심화하다|to deepen
+sostenere||주장하다, 지지하다|to maintain; support
+ritenere||…라고 여기다|to consider
+affermare||단언하다|to state
+ribadire||거듭 강조하다|to reiterate
+sottolineare||강조하다, 밑줄 긋다|to stress; underline
+evidenziare||부각하다|to highlight
+dimostrare||증명하다, 보여주다|to prove, show
+ipotizzare||가정하다|to hypothesise
+presupporre||전제로 하다|to presuppose
+comportare||수반하다|to entail
+implicare||의미하다, 포함하다|to imply
+favorire||돕다, 촉진하다|to favour
+ostacolare||방해하다|to hinder
+promuovere||촉진하다, 승진·진급시키다|to promote
+contrastare||대항하다|to combat
+garantire||보장하다|to guarantee
+ottenere||얻다|to obtain
+conseguire||취득하다, 달성하다|to achieve
+acquisire||습득하다|to acquire
+sviluppare||개발하다, 발전시키다|to develop
+valutare||평가하다|to evaluate
+analizzare||분석하다|to analyse
+verificare||확인·검증하다|to verify
+accertare||확실히 확인하다|to ascertain
+individuare||찾아내다|to identify
+rivelare||드러내다|to reveal
+nascondere||숨기다|to hide
+rinunciare||포기하다|to give up
+insistere||고집하다|to insist
+persuadere||설득하다|to persuade
+convincere||납득시키다|to convince
+suscitare||불러일으키다|to arouse
+provocare||유발하다|to cause
+prevenire||예방하다|to prevent
+tutelare||보호하다(법적)|to protect
+incrementare||늘리다|to increase
+ridurre||줄이다|to reduce
+adeguato||적절한, 알맞은|adequate
+rilevante||중요한, 상당한|significant
+marginale||부차적인|marginal
+sostanziale||실질적인|substantial
+approssimativo||대략의|approximate
+contraddittorio||모순된|contradictory
+ambiguo||애매한|ambiguous
+plausibile||그럴듯한|plausible
+attendibile||신빙성 있는|credible
+scontato||뻔한, 할인된|obvious; discounted
+insolito||드문, 색다른|unusual
+sorprendente||놀라운|surprising
+deludente||실망스러운|disappointing
+evidente||분명한|evident
+ovvio||당연한|obvious
+indubbio||의심할 여지 없는|undoubted
+discutibile||논란의 여지 있는|debatable
+innovativo||혁신적인|innovative
+sostenibile||지속 가능한|sustainable
+obsoleto||구식의|obsolete
+attuale||현재의|current
+recente||최근의|recent
+reciproco||상호의|mutual
+collettivo||집단의|collective
+individuale||개인의|individual
+trascurare||소홀히 하다|to neglect
+rimandare||미루다|to postpone
+anticipare||앞당기다, 예상하다|to bring forward; anticipate
+adattarsi||적응하다|to adapt
+abituarsi||익숙해지다|to get used to
+accorgersi||알아차리다|to notice
+occuparsi||맡다, 돌보다|to deal with
+fidarsi||믿다(신뢰)|to trust
+lamentarsi||불평하다|to complain
+vergognarsi||부끄러워하다|to be ashamed
+impegnarsi||전념하다|to commit
+pentirsi||후회하다|to regret
+sbrigarsi||서두르다|to hurry
+liberarsi||벗어나다, 시간이 나다|to get free
+astenersi||삼가다, 기권하다|to abstain
+riferirsi||가리키다, 말하다|to refer to
+dedicarsi||몰두하다|to devote oneself
+approvare||승인하다|to approve
+adottare||채택하다, 입양하다|to adopt
+attuare||실행하다|to implement
+avviare||시작하다, 시동 걸다|to start
+concludere||마치다, 체결하다|to conclude
+prevedere||예상·규정하다|to foresee
+riguardare||관계되다|to concern
+dipendere||…에 달리다|to depend
+consistere||…로 이루어지다|to consist of
+contribuire||기여하다|to contribute
+ricorrere||호소하다, 의존하다|to resort to
+tener conto||고려하다|to take into account
+venire incontro||양보하다, 맞춰 주다|to meet halfway
+mettere in discussione||의문을 제기하다|to question
+prendere atto||확인하다, 받아들이다|to take note
+fare i conti||결산하다, 직시하다|to reckon with
+rendersi conto||깨닫다|to realise
+cavarsela||그럭저럭 해내다|to manage
+inoltre||게다가|moreover
+invece||반면에, 대신|instead
+piuttosto||차라리, 꽤|rather
+comunque||어쨌든|anyway
+ormai||이제는|by now
+addirittura||심지어|even
+appunto||바로 그것|precisely
+infatti||실제로, 과연|indeed
+soprattutto||특히|above all
+perfino||심지어|even
+pertanto||따라서(격식)|therefore
+dunque||그러므로, 그럼|so, therefore
+in realtà||사실은|actually
+a quanto pare||보아하니|apparently
+del resto||하긴, 어차피|after all
+in effetti||사실, 그러고 보니|indeed, actually
+al contrario||반대로|on the contrary
+a meno che||…하지 않는 한|unless
+purché||…하기만 하면|provided that
+sebbene||비록 …지만|although
+circostanza||상황|circumstance
+occasione||기회|chance
+opportunità||기회|opportunity
+requisito||요건|requirement
+prestazione||성과, 서비스|performance, service
+graduatoria||순위표|ranking list
+bando||공고|call, notice
+procedura||절차|procedure
+pratica||서류 처리, 실천|paperwork; practice
+burocrazia||관료제, 행정 절차|bureaucracy
+normativa||규정, 법규|regulations
+emendamento||수정안|amendment
+dibattimento||공판, 심리|trial hearing
+sentenza||판결|verdict
+provvedimento||조치|measure
+finanziamento||자금 지원|funding
+sovvenzione||보조금|subsidy
+patrimonio||유산, 재산|heritage, assets
+cittadinanza||시민권|citizenship
+convivenza||공존, 동거|coexistence; cohabitation
+integrazione||통합|integration
+emergenza||비상|emergency
+prevenzione||예방|prevention
+mediazione||중재|mediation
+tutela||보호|protection
+#W C2
+società|la|사회|society
+ambiente|l'|환경|environment
+economia|l'|경제|economy
+cultura|la|문화|culture
+governo|il|정부|government
+libertà|la|자유|freedom
+uguaglianza|l'|평등|equality
+giustizia|la|정의|justice
+conoscenza|la|지식|knowledge
+coscienza|la|의식; 양심|conscience
+scienza|la|과학|science
+ricerca|la|연구|research
+sviluppo|lo|발전|development
+crescita|la|성장|growth
+obiettivo|l'|목표|goal
+sfida|la|도전|challenge
+cambiamento|il|변화|change
+opinione|l'|의견|opinion
+atteggiamento|l'|태도|attitude
+comportamento|il|행동|behaviour
+responsabilità|la|책임|responsibility
+possibilità|la|가능성|possibility
+qualità|la|품질|quality
+differenza|la|차이|difference
+rapporto|il|관계; 보고서|relationship; report
+pregiudizio|il|편견|prejudice
+consapevolezza|la|자각|awareness
+tuttavia||그러나|however
+affinché||~하기 위하여|so that
+nonostante||~에도 불구하고|despite
+ambivalente||양면적인|ambivalent
+equanime||공평무사한|even-handed
+imparziale||중립적인|impartial
+tendenzioso||편향된|biased
+fazioso||당파적인|partisan
+pragmatico||실용적인|pragmatic
+idealista||이상주의자(의)|idealist
+scettico||회의적인|sceptical
+refrattario||말을 안 듣는, 무감각한|resistant
+incline||기우는 편인|inclined
+avulso||동떨어진|detached
+intriso||흠뻑 밴|steeped
+scevro||…없는|free from
+passibile||…당할 수 있는|liable
+foriero||예고하는|heralding
+propedeutico||예비 단계의|preparatory
+ostico||까다로운|tough
+arduo||매우 힘든|arduous
+esiguo||적은|meagre
+cospicuo||막대한|considerable
+ingente||엄청난|huge
+irrisorio||하찮게 적은|negligible
+encomiabile||칭찬할 만한|commendable
+deplorevole||유감스러운|deplorable
+suppergiù||대략|roughly
+alquanto||다소|somewhat
+oltretutto||게다가|besides
+perlomeno||적어도|at least
+tutt'altro||전혀 그렇지 않다|far from it
+beninteso||물론, 다만|of course
+giocoforza||어쩔 수 없이|perforce
+dopodiché||그러고 나서|after which
+nondimeno||그럼에도 불구하고|nevertheless
+ciononostante||그럼에도|nonetheless
+sicché||그래서|so that
+laddove||반면, …인 곳에|whereas
+fintantoché||…하는 동안|as long as
+quantomeno||최소한|at the very least
+semmai||혹시, 오히려|if anything
+intraprendere||착수하다|to embark on
+perseguire||추구하다, 기소하다|to pursue
+scaturire||솟아나다, 비롯되다|to stem from
+esulare||범위를 벗어나다|to lie outside
+annoverare||꼽다|to count among
+rievocare||회상하다|to recall
+sviscerare||파헤치다|to dissect
+stigmatizzare||비난하다|to condemn
+esautorare||권한을 빼앗다|to strip of power
+dirimere||해결하다(분쟁)|to settle (dispute)
+propugnare||옹호하다|to champion
+tergiversare||말을 돌리다, 꾸물대다|to stall
+vagliare||꼼꼼히 검토하다|to sift
+cimentarsi||도전해 보다|to try one's hand
+barcamenarsi||그럭저럭 꾸려 나가다|to muddle through
+sottrarsi||회피하다|to shirk
+avvalersi||활용하다|to make use of
+destreggiarsi||요령 있게 해내다|to manoeuvre
+premunirsi||미리 대비하다|to guard against
+prefiggersi||목표로 삼다|to set oneself
+addurre||제시하다(근거)|to put forward
+consenso||동의, 합의|consensus, consent
+dissenso||반대 의견|dissent
+divario||격차|gap
+disparità||불평등|disparity
+emarginazione||소외|marginalisation
+sussidio||수당|benefit
+welfare||복지|welfare
+gettito||세수|tax revenue
+debito pubblico||국가 부채|public debt
+inflazione||인플레이션|inflation
+recessione||경기 침체|recession
+ripresa||회복|recovery
+stagnazione||정체|stagnation
+delocalizzazione||해외 이전|offshoring
+precariato||비정규직 상태|job insecurity
+disoccupazione||실업|unemployment
+occupazione||고용, 직업, 점거|employment; occupation
+manodopera||노동력|labour
+previdenza||연금·사회보장|social security
+assertivo||자기주장이 분명한|assertive
+perspicace||통찰력 있는|perceptive
+lungimirante||선견지명 있는|far-sighted
+velleitario||허황된|unrealistic
+pedante||지나치게 꼼꼼한, 깐깐한|pedantic
+ineccepibile||흠잡을 데 없는|irreproachable
+inequivocabile||분명한|unequivocal
+ineluttabile||피할 수 없는|inevitable
+pervasivo||구석구석 퍼진|pervasive
+ubiquo||어디에나 있는|ubiquitous
+effimero||덧없는|fleeting
+perenne||영원한, 늘|perennial
+precario||불안정한|precarious
+avveduto||신중한|shrewd
+oculato||신중한, 알뜰한|prudent
+esaustivo||빠짐없는|exhaustive
+sommario||간략한|summary
+superficiale||피상적인|superficial
+meticoloso||꼼꼼한|meticulous
+scrupoloso||세심한|scrupulous
+presunto||추정되는|alleged
+sedicente||자칭|self-styled
+cosiddetto||이른바|so-called
+vigente||현행의|in force
+previgente||구(舊)|previous (law)
+irrevocabile||취소 불가한|irrevocable
+inderogabile||유예할 수 없는|mandatory
+pregresso||이전의|previous
+ventilare||환기하다, 넌지시 제기하다|to air; to hint at
+paventare||우려하다(문어)|to fear
+auspicare||바라다(격식)|to hope for
+adoperarsi||힘쓰다|to strive
+prodigarsi||온 힘을 다하다|to go out of one's way
+ravvisare||알아보다, 인정하다|to discern
+ottemperare||따르다(법률)|to comply
+soprassedere||보류하다|to hold off
+desistere||포기하다(그만두다)|to desist
+ledere||침해하다|to harm (rights)
+inficiare||효력을 해치다|to invalidate
+suffragare||뒷받침하다|to corroborate
+onere||부담, 의무|burden
+ingerenza||간섭|interference
+prerogativa||특권, 특성|prerogative
+deroga||예외|exemption
+nesso||연관|link
+divergenza||이견, 차이|divergence
+convergenza||합치|convergence
+paradosso||역설|paradox
+retorica||수사, 빈말|rhetoric
+velleità||허황된 야심|idle ambition
+reticenza||말 아끼기, 침묵|reticence
+lacuna||빈틈, 공백|gap
+parvenza||겉모습, 시늉|semblance
+baluardo||보루|bulwark
+monito||경고|warning
+auspicio||바람, 길조|hope, omen
+connubio||결합|union
+retaggio||유산(문화적)|legacy
+indole||성품, 기질|nature
+remora||망설임|hesitation
+sgomento||경악, 당혹|dismay
+indignazione||분노|indignation
+rassegnazione||체념|resignation
+rimorso||양심의 가책|remorse
+rimpianto||아쉬움|regret
+disincanto||환멸, 냉정|disenchantment
+nostalgia||그리움|nostalgia
+empatia||공감|empathy
+benevolenza||호의|benevolence
+diffidenza||불신, 경계|mistrust
+lungaggine||지연, 질질 끌기|delay
+stoltezza||어리석음|foolishness
+saggezza||지혜|wisdom
+lucidità||명석함, 냉철함|clear-headedness
+tenacia||끈기|tenacity
+caparbietà||고집|stubbornness
+arroganza||거만|arrogance
+umiltà||겸손|humility
+ipocrisia||위선|hypocrisy
+franchezza||솔직함|frankness
+epistemologia||인식론|epistemology
+assioma||공리|axiom
+dicotomia||이분법|dichotomy
+analogia||유추|analogy
+sillogismo||삼단논법|syllogism
+congettura||추측|conjecture
+postulato||전제, 가정|postulate
+dilemma||딜레마|dilemma
+enigma||수수께끼|enigma
+sintesi||요약, 종합|synthesis
+antitesi||대립|antithesis
+metafora||은유|metaphor
+ossimoro||모순 어법|oxymoron
+eufemismo||완곡어|euphemism
+iperbole||과장법|hyperbole
+sarcasmo||빈정|sarcasm
+ironia||아이러니, 반어|irony
+biodiversità||생물 다양성|biodiversity
+ecosistema||생태계|ecosystem
+siccità||가뭄|drought
+alluvione||홍수|flood
+terremoto||지진|earthquake
+inquinamento||오염|pollution
+emissione||배출|emission
+smaltimento||처리(폐기)|disposal
+riciclaggio||재활용, 돈세탁|recycling; money laundering
+deforestazione||삼림 벌채|deforestation
+sostentamento||생계|livelihood
+fabbisogno||필요량|requirement
+approvvigionamento||공급 확보|supply
+filiera||공급망(산업 사슬)|supply chain
+brevetto||특허|patent
+algoritmo||알고리즘|algorithm
+intelligenza artificiale||인공지능|artificial intelligence
+genetica||유전학|genetics
+scoperta||발견|discovery
+invenzione||발명|invention
+sperimentazione||실험|experimentation
+ricercatore||연구원|researcher
+divulgazione||대중화, 보급|popularisation
+egemonia||패권|hegemony
+sovranità||주권|sovereignty
+legislatura||입법부 임기|legislative term
+coalizione||연립|coalition
+opposizione||야당, 반대|opposition
+astensionismo||기권 현상|abstention
+suffragio||선거권, 투표|suffrage
+diplomazia||외교|diplomacy
+sanzione||제재|sanction
+tregua||휴전|truce
+profugo||난민|refugee
+accoglienza||환대, 수용|reception
+solidarietà||연대|solidarity
+cittadinanza attiva||시민 참여|active citizenship
+illecito||불법 행위|wrongdoing
+corruzione||부패|corruption
+evasione fiscale||탈세|tax evasion
+imputato||피고인|defendant
+testimonianza||증언|testimony
+risarcimento||배상|compensation
+prescrizione||시효, 처방|statute of limitations; prescription
+#P A1
+acqua frizzante||탄산수|sparkling water
+pane fresco||갓 구운 빵|fresh bread
+a casa||집에, 집으로|at home, home
+un mio amico||내 친구 한 명|a friend of mine
+andare a scuola||학교에 가다|to go to school
+leggere un libro||책을 읽다|to read a book
+un gatto nero||검은 고양이|a black cat
+portare fuori il cane||개를 산책시키다|to take the dog out
+caffè con latte||우유 넣은 커피|coffee with milk
+prendere un caffè||커피 한 잔 하다|to have a coffee
+una mela rossa||빨간 사과|a red apple
+al sole||햇볕에|in the sun
+al mare||바닷가에, 바다로|at / to the seaside
+un mazzo di fiori||꽃다발|a bunch of flowers
+lavarsi le mani||손을 씻다|to wash one's hands
+gli occhi azzurri||파란 눈|blue eyes
+la mia mamma||우리 엄마|my mum
+il mio papà||우리 아빠|my dad
+nome e cognome||이름과 성|first name and surname
+ogni giorno||매일|every day
+buona notte||잘 자요|good night
+oggi pomeriggio||오늘 오후|this afternoon
+a domani||내일 봐요|see you tomorrow
+sì, certo||네, 그럼요|yes, of course
+grazie mille||정말 고마워요|thanks a lot
+ciao a tutti||모두 안녕|hi everyone
+uno alla volta||한 번에 하나씩|one at a time
+tutti e due||둘 다|both
+alle tre||3시에|at three o'clock
+il vino rosso||레드 와인|red wine
+un uomo alto||키 큰 남자|a tall man
+una donna gentile||친절한 여자|a kind woman
+il mio ragazzo||내 남자친구|my boyfriend
+una ragazza simpatica||성격 좋은 여자|a nice girl
+il signor Rossi||로시 씨|Mr Rossi
+la signora Bianchi||비앙키 여사|Mrs Bianchi
+una brava persona||좋은 사람|a good person
+tanta gente||많은 사람|so many people
+mio padre||우리 아버지|my father
+mia madre||우리 어머니|my mother
+i miei genitori||우리 부모님|my parents
+mio marito||우리 남편|my husband
+mia moglie||우리 아내|my wife
+nostra figlia||우리 딸|our daughter
+mio zio||우리 삼촌|my uncle
+mia zia||우리 이모|my aunt
+mio cugino||내 사촌|my cousin
+mal di testa||두통|headache
+che faccia!||표정 좀 봐!|what a face!
+i capelli lunghi||긴 머리|long hair
+in bocca al lupo||행운을 빌어|good luck
+il naso rosso||빨간 코|a red nose
+le orecchie||양쪽 귀|ears
+lavarsi i denti||이를 닦다|to brush one's teeth
+a piedi||걸어서|on foot
+in gamba||유능한|smart, capable
+in braccio||품에 안고|in one's arms
+a pancia piena||배부른 상태로|on a full stomach
+frutta fresca||신선한 과일|fresh fruit
+la verdura cotta||익힌 채소|cooked vegetables
+succo d'arancia||오렌지 주스|orange juice
+un chilo di banane||바나나 1킬로|a kilo of bananas
+tè al limone||레몬차|lemon tea
+gelato alla fragola||딸기 아이스크림|strawberry ice cream
+un grappolo d'uva||포도 한 송이|a bunch of grapes
+patate al forno||오븐 구이 감자|roast potatoes
+senza cipolla||양파 빼고|without onion
+un'insalata mista||믹스 샐러드|a mixed salad
+un piatto di riso||밥 한 접시|a plate of rice
+pasta al pomodoro||토마토 파스타|pasta with tomato sauce
+una pizza margherita||마르게리타 피자|a margherita pizza
+un po' di sale||소금 조금|a bit of salt
+olio d'oliva||올리브유|olive oil
+pane e burro||버터 바른 빵|bread and butter
+latte e miele||꿀 넣은 우유|milk and honey
+biscotti al cioccolato||초코 쿠키|chocolate biscuits
+cioccolato fondente||다크 초콜릿|dark chocolate
+la torta di compleanno||생일 케이크|birthday cake
+un panino al prosciutto||햄 샌드위치|a ham sandwich
+prosciutto crudo||생햄|cured ham
+un bicchiere di vino||와인 한 잔|a glass of wine
+una birra piccola||작은 맥주|a small beer
+un succo di mela||사과 주스|an apple juice
+una tazza di tè||차 한 잔|a cup of tea
+una tazza grande||큰 컵|a big cup
+una pentola d'acqua||물 한 냄비|a pot of water
+nel frigorifero||냉장고 안에|in the fridge
+in forno||오븐에|in the oven
+in questa stanza||이 방에|in this room
+in soggiorno||거실에서|in the living room
+in fondo al corridoio||복도 끝에|at the end of the corridor
+salire le scale||계단을 오르다|to go up the stairs
+sul tetto||지붕 위에|on the roof
+appeso al muro||벽에 걸린|hanging on the wall
+sul divano||소파에|on the sofa
+nell'armadio||옷장 안에|in the wardrobe
+allo specchio||거울 앞에서|in the mirror
+accendere la lampada||등을 켜다|to switch on the lamp
+spegnere la luce||불을 끄다|to switch off the light
+numero di telefono||전화번호|phone number
+al computer||컴퓨터 앞에서|at the computer
+guardare la televisione||TV를 보다|to watch TV
+al polso||손목에|on one's wrist
+una penna blu||파란 펜|a blue pen
+a matita||연필로|in pencil
+un quaderno a righe||줄 공책|a lined notebook
+un foglio di carta||종이 한 장|a sheet of paper
+nello zaino||배낭 안에|in the backpack
+in classe||교실에서, 수업 중에|in class
+lezione di italiano||이탈리아어 수업|Italian lesson
+fare i compiti||숙제를 하다|to do homework
+sono uno studente||저는 학생이에요|I'm a student
+la maestra Anna||안나 선생님|teacher Anna
+il professor Neri||네리 교수|Professor Neri
+una parola nuova||새 단어|a new word
+ripetere la frase||문장을 다시 말하다|to repeat the sentence
+una lingua straniera||외국어|a foreign language
+numero di casa||집 번지|house number
+alle quattro||4시에|at four o'clock
+cinque minuti||5분|five minutes
+sei uova||달걀 여섯 개|six eggs
+sette giorni su sette||일주일 내내|seven days a week
+otto ore||8시간|eight hours
+alle nove e un quarto||9시 15분에|at quarter past nine
+dieci minuti||10분|ten minutes
+il primo piano||2층(지상 다음 층)|first floor
+lunedì mattina||월요일 아침|Monday morning
+martedì sera||화요일 저녁|Tuesday evening
+ogni mercoledì||매주 수요일|every Wednesday
+giovedì prossimo||다음 주 목요일|next Thursday
+venerdì sera||금요일 저녁|Friday evening
+il sabato sera||토요일 저녁마다|on Saturday evenings
+la domenica mattina||일요일 아침마다|on Sunday mornings
+a gennaio||1월에|in January
+a marzo||3월에|in March
+il primo maggio||5월 1일|the first of May
+ferie d'agosto||8월 휴가|August holidays
+in dicembre||12월에|in December
+a che ora||몇 시에|at what time
+tra un minuto||1분 후에|in a minute
+proprio adesso||바로 지금|right now
+ieri sera||어제 저녁|last night
+a presto||곧 봐요|see you soon
+più tardi||나중에|later
+a mezzogiorno||정오에|at noon
+buon fine settimana||주말 잘 보내요|have a nice weekend
+vino bianco||화이트 와인|white wine
+pantaloni neri||검은 바지|black trousers
+una maglia blu||파란 스웨터|a blue sweater
+al verde||돈이 없는|broke
+un film giallo||추리 영화|a detective film
+una giornata grigia||흐린 날|a grey day
+di che colore||무슨 색|what colour
+di nuovo||다시|again
+un vecchio amico||오랜 친구|an old friend
+da giovane||젊었을 때|when young
+buon appetito||맛있게 드세요|enjoy your meal
+di cattivo umore||기분이 나쁜|in a bad mood
+ho caldo||더워요|I'm hot
+ho freddo||추워요|I'm cold
+ad alta voce||큰 소리로|out loud
+a basso prezzo||싼 가격에|at a low price
+a lungo||오랫동안|for a long time
+i capelli corti||짧은 머리|short hair
+pieno di gente||사람이 가득한|full of people
+a stomaco vuoto||빈속에|on an empty stomach
+molto bene||아주 좋아, 잘|very well
+un poco di||…을 조금|a little of
+troppo caro||너무 비싼|too expensive
+bagaglio a mano||기내 수하물|hand luggage
+in macchina||차로|by car
+prendere l'autobus||버스를 타다|to take the bus
+andare in bicicletta||자전거를 타다|to ride a bike
+in aereo||비행기로|by plane
+fermata della metro||지하철역|metro stop
+fermata dell'autobus||버스 정류장|bus stop
+in via Roma||로마 거리에|in Via Roma
+indirizzo di casa||집 주소|home address
+per posta||우편으로|by post
+andare in chiesa||교회에 가다|to go to church
+al cinema||영화관에서, 영화관에|at / to the cinema
+al parco||공원에서, 공원에|at / to the park
+visitare un museo||박물관을 방문하다|to visit a museum
+al mercato||시장에서, 시장에|at / to the market
+fare la spesa al supermercato||슈퍼에서 장보다|to shop at the supermarket
+al bar||바에서|at the café
+in centro||시내에|in the centre
+un paese vicino||가까운 마을|a nearby village
+in tutto il mondo||전 세계에|all over the world
+nella natura||자연 속에서|in nature
+sotto un albero||나무 아래|under a tree
+sull'erba||풀 위에|on the grass
+in cielo||하늘에|in the sky
+una stella cadente||별똥별|a shooting star
+luna di miele||신혼여행|honeymoon
+c'è vento||바람이 불어요|it's windy
+tra le nuvole||딴생각에 빠진|with one's head in the clouds
+lungo il fiume||강을 따라|along the river
+al lago||호숫가에, 호수로|at / to the lake
+su un'isola||섬에서|on an island
+animale domestico||반려동물|pet
+un uccello sull'albero||나무 위의 새|a bird in the tree
+andare a cavallo||말을 타다|to ride a horse
+latte di mucca||우유(소젖)|cow's milk
+carne di maiale||돼지고기|pork
+petto di pollo||닭가슴살|chicken breast
+un vestito nuovo||새 옷|a new dress
+una maglietta bianca||흰 티셔츠|a white T-shirt
+un paio di pantaloni||바지 한 벌|a pair of trousers
+camicia da notte||잠옷(원피스)|nightdress
+mettersi il cappotto||코트를 입다|to put on one's coat
+in giacca e cravatta||정장에 넥타이 차림으로|in jacket and tie
+cappello di paglia||밀짚모자|straw hat
+un paio di calzini||양말 한 켤레|a pair of socks
+i guanti di lana||털장갑|woollen gloves
+sciarpa di lana||털목도리|woollen scarf
+occhiali da sole||선글라스|sunglasses
+in tasca||주머니에|in one's pocket
+nel portafoglio||지갑 안에|in the wallet
+carta di credito||신용카드|credit card
+a buon prezzo||좋은 가격에|at a good price
+pagare il conto||계산하다|to pay the bill
+quanto costa||얼마예요|how much is it
+cari saluti||안부 전하며|kind regards
+per favore||부탁합니다|please
+chiedere scusa||사과하다|to apologise
+prego, si accomodi||어서 앉으세요|please, take a seat
+buongiorno a tutti||여러분 안녕하세요|good morning everyone
+buonasera a lei||안녕하세요(답인사)|good evening to you
+arrivederci a presto||또 봐요|goodbye, see you soon
+spazzolino da denti||칫솔|toothbrush
+acqua e sapone||물과 비누|soap and water
+un asciugamano pulito||깨끗한 수건|a clean towel
+fare la doccia||샤워하다|to take a shower
+piano piano||천천히|slowly, little by little
+un gioco da tavolo||보드게임|a board game
+giocare a palla||공놀이하다|to play ball
+ascoltare la musica||음악을 듣다|to listen to music
+cantare una canzone||노래를 부르다|to sing a song
+guardare un film||영화를 보다|to watch a film
+fare una foto||사진을 찍다|to take a photo
+una festa di compleanno||생일 파티|a birthday party
+fare un regalo||선물하다|to give a present
+buon compleanno||생일 축하해|happy birthday
+alla stessa età||같은 나이에|at the same age
+in ogni nazione||모든 나라에|in every nation
+parlare italiano||이탈리아어를 하다|to speak Italian
+cucina coreana||한국 음식|Korean cuisine
+fare la spesa||장을 보다|to do the grocery shopping
+in vacanza||휴가 중|on holiday
+#P A2
+in famiglia||가족끼리|with the family
+fratello maggiore||형, 오빠|older brother
+sorella minore||여동생|younger sister
+da bambino||어렸을 때|as a child
+in città||시내에, 도시에서|in town
+per strada||길에서, 가는 길에|in the street; on the way
+perdere il treno||기차를 놓치다|to miss the train
+chiudere a chiave||열쇠로 잠그다|to lock
+vicino alla finestra||창가에|by the window
+bussare alla porta||문을 두드리다|to knock at the door
+un tavolo per due||2인석|a table for two
+sulla sedia||의자 위에|on the chair
+andare a letto||자러 가다|to go to bed
+un paio di scarpe||신발 한 켤레|a pair of shoes
+in borsa||가방 안에|in the bag
+un pezzo di formaggio||치즈 한 조각|a piece of cheese
+pesce fresco||신선한 생선|fresh fish
+carne di manzo||소고기|beef
+uova sode||삶은 달걀|boiled eggs
+un cucchiaino di zucchero||설탕 한 작은술|a teaspoon of sugar
+salsa di pomodoro||토마토 소스|tomato sauce
+un cono gelato||콘 아이스크림|an ice-cream cone
+cucina italiana||이탈리아 요리|Italian cuisine
+fare il bagno||목욕하다, 물놀이하다|to have a bath / swim
+andare al lavoro||출근하다|to go to work
+risparmiare soldi||돈을 모으다|to save money
+tempo libero||여가 시간|free time
+da grande||커서|when grown up
+fin da piccolo||어릴 때부터|since childhood
+che bello!||너무 좋다!|how lovely!
+mio nonno||우리 할아버지|my grandfather
+fatto in casa||집에서 만든|homemade
+figlio unico||외동|only child
+in piazza||광장에서|in the square
+il primo piatto||첫 번째 코스|first course
+una forchetta pulita||깨끗한 포크|a clean fork
+coltello da cucina||식칼|kitchen knife
+un cucchiaio di olio||기름 한 큰술|a tablespoon of oil
+camera da letto||침실|bedroom
+aprire l'ombrello||우산을 펴다|to open the umbrella
+in affitto||임대로|for rent
+prendere l'ascensore||엘리베이터를 타다|to take the lift
+accendere il riscaldamento||난방을 켜다|to turn on the heating
+fare la lavatrice||세탁기를 돌리다|to do a load of washing
+svuotare la lavastoviglie||식기세척기를 비우다|to empty the dishwasher
+fare le pulizie||청소하다|to do the cleaning
+portare giù la spazzatura||쓰레기를 내다 버리다|to take the rubbish out
+un vicino di casa rumoroso||시끄러운 이웃|a noisy neighbour
+nel mio quartiere||우리 동네에|in my neighbourhood
+in periferia||교외에|in the suburbs
+all'incrocio||교차로에서|at the junction
+al semaforo||신호등에서|at the lights
+sul marciapiede||인도에서|on the pavement
+sul ponte||다리 위에서|on the bridge
+dietro l'angolo||모퉁이 바로 뒤에|just round the corner
+a destra||오른쪽에|on the right
+a sinistra||왼쪽에|on the left
+chiedere all'autista||운전사에게 물어보다|to ask the driver
+prendere la patente||면허를 따다|to get a driving licence
+nel traffico||교통 체증 속에|in traffic
+trovare parcheggio||주차할 곳을 찾다|to find parking
+fare benzina||주유하다|to fill up
+in partenza||출발 예정인|about to leave
+in arrivo||들어오는, 곧 도착하는|arriving
+per coincidenza||우연히|by coincidence
+al mio posto||내 자리에|in my seat
+imparare un mestiere||기술을 배우다|to learn a trade
+un nuovo collega||새 동료|a new colleague
+parlare con il capo||상사와 이야기하다|to talk to the boss
+in riunione||회의 중|in a meeting
+aumento di stipendio||월급 인상|pay rise
+colloquio di lavoro||취업 면접|job interview
+per un'azienda||회사에서(회사를 위해)|for a company
+impiegato di banca||은행원|bank clerk
+fare l'operaio||공장에서 일하다|to work as a labourer
+fare l'infermiera||간호사로 일하다|to work as a nurse
+un bravo cuoco||훌륭한 요리사|a good cook
+chiamare il cameriere||웨이터를 부르다|to call the waiter
+chiedere al commesso||점원에게 물어보다|to ask the assistant
+la taglia giusta||맞는 사이즈|the right size
+in sconto||할인 중|on sale
+durante i saldi||세일 기간에|during the sales
+alla cassa||계산대에서|at the till
+fare lo scontrino||영수증을 발급하다|to issue a receipt
+il resto della giornata||남은 하루|the rest of the day
+pagare in contanti||현금으로 내다|to pay in cash
+al bancomat||현금인출기에서|at the cash machine
+menù del giorno||오늘의 메뉴|menu of the day
+come antipasto||전채로|as a starter
+di contorno||곁들임으로|as a side
+per dolce||디저트로|for dessert
+zuppa di verdure||채소 수프|vegetable soup
+al sugo||토마토 소스를 곁들인|with tomato sauce
+pizza con le acciughe||안초비 피자|pizza with anchovies
+risotto ai funghi||버섯 리소토|mushroom risotto
+uno spicchio d'aglio||마늘 한 쪽|a clove of garlic
+aceto balsamico||발사믹 식초|balsamic vinegar
+un chilo di farina||밀가루 1킬로|a kilo of flour
+andare a pesca||낚시 가다|to go fishing
+in piscina||수영장에서, 수영장에|at / to the pool
+andare in palestra||헬스장에 가다|to go to the gym
+una squadra di calcio||축구 팀|a football team
+guardare la partita||경기를 보다|to watch the match
+fare una gita||나들이 가다|to go on a trip
+avere la febbre||열이 나다|to have a fever
+prendere il raffreddore||감기에 걸리다|to catch a cold
+avere la tosse||기침을 하다|to have a cough
+un dolore alla schiena||등 통증|a backache
+mal di schiena||요통|backache
+mal di gola||목 아픔|sore throat
+prendere una medicina||약을 먹다|to take medicine
+una pastiglia per il mal di testa||두통약 한 알|a headache tablet
+una visita medica||진료|medical examination
+dal dentista||치과에서, 치과에|at / to the dentist
+una ferita leggera||가벼운 상처|a slight wound
+avere un'allergia||알레르기가 있다|to have an allergy
+avere sonno||졸리다|to be sleepy
+avere sete||목마르다|to be thirsty
+avere fame||배고프다|to be hungry
+spedire una lettera||편지를 부치다|to send a letter
+mandare un messaggio||메시지를 보내다|to send a message
+una bella notizia||기쁜 소식|good news
+sul giornale||신문에|in the newspaper
+sul sito||사이트에서|on the website
+cambiare la password||비밀번호를 바꾸다|to change the password
+sullo schermo||화면에|on the screen
+un corso di italiano||이탈리아어 강좌|an Italian course
+superare l'esame||시험에 합격하다|to pass the exam
+un buon voto||좋은 점수|a good mark
+fare un errore||실수하다|to make a mistake
+il significato della parola||그 단어의 뜻|the meaning of the word
+cercare nel dizionario||사전에서 찾다|to look up in the dictionary
+a pagina dieci||10쪽에|on page ten
+fare esercizio||운동하다, 연습하다|to exercise
+andare in ferie||휴가를 가다|to go on holiday
+sulla mappa||지도에서|on the map
+un gruppo di turisti||관광객 무리|a group of tourists
+una visita con la guida||가이드 투어|a guided tour
+all'ingresso||입구에서|at the entrance
+uscita di sicurezza||비상구|emergency exit
+in camerino||탈의실에서|in the fitting room
+in gonna||치마를 입은|wearing a skirt
+un paio di stivali||부츠 한 켤레|a pair of boots
+andare all'asilo||유치원에 다니다|to go to nursery
+andare all'università||대학에 다니다|to go to university
+in biblioteca||도서관에서|at the library
+in libreria||서점에서|at the bookshop
+in panetteria||빵집에서|at the bakery
+in gelateria||아이스크림 가게에서|at the ice-cream shop
+in macelleria||정육점에서|at the butcher's
+in pasticceria||제과점에서|at the pastry shop
+nel salone||응접실에|in the lounge
+avere ospiti||손님이 오다|to have guests
+compagno di classe||반 친구|classmate
+la mia fidanzata||내 여자친구(약혼녀)|my girlfriend / fiancée
+invito di matrimonio||청첩장|wedding invitation
+sul cuscino||베개에|on the pillow
+sotto la coperta||담요 속에|under the blanket
+in tenda||텐트에서|in a tent
+sul tappeto||러그 위에서|on the rug
+una ciotola di riso||밥 한 공기|a bowl of rice
+sul vassoio||쟁반 위에|on the tray
+una spugna pulita||깨끗한 스펀지|a clean sponge
+un secchio d'acqua||물 한 양동이|a bucket of water
+con la scopa||빗자루로|with the broom
+detersivo per i piatti||주방 세제|washing-up liquid
+mandare una cartolina||엽서를 보내다|to send a postcard
+un francobollo per l'estero||해외용 우표|a stamp for abroad
+in una busta||봉투에|in an envelope
+avere paura dei ragni||거미를 무서워하다|to be afraid of spiders
+#P B1
+mangiare fuori||외식하다|to eat out
+offrire da bere||술·음료를 사다|to buy a drink
+andare a dormire||자러 가다|to go to sleep
+parlare di||…에 대해 말하다|to talk about
+leggere ad alta voce||소리 내어 읽다|to read aloud
+scrivere a mano||손으로 쓰다|to write by hand
+andare via||가 버리다, 떠나다|to go away, leave
+venire a trovare||만나러 오다|to come and visit
+non vedere l'ora||몹시 기다려지다|to look forward to
+sentire la mancanza||그리워하다|to miss
+far capire||이해시키다|to make understood
+voler bene||아끼다, 사랑하다|to love, care for
+non poterne più||더는 못 참다|to have had enough
+fare il proprio dovere||의무를 다하다|to do one's duty
+far sapere||알려 주다|to let know
+conoscere di vista||얼굴만 알다|to know by sight
+comprare a rate||할부로 사다|to buy in instalments
+pagare le tasse||세금을 내다|to pay taxes
+aspettare un bambino||임신 중이다|to be expecting a baby
+chiedere aiuto||도움을 청하다|to ask for help
+aprire un conto||계좌를 열다|to open an account
+chiudere un occhio||눈감아 주다|to turn a blind eye
+lavorare in proprio||자영업을 하다|to be self-employed
+studiare a memoria||암기하다|to learn by heart
+giocare a carte||카드놀이를 하다|to play cards
+cercare lavoro||구직하다|to look for work
+trovarsi bene||잘 지내다|to feel at home, get on well
+prendere in giro||놀리다|to make fun of
+mettere in ordine||정리하다|to tidy up
+per piacere||부탁합니다|please
+arrivare in ritardo||지각하다|to arrive late
+a partire da||…부터|starting from
+uscire di casa||집을 나서다|to leave the house
+entrare in vigore||시행되다|to come into force
+tornare indietro||되돌아가다|to go back
+in vendita||판매 중|for sale
+avere da scegliere||고를 게 있다|to have a choice
+dimenticarsi di||…을 잊다|to forget (to)
+ricordare a qualcuno||누구에게 상기시키다|to remind someone
+chiamare al telefono||전화를 걸다|to phone
+accettare un invito||초대를 수락하다|to accept an invitation
+rifiutare un'offerta||제안을 거절하다|to turn down an offer
+aiutare qualcuno a||…하는 걸 돕다|to help someone to
+cominciare a||…하기 시작하다|to start to
+finire di||…하기를 마치다|to finish doing
+continuare a||계속 …하다|to keep on
+smettere di fumare||담배를 끊다|to quit smoking
+provare a||…해 보다|to try to
+riuscire a||…해내다|to manage to
+decidere di||…하기로 하다|to decide to
+sperare di||…하기를 바라다|to hope to
+pensare a||…을 생각하다|to think about
+credere in||…을 믿다|to believe in
+sembrare stanco||피곤해 보이다|to look tired
+diventare grande||어른이 되다|to grow up
+rimanere a casa||집에 남다|to stay home
+restare in contatto||연락을 유지하다|to keep in touch
+passare il tempo||시간을 보내다|to spend time
+cambiare idea||마음을 바꾸다|to change one's mind
+perdere tempo||시간을 낭비하다|to waste time
+vincere un premio||상을 타다|to win a prize
+salire sull'autobus||버스에 타다|to get on the bus
+scendere dal treno||기차에서 내리다|to get off the train
+correre il rischio||위험을 무릅쓰다|to run the risk
+camminare a lungo||오래 걷다|to walk a long way
+nuotare in mare||바다에서 수영하다|to swim in the sea
+andare a ballare||춤추러 가다|to go dancing
+cantare in coro||합창하다|to sing in a choir
+far ridere||웃기다|to make laugh
+mettersi a piangere||울기 시작하다|to start crying
+sorridere a||…에게 미소 짓다|to smile at
+gridare aiuto||도와 달라고 외치다|to cry for help
+ascoltare con attenzione||주의 깊게 듣다|to listen carefully
+guardare fuori||밖을 내다보다|to look outside
+mostrare il documento||신분증을 보이다|to show ID
+spiegare il motivo||이유를 설명하다|to explain the reason
+imparare a||…하는 법을 배우다|to learn to
+insegnare a||…하는 법을 가르치다|to teach to
+ripetere la domanda||질문을 다시 하다|to repeat the question
+rispondere al telefono||전화를 받다|to answer the phone
+domandare scusa||사과하다|to apologise
+raccontare una storia||이야기를 들려주다|to tell a story
+passare a salutare||인사하러 들르다|to drop by to say hi
+invitare a una festa||파티에 초대하다|to invite to a party
+festeggiare il compleanno||생일을 축하하다|to celebrate a birthday
+prenotare una camera||방을 예약하다|to book a room
+annullare la prenotazione||예약을 취소하다|to cancel a booking
+spedire un pacco||소포를 부치다|to send a parcel
+ricevere una risposta||답을 받다|to get a reply
+firmare un contratto||계약서에 서명하다|to sign a contract
+compilare un modulo||서류를 작성하다|to fill in a form
+controllare la posta||메일을 확인하다|to check mail
+far riparare||수리를 맡기다|to have repaired
+pulire la casa||집을 청소하다|to clean the house
+cucinare la cena||저녁을 요리하다|to cook dinner
+farsi tagliare i capelli||머리를 자르다(미용실)|to get a haircut
+lavare i piatti||설거지하다|to wash up
+vestirsi bene||잘 차려입다|to dress well
+svegliarsi presto||일찍 일어나다|to wake up early
+alzarsi dal letto||침대에서 일어나다|to get out of bed
+riposare un po'||좀 쉬다|to have a rest
+divertirsi un mondo||아주 즐겁게 놀다|to have a great time
+arrabbiarsi con||…에게 화내다|to get angry with
+preoccuparsi per||…을 걱정하다|to worry about
+sposarsi in chiesa||성당에서 결혼하다|to marry in church
+nascere in||…에서 태어나다|to be born in
+crescere in campagna||시골에서 자라다|to grow up in the country
+morire di fame||배고파 죽겠다|to be starving
+vivere all'estero||해외에 살다|to live abroad
+abitare da solo||혼자 살다|to live alone
+traslocare in un nuovo appartamento||새 아파트로 이사하다|to move into a new flat
+affittare una stanza||방을 임대하다|to rent a room
+guidare con prudenza||조심해서 운전하다|to drive carefully
+parcheggiare sotto casa||집 앞에 주차하다|to park outside one's house
+attraversare sulle strisce||횡단보도로 건너다|to cross at the crossing
+girare l'angolo||모퉁이를 돌다|to turn the corner
+seguire le istruzioni||지시를 따르다|to follow instructions
+fermare un taxi||택시를 세우다|to hail a taxi
+portare a casa||집으로 가져가다|to take home
+lasciare un messaggio||메시지를 남기다|to leave a message
+rompere il ghiaccio||어색함을 깨다|to break the ice
+imparare a usare||사용법을 배우다|to learn to use
+far funzionare||작동시키다|to get working
+costare un occhio della testa||엄청 비싸다|to cost an arm and a leg
+basta così||그만하면 됐어|that's enough
+mancare poco||얼마 남지 않다|to be nearly there
+mandare un'e-mail||이메일을 보내다|to send an email
+ordinare da mangiare||음식을 주문하다|to order food
+consigliare un ristorante||식당을 추천하다|to recommend a restaurant
+promettere di||…하겠다고 약속하다|to promise to
+permettersi di||…할 여유가 있다|to afford to
+evitare di||…하지 않도록 하다|to avoid doing
+migliorare la pronuncia||발음을 향상하다|to improve pronunciation
+aumentare di peso||체중이 늘다|to gain weight
+diminuire la velocità||속도를 줄이다|to slow down
+risparmiare tempo||시간을 절약하다|to save time
+spendere molto||돈을 많이 쓰다|to spend a lot
+guadagnare bene||돈을 잘 벌다|to earn well
+prestare attenzione||주의를 기울이다|to pay attention
+restituire un libro||책을 반납하다|to return a book
+regalare fiori||꽃을 선물하다|to give flowers
+organizzare un viaggio||여행을 계획하다|to organise a trip
+partecipare a una riunione||회의에 참석하다|to attend a meeting
+incontrare gli amici||친구들을 만나다|to meet friends
+accompagnare a casa||집에 바래다주다|to see someone home
+raggiungere un obiettivo||목표를 이루다|to reach a goal
+sbagliare strada||길을 잘못 들다|to take the wrong road
+correggere gli errori||실수를 고치다|to correct mistakes
+tradurre in italiano||이탈리아어로 번역하다|to translate into Italian
+imparare a disegnare||그림을 배우다|to learn to draw
+suonare la chitarra||기타를 치다|to play the guitar
+accendere il forno||오븐을 켜다|to turn on the oven
+spegnere il telefono||휴대폰을 끄다|to switch off the phone
+scaricare un'app||앱을 내려받다|to download an app
+salvare un file||파일을 저장하다|to save a file
+cancellare un messaggio||메시지를 지우다|to delete a message
+collegare il computer||컴퓨터를 연결하다|to connect the computer
+caricare il telefono||휴대폰을 충전하다|to charge the phone
+suggerire un'idea||아이디어를 내다|to suggest an idea
+discutere di politica||정치를 논하다|to discuss politics
+una puntura di zanzara||모기 물린 자국|a mosquito bite
+essere punto da un'ape||벌에 쏘이다|to be stung by a bee
+pieno di formiche||개미가 가득한|full of ants
+una farfalla colorata||알록달록한 나비|a colourful butterfly
+mettere un cerotto||반창고를 붙이다|to put on a plaster
+misurare con il termometro||체온계로 재다|to measure with a thermometer
+fare uno starnuto||재채기하다|to sneeze
+avere i brividi||오한이 나다|to have the shivers
+avere la nausea||속이 메스껍다|to feel sick
+in cantina||지하실에|in the cellar
+#P B2
+buon viaggio||좋은 여행 되세요|have a good trip
+alla stazione||역에서, 역에|at / to the station
+fare il biglietto||표를 사다|to buy a ticket
+in aeroporto||공항에서, 공항에|at / to the airport
+in albergo||호텔에서|at the hotel
+cenare al ristorante||식당에서 저녁 먹다|to dine at a restaurant
+un negozio di abbigliamento||옷 가게|a clothes shop
+farmacia di turno||당번 약국|duty chemist
+in ospedale||병원에|in hospital
+andare in banca||은행에 가다|to go to the bank
+ufficio postale||우체국|post office
+in giardino||정원에서|in the garden
+in montagna||산에|in / to the mountains
+in spiaggia||해변에서|on the beach
+sotto la pioggia||빗속에서|in the rain
+un pupazzo di neve||눈사람|a snowman
+in primavera||봄에|in spring
+in estate||여름에|in summer
+un giorno d'autunno||가을날|an autumn day
+d'inverno||겨울에|in winter
+la settimana prossima||다음 주|next week
+al mese||한 달에|per month
+buon anno||새해 복 많이 받으세요|happy New Year
+domani mattina||내일 아침|tomorrow morning
+buona sera||안녕하세요(저녁)|good evening
+fare colazione||아침 먹다|to have breakfast
+a pranzo||점심에|at lunch
+invitare a cena||저녁 식사에 초대하다|to invite to dinner
+bicchiere di carta||종이컵|paper cup
+in bottiglia||병에 담긴|bottled
+fare le valigie||짐을 싸다|to pack
+al binario||승강장에서|on the platform
+rinnovare il passaporto||여권을 갱신하다|to renew a passport
+pagare la bolletta||공과금을 내다|to pay the bill
+pagare l'affitto||월세를 내다|to pay rent
+andare dal medico||병원에 가다|to see a doctor
+seguire la ricetta||요리법대로 하다|to follow the recipe
+in orario||정시에|on time
+fare sciopero||파업하다|to strike
+su prenotazione||예약제|by reservation
+passare la dogana||세관을 통과하다|to go through customs
+un volo diretto||직항편|a direct flight
+carta d'imbarco||탑승권|boarding pass
+pernottamento e colazione||숙박과 조식|bed and breakfast
+arrivare a destinazione||목적지에 도착하다|to reach one's destination
+fare un soggiorno di studio||연수를 가다|to go on a study stay
+fare una crociera||크루즈 여행을 하다|to go on a cruise
+dormire in ostello||호스텔에서 자다|to sleep in a hostel
+andare in campeggio||캠핑 가다|to go camping
+fare un'escursione||트레킹하다|to go hiking
+godersi il panorama||전망을 즐기다|to enjoy the view
+seguire il sentiero||길을 따라가다|to follow the path
+in cima alla collina||언덕 꼭대기에|at the top of the hill
+nella valle||계곡에|in the valley
+passeggiare nel bosco||숲을 산책하다|to walk in the woods
+lungo la costa||해안을 따라|along the coast
+un'onda alta||높은 파도|a high wave
+castello di sabbia||모래성|sandcastle
+sugli scogli||바위 위에서|on the rocks
+sotto l'ombrellone||파라솔 아래|under the parasol
+mettere la crema solare||선크림을 바르다|to put on sunscreen
+portare il costume da bagno||수영복을 챙기다|to bring a swimsuit
+preparare lo zaino da viaggio||여행 배낭을 싸다|to pack a travel backpack
+comprare una guida turistica||안내서를 사다|to buy a guidebook
+chiedere all'ufficio informazioni||안내소에 묻다|to ask at the information office
+tariffa ridotta||할인 요금|reduced fare
+fare l'abbonamento||정기권을 끊다|to get a season ticket
+prendere una multa||벌금을 물다|to get a fine
+mettere il casco||헬멧을 쓰다|to put on a helmet
+andare in motorino||스쿠터를 타다|to ride a scooter
+ruota di scorta||예비 타이어|spare wheel
+tirare il freno a mano||핸드브레이크를 당기다|to pull the handbrake
+prendere l'autostrada||고속도로를 타다|to take the motorway
+pagare il pedaggio||통행료를 내다|to pay the toll
+stipulare un'assicurazione||보험에 들다|to take out insurance
+denunciare un furto||도난을 신고하다|to report a theft
+sporgere denuncia||신고하다(고소하다)|to file a report
+chiamare i carabinieri||헌병대를 부르다|to call the carabinieri
+rivolgersi all'ambasciata||대사관에 문의하다|to contact the embassy
+richiedere il visto||비자를 신청하다|to apply for a visa
+attraversare la frontiera||국경을 넘다|to cross the border
+cambiare valuta||환전하다|to exchange money
+lasciare la mancia||팁을 남기다|to leave a tip
+una camera doppia con bagno||욕실 딸린 2인실|a double room with bathroom
+chiedere alla reception||프런트에 묻다|to ask at reception
+fuori stagione||비수기에|off season
+la temperatura scende||기온이 내려가다|the temperature drops
+c'è nebbia||안개가 끼다|it's foggy
+scoppia un temporale||뇌우가 몰아치다|a storm breaks
+un fulmine a ciel sereno||청천벽력|a bolt from the blue
+i colori dell'arcobaleno||무지개 색|the colours of the rainbow
+cambiamento del clima||기후 변화|climate change
+all'alba||새벽에|at dawn
+al tramonto||해질녘에|at sunset
+nel pomeriggio||오후에|in the afternoon
+a mezzanotte||자정에|at midnight
+data di scadenza||유통기한|expiry date
+segnare sul calendario||달력에 표시하다|to mark on the calendar
+in agenda||일정에|on the agenda
+in anticipo||미리|early, in advance
+scusarsi per il ritardo||늦은 것을 사과하다|to apologise for being late
+la durata del viaggio||여행 기간|the length of the trip
+nel secolo scorso||지난 세기에|in the last century
+all'epoca||당시에|at the time
+in passato||과거에|in the past
+in futuro||앞으로|in future
+al presente||현재 시제로|in the present tense
+in un istante||순식간에|in an instant
+in questo momento||지금|at the moment
+un periodo difficile||힘든 시기|a difficult period
+primo semestre||1학기|first semester
+entro la scadenza||마감 안에|by the deadline
+fissare un appuntamento di lavoro||업무 약속을 잡다|to arrange a business meeting
+inviare il curriculum||이력서를 보내다|to send a CV
+lettera di assunzione||채용 통지서|letter of employment
+dare le dimissioni||사직하다|to resign
+andare in pensione||은퇴하다|to retire
+contratto a tempo indeterminato||무기계약|permanent contract
+controllare la busta paga||급여 명세서를 확인하다|to check the payslip
+fare gli straordinari||야근하다|to work overtime
+accendere un mutuo||대출을 받다|to take out a mortgage
+prendere in prestito||빌리다|to borrow
+conto di risparmio||저축 계좌|savings account
+fare un bonifico||이체하다|to make a transfer
+tasse universitarie||대학 등록금|tuition fees
+emettere una fattura||청구서를 발행하다|to issue an invoice
+allo sportello||창구에서|at the counter
+fare la coda||줄을 서다|to queue
+curare la salute mentale||정신 건강을 돌보다|to look after mental health
+avere dei sintomi||증상이 있다|to have symptoms
+prendersi cura di||…을 돌보다|to take care of
+seguire una terapia||치료를 받다|to follow a therapy
+andare al pronto soccorso||응급실에 가다|to go to A&E
+chiamare un'ambulanza||구급차를 부르다|to call an ambulance
+avere un incidente||사고를 당하다|to have an accident
+avere una frattura||골절되다|to have a fracture
+avere il gesso||깁스를 하다|to have a cast
+fare il vaccino||예방접종을 하다|to get vaccinated
+durante la gravidanza||임신 중에|during pregnancy
+essere a dieta||다이어트 중이다|to be on a diet
+un'alimentazione sana||건강한 식생활|a healthy diet
+aiutare la digestione||소화를 돕다|to aid digestion
+trattenere il respiro||숨을 참다|to hold one's breath
+la pelle secca||건조한 피부|dry skin
+rompersi un osso||뼈가 부러지다|to break a bone
+analisi del sangue||혈액검사|blood test
+con tutto il cuore||진심으로|with all one's heart
+lavaggio del cervello||세뇌|brainwashing
+a pieni polmoni||가슴 가득|deeply, to the full
+bruciore di stomaco||속쓰림|heartburn
+in ginocchio||무릎을 꿇고|on one's knees
+puntare il dito||손가락질하다|to point the finger
+alzare le spalle||어깨를 으쓱하다|to shrug
+al collo||목에|around one's neck
+olio di gomito||팔 힘(수고)|elbow grease
+slogarsi la caviglia||발목을 삐다|to sprain an ankle
+tagliarsi le unghie||손톱을 깎다|to cut one's nails
+farsi la barba||면도하다|to shave
+il trucco c'è||속임수가 있다|there's a trick
+andare dal parrucchiere||미용실에 가다|to go to the hairdresser
+un taglio di capelli||헤어컷|a haircut
+palazzo storico||역사적 건물|historic building
+regole del condominio||공동주택 규칙|building rules
+amministratore di condominio||건물 관리인|building manager
+il proprietario di casa||집주인|the landlord
+nuovo inquilino||새 세입자|new tenant
+versare la caparra||보증금을 내다|to pay a deposit
+utenze incluse||공과금 포함|bills included
+montare un mobile||가구를 조립하다|to assemble furniture
+elettrodomestici nuovi||새 가전|new appliances
+chiudere il rubinetto||수도꼭지를 잠그다|to turn off the tap
+segnalare un guasto||고장을 신고하다|to report a fault
+chiamare l'idraulico||배관공을 부르다|to call the plumber
+cercare un elettricista||전기 기사를 찾다|to look for an electrician
+presa di corrente||전원 콘센트|power socket
+staccare la spina||플러그를 뽑다(쉬다)|to unplug
+cambiare la lampadina||전구를 갈다|to change the bulb
+andare a un concerto||콘서트에 가다|to go to a concert
+assistere a uno spettacolo||공연을 보다|to attend a show
+andare a teatro||연극 보러 가다|to go to the theatre
+visitare una mostra||전시회를 보다|to visit an exhibition
+un quadro famoso||유명한 그림|a famous painting
+andare all'opera||오페라를 보러 가다|to go to the opera
+leggere un romanzo||소설을 읽다|to read a novel
+il mio autore preferito||좋아하는 작가|my favourite author
+recitare una poesia||시를 낭송하다|to recite a poem
+il personaggio principale||주인공|main character
+raccontare la trama||줄거리를 말하다|to tell the plot
+un regista famoso||유명한 감독|a famous director
+un attore bravo||연기 잘하는 배우|a good actor
+suonare uno strumento||악기를 연주하다|to play an instrument
+cantare nel coro||합창단에서 노래하다|to sing in the choir
+andare agli allenamenti||훈련에 가다|to go to training
+vincere il campionato||우승하다|to win the championship
+partecipare a una gara||시합에 참가하다|to take part in a race
+tifoso di calcio||축구 팬|football fan
+il mio passatempo preferito||내가 좋아하는 취미|my favourite pastime
+corso di fotografia||사진 강좌|photography course
+fare volontariato||자원봉사하다|to volunteer
+cambiare abitudini alimentari||식습관을 바꾸다|to change eating habits
+elenco degli ingredienti||성분 목록|list of ingredients
+lavorare l'impasto||반죽을 치대다|to knead the dough
+lievito di birra||생효모|brewer's yeast
+in brodo||국물에 넣은|in broth
+in padella||팬에서|in the pan
+mettere il coperchio||뚜껑을 덮다|to put the lid on
+un barattolo di marmellata||잼 한 병|a jar of jam
+mettere la tovaglia||식탁보를 깔다|to lay the tablecloth
+tovagliolo di carta||종이 냅킨|paper napkin
+degustazione di vini||와인 시음|wine tasting
+lista degli allergeni||알레르겐 목록|allergen list
+vuoi un assaggio?||맛볼래?|want a taste?
+connessione a internet||인터넷 연결|internet connection
+in rete||온라인에서|online
+in allegato||첨부하여|attached
+tastiera italiana||이탈리아어 키보드|Italian keyboard
+accendere la stampante||프린터를 켜다|to turn on the printer
+portare il caricabatterie||충전기를 챙기다|to take the charger
+batteria scarica||방전된 배터리|flat battery
+installare un'applicazione||앱을 설치하다|to install an app
+fare un aggiornamento||업데이트하다|to do an update
+modificare il profilo||프로필을 수정하다|to edit the profile
+nome utente||사용자 이름|username
+informativa sulla privacy||개인정보 처리방침|privacy notice
+avere il diritto di||…할 권리가 있다|to have the right to
+rispettare la legge||법을 지키다|to obey the law
+cittadino italiano||이탈리아 시민|Italian citizen
+andare in comune||시청에 가다|to go to the town hall
+cambiare residenza||주소지를 옮기다|to change residence
+documento d'identità||신분증|identity document
+permesso di soggiorno||체류 허가증|residence permit
+mettere una firma||서명하다|to sign
+certificato medico||진단서|medical certificate
+in ambulatorio||진료소에서|at the clinic
+il reparto di pediatria||소아과 병동|paediatric ward
+sullo scaffale||선반 위에|on the shelf
+carrello della spesa||장바구니 카트|shopping trolley
+sacchetto di plastica||비닐봉지|plastic bag
+in offerta||행사 중|on offer
+in garanzia||보증 기간 중|under guarantee
+chiedere il rimborso||환불을 요청하다|to ask for a refund
+presentare un reclamo||불만을 접수하다|to file a complaint
+cambiare la merce||상품을 교환하다|to exchange goods
+su misura||맞춤|made to measure
+un tessuto leggero||얇은 천|a light fabric
+di lana||양모의|woollen
+di cotone||면의|cotton
+cappotto di pelliccia||모피 코트|fur coat
+allacciare la cintura||벨트를 매다|to fasten the belt
+chiudere la cerniera||지퍼를 올리다|to zip up
+attaccare un bottone||단추를 달다(붙잡고 늘어놓다)|to sew on a button
+togliere una macchia||얼룩을 빼다|to remove a stain
+portare in lavanderia||세탁소에 맡기다|to take to the laundry
+un paio di scarpe da ginnastica||운동화 한 켤레|a pair of trainers
+in ciabatte||슬리퍼 차림으로|in slippers
+un paio di sandali||샌들 한 켤레|a pair of sandals
+un paio di orecchini||귀걸이 한 쌍|a pair of earrings
+anello di fidanzamento||약혼반지|engagement ring
+una collana d'oro||금목걸이|a gold necklace
+un portachiavi nuovo||새 열쇠고리|a new key ring
+in soffitta||다락에|in the attic
+sul pianerottolo||층계참에서|on the landing
+rispondere al citofono||인터폰을 받다|to answer the entry phone
+davanti al cancello||대문 앞에서|in front of the gate
+appoggiarsi alla ringhiera||난간에 기대다|to lean on the railing
+il nome del mittente||발신인 이름|the sender's name
+l'indirizzo del destinatario||받는 사람 주소|the recipient's address
+spedire una raccomandata||등기를 보내다|to send a registered letter
+mettere un timbro||도장을 찍다|to put a stamp
+conservare la ricevuta||영수증을 보관하다|to keep the receipt
+#P C1
+in buona salute||건강한|in good health
+il pensiero di||…라는 생각|the thought of
+in ricordo di||…을 기리며|in memory of
+senza speranza||희망 없는|hopeless
+avere paura di||…을 무서워하다|to be afraid of
+piangere di gioia||기뻐서 울다|to cry with joy
+fare amicizia||친구가 되다|to make friends
+fare una domanda||질문하다|to ask a question
+in risposta a||…에 대한 답으로|in reply to
+per esempio||예를 들어|for example
+risolvere un problema||문제를 해결하다|to solve a problem
+trovare una soluzione||해결책을 찾다|to find a solution
+fare una scelta||선택하다|to make a choice
+per abitudine||습관적으로|out of habit
+prendere un appuntamento||예약을 잡다|to make an appointment
+per esperienza||경험상|from experience
+avere successo||성공하다|to be successful
+per sbaglio||실수로|by mistake
+dare un consiglio||조언하다|to give advice
+vicino a||…근처에|near
+da lontano||멀리서|from afar
+più veloce possibile||최대한 빨리|as fast as possible
+a fuoco lento||약불로|over a low heat
+facile da||…하기 쉬운|easy to
+difficile da||…하기 어려운|hard to
+stai tranquillo||걱정 마|don't worry
+stanco di||…에 지친|tired of
+felice di||…해서 기쁜|happy to
+da sempre||늘, 예부터|always (since forever)
+sempre più spesso||점점 더 자주|more and more often
+essere consapevole di||…을 알고 있다|to be aware of
+essere disponibile a||…할 의향이 있다|to be willing to
+una persona affidabile||믿을 만한 사람|a reliable person
+essere coerente con||…과 일관되다|to be consistent with
+al momento opportuno||적절한 때에|at the right moment
+è indispensabile||꼭 필요하다|it is essential
+spese superflue||불필요한 지출|unnecessary expenses
+un metodo efficace||효과적인 방법|an effective method
+un servizio efficiente||효율적인 서비스|an efficient service
+un'analisi accurata||정밀한 분석|a careful analysis
+una risposta vaga||모호한 대답|a vague answer
+in modo esplicito||명시적으로|explicitly
+un significato implicito||숨은 뜻|an implied meaning
+un lieve miglioramento||약간의 호전|a slight improvement
+un errore grave||중대한 실수|a serious mistake
+una questione urgente||급한 문제|an urgent matter
+una soluzione provvisoria||임시 해결책|a temporary solution
+in via definitiva||최종적으로|definitively
+senza precedenti||전례 없는|unprecedented
+il giorno successivo||다음 날|the following day
+il costo complessivo||총비용|the total cost
+uno studio approfondito||심층 연구|an in-depth study
+un lavoro impegnativo||힘든 일|a demanding job
+un giovane promettente||유망한 젊은이|a promising youngster
+un'opinione diffusa||널리 퍼진 의견|a widespread opinion
+in rari casi||드문 경우에|in rare cases
+un sapore autentico||진짜 맛|an authentic taste
+un nuovo approccio||새로운 접근|a new approach
+in ambito scientifico||과학 분야에서|in the scientific field
+sotto ogni aspetto||모든 면에서|in every respect
+dal mio punto di vista||내 관점에서|from my point of view
+al centro del dibattito||논쟁의 중심에|at the centre of the debate
+scatenare una polemica||논란을 일으키다|to spark a controversy
+cambiare argomento||화제를 바꾸다|to change the subject
+nell'ipotesi che||…라고 가정할 때|assuming that
+in conclusione||결론적으로|in conclusion
+fare una premessa||전제를 밝히다|to make a preliminary remark
+di conseguenza||따라서|consequently
+fuori contesto||맥락을 벗어난|out of context
+seguire la tendenza||유행을 따르다|to follow the trend
+un fenomeno sociale||사회 현상|a social phenomenon
+secondo criteri chiari||명확한 기준에 따라|according to clear criteria
+strategia di marketing||마케팅 전략|marketing strategy
+risorse naturali||천연자원|natural resources
+fonte di informazione||정보원|source of information
+secondo i dati||자료에 따르면|according to the data
+aprire un'indagine||조사에 착수하다|to open an investigation
+un sondaggio d'opinione||여론조사|an opinion poll
+in percentuale||비율로|as a percentage
+in calo||감소 중인|falling
+in aumento||증가 중인|rising
+in crisi||위기에 처한|in crisis
+nel settore turistico||관광업에서|in the tourism sector
+piccole imprese||소기업|small businesses
+dirigente d'azienda||기업 임원|company executive
+i dipendenti pubblici||공무원|public employees
+fare il libero professionista||프리랜서로 일하다|to work freelance
+avviare una trattativa||협상을 시작하다|to start negotiations
+iscriversi al sindacato||노조에 가입하다|to join a union
+fare concorrenza a||…와 경쟁하다|to compete with
+margine di guadagno||이윤 폭|profit margin
+fare un bilancio||결산하다(돌아보다)|to take stock
+fare un investimento||투자하다|to invest
+di grande valore||매우 귀중한|of great value
+a rischio||위험에 처한|at risk
+a vantaggio di||…에 유리하게|to the advantage of
+in svantaggio||불리한|at a disadvantage
+limite di velocità||속도 제한|speed limit
+avere l'obbligo di||…할 의무가 있다|to be obliged to
+divieto di sosta||주차 금지|no parking
+essere d'accordo||동의하다|to agree
+essere in disaccordo||의견이 다르다|to disagree
+raggiungere un compromesso||타협에 이르다|to reach a compromise
+senza pretese||소박한|unpretentious
+prendere un impegno||약속을 하다|to make a commitment
+fare uno sforzo||애쓰다|to make an effort
+affrontare un problema||문제에 대처하다|to tackle a problem
+approfondire un argomento||주제를 깊이 파다|to explore a topic further
+sostenere una tesi||주장을 펴다|to argue a thesis
+ritenere opportuno||적절하다고 여기다|to deem appropriate
+affermare la verità||진실을 주장하다|to state the truth
+ribadire un concetto||요점을 거듭 말하다|to reiterate a point
+sottolineare l'importanza||중요성을 강조하다|to stress the importance
+evidenziare le differenze||차이를 부각하다|to highlight differences
+dimostrare il contrario||반대를 증명하다|to prove otherwise
+ipotizzare una causa||원인을 가정하다|to hypothesise a cause
+presupporre la fiducia||신뢰를 전제하다|to presuppose trust
+comportare rischi||위험을 수반하다|to carry risks
+implicare un cambiamento||변화를 뜻하다|to imply a change
+favorire il dialogo||대화를 촉진하다|to foster dialogue
+ostacolare i lavori||작업을 방해하다|to hinder the work
+promuovere la cultura||문화를 진흥하다|to promote culture
+contrastare l'inflazione||인플레이션에 맞서다|to fight inflation
+garantire un diritto||권리를 보장하다|to guarantee a right
+ottenere un risultato||성과를 얻다|to get a result
+conseguire una laurea||학위를 취득하다|to earn a degree
+acquisire competenze||역량을 습득하다|to gain skills
+sviluppare un progetto||프로젝트를 발전시키다|to develop a project
+valutare le alternative||대안을 검토하다|to weigh the alternatives
+analizzare i dati||데이터를 분석하다|to analyse data
+verificare le informazioni||정보를 확인하다|to check information
+accertare le cause||원인을 규명하다|to establish the causes
+individuare l'errore||오류를 찾아내다|to pinpoint the error
+rivelare un segreto||비밀을 밝히다|to reveal a secret
+non avere nulla da nascondere||숨길 게 없다|to have nothing to hide
+rinunciare a||…을 포기하다|to give up on
+insistere su||…을 강조·고집하다|to insist on
+persuadere qualcuno||누구를 설득하다|to persuade someone
+convincere a fare||…하도록 설득하다|to convince to do
+suscitare interesse||관심을 끌다|to arouse interest
+provocare danni||피해를 일으키다|to cause damage
+prevenire le malattie||질병을 예방하다|to prevent disease
+tutelare l'ambiente naturale||자연환경을 보호하다|to protect nature
+incrementare le vendite||매출을 늘리다|to boost sales
+ridurre i costi||비용을 줄이다|to cut costs
+una risposta adeguata||적절한 대응|an adequate response
+un fattore rilevante||중요한 요인|a significant factor
+un ruolo marginale||주변적 역할|a marginal role
+una differenza sostanziale||본질적 차이|a substantial difference
+in modo approssimativo||대략적으로|roughly
+notizie contraddittorie||엇갈린 소식|contradictory news
+una frase ambigua||애매한 문장|an ambiguous sentence
+un'ipotesi plausibile||타당한 가설|a plausible hypothesis
+fonti attendibili||믿을 만한 출처|reliable sources
+dare per scontato||당연시하다|to take for granted
+un'ora insolita||평소와 다른 시간|an unusual hour
+un risultato sorprendente||놀라운 결과|a surprising result
+un film deludente||실망스러운 영화|a disappointing film
+è evidente che||…는 분명하다|it is clear that
+è ovvio che||당연히 …이다|obviously
+senza alcun dubbio||의심의 여지 없이|without any doubt
+una scelta discutibile||논란거리 선택|a debatable choice
+un progetto innovativo||혁신 프로젝트|an innovative project
+turismo sostenibile||지속 가능한 관광|sustainable tourism
+un sistema obsoleto||낡은 시스템|an obsolete system
+la situazione attuale||현 상황|the current situation
+di recente||최근에|recently
+rispetto reciproco||상호 존중|mutual respect
+uno sforzo collettivo||집단적 노력|a collective effort
+libertà individuale||개인의 자유|individual freedom
+trascurare la salute||건강을 소홀히 하다|to neglect one's health
+rimandare a domani||내일로 미루다|to put off until tomorrow
+anticipare la partenza||출발을 앞당기다|to leave earlier
+adattarsi a||…에 적응하다|to adapt to
+abituarsi a||…에 익숙해지다|to get used to
+accorgersi di||…을 깨닫다|to notice
+occuparsi di||…을 맡다|to take care of
+fidarsi di||…을 믿다|to trust
+lamentarsi di||…에 대해 불평하다|to complain about
+vergognarsi di||…을 부끄러워하다|to be ashamed of
+impegnarsi a||…하기로 다짐하다|to commit to
+pentirsi di||…을 후회하다|to regret
+sbrigarsi a||서둘러 …하다|to hurry up and
+liberarsi di||…에서 벗어나다|to get rid of
+astenersi dal||…을 삼가다|to refrain from
+riferirsi a||…을 가리키다|to refer to
+dedicarsi a||…에 몰두하다|to devote oneself to
+approvare una legge||법을 통과시키다|to pass a law
+adottare una misura||조치를 취하다|to take a measure
+attuare un piano||계획을 실행하다|to implement a plan
+avviare un'attività||사업을 시작하다|to start a business
+concludere un affare||거래를 맺다|to close a deal
+prevedere il futuro||미래를 예측하다|to predict the future
+per quanto riguarda||…에 관해서는|as regards
+dipende da||…에 달렸다|it depends on
+consistere in||…에 있다|to consist in
+contribuire a||…에 기여하다|to contribute to
+ricorrere a||…에 의지하다|to resort to
+tenere conto di||…을 고려하다|to take into account
+venire incontro a||…의 편의를 봐주다|to meet someone halfway
+mettere in discussione un'idea||생각에 의문을 제기하다|to question an idea
+prendere atto di||…을 인정하다|to acknowledge
+fare i conti con||…을 직시하다|to come to terms with
+rendersi conto di||…을 깨닫다|to realise
+cavarsela bene||잘 해내다|to manage well
+e inoltre||게다가|and what's more
+invece di||…대신에|instead of
+piuttosto che||…느니|rather than
+comunque sia||어쨌든|be that as it may
+ormai è tardi||이제 늦었다|it's too late now
+addirittura troppo||지나치게까지|even too much
+per l'appunto||마침|as it happens
+e infatti||과연|and indeed
+soprattutto quando||특히 …할 때|especially when
+perfino in inverno||겨울에도|even in winter
+e pertanto||따라서|and therefore
+dunque, vediamo||자, 봅시다|so, let's see
+in realtà no||사실은 아니다|actually no
+a quanto pare sì||그런 것 같다|apparently so
+del resto è normale||하긴 당연하다|after all it's normal
+in effetti sì||하긴 그렇네|come to think of it, yes
+tutto il contrario||정반대|the exact opposite
+a meno che non piova||비만 안 오면|unless it rains
+purché sia||…이기만 하면|as long as it is
+sebbene sia||…이지만|although it is
+in tali circostanze||그런 상황에서|in such circumstances
+cogliere l'occasione||기회를 잡다|to seize the chance
+pari opportunità||기회 균등|equal opportunities
+avere i requisiti||요건을 갖추다|to meet the requirements
+una prestazione sanitaria||의료 서비스|a health service
+in graduatoria||순위에|on the ranking list
+partecipare a un bando||공모에 지원하다|to apply to a call
+seguire la procedura||절차를 따르다|to follow the procedure
+sbrigare una pratica||서류를 처리하다|to deal with paperwork
+la burocrazia italiana||이탈리아 행정|Italian bureaucracy
+la normativa vigente||현행 법규|current regulations
+presentare un emendamento||수정안을 내다|to table an amendment
+in dibattimento||법정 심리에서|at the hearing
+emettere una sentenza||판결을 내리다|to deliver a verdict
+adottare un provvedimento||조치를 취하다|to adopt a measure
+chiedere un finanziamento||자금을 신청하다|to apply for funding
+ottenere una sovvenzione||보조금을 받다|to obtain a grant
+patrimonio culturale||문화유산|cultural heritage
+chiedere la cittadinanza||시민권을 신청하다|to apply for citizenship
+la convivenza civile||시민 공존|civil coexistence
+favorire l'integrazione||통합을 돕다|to foster integration
+in caso di emergenza||비상시에|in an emergency
+campagna di prevenzione||예방 캠페인|prevention campaign
+ricorrere alla mediazione||중재를 이용하다|to resort to mediation
+tutela dei consumatori||소비자 보호|consumer protection
+#P C2
+una società civile||시민 사회|civil society
+rispettare l'ambiente||환경을 존중하다|to respect the environment
+l'economia globale||세계 경제|the global economy
+un uomo di cultura||교양인|a man of culture
+il governo in carica||현 정부|the current government
+libertà di parola||언론·표현의 자유|freedom of speech
+uguaglianza di genere||성평등|gender equality
+fare giustizia||정의를 실현하다|to do justice
+fare la conoscenza di||…를 알게 되다|to make the acquaintance of
+avere la coscienza pulita||양심에 거리낌이 없다|to have a clear conscience
+la scienza moderna||현대 과학|modern science
+fare ricerca||연구하다|to do research
+in via di sviluppo||개발 도상의|developing
+crescita economica||경제 성장|economic growth
+raggiungere l'obiettivo||목표를 달성하다|to reach the goal
+accettare la sfida||도전을 받아들이다|to take up the challenge
+cambiamento climatico||기후 변화|climate change
+secondo la mia opinione||내 의견으로는|in my opinion
+un atteggiamento positivo||긍정적 태도|a positive attitude
+buon comportamento||착한 행동|good behaviour
+assumersi la responsabilità||책임을 지다|to take responsibility
+avere la possibilità di||…할 기회가 있다|to have the chance to
+di qualità||품질 좋은|quality
+fare la differenza||차이를 만들다|to make a difference
+in rapporto a||…에 비해|in relation to
+senza pregiudizi||편견 없이|without prejudice
+con la consapevolezza di||…을 알고서|with the awareness of
+e tuttavia||그럼에도|and yet
+affinché tutti||모두가 …하도록|so that everyone
+nonostante tutto||그럼에도 불구하고|in spite of everything
+un sentimento ambivalente||양가감정|a mixed feeling
+un giudizio equanime||공정한 판단|a fair judgement
+un arbitro imparziale||공정한 심판|an impartial referee
+una domanda tendenziosa||유도 질문|a leading question
+un giornale fazioso||당파적 신문|a partisan newspaper
+un approccio pragmatico||실용적 접근|a pragmatic approach
+un giovane idealista||이상주의 청년|a young idealist
+essere scettico su||…에 회의적이다|to be sceptical about
+refrattario a||…에 무감각한|resistant to
+incline a||…하기 쉬운|inclined to
+avulso dalla realtà||현실과 동떨어진|out of touch
+intriso di||…이 밴|steeped in
+scevro da||…이 없는|free of
+passibile di multa||벌금 대상인|liable to a fine
+foriero di||…을 예고하는|heralding
+propedeutico a||…의 기초인|preparatory to
+una materia ostica||까다로운 과목|a tough subject
+un compito arduo||험난한 과제|an arduous task
+un numero esiguo||극소수|a tiny number
+una somma cospicua||큰 금액|a considerable sum
+ingenti danni||막대한 피해|huge damage
+un prezzo irrisorio||껌값|a ridiculous price
+un gesto encomiabile||훌륭한 행동|a commendable act
+un episodio deplorevole||유감스러운 사건|a deplorable episode
+suppergiù un'ora||한 시간쯤|about an hour
+alquanto strano||다소 이상한|rather odd
+e oltretutto||게다가|and besides
+perlomeno una volta||적어도 한 번|at least once
+tutt'altro che||결코 …아니다|anything but
+beninteso che||단, …라면|provided of course that
+essere giocoforza||어쩔 수 없다|to be inevitable
+e dopodiché||그러고 나서|and after that
+e nondimeno||그럼에도|and nevertheless
+e ciononostante||그래도|and nonetheless
+sicché alla fine||그래서 결국|so in the end
+laddove possibile||가능한 곳에서|where possible
+fintantoché posso||내가 할 수 있는 한|as long as I can
+quantomeno strano||최소한 이상한|strange to say the least
+semmai il contrario||오히려 반대|if anything the opposite
+intraprendere una carriera||경력의 길에 들어서다|to embark on a career
+perseguire un fine||목적을 추구하다|to pursue an end
+scaturire da||…에서 비롯되다|to arise from
+esulare da||…의 범위 밖이다|to be beyond
+annoverare tra||…중 하나로 꼽다|to number among
+rievocare il passato||과거를 회상하다|to recall the past
+sviscerare un problema||문제를 속속들이 파다|to thrash out a problem
+stigmatizzare un comportamento||행동을 비난하다|to censure a behaviour
+esautorare il parlamento||의회를 무력화하다|to sideline parliament
+dirimere una controversia||분쟁을 해결하다|to settle a dispute
+propugnare un'idea||사상을 옹호하다|to champion an idea
+smettere di tergiversare||말 돌리기를 그만두다|to stop stalling
+vagliare le proposte||제안을 검토하다|to examine proposals
+cimentarsi in||…에 도전하다|to try one's hand at
+barcamenarsi tra||…사이에서 버티다|to juggle between
+sottrarsi a||…을 피하다|to evade
+avvalersi di||…을 이용하다|to avail oneself of
+destreggiarsi tra||…사이를 요령 있게 다루다|to manoeuvre among
+premunirsi contro||…에 대비하다|to protect oneself against
+prefiggersi uno scopo||목표를 세우다|to set oneself a goal
+addurre motivi||이유를 대다|to give reasons
+consenso informato||설명 후 동의|informed consent
+esprimere dissenso||반대를 표하다|to voice dissent
+il divario tra ricchi e poveri||빈부 격차|the gap between rich and poor
+disparità di salario||임금 격차|pay disparity
+rischio di emarginazione||소외 위험|risk of marginalisation
+sussidio di disoccupazione||실업 급여|unemployment benefit
+sistema di welfare||복지 제도|welfare system
+gettito fiscale||세수|tax revenue
+ridurre il debito pubblico||국가 부채를 줄이다|to reduce public debt
+tasso di inflazione||인플레이션율|inflation rate
+entrare in recessione||침체에 들어서다|to enter recession
+segnali di ripresa||회복 신호|signs of recovery
+una lunga stagnazione||장기 정체|a long stagnation
+delocalizzazione della produzione||생산 해외 이전|offshoring of production
+vivere nel precariato||비정규직으로 살다|to live in job insecurity
+tasso di disoccupazione||실업률|unemployment rate
+tasso di occupazione||고용률|employment rate
+manodopera qualificata||숙련 노동력|skilled labour
+previdenza sociale||사회보장|social security
+un tono assertivo||단호한 어조|an assertive tone
+un'osservazione perspicace||예리한 지적|a perceptive remark
+una politica lungimirante||선견지명 있는 정책|a far-sighted policy
+un progetto velleitario||허황된 계획|a pie-in-the-sky plan
+un tono pedante||훈계조|a pedantic tone
+un comportamento ineccepibile||흠잡을 데 없는 행동|impeccable conduct
+un segnale inequivocabile||분명한 신호|an unmistakable sign
+un destino ineluttabile||피할 수 없는 운명|an inevitable fate
+un fenomeno pervasivo||만연한 현상|a pervasive phenomenon
+una presenza ubiqua||어디에나 있는 존재|an omnipresent thing
+un successo effimero||반짝 성공|a fleeting success
+una lotta perenne||끝없는 싸움|an endless struggle
+un lavoro precario||불안정한 일|a precarious job
+una scelta avveduta||현명한 선택|a shrewd choice
+una spesa oculata||알뜰한 지출|careful spending
+una risposta esaustiva||충분한 답변|a thorough answer
+un esame sommario||약식 검토|a cursory look
+un'analisi superficiale||피상적 분석|a superficial analysis
+un lavoro meticoloso||꼼꼼한 작업|meticulous work
+un controllo scrupoloso||철저한 점검|a scrupulous check
+il presunto colpevole||용의자|the alleged culprit
+un sedicente esperto||자칭 전문가|a self-styled expert
+la cosiddetta riforma||이른바 개혁|the so-called reform
+le norme vigenti||현행 규정|the rules in force
+la normativa previgente||종전 규정|the previous rules
+una decisione irrevocabile||번복 불가 결정|an irrevocable decision
+un termine inderogabile||엄수 마감|a strict deadline
+un debito pregresso||밀린 빚|a previous debt
+ventilare un'ipotesi||가능성을 내비치다|to float an idea
+paventare un rischio||위험을 우려하다|to fear a risk
+auspicare un accordo||합의를 바라다|to hope for an agreement
+adoperarsi per||…을 위해 애쓰다|to strive for
+prodigarsi per||…에게 헌신하다|to do one's utmost for
+ravvisare un errore||오류를 인정하다|to discern an error
+ottemperare a||…을 준수하다|to comply with
+soprassedere su||…을 보류하다|to pass over
+desistere da||…을 단념하다|to desist from
+ledere un diritto||권리를 침해하다|to infringe a right
+inficiare il risultato||결과를 훼손하다|to invalidate the result
+suffragare una tesi||주장을 뒷받침하다|to support a thesis
+l'onere della prova||입증 책임|burden of proof
+ingerenza negli affari interni||내정 간섭|interference in domestic affairs
+una prerogativa esclusiva||전유물|an exclusive privilege
+in deroga a||…의 예외로|by way of derogation from
+nesso di causa||인과 관계|causal link
+divergenza di opinioni||의견 차이|difference of opinion
+punto di convergenza||접점|point of convergence
+per paradosso||역설적으로|paradoxically
+al di là della retorica||수사를 넘어|beyond the rhetoric
+avere velleità artistiche||예술가 흉내 내는 야심이 있다|to have artistic ambitions
+senza reticenze||숨김 없이|without reserve
+colmare una lacuna||공백을 메우다|to fill a gap
+una parvenza di normalità||겉으로의 정상|a semblance of normality
+un baluardo di libertà||자유의 보루|a bulwark of freedom
+lanciare un monito||경고를 던지다|to issue a warning
+di buon auspicio||길조의|auspicious
+un connubio perfetto||완벽한 조화|a perfect marriage
+un retaggio del passato||과거의 유산|a legacy of the past
+di indole mite||온순한 성품의|mild-natured
+senza remore||거리낌 없이|without qualms
+con sgomento||경악하며|with dismay
+suscitare indignazione||분노를 사다|to cause outrage
+con rassegnazione||체념하며|with resignation
+avere rimorsi||후회가 남다|to feel remorse
+senza rimpianti||아쉬움 없이|with no regrets
+con disincanto||냉정한 눈으로|with a disenchanted eye
+avere nostalgia di||…이 그립다|to miss
+provare empatia||공감하다|to feel empathy
+con benevolenza||호의를 갖고|kindly
+con diffidenza||경계하며|warily
+lungaggini burocratiche||행정 지연|red-tape delays
+per pura stoltezza||순전히 어리석게|out of sheer folly
+la saggezza popolare||민중의 지혜|folk wisdom
+con lucidità||냉철하게|clear-headedly
+con tenacia||끈기 있게|tenaciously
+per caparbietà||고집 때문에|out of stubbornness
+con arroganza||거만하게|arrogantly
+con umiltà||겸손하게|humbly
+pura ipocrisia||순전한 위선|sheer hypocrisy
+con franchezza||솔직하게|frankly
+un saggio di epistemologia||인식론 논문|an essay on epistemology
+dare per assioma||자명한 것으로 삼다|to take as an axiom
+la dicotomia tra||…의 이분법|the dichotomy between
+per analogia||유추하여|by analogy
+un sillogismo classico||고전적 삼단논법|a classic syllogism
+fare congetture||추측하다|to speculate
+partire dal postulato||전제에서 출발하다|to start from the postulate
+un dilemma morale||도덕적 딜레마|a moral dilemma
+risolvere un enigma||수수께끼를 풀다|to solve an enigma
+in sintesi||요약하면|in short
+essere l'antitesi di||…의 정반대|to be the antithesis of
+fuor di metafora||비유 없이 말해|speaking plainly
+un vero ossimoro||진짜 모순|a true oxymoron
+per usare un eufemismo||완곡하게 말하면|to put it mildly
+senza iperbole||과장 없이|without exaggeration
+con sarcasmo||빈정대며|sarcastically
+per ironia della sorte||운명의 장난으로|by irony of fate
+tutela della biodiversità||생물 다양성 보호|protection of biodiversity
+un ecosistema fragile||취약한 생태계|a fragile ecosystem
+un periodo di siccità||가뭄기|a dry spell
+zona a rischio alluvione||홍수 위험 지역|flood-risk area
+scossa di terremoto||지진의 진동|earth tremor
+inquinamento atmosferico||대기 오염|air pollution
+ridurre le emissioni||배출을 줄이다|to cut emissions
+smaltimento dei rifiuti||폐기물 처리|waste disposal
+riciclaggio della plastica||플라스틱 재활용|plastic recycling
+combattere la deforestazione||삼림 벌채에 맞서다|to fight deforestation
+mezzi di sostentamento||생계 수단|means of livelihood
+fabbisogno energetico||에너지 수요|energy requirement
+approvvigionamento idrico||물 공급|water supply
+filiera alimentare||식품 공급망|food supply chain
+depositare un brevetto||특허를 출원하다|to file a patent
+algoritmo di ricerca||검색 알고리즘|search algorithm
+uso dell'intelligenza artificiale||인공지능 활용|use of AI
+genetica molecolare||분자 유전학|molecular genetics
+una scoperta rivoluzionaria||혁명적 발견|a revolutionary discovery
+un'invenzione geniale||천재적 발명|a brilliant invention
+sperimentazione clinica||임상 시험|clinical trial
+giovane ricercatore||젊은 연구원|young researcher
+divulgazione scientifica||과학 대중화|science communication
+egemonia culturale||문화 패권|cultural hegemony
+sovranità popolare||국민 주권|popular sovereignty
+a metà legislatura||임기 중반|mid-term
+governo di coalizione||연립 정부|coalition government
+passare all'opposizione||야당이 되다|to go into opposition
+alto tasso di astensionismo||높은 기권율|high abstention rate
+suffragio universale||보통 선거권|universal suffrage
+per via diplomatica||외교 경로로|through diplomatic channels
+imporre sanzioni||제재를 가하다|to impose sanctions
+una tregua fragile||취약한 휴전|a fragile truce
+campo profughi||난민촌|refugee camp
+centro di accoglienza||수용 센터|reception centre
+gesto di solidarietà||연대의 행동|act of solidarity
+educare alla cittadinanza attiva||시민 참여를 교육하다|to teach active citizenship
+commettere un illecito||불법을 저지르다|to commit an offence
+lotta alla corruzione||부패와의 싸움|fight against corruption
+contrastare l'evasione fiscale||탈세를 막다|to fight tax evasion
+l'imputato in aula||법정의 피고인|the defendant in court
+rendere testimonianza||증언하다|to give evidence
+chiedere un risarcimento||배상을 청구하다|to claim compensation
+cadere in prescrizione||시효가 지나다|to lapse
+#S A1
+Mi chiamo Anna e sono coreana.||제 이름은 안나이고 한국 사람이에요.|My name is Anna and I'm Korean.
+Abito a Seul con la mia famiglia.||저는 가족과 서울에 살아요.|I live in Seoul with my family.
+A che ora comincia la lezione?||수업은 몇 시에 시작해요?|What time does the lesson start?
+La mattina bevo un caffè e mangio un biscotto.||아침에 커피를 마시고 쿠키를 먹어요.|In the morning I drink a coffee and eat a biscuit.
+Scusi, dov'è la stazione?||실례합니다, 역이 어디예요?|Excuse me, where is the station?
+Vorrei un biglietto per Roma, per favore.||로마행 표 한 장 주세요.|I'd like a ticket to Rome, please.
+Quanto costa questo vestito?||이 원피스 얼마예요?|How much is this dress?
+Non parlo ancora bene l'italiano.||아직 이탈리아어를 잘 못해요.|I don't speak Italian well yet.
+Mio fratello ha dieci anni.||남동생은 열 살이에요.|My brother is ten.
+C'è una farmacia qui vicino?||근처에 약국이 있어요?|Is there a chemist's nearby?
+Il sabato faccio la spesa al mercato.||토요일마다 시장에서 장을 봐요.|On Saturdays I shop at the market.
+Oggi fa bel tempo, andiamo al parco.||오늘 날씨가 좋으니 공원에 가요.|The weather is nice today, let's go to the park.
+Mi piacciono le fragole.||저는 딸기를 좋아해요.|I like strawberries.
+Dove lavora tua madre?||너희 어머니는 어디서 일하셔?|Where does your mother work?
+La sera guardo un film o leggo un libro.||저녁에는 영화를 보거나 책을 읽어요.|In the evening I watch a film or read a book.
+Ho fame, mangiamo qualcosa?||배고파, 뭐 좀 먹을까?|I'm hungry, shall we eat something?
+Ci vediamo domani alle nove davanti alla scuola.||내일 9시에 학교 앞에서 봐요.|See you tomorrow at nine in front of the school.
+Chi dorme non piglia pesci.||잠자는 자는 고기를 못 잡는다.|He who sleeps catches no fish.
+Meglio tardi che mai.||늦더라도 안 하는 것보다 낫다.|Better late than never.
+Volere è potere.||뜻이 있으면 길이 있다.|Where there's a will there's a way.
+L'appetito vien mangiando.||먹다 보면 식욕이 생긴다.|Appetite comes with eating.
+Paese che vai, usanza che trovi.||가는 곳마다 풍습이 다르다.|Every country has its customs.
+Il riso fa buon sangue.||웃음은 건강에 좋다.|Laughter is good for you.
+Ogni promessa è debito.||약속은 빚이다.|A promise is a debt.
+#S A2
+Ieri sono andata al mercato e ho comprato il pesce.||어제 시장에 가서 생선을 샀어요.|Yesterday I went to the market and bought fish.
+Mi sono svegliato tardi e ho perso l'autobus.||늦게 일어나서 버스를 놓쳤어요.|I woke up late and missed the bus.
+Quando ero piccola abitavo in campagna.||어렸을 때 시골에 살았어요.|When I was little I lived in the countryside.
+Domani pioverà, quindi porto l'ombrello.||내일 비가 올 테니 우산을 챙겨요.|It will rain tomorrow, so I'll take my umbrella.
+Ti va di venire a cena da noi sabato?||토요일에 우리 집에 저녁 먹으러 올래?|Do you fancy coming to dinner at ours on Saturday?
+Sto cercando un appartamento vicino al centro.||시내 근처의 아파트를 찾고 있어요.|I'm looking for a flat near the centre.
+Prima di uscire devo dare da mangiare al gatto.||나가기 전에 고양이 밥을 줘야 해요.|Before going out I have to feed the cat.
+Questa estate vorrei andare in Sicilia con i miei amici.||올여름에는 친구들과 시칠리아에 가고 싶어요.|This summer I'd like to go to Sicily with my friends.
+Il film che abbiamo visto era molto noioso.||우리가 본 영화는 아주 지루했어요.|The film we saw was very boring.
+Mi puoi dire dove si trova la posta?||우체국이 어디 있는지 알려 줄래?|Can you tell me where the post office is?
+Ho studiato italiano per due anni.||이탈리아어를 2년 동안 공부했어요.|I studied Italian for two years.
+Non ho mai assaggiato il tartufo.||송로버섯은 한 번도 먹어 본 적 없어요.|I've never tasted truffle.
+Se hai tempo, passa da me nel pomeriggio.||시간 있으면 오후에 우리 집에 들러.|If you have time, drop by mine in the afternoon.
+Abbiamo prenotato una camera con due letti.||침대 두 개짜리 방을 예약했어요.|We've booked a room with two beds.
+Mia madre cucina meglio di me.||어머니는 나보다 요리를 잘하세요.|My mother cooks better than me.
+Il negozio è chiuso perché è domenica.||일요일이라 가게가 닫혔어요.|The shop is closed because it's Sunday.
+Scusi il ritardo, c'era molto traffico.||늦어서 죄송해요, 차가 많이 막혔어요.|Sorry I'm late, there was a lot of traffic.
+Appena arrivo a casa ti chiamo.||집에 도착하자마자 전화할게.|As soon as I get home I'll call you.
+Una rondine non fa primavera.||제비 한 마리가 왔다고 봄은 아니다.|One swallow doesn't make a spring.
+Chi va piano va sano e va lontano.||천천히 가는 자가 안전하게 멀리 간다.|Slow and steady goes far.
+Tra il dire e il fare c'è di mezzo il mare.||말과 행동 사이에는 바다가 있다.|There's a sea between saying and doing.
+Non è tutto oro quel che luccica.||반짝인다고 다 금은 아니다.|All that glitters is not gold.
+Il mattino ha l'oro in bocca.||아침은 입에 금을 물고 있다(일찍 일어나면 좋다).|The early morning is golden.
+Dopo la pioggia viene il sereno.||비 온 뒤 맑아진다.|After rain comes fair weather.
+Chi cerca trova.||구하는 자가 얻는다.|Seek and you shall find.
+Il gioco è bello quando dura poco.||놀이는 짧아야 즐겁다.|A joke is good when it's short.
+#S B1
+Penso che questa sia la soluzione migliore.||이게 가장 좋은 해결책인 것 같아.|I think this is the best solution.
+Se avessi più tempo, imparerei a suonare il piano.||시간이 더 있으면 피아노를 배울 텐데.|If I had more time, I'd learn to play the piano.
+Mi hanno detto che il treno sarebbe arrivato in ritardo.||기차가 늦게 도착할 거라고 들었어.|I was told the train would arrive late.
+Appena avrò finito il lavoro, ti raggiungerò.||일이 끝나는 대로 너에게 갈게.|As soon as I've finished work, I'll join you.
+Nonostante la pioggia, siamo usciti a fare una passeggiata.||비가 왔지만 산책을 나갔어.|Despite the rain, we went out for a walk.
+La città in cui sono nato è molto tranquilla.||내가 태어난 도시는 아주 조용해.|The town where I was born is very quiet.
+Gliel'ho già spiegato tre volte.||그에게 이미 세 번 설명했어.|I've already explained it to him three times.
+Non credo che lui abbia capito il problema.||그가 문제를 이해한 것 같지 않아.|I don't think he has understood the problem.
+Se fossi in te, parlerei con il direttore.||내가 너라면 책임자와 얘기할 거야.|If I were you, I'd talk to the manager.
+Ci sono voluti tre mesi per trovare casa.||집 구하는 데 석 달 걸렸어.|It took three months to find a flat.
+Vorrei che tu venissi con noi.||네가 우리랑 같이 가면 좋겠어.|I wish you would come with us.
+Mentre aspettavo l'autobus, ho incontrato un vecchio compagno.||버스를 기다리다가 옛 친구를 만났어.|While waiting for the bus, I met an old classmate.
+Più studio, più capisco la lingua.||공부할수록 언어가 더 이해돼.|The more I study, the better I understand the language.
+Dato che domani è festa, possiamo dormire di più.||내일이 휴일이니 더 잘 수 있어.|Since tomorrow is a holiday, we can sleep more.
+Ho deciso di non comprare più bottiglie di plastica.||플라스틱병을 더 이상 안 사기로 했어.|I've decided not to buy plastic bottles any more.
+Il museo, che è stato restaurato, riapre domani.||복원된 박물관이 내일 다시 열어.|The museum, which has been restored, reopens tomorrow.
+Fammi sapere quando torni.||언제 돌아오는지 알려 줘.|Let me know when you're back.
+Ti conviene prenotare, altrimenti non trovi posto.||예약하는 게 나아. 안 그러면 자리 없어.|You'd better book, otherwise you won't find a seat.
+Chi trova un amico trova un tesoro.||친구를 얻는 자는 보물을 얻는다.|He who finds a friend finds a treasure.
+A caval donato non si guarda in bocca.||선물 받은 말의 입을 들여다보지 마라.|Don't look a gift horse in the mouth.
+L'unione fa la forza.||뭉치면 힘이 된다.|Unity is strength.
+Sbagliando s'impara.||실수하며 배운다.|You learn by making mistakes.
+Chi la fa l'aspetti.||남에게 한 대로 돌아온다.|What goes around comes around.
+Non dire gatto se non ce l'hai nel sacco.||자루에 넣기 전에는 고양이라 하지 마라.|Don't count your chickens before they hatch.
+Tanto va la gatta al lardo che ci lascia lo zampino.||고양이가 비계를 자꾸 노리다 발을 잃는다.|Go to the well too often and you get caught.
+Prevenire è meglio che curare.||예방이 치료보다 낫다.|Prevention is better than cure.
+Chi si accontenta gode.||만족할 줄 아는 자가 즐긴다.|Contentment is happiness.
+#S B2
+Se l'avessi saputo, non sarei venuto.||알았더라면 오지 않았을 거야.|Had I known, I wouldn't have come.
+Temo che il volo venga annullato per lo sciopero.||파업 때문에 항공편이 취소될까 걱정돼.|I fear the flight will be cancelled because of the strike.
+Prima di firmare, conviene leggere attentamente il contratto.||서명 전에 계약서를 꼼꼼히 읽는 게 좋아.|Before signing, it's wise to read the contract carefully.
+Il proprietario ci ha assicurato che il riscaldamento sarebbe stato riparato.||집주인은 난방이 수리될 거라고 확언했어.|The landlord assured us the heating would be repaired.
+Nel caso in cui non riceveste la conferma, scriveteci.||확인을 못 받으시면 저희에게 써 주세요.|Should you not receive confirmation, write to us.
+Abbiamo dovuto rimandare la partenza a causa della nebbia.||안개 때문에 출발을 미뤄야 했어.|We had to postpone departure because of the fog.
+Pur avendo poco tempo, ha voluto visitare il museo.||시간이 적었는데도 그는 박물관을 보고 싶어 했어.|Though short of time, he wanted to see the museum.
+Il medico mi ha consigliato di smettere di bere caffè la sera.||의사는 저녁 커피를 끊으라고 권했어.|The doctor advised me to stop drinking coffee in the evening.
+Vorrei sapere se la camera dia sul mare o sul cortile.||방이 바다 쪽인지 마당 쪽인지 알고 싶어요.|I'd like to know whether the room faces the sea or the courtyard.
+Il museo, costruito nell'Ottocento, è stato restaurato di recente.||19세기에 지어진 박물관은 최근 복원됐어.|The museum, built in the 1800s, was recently restored.
+Non appena avremo trovato un appartamento, vi inviteremo a cena.||아파트를 구하는 대로 저녁에 초대할게.|As soon as we've found a flat, we'll invite you to dinner.
+La maggior parte degli italiani fa le ferie ad agosto.||이탈리아인 대부분은 8월에 휴가를 가.|Most Italians take holidays in August.
+Mi dispiace che tu non possa partecipare alla riunione.||네가 회의에 못 와서 아쉬워.|I'm sorry you can't attend the meeting.
+Più che un problema, direi che è un'opportunità.||문제라기보다는 기회라고 말하겠어.|Rather than a problem, I'd say it's an opportunity.
+Finché non avrò il permesso, non potrò lavorare.||허가를 받기 전까지는 일할 수 없어.|Until I have the permit, I can't work.
+Si prega di lasciare il bagno come lo si è trovato.||화장실은 처음 상태로 남겨 주세요.|Please leave the bathroom as you found it.
+Che ne diresti di passare il fine settimana in montagna?||주말을 산에서 보내는 게 어때?|How about spending the weekend in the mountains?
+Non si può avere la botte piena e la moglie ubriaca.||통은 가득하고 아내는 취하게 할 수는 없다.|You can't have your cake and eat it.
+Chi non risica non rosica.||위험을 감수하지 않으면 얻지 못한다.|Nothing ventured, nothing gained.
+L'abito non fa il monaco.||옷이 수도승을 만들지 않는다.|Clothes don't make the man.
+Ride bene chi ride ultimo.||마지막에 웃는 자가 잘 웃는다.|He who laughs last laughs best.
+Il diavolo fa le pentole ma non i coperchi.||악마는 냄비는 만들지만 뚜껑은 못 만든다.|The devil makes pots but not lids.
+Quando il gatto non c'è, i topi ballano.||고양이가 없으면 쥐가 춤춘다.|When the cat's away, the mice will play.
+L'ospite è come il pesce: dopo tre giorni puzza.||손님은 생선 같아서 사흘이면 냄새난다.|Guests, like fish, stink after three days.
+#S C1
+Per quanto sia difficile, non intendo rinunciare.||아무리 어려워도 포기할 생각은 없어.|However hard it is, I don't intend to give up.
+Il governo avrebbe deciso di rinviare la riforma.||정부가 개혁을 미루기로 한 것으로 알려졌어.|The government has reportedly decided to postpone the reform.
+Non è detto che i dati siano attendibili.||데이터가 믿을 만하다고 할 수 없어.|The data aren't necessarily reliable.
+Lungi dal risolvere il problema, la misura lo ha aggravato.||문제를 풀기는커녕 조치가 악화시켰어.|Far from solving the problem, the measure worsened it.
+Si direbbe che nessuno voglia assumersi la responsabilità.||아무도 책임지려 하지 않는 것 같아.|It would seem nobody wants to take responsibility.
+Una volta approvata la legge, sarà difficile modificarla.||법이 일단 통과되면 고치기 어려울 거야.|Once the law is passed, it will be hard to change.
+Mi chiedo se valga la pena insistere.||고집할 가치가 있는지 모르겠어.|I wonder whether it's worth insisting.
+Quanto più si legge, tanto più si amplia il lessico.||많이 읽을수록 어휘가 늘어.|The more one reads, the more one's vocabulary grows.
+Pur essendo d'accordo in linea di massima, ho qualche riserva.||대체로 동의하지만 유보 사항이 있어.|While I agree in principle, I have some reservations.
+Il che dimostra quanto sia fragile il sistema.||이는 시스템이 얼마나 취약한지 보여 줘.|Which shows how fragile the system is.
+Sarebbe opportuno che venisse chiarito il punto.||그 점이 분명해지면 좋겠어.|It would be appropriate for the point to be clarified.
+Ammesso che abbia ragione, il modo è sbagliato.||그가 옳다 치더라도 방식이 틀렸어.|Even granting he's right, the manner is wrong.
+A forza di rimandare, abbiamo perso l'occasione.||미루다 보니 기회를 놓쳤어.|By putting it off so long, we missed the chance.
+Non fa che lamentarsi.||그는 불평만 해.|He does nothing but complain.
+La questione, per quanto spinosa, va affrontata.||문제가 까다로워도 다뤄야 해.|Thorny as it is, the issue must be addressed.
+Ho l'impressione di averlo già sentito.||이미 들은 것 같은 느낌이야.|I have the feeling I've heard it before.
+Tutt'al più possiamo rinviare di una settimana.||기껏해야 일주일 미룰 수 있어.|At most we can postpone by a week.
+Più che convinto, mi è sembrato rassegnato.||확신한다기보다 체념한 것 같았어.|He seemed resigned rather than convinced.
+Cane che abbaia non morde.||짖는 개는 물지 않는다.|Barking dogs don't bite.
+Chi troppo vuole nulla stringe.||욕심이 과하면 아무것도 못 쥔다.|Grasp all, lose all.
+Gallina vecchia fa buon brodo.||늙은 닭이 좋은 육수를 낸다.|An old hen makes good broth.
+Lontano dagli occhi, lontano dal cuore.||눈에서 멀면 마음에서도 멀다.|Out of sight, out of mind.
+Meglio un uovo oggi che una gallina domani.||내일 닭보다 오늘 달걀이 낫다.|A bird in the hand is worth two in the bush.
+L'occhio del padrone ingrassa il cavallo.||주인의 눈이 말을 살찌운다.|The master's eye fattens the horse.
+A mali estremi, estremi rimedi.||극한 상황엔 극한 처방.|Desperate times call for desperate measures.
+Il lupo perde il pelo ma non il vizio.||늑대는 털은 빠져도 버릇은 못 버린다.|The wolf loses its fur but not its vices.
+Fidarsi è bene, non fidarsi è meglio.||믿는 건 좋지만 안 믿는 게 더 낫다.|To trust is good, not to trust is better.
+#S C2
+Qualora emergessero ulteriori criticità, sarà nostra cura informarvi.||추가 문제가 드러나면 저희가 알려 드리겠습니다.|Should further issues arise, we will make sure to inform you.
+A prescindere da come andrà, ne sarà valsa la pena.||결과가 어떻든 해 볼 만했을 거야.|Regardless of how it goes, it will have been worth it.
+Per quanto se ne dica, la riforma non ha sortito gli effetti sperati.||말이 많아도 개혁은 기대한 효과를 내지 못했어.|Whatever is said, the reform has not had the hoped-for effects.
+Sarebbe stato auspicabile che le parti si fossero confrontate prima.||당사자들이 미리 협의했더라면 좋았을 거야.|It would have been desirable for the parties to have talked earlier.
+Lungi da me l'idea di criticare, ma qualcosa non torna.||비판할 생각은 전혀 없지만 뭔가 안 맞아.|Far be it from me to criticise, but something doesn't add up.
+Non appena si fosse saputo, il clamore sarebbe stato enorme.||알려지는 즉시 파장이 컸을 거야.|As soon as it was known, the uproar would have been huge.
+Che lo si voglia o no, i tempi sono cambiati.||원하든 말든 시대는 변했어.|Like it or not, times have changed.
+A detta di molti, il film è un capolavoro mancato.||많은 사람의 말로는 그 영화는 아쉬운 수작이야.|According to many, the film is a near-masterpiece that failed.
+Ne va del futuro dei nostri figli.||우리 아이들의 미래가 걸린 문제야.|Our children's future is at stake.
+Tanto vale dire la verità.||차라리 진실을 말하는 게 낫지.|You might as well tell the truth.
+Ci mancherebbe altro!||무슨 말씀을요!|Don't mention it! / The very idea!
+Il nodo della questione sta nel metodo.||문제의 핵심은 방법에 있어.|The crux of the matter lies in the method.
+Fermo restando il principio, si possono discutere i dettagli.||원칙은 그대로 두고 세부는 논의할 수 있어.|While the principle stands, the details can be discussed.
+Ben venga ogni proposta costruttiva.||건설적인 제안은 뭐든 환영이야.|Any constructive proposal is welcome.
+Sta di fatto che nessuno si è presentato.||어쨌든 아무도 나타나지 않은 건 사실이야.|The fact remains that nobody showed up.
+Non sta a me giudicare.||내가 판단할 일이 아니야.|It's not for me to judge.
+Fatto sta che, a conti fatti, abbiamo perso tempo.||결국 따져 보면 시간만 버렸어.|The upshot is, all things considered, we wasted time.
+Del senno di poi son piene le fosse.||뒤늦은 지혜는 도랑에 가득하다.|Hindsight is cheap.
+Fra moglie e marito non mettere il dito.||부부 사이에 손가락을 넣지 마라.|Don't meddle between husband and wife.
+Chi di spada ferisce di spada perisce.||칼로 흥한 자 칼로 망한다.|He who lives by the sword dies by the sword.
+Non c'è peggior sordo di chi non vuol sentire.||듣기 싫어하는 자보다 더한 귀머거리는 없다.|There's none so deaf as those who will not hear.
+La lingua batte dove il dente duole.||혀는 아픈 이를 자꾸 건드린다.|The tongue touches the aching tooth.
+Ogni lasciata è persa.||놓친 기회는 잃은 것.|A chance missed is a chance lost.
+Chi nasce tondo non può morire quadrato.||둥글게 태어난 자는 네모로 죽지 못한다.|A leopard can't change its spots.
+Ai posteri l'ardua sentenza.||어려운 판단은 후세에 맡긴다.|Let posterity judge.
+Non tutte le ciambelle riescono col buco.||모든 도넛이 구멍 나게 되는 건 아니다.|Things don't always turn out as planned.

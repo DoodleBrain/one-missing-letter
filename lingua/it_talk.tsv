@@ -1,0 +1,42 @@
+# set|set ko|set en|speaker (M=me, Y=other)|line|ko|en|note ko|note en
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Scusi, può parlare più lentamente?|죄송한데 더 천천히 말씀해 주시겠어요?|Sorry, could you speak more slowly?|Scusi는 lei 존칭. 친구에게는 Scusa, puoi parlare…?|Scusi is formal; to a friend: Scusa, puoi parlare…?
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Può ripetere, per favore?|다시 한 번 말씀해 주시겠어요?|Could you repeat that, please?|가장 짧고 확실한 되묻기예요.|The shortest reliable way to ask again.
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Sto imparando l'italiano, abbia pazienza.|이탈리아어를 배우는 중이에요, 조금만 기다려 주세요.|I'm learning Italian, please be patient.|abbia는 lei에게 하는 명령형(접속법)이에요.|abbia is the formal imperative.
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Quindi devo venire giovedì, giusto?|그러니까 목요일에 가면 되는 거죠?|So I have to come on Thursday, right?|들은 걸 자기 말로 확인해요. giusto? = 맞죠?|Check by restating; giusto? = right?
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Come si dice questo in italiano?|이걸 이탈리아어로 뭐라고 해요?|How do you say this in Italian?|come si dice = 어떻게 말하나요.|come si dice = how does one say.
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Me lo può scrivere?|그걸 적어 주실 수 있어요?|Could you write it down for me?|me lo = 나에게 그것을.|me lo = it for me.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|Y|Per informazioni prema uno, per l'assistenza prema due.|안내는 1번, 고객 지원은 2번을 누르세요.|For information press one, for support press two.|prema는 premere의 존칭 명령형. 숫자만 골라 들으면 돼요.|prema is the formal imperative of premere; listen for the number.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|Y|Rimanga in linea, un operatore le risponderà al più presto.|끊지 말고 기다리세요, 상담원이 곧 받겠습니다.|Please hold; an operator will answer as soon as possible.|rimanga in linea = 끊지 마세요.|rimanga in linea = hold the line.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|Y|Buongiorno, sono Giulia, come posso aiutarla?|안녕하세요, 줄리아입니다. 무엇을 도와드릴까요?|Good morning, this is Giulia, how can I help you?|aiutarla의 -la는 '당신(lei)'이에요.|The -la in aiutarla means you (formal).
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|M|Buongiorno, chiamo per un problema con il mio contratto.|안녕하세요, 계약 문제로 전화드려요.|Hello, I'm calling about a problem with my contract.|chiamo per + 용건.|chiamo per + reason.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|Y|Mi può dare il suo codice cliente?|고객 번호를 알려 주시겠어요?|Can you give me your customer number?|suo는 여기서 '당신의'.|suo here means your (formal).
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|M|Un attimo, lo sto cercando.|잠시만요, 찾고 있어요.|One moment, I'm looking for it.|un attimo = 잠깐만.|un attimo = just a moment.
+net|전화: 인터넷 고장|Call: internet down|M|Internet non funziona da ieri sera.|어제 저녁부터 인터넷이 안 돼요.|The internet hasn't worked since last night.|da + 시점 + 현재형 = …부터 계속.|da + time with the present = since.
+net|전화: 인터넷 고장|Call: internet down|Y|Ha già provato a riavviare il modem?|모뎀을 다시 켜 보셨어요?|Have you already tried restarting the modem?|provare a + 원형 = …해 보다.|provare a + infinitive = try to.
+net|전화: 인터넷 고장|Call: internet down|M|Sì, l'ho spento e riacceso due volte.|네, 두 번 껐다 켰어요.|Yes, I've switched it off and on twice.|l'ho = lo ho(그것을 …했다).|l'ho = I have … it.
+net|전화: 인터넷 고장|Call: internet down|Y|Di che colore sono le luci sul modem?|모뎀의 불은 무슨 색이에요?|What colour are the lights on the modem?|색을 묻는 di che colore.|di che colore asks the colour.
+net|전화: 인터넷 고장|Call: internet down|M|Ce n'è una rossa che lampeggia.|빨간 불 하나가 깜빡여요.|There's a red one blinking.|ce n'è = 그중 …가 있다.|ce n'è = there is one of them.
+net|전화: 인터넷 고장|Call: internet down|Y|Mandiamo un tecnico domani tra le nove e le dodici.|내일 9시에서 12시 사이에 기사를 보낼게요.|We'll send a technician tomorrow between nine and twelve.|tra … e … = …와 … 사이.|tra … e … = between … and ….
+doc|전화: 병원 예약|Call: doctor|M|Buongiorno, vorrei prenotare una visita.|안녕하세요, 진료를 예약하고 싶어요.|Good morning, I'd like to book an appointment.|진료는 una visita.|A medical appointment is una visita.
+doc|전화: 병원 예약|Call: doctor|Y|Che disturbo ha?|어디가 불편하세요?|What's the problem?|disturbo는 불편한 증상이에요.|disturbo means an ailment.
+doc|전화: 병원 예약|Call: doctor|M|Ho mal di gola e un po' di febbre.|목이 아프고 열이 조금 있어요.|I have a sore throat and a slight fever.|mal di gola = 인후통.|mal di gola = sore throat.
+doc|전화: 병원 예약|Call: doctor|Y|Da quanto tempo?|얼마나 됐어요?|For how long?|da quanto tempo = 언제부터.|da quanto tempo = since when.
+doc|전화: 병원 예약|Call: doctor|Y|Posso darle un appuntamento domani alle dieci e mezza.|내일 10시 반에 예약해 드릴 수 있어요.|I can give you an appointment tomorrow at half past ten.|darle의 -le는 '당신에게'.|-le in darle means to you.
+doc|전화: 병원 예약|Call: doctor|M|Va bene, devo portare qualcosa?|좋아요, 뭘 가져가야 하나요?|All right, do I need to bring anything?|va bene = 좋아요.|va bene = all right.
+post|전화: 택배 기사|Call: courier|Y|Sono il corriere, ho un pacco per lei.|택배 기사예요, 소포가 있어요.|It's the courier, I have a parcel for you.|corriere = 택배 기사·업체.|corriere = courier.
+post|전화: 택배 기사|Call: courier|M|Non sono in casa, può lasciarlo al vicino?|집에 없는데 이웃에게 맡겨 주실래요?|I'm not at home, can you leave it with the neighbour?|lasciarlo의 -lo는 소포.|-lo in lasciarlo is the parcel.
+post|전화: 택배 기사|Call: courier|Y|A quale numero?|몇 호요?|Which number?|quale = 어느.|quale = which.
+post|전화: 택배 기사|Call: courier|M|Al numero cinque, secondo piano.|5호, (한국식) 3층이에요.|Number five, second floor.|secondo piano는 지상층에서 두 층 위.|secondo piano is two floors above ground.
+post|전화: 택배 기사|Call: courier|Y|Non c'è nessuno, passo di nuovo domani.|아무도 없네요, 내일 다시 올게요.|There's nobody there, I'll come again tomorrow.|non … nessuno 이중 부정이 정상이에요.|The double negative non … nessuno is standard.
+bank|전화: 카드 분실|Call: lost card|M|Ho perso la carta di credito e voglio bloccarla.|신용카드를 잃어버려서 정지하고 싶어요.|I've lost my credit card and want to block it.|bloccarla의 -la는 carta.|-la in bloccarla is the card.
+bank|전화: 카드 분실|Call: lost card|Y|Mi dice la sua data di nascita?|생년월일을 말씀해 주시겠어요?|Can you tell me your date of birth?|data di nascita = 생년월일.|data di nascita = date of birth.
+bank|전화: 카드 분실|Call: lost card|Y|Quando l'ha usata l'ultima volta?|마지막으로 언제 쓰셨어요?|When did you last use it?|여성 목적어라 usata.|usata agrees with the feminine object.
+bank|전화: 카드 분실|Call: lost card|M|Stamattina al supermercato.|오늘 아침 슈퍼에서요.|This morning at the supermarket.|stamattina = 오늘 아침.|stamattina = this morning.
+bank|전화: 카드 분실|Call: lost card|Y|La carta è bloccata, riceverà quella nuova per posta.|카드는 정지됐고 새 카드는 우편으로 받으실 거예요.|The card is blocked; you'll get the new one by post.|riceverà는 미래형.|riceverà is the future tense.
+bank|전화: 카드 분실|Call: lost card|M|Quanti giorni ci vogliono?|며칠 걸려요?|How many days does it take?|ci vuole / ci vogliono = (시간이) 걸리다.|ci vuole / ci vogliono = it takes.
+home|전화: 온수 고장|Call: no hot water|M|In casa non c'è acqua calda da stamattina.|오늘 아침부터 집에 온수가 안 나와요.|There has been no hot water at home since this morning.|da + 시점 + 현재형.|da + time with the present.
+home|전화: 온수 고장|Call: no hot water|Y|La caldaia si accende?|보일러가 켜지나요?|Does the boiler come on?|caldaia = 보일러.|caldaia = boiler.
+home|전화: 온수 고장|Call: no hot water|M|No, c'è un errore sullo schermo.|아니요, 화면에 오류가 떠요.|No, there's an error on the screen.|sullo = su + lo.|sullo = su + lo.
+home|전화: 온수 고장|Call: no hot water|Y|Che codice vede?|어떤 코드가 보이나요?|What code do you see?|vedere의 lei형 vede.|vede is the formal you of vedere.
+home|전화: 온수 고장|Call: no hot water|Y|Passo nel pomeriggio, verso le quattro.|오후 4시쯤 들를게요.|I'll drop by in the afternoon, around four.|verso = …쯤.|verso = around.
+home|전화: 온수 고장|Call: no hot water|M|Perfetto, l'aspetto.|좋아요, 기다릴게요.|Perfect, I'll be waiting for you.|l'aspetto = 당신을 기다려요.|l'aspetto = I'll wait for you.

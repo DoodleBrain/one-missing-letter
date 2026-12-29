@@ -143,10 +143,10 @@ a{color:inherit}
 const NAT=[['en','English'],['ko','한국어'],['ru','Русский'],['pl','Polski'],['fr','Français']];
 // native language -> [target id, label, short description, link]
 const T={
- en:[['ko','Korean','Hangul · 226 words · 6 levels','korean-for-english/'],['pl','Polish','A1–C2 · words, phrases, sentences, grammar','polish/?ui=en'],['it','Italian','210 words · 6 levels · sound tips','italian-for-english/'],['es','Spanish','Words · phrases · sentences · grammar','spanish-for-english/']],
- ko:[['pl','폴란드어','A1–C2 · 단어 · 구문 · 문장 · 문법','polish/?ui=ko'],['it','이탈리아어','단어 210개 · 6단계 · 한글 발음','italian-for-korean/'],['hanja','한자','교육용 1800자 · 훈음과 부품 · 단어와 사자성어','hanja/'],['es','스페인어','단어 · 구문 · 문장 · 문법','spanish-for-korean/'],['el','그리스어','단어 · 구문 · 문장 · 알파벳 · 격변화','greek-for-korean/']],
+ en:[['ko','Korean','Hangul · 226 words · 6 levels','korean-for-english/'],['pl','Polish','A1–C2 · words, phrases, sentences, grammar','polish/?ui=en'],['it','Italian','A1–C2 · words, phrases, sentences, grammar','italian-for-english/'],['es','Spanish','Words · phrases · sentences · grammar','spanish-for-english/']],
+ ko:[['pl','폴란드어','A1–C2 · 단어 · 구문 · 문장 · 문법','polish/?ui=ko'],['it','이탈리아어','A1–C2 · 단어 · 구문 · 문장 · 문법','italian-for-korean/'],['hanja','한자','교육용 1800자 · 훈음과 부품 · 단어와 사자성어','hanja/'],['es','스페인어','단어 · 구문 · 문장 · 문법','spanish-for-korean/'],['el','그리스어','단어 · 구문 · 문장 · 알파벳 · 격변화','greek-for-korean/']],
  ru:[['ko','Корейский','Хангыль · 226 слов · 6 уровней','korean-for-russian/']],
- pl:[['ko','Koreański','Hangul · 226 słów · 6 poziomów','korean-for-polish/'],['it','Włoski','210 słów · 6 poziomów · wskazówki wymowy','italian-for-polish/']],
+ pl:[['ko','Koreański','Hangul · 226 słów · 6 poziomów','korean-for-polish/'],['it','Włoski','A1–C2 · słowa, wyrażenia, zdania, gramatyka','italian-for-polish/']],
  fr:[['ko','Coréen','Hangul · 226 mots · 6 niveaux','korean-for-french/']]
 };
 const UI={
@@ -188,7 +188,7 @@ function drawCont(){
   for(const [code,dir,name] of [['ko','korean','이탈리아어'],['pl','polish','Włoski · Polski'],['en','english','Italian · English']]){
     const s=read('omli-'+code);if(!s||!s.log||!Object.keys(s.log).length&&!s.cur)continue;
     const n=s.day&&s.day.d===today?s.day.n:0;
-    add(`italian-for-${dir}/`,name,`Level ${s.lv} · Today ${n} / 10`,`${s.lv}단계 · 오늘 ${n} / 10`);
+    const old=+s.lv>0;add(`italian-for-${dir}/`,name,`${old?'Level '+s.lv:s.lv} · Today ${n} / 10`,`${old?s.lv+'단계':s.lv} · 오늘 ${n} / 10`);
   }
   {const s=read('omlh-1800b');if(s&&s.log&&Object.keys(s.log).length){const n=s.day&&s.day.d===today?s.day.n:0;add('hanja/','한자 · 빠진 한 조각',`Today ${n} / 10`,`오늘 ${n} / 10`)}}
   if(read('wordgap-pl-en'))add('polish/','Polish · 폴란드어','Pick up where you stopped','하던 곳에서 이어서');
