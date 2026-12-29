@@ -10,7 +10,7 @@ await Promise.all(['ko','en','pl'].map(async ui=>{
   for(const m of ['w','p','s','y'])try{
     await p.click(`#modes [data-m=${m}]`);await p.click('#b');
     const fits=await p.evaluate(()=>document.querySelector('#opts').getBoundingClientRect().bottom<=innerHeight&&document.documentElement.scrollWidth<=360);
-    for(let i=0;i<30&&!(await p.$('#sp'));i++){await p.click('#opts button:not([disabled]) >> nth=0');await p.waitForTimeout(1300)}
+    for(let i=0;i<30&&!(await p.$('#sp'));i++){await p.click('#opts button:not([disabled]) >> nth=0');await p.waitForFunction(()=>cur.picked==null)}
     const fin=!!(await p.$('#sp'));const ok=fin&&fits&&!errs.length;if(!ok)fail++;
     console.log(ok?'PASS':'FAIL',ui,m,JSON.stringify({fin,fits,errs}));
   }catch(e){fail++;console.log('FAIL',ui,m,e.message)}

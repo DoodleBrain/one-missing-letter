@@ -1,0 +1,44 @@
+{
+ "hail-mary": {
+  "book": "The Army and Navy Hymnal",
+  "year": "1920",
+  "url": "https://en.wikisource.org/wiki/The_Army_and_Navy_Hymnal/Catholic",
+  "fetched": "2026-12-29",
+  "excerpt": "HAIL Mary, full of grace! the Lord is with thee; blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+ },
+ "holy-queen": {
+  "book": "F. X. Lasance, With God",
+  "year": "1911",
+  "url": "https://en.wikisource.org/wiki/With_God/Devotions_to_the_Blessed_Virgin_Mary",
+  "fetched": "2026-12-29",
+  "excerpt": "HAIL, holy Queen, Mother of mercy! Hail, our life, our sweetness, and our hope! To thee do we cry, poor banished children of Eve; To thee do we send up our sighs, mourning and weeping in this vale of tears. Turn then, most gracious advocate, thine eyes of mercy toward us. And after this our exile show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary."
+ },
+ "contrition": {
+  "book": "The Army and Navy Hymnal",
+  "year": "1920",
+  "url": "https://en.wikisource.org/wiki/The_Army_and_Navy_Hymnal/Catholic",
+  "fetched": "2026-12-29",
+  "excerpt": "O MY GOD I am heartily sorry for having offended Thee, and I detest all my sins, because I dread the loss of heaven and the pains of hell; but most of all because they offend Thee, my God, Who art all-good and deserving of all my love. I firmly resolve, with the help of Thy grace, to confess my sins, to do penance, and to amend my life."
+ },
+ "anima-christi": {
+  "book": "F. X. Lasance, My Prayer-Book",
+  "year": "1908",
+  "url": "https://en.wikisource.org/wiki/My_Prayer-Book/Prayers_During_the_Day",
+  "fetched": "2026-12-29",
+  "excerpt": "Soul of Christ, sanctify me; Body of Christ, save me; Blood of Christ, inebriate me; Water from the side of Christ, wash me; Passion of Christ, strengthen me: O good Jesus, hear me; Within Thy wounds hide me; Suffer me not to be separated from Thee; From the evil enemy defend me; In the hour of my death call me, And bid me come unto Thee, That with all Thy saints I may praise Thee For all eternity. Amen."
+ },
+ "st-michael": {
+  "book": "F. X. Lasance, With God",
+  "year": "1911",
+  "url": "https://en.wikisource.org/wiki/With_God/The_Holy_Sacrifice_of_the_Mass",
+  "fetched": "2026-12-29",
+  "excerpt": "Holy Michael, Archangel, defend us in the day of battle; be our safeguard against the wickedness and snares of the devil. May God rebuke him, we humbly pray; and do thou, prince of the heavenly host, by the power of God, thrust down to hell Satan and all wicked spirits, who roam through the world seeking the ruin of souls. Amen. Indulgence of 300 days. — Leo XIII, Sept. 25, 1888."
+ },
+ "kindly-light": {
+  "book": "Poems That Every Child Should Know",
+  "year": "1904",
+  "url": "https://en.wikisource.org/wiki/Poems_That_Every_Child_Should_Know/Lead,_Kindly_Light",
+  "fetched": "2026-12-29",
+  "excerpt": "Lead, kindly Light, amid th' encircling gloom, Lead Thou me on;The night is dark, and I am far from home, Lead Thou me on.Keep Thou my feet; I do not ask to seeThe distant scene; one step enough for me."
+ }
+}

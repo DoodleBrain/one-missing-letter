@@ -32,9 +32,14 @@ so after changing English phrases or Korean texts run `build.py`, `renames.py`, 
 - My records, inside "알아 두세요": copy, add on another device (nothing is overwritten by older data), delete (two taps).
 - Two open tabs no longer overwrite each other's records. `test-records.js` covers all of this.
 
+## 2026-12-29 (asked by the owner)
+- Bible text changed to the WEB Catholic edition from eBible.org ("the LORD", "주님", "Pan" in place of "Yahweh").
+- Six prayers from old books with their sources, among them Leo XIII and Cardinal Newman.
+- 58 changed texts mapped in `renamed.tsv`; records of three older versions were found again.
+
 ## Open
 1. Compare the Korean and Polish lines with the published Catholic Bibles; so far only from memory.
 2. Native review of Korean and Polish. All meanings are AI-written.
-3. The WEB here is the standard edition from a third-party copy; the Catholic edition and the original were not reachable.
+3. Public-domain status of the St Michael translation in the EU.
 4. Real phones, speech and screen readers were not tried. No legal or GDPR review was made.
-5. Prayers outside the Bible (Leo XIII, Newman, Merry del Val) need a source that can be fetched.
+5. Litany of Humility: needs a printed source that can be checked.

@@ -14,14 +14,17 @@ for commit in git('log', '--format=%h', '--', 'data.js').split():
     for kr in (False, True):
         if kr and 'kr' not in old:
             continue
-        p, cur = 'kr:' if kr else '', {}
+        p, cur, refs = 'kr:' if kr else '', {}, {}
         for m, x in each(now, kr):
             for e in x['en'].split(' / ') if kr else [x['k']]:
                 cur[m, bare(e)] = x['k']
+            refs.setdefault((m, x.get('r')), []).append(x['k'])
         have = {(m, x['k']) for m, x in each(now, kr)}
         for m, x in each(old, kr):
             if (m, x['k']) not in have:
                 to = cur.get((m, bare(x['en'].split(' / ')[0] if kr else x['k'])))
+                if not to and len(refs.get((m, x.get('r')), [])) == 1:  # the only text of that verse
+                    to = refs[m, x['r']][0]
                 if to: ren[f"{p}{m}:{x['k']}"] = f'{p}{m}:{to}'
                 else: lost.append(f"{p}{m}:{x['k']}")
 if lost:
