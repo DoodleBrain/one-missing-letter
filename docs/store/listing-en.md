@@ -14,6 +14,7 @@ What you can learn (depends on the language you speak)
 • Korean speakers: Polish, Italian, Spanish, Greek, Hanja
 • Russian, Polish and French speakers: Korean (Polish speakers also Italian)
 
+• A0 first steps: letters, sounds and first words
 • Words come back for review on later days
 • Polish mock test
 • Number practice: numbers, time, dates and money
