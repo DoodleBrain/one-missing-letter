@@ -1,0 +1,403 @@
+# level|grammar point|sentence with ___|answer|wrong|wrong|wrong|ko meaning|en meaning|ko note|en note
+A1|sein|Ich ___ aus Korea.|bin|bist|ist|sind|저는 한국에서 왔어요.|I am from Korea.|ich에는 bin.|ich takes bin.
+A1|sein|Du ___ sehr nett.|bist|bin|ist|seid|너는 아주 친절해.|You are very kind.|du에는 bist.|du takes bist.
+A1|sein|Das Wetter ___ heute schön.|ist|bin|seid|sind|오늘 날씨가 좋아요.|The weather is nice today.|3인칭 단수는 ist.|Third person singular: ist.
+A1|sein|Wo ___ ihr jetzt?|seid|sind|bist|ist|너희 지금 어디 있어?|Where are you now?|ihr(너희)에는 seid.|ihr takes seid.
+A1|haben|Er ___ zwei Kinder.|hat|habt|habe|haben|그는 아이가 둘이에요.|He has two children.|er/sie/es에는 hat.|er/sie/es take hat.
+A1|haben|___ du heute Zeit?|Hast|Hat|Habe|Habt|오늘 시간 있어?|Do you have time today?|du에는 hast.|du takes hast.
+A1|현재 인칭 변화|Wir ___ in Seoul.|wohnen|wohnt|wohne|wohnst|우리는 서울에 살아요.|We live in Seoul.|wir는 원형과 같은 -en.|wir takes -en.
+A1|현재 인칭 변화|Sie (she) ___ in einer Bank.|arbeitet|arbeite|arbeitest|arbeiten|그녀는 은행에서 일해요.|She works in a bank.|어간이 -t면 e를 넣어 arbeitet.|Stems ending in -t insert e: arbeitet.
+A1|모음 변화 동사|Er ___ gern Fisch.|isst|esst|esse|essen|그는 생선을 좋아해요.|He likes eating fish.|essen: du/er isst.|essen: du/er isst.
+A1|모음 변화 동사|___ du auch Deutsch?|Sprichst|Sprechst|Spricht|Sprecht|너도 독일어 해?|Do you speak German too?|sprechen: du sprichst.|sprechen: du sprichst.
+A1|모음 변화 동사|Der Bus ___ zum Bahnhof.|fährt|fahrt|fahre|fährst|그 버스는 기차역에 가요.|The bus goes to the station.|fahren: er fährt(움라우트).|fahren: er fährt (umlaut).
+A1|모음 변화 동사|Das Kind ___ ein Buch.|liest|lest|lese|lesen|아이가 책을 읽어요.|The child is reading a book.|lesen: er/es liest.|lesen: er/es liest.
+A1|정관사(성)|___ Tisch ist neu.|Der|Die|Das|Den|그 탁자는 새 거예요.|The table is new.|Tisch는 남성, 주어는 der.|Tisch is masculine; subject takes der.
+A1|정관사(성)|___ Lampe ist kaputt.|Die|Der|Das|Den|그 등은 고장 났어요.|The lamp is broken.|Lampe는 여성 die.|Lampe is feminine: die.
+A1|정관사(성)|___ Mädchen lacht.|Das|Die|Der|Den|여자아이가 웃어요.|The girl is laughing.|-chen 명사는 중성 das.|Nouns in -chen are neuter.
+A1|4격|Ich sehe ___ Hund.|den|der|dem|des|그 개가 보여요.|I see the dog.|목적어는 4격: 남성 den.|Direct object: masculine den.
+A1|4격|Er kauft ___ Apfel.|einen|ein|eine|einem|그는 사과 하나를 사요.|He buys an apple.|남성 4격 einen.|Masculine accusative: einen.
+A1|4격|Wir haben ___ Wohnung in Berlin.|eine|ein|einen|einem|우리는 베를린에 집이 있어요.|We have a flat in Berlin.|여성 4격 eine.|Feminine accusative: eine.
+A1|4격|Sie braucht ___ Auto.|ein|einen|eine|einem|그녀는 차가 필요해요.|She needs a car.|중성 4격 ein.|Neuter accusative: ein.
+A1|부정 kein/nicht|Ich habe ___ Geld.|kein|nicht|keine|keinen|저는 돈이 없어요.|I have no money.|관사 없는 명사 부정은 kein(중성).|Nouns without article are negated with kein.
+A1|부정 kein/nicht|Er hat ___ Schwester.|keine|kein|nicht|keinen|그는 여자 형제가 없어요.|He has no sister.|여성 명사 앞 keine.|keine before a feminine noun.
+A1|부정 kein/nicht|Heute arbeite ich ___.|nicht|kein|keine|nein|오늘은 일하지 않아요.|I'm not working today.|동사 부정은 nicht.|Verbs are negated with nicht.
+A1|부정 kein/nicht|Wir haben ___ Hund.|keinen|kein|keine|nicht|우리는 개가 없어요.|We don't have a dog.|남성 4격 keinen.|Masculine accusative: keinen.
+A1|소유 대명사|Das ist ___ Mutter.|meine|mein|meinen|meinem|이분은 우리 어머니예요.|This is my mother.|여성 1격 meine.|Feminine nominative: meine.
+A1|소유 대명사|Ich besuche ___ Bruder.|meinen|mein|meine|meinem|형(남동생)을 만나러 가요.|I visit my brother.|남성 4격 meinen.|Masculine accusative: meinen.
+A1|소유 대명사|Anna sucht ___ Schlüssel.|ihren|sein|ihr|ihrem|안나는 (자기) 열쇠를 찾아요.|Anna is looking for her key.|여자 소유자 ihr- + 남성 4격 -en.|Female owner ihr- + masculine accusative -en.
+A1|3격 전치사|Ich fahre mit ___ Bus.|dem|den|der|das|버스를 타고 가요.|I go by bus.|mit는 3격: 남성 dem.|mit takes the dative: dem.
+A1|3격 전치사|Sie kommt aus ___ Schweiz.|der|die|das|den|그녀는 스위스에서 왔어요.|She comes from Switzerland.|die Schweiz는 관사가 있는 여성, aus + 3격 der.|die Schweiz keeps its article; dative der.
+A1|3격 전치사|Nach ___ Essen gehen wir spazieren.|dem|das|den|der|식사 후에 산책해요.|After the meal we go for a walk.|nach + 3격, 중성 dem.|nach + dative, neuter dem.
+A1|위치와 방향|Das Buch liegt auf ___ Tisch.|dem|den|der|das|책이 탁자 위에 있어요.|The book is on the table.|위치(wo)는 3격.|Location (wo) takes the dative.
+A1|위치와 방향|Ich gehe heute Abend ___ Kino.|ins|im|in|am|오늘 저녁에 영화 보러 가요.|I'm going to the cinema tonight.|방향(wohin)은 4격: in das = ins.|Direction: in das = ins.
+A1|위치와 방향|Die Kinder sind ___ Park.|im|ins|zum|in|아이들은 공원에 있어요.|The children are in the park.|위치 in + 3격 = im.|Location: in dem = im.
+A1|위치와 방향|Ich fahre ___ Wien.|nach|zu|bei|an|빈에 가요.|I'm going to Vienna.|관사 없는 도시·나라 방향은 nach.|Cities and countries without article take nach.
+A1|시간 전치사|Der Kurs beginnt ___ Montag.|am|im|um|zu|수업은 월요일에 시작해요.|The course starts on Monday.|요일은 am.|Days take am.
+A1|시간 전치사|Ich stehe ___ sieben Uhr auf.|um|am|im|in|7시에 일어나요.|I get up at seven.|시각은 um.|Clock times take um.
+A1|시간 전치사|___ Sommer schwimme ich oft.|Im|Am|Um|An|여름에는 자주 수영해요.|In summer I often swim.|계절·달은 im.|Seasons and months take im.
+A1|조동사|Ich ___ gut kochen.|kann|kannst|können|könnt|저는 요리를 잘해요.|I can cook well.|ich kann(어미 없음).|ich kann, no ending.
+A1|조동사|Du ___ jetzt schlafen.|musst|muss|müssen|müsst|너는 이제 자야 해.|You have to sleep now.|du musst.|du musst.
+A1|조동사|Er ___ Arzt werden.|will|willst|wollen|wollt|그는 의사가 되려고 해요.|He wants to become a doctor.|er will(어미 없음).|er will, no ending.
+A1|조동사 어순|Ich möchte Deutsch ___.|lernen|lerne|lernt|gelernt|독일어를 배우고 싶어요.|I'd like to learn German.|조동사 문장은 원형이 끝.|The infinitive goes to the end.
+A1|분리동사|Der Zug kommt um neun Uhr ___.|an|auf|ein|zu|기차는 9시에 도착해요.|The train arrives at nine.|ankommen(도착하다): an이 끝으로.|ankommen: an goes to the end.
+A1|분리동사|Ich rufe dich morgen ___.|an|mit|ein|um|내일 전화할게.|I'll call you tomorrow.|anrufen: 전화하다.|anrufen = to phone.
+A1|분리동사|Er steht jeden Tag früh ___.|auf|ab|ein|zu|그는 매일 일찍 일어나요.|He gets up early every day.|aufstehen: 일어나다.|aufstehen = get up.
+A1|어순|Heute ___ ich zu Hause.|bleibe|ich|bleiben|bleibst|오늘은 집에 있어요.|Today I'm staying at home.|부사가 앞에 와도 동사는 두 번째.|The verb stays in second position.
+A1|의문사|___ kommst du?|Woher|Wo|Wer|Was|어디에서 왔어?|Where do you come from?|출신·출발점은 woher.|Origin: woher.
+A1|의문사|___ ist dein Name?|Wie|Wer|Wo|Wann|이름이 뭐야?|What is your name?|이름은 wie로 물어요.|Names are asked with wie.
+A1|명령형|___ bitte langsam!|Sprechen Sie|Sie sprechen|Sprechst du|Spricht Sie|천천히 말씀해 주세요.|Please speak slowly.|존칭 명령은 동사 + Sie.|Formal imperative: verb + Sie.
+A1|명령형|___ mir bitte!|Hilf|Helf|Hilfst|Helfen|나 좀 도와줘!|Please help me!|helfen의 du 명령형은 Hilf.|du-imperative of helfen: Hilf.
+A1|복수|Ich habe zwei ___.|Brüder|Bruder|Bruders|Brüdern|저는 남자 형제가 둘이에요.|I have two brothers.|Bruder의 복수는 Brüder.|Plural of Bruder: Brüder.
+A1|복수|In der Klasse sind zwanzig ___.|Kinder|Kind|Kindes|Kindern|반에 아이가 스무 명 있어요.|There are twenty children in the class.|Kind의 복수는 Kinder.|Plural of Kind: Kinder.
+A1|3격 동사|Das Kleid gefällt ___.|mir|mich|ich|mein|그 원피스가 마음에 들어요.|I like the dress.|gefallen은 사람이 3격.|gefallen takes a dative person.
+A1|3격 동사|Ich danke ___ für die Hilfe.|dir|dich|du|dein|도와줘서 고마워.|Thank you for your help.|danken은 3격 지배.|danken takes the dative.
+A2|현재완료 haben/sein|Ich ___ gestern lange gearbeitet.|habe|bin|werde|hat|어제 오래 일했어요.|I worked a long time yesterday.|arbeiten의 완료는 haben.|arbeiten forms the perfect with haben.
+A2|현재완료 haben/sein|Er ___ nach Hamburg gefahren.|ist|hat|habe|bist|그는 함부르크에 갔어요.|He went to Hamburg.|장소 이동 fahren은 sein.|fahren (movement) takes sein.
+A2|현재완료 haben/sein|Wir ___ um sieben aufgestanden.|sind|haben|seid|ist|우리는 7시에 일어났어요.|We got up at seven.|상태 변화 aufstehen은 sein.|aufstehen takes sein.
+A2|현재완료 haben/sein|___ du gut geschlafen?|Hast|Bist|Hat|Habt|잘 잤어?|Did you sleep well?|schlafen은 haben.|schlafen takes haben.
+A2|현재완료 haben/sein|Sie ___ zwei Jahre in Wien gewohnt.|hat|ist|habt|seid|그녀는 빈에 2년 살았어요.|She lived in Vienna for two years.|wohnen은 haben.|wohnen takes haben.
+A2|현재완료 haben/sein|Der Zug ___ pünktlich angekommen.|ist|hat|sind|habe|기차가 제시간에 도착했어요.|The train arrived on time.|ankommen은 sein.|ankommen takes sein.
+A2|과거분사|Hast du die E-Mail ___?|geschrieben|schreiben|geschreibt|schrieb|이메일 썼어?|Have you written the email?|schreiben – geschrieben.|schreiben – geschrieben.
+A2|과거분사|Er hat den ganzen Kuchen ___.|gegessen|geesst|essen|aß|그는 케이크를 다 먹었어요.|He has eaten the whole cake.|essen – gegessen.|essen – gegessen.
+A2|과거분사|Ich habe meinen Freund ___.|angerufen|geanrufen|anrufen|angeruft|친구에게 전화했어요.|I phoned my friend.|분리동사는 ge가 가운데: angerufen.|Separable verbs put ge in the middle.
+A2|과거분사|Wir haben lange im Café ___.|gesessen|gesitzt|sitzen|saßen|우리는 카페에 오래 앉아 있었어요.|We sat in the café a long time.|sitzen – gesessen.|sitzen – gesessen.
+A2|과거분사|Sie hat in Bonn ___.|studiert|gestudiert|studieren|studierte|그녀는 본에서 대학을 다녔어요.|She studied in Bonn.|-ieren 동사는 ge- 없음.|-ieren verbs take no ge-.
+A2|war/hatte|Gestern ___ ich krank.|war|bin|hatte|wäre|어제는 아팠어요.|I was ill yesterday.|sein의 과거 war.|war is the past of sein.
+A2|war/hatte|Als Kind ___ er einen Hund.|hatte|war|hat|habt|어릴 때 그는 개를 키웠어요.|As a child he had a dog.|haben의 과거 hatte.|hatte is the past of haben.
+A2|war/hatte|Wo ___ ihr am Sonntag?|wart|warst|waren|sind|일요일에 너희 어디 있었어?|Where were you on Sunday?|ihr wart.|ihr wart.
+A2|조동사 과거|Ich ___ gestern nicht kommen.|konnte|kann|könnt|gekonnt|어제는 올 수 없었어요.|I couldn't come yesterday.|können의 과거 konnte.|Past of können: konnte.
+A2|조동사 과거|Als Kind ___ ich früh ins Bett gehen.|musste|muss|müsste|gemusst|어릴 때는 일찍 자야 했어요.|As a child I had to go to bed early.|müssen의 과거 musste.|Past of müssen: musste.
+A2|조동사 과거|Er ___ als Junge Pilot werden.|wollte|will|wollt|gewollt|그는 어릴 때 조종사가 되고 싶어 했어요.|As a boy he wanted to be a pilot.|wollen의 과거 wollte.|Past of wollen: wollte.
+A2|weil 어순|Ich komme nicht, weil ich krank ___.|bin|ist|sein|bist|아파서 못 가요.|I'm not coming because I'm ill.|weil절은 동사가 끝, 주어 ich → bin.|Verb last in weil-clause.
+A2|weil 어순|Er lernt Deutsch, weil er in Berlin ___.|arbeitet|arbeiten|arbeite|arbeitest|그는 베를린에서 일해서 독일어를 배워요.|He learns German because he works in Berlin.|끝에 er에 맞춘 동사.|The verb at the end agrees with er.
+A2|접속사|Ich bleibe zu Hause, ___ es stark regnet.|weil|denn|aber|deshalb|비가 와서 집에 있어요.|I'm staying in because it's raining.|동사가 끝이므로 weil.|Verb-final order needs weil.
+A2|접속사|Er ist müde, ___ geht er ins Bett.|deshalb|weil|dass|aber|그는 피곤해서 자러 가요.|He is tired, so he goes to bed.|deshalb(그래서) 뒤에는 동사 → 주어 순.|deshalb is followed by verb, then subject.
+A2|접속사|Sie sagt, ___ sie morgen kommt.|dass|als|denn|wer|그녀는 내일 온다고 해요.|She says that she's coming tomorrow.|말한 내용은 dass.|Reported content takes dass.
+A2|접속사|Ich weiß nicht, ___ er zu Hause ist.|ob|als|oder|denn|그가 집에 있는지 모르겠어요.|I don't know whether he is at home.|~인지 아닌지는 ob.|whether = ob.
+A2|접속사|___ ich Zeit habe, rufe ich dich an.|Wenn|Wann|Als|Ob|시간 나면 전화할게.|If I have time, I'll call you.|조건은 wenn.|Condition: wenn.
+A2|접속사|___ ich ein Kind war, lebten wir auf dem Land.|Als|Wenn|Wann|Ob|어렸을 때 우리는 시골에 살았어요.|When I was a child, we lived in the country.|과거 한 시기는 als.|A single past period takes als.
+A2|접속사|Ich bin klein, ___ mein Bruder ist groß.|aber|weil|dass|wenn|나는 작지만 형은 커요.|I'm short, but my brother is tall.|aber 뒤는 보통 어순.|Normal order after aber.
+A2|접속사|Er trinkt keinen Kaffee, ___ Tee.|sondern|dass|oder|denn|그는 커피가 아니라 차를 마셔요.|He drinks not coffee but tea.|부정 뒤 '대신에'는 sondern.|After a negation: sondern.
+A2|3격 목적어|Ich helfe ___ Mutter.|meiner|meine|meinen|mein|어머니를 도와드려요.|I help my mother.|helfen은 3격.|helfen takes the dative.
+A2|3격 목적어|Er schenkt ___ Freundin Blumen.|seiner|seine|seinen|sein|그는 여자 친구에게 꽃을 선물해요.|He gives his girlfriend flowers.|받는 사람 3격.|Recipient in the dative.
+A2|3격 목적어|Ich gebe ___ Kind einen Apfel.|dem|das|den|der|아이에게 사과를 줘요.|I give the child an apple.|중성 3격 dem.|Neuter dative dem.
+A2|3격 대명사|Wie geht es ___?|Ihnen|Sie|Ihr|Ihre|어떻게 지내세요?|How are you?|Wie geht es + 3격.|Wie geht es + dative.
+A2|3격 대명사|Kannst du ___ helfen? Ich schaffe es nicht.|mir|mich|ich|mein|나 좀 도와줄래?|Can you help me?|helfen + 3격 mir.|helfen + dative mir.
+A2|4격 대명사|Wo ist der Schlüssel? Ich finde ___ nicht.|ihn|er|ihm|es|열쇠 어디 있어? 못 찾겠어.|Where's the key? I can't find it.|남성 4격 대명사 ihn.|Masculine accusative pronoun ihn.
+A2|4격 대명사|Die Suppe ist gut. Ich mag ___.|sie|ihr|ihn|es|수프가 맛있어요. 마음에 들어요.|The soup is good. I like it.|die Suppe → sie.|die Suppe → sie.
+A2|위치와 방향|Stell die Flasche auf ___ Tisch.|den|dem|der|das|병을 탁자 위에 놔.|Put the bottle on the table.|이동(wohin)은 4격.|Movement takes the accusative.
+A2|위치와 방향|Die Flasche steht auf ___ Tisch.|dem|den|der|das|병이 탁자 위에 있어요.|The bottle is on the table.|위치(wo)는 3격.|Location takes the dative.
+A2|위치와 방향|Er hängt das Bild an ___ Wand.|die|der|den|dem|그는 그림을 벽에 걸어요.|He hangs the picture on the wall.|거는 동작: 4격 die.|Hanging something: accusative.
+A2|위치와 방향|Das Bild hängt an ___ Wand.|der|die|den|dem|그림이 벽에 걸려 있어요.|The picture hangs on the wall.|위치: 여성 3격 der.|Location: feminine dative der.
+A2|위치와 방향|Die Katze springt unter ___ Bett.|das|dem|der|den|고양이가 침대 밑으로 뛰어들어요.|The cat jumps under the bed.|방향 4격, 중성 das.|Direction: accusative das.
+A2|위치와 방향|Ich warte vor ___ Kino.|dem|das|den|der|영화관 앞에서 기다려요.|I'm waiting outside the cinema.|위치 3격 dem.|Location: dative dem.
+A2|전치사|Das Geschenk ist ___ dich.|für|mit|von|bei|이 선물은 네 거야.|The present is for you.|für + 4격 dich.|für + accusative.
+A2|전치사|Er trinkt den Kaffee ___ Zucker.|ohne|von|bei|seit|그는 커피를 설탕 없이 마셔요.|He drinks his coffee without sugar.|ohne = ~없이.|ohne = without.
+A2|전치사|Wir gehen ___ den Park.|durch|mit|bei|aus|공원을 지나 걸어요.|We walk through the park.|durch + 4격.|durch + accusative.
+A2|전치사|Ich wohne ___ meinen Eltern.|bei|zu|nach|an|부모님 댁에 살아요.|I live with my parents.|누구 집에 살다: bei + 3격.|Living at someone's: bei.
+A2|전치사|Morgen gehe ich ___ Arzt.|zum|beim|nach|in|내일 병원에 가요.|Tomorrow I'm going to the doctor.|사람에게 가다: zu.|Going to a person: zu.
+A2|전치사|___ dem Essen wasche ich die Hände.|Vor|Seit|Für|Ohne|식사 전에 손을 씻어요.|I wash my hands before eating.|vor + 3격 = ~전에.|vor = before.
+A2|전치사|Ich lerne ___ einem Jahr Deutsch.|seit|vor|für|an|1년째 독일어를 배워요.|I've been learning German for a year.|지금까지 계속: seit.|Ongoing: seit.
+A2|전치사|Ich war ___ zwei Wochen in Rom.|vor|seit|in|an|2주 전에 로마에 있었어요.|I was in Rome two weeks ago.|~전에: vor + 3격.|ago = vor.
+A2|전치사|Er kommt ___ einer Stunde.|in|seit|vor|an|그는 한 시간 뒤에 와요.|He's coming in an hour.|~후에: in + 3격.|in = in (time from now).
+A2|동사+전치사|Ich warte ___ den Bus.|auf|für|an|über|버스를 기다려요.|I'm waiting for the bus.|warten auf + 4격.|warten auf.
+A2|동사+전치사|Er denkt oft ___ seine Familie.|an|auf|über|von|그는 가족 생각을 자주 해요.|He often thinks of his family.|denken an + 4격.|denken an.
+A2|동사+전치사|Wir sprechen ___ das Wetter.|über|an|auf|für|날씨 이야기를 해요.|We are talking about the weather.|sprechen über + 4격.|sprechen über.
+A2|동사+전치사|Ich freue mich ___ den Urlaub nächste Woche.|auf|über|an|für|다음 주 휴가가 기다려져요.|I'm looking forward to next week's holiday.|앞으로 올 일: auf.|Future: sich freuen auf.
+A2|동사+전치사|Sie interessiert sich ___ Kunst.|für|an|über|auf|그녀는 예술에 관심이 있어요.|She is interested in art.|sich interessieren für.|sich interessieren für.
+A2|동사+전치사|Er fragt ___ dem Weg.|nach|um|über|an|그는 길을 물어요.|He asks the way.|fragen nach + 3격.|fragen nach.
+A2|재귀동사|Ich freue ___ sehr.|mich|mir|sich|dich|정말 기뻐요.|I'm very glad.|ich → mich.|ich → mich.
+A2|재귀동사|Er wäscht ___ die Hände.|sich|ihn|er|seine|그는 손을 씻어요.|He washes his hands.|3인칭 재귀 sich.|Third person reflexive sich.
+A2|재귀동사|Wir treffen ___ um acht.|uns|sich|wir|unser|우리는 8시에 만나요.|We're meeting at eight.|wir → uns.|wir → uns.
+A2|재귀동사|Setzt ___ bitte, Kinder.|euch|sich|uns|dich|얘들아, 앉아.|Sit down, children.|ihr → euch.|ihr → euch.
+A2|재귀동사|Ich putze ___ die Zähne.|mir|mich|sich|meine|이를 닦아요.|I brush my teeth.|목적어가 따로 있으면 3격 mir.|With another object: dative mir.
+A2|비교급|Mein Haus ist ___ als deins.|größer|groß|größten|am größten|우리 집이 너희 집보다 커.|My house is bigger than yours.|비교급 größer + als.|Comparative + als.
+A2|비교급|Der Zug ist ___ als der Bus.|schneller|schnell|schnellste|am schnellsten|기차가 버스보다 빨라요.|The train is faster than the bus.|-er + als.|-er + als.
+A2|비교급|Ich trinke ___ Tee als Kaffee.|lieber|gern|liebsten|mehrere|커피보다 차를 더 좋아해요.|I prefer tea to coffee.|gern → lieber.|gern → lieber.
+A2|비교급|Heute ist es so warm ___ gestern.|wie|als|wenn|dass|오늘은 어제만큼 따뜻해요.|Today is as warm as yesterday.|so … wie.|so … wie.
+A2|최상급|Der Mount Everest ist der ___ Berg der Welt.|höchste|hohe|höher|am höchsten|에베레스트는 세계에서 가장 높은 산이에요.|Everest is the highest mountain in the world.|hoch – höher – höchst-.|hoch – höher – höchst-.
+A2|최상급|Sie singt von allen am ___.|besten|gutsten|beste|besser|그녀가 모두 중에 노래를 제일 잘해요.|She sings best of all.|gut – am besten.|gut – am besten.
+A2|형용사 어미|Das ist ein ___ Film.|guter|gute|gutes|guten|좋은 영화예요.|That's a good film.|ein + 남성 1격: -er.|ein + masculine nominative: -er.
+A2|형용사 어미|Ich habe eine ___ Idee.|gute|guter|gutes|guten|좋은 생각이 있어요.|I have a good idea.|여성 4격 -e.|Feminine accusative -e.
+A2|형용사 어미|Wir wohnen in einem ___ Haus.|alten|alte|altes|alter|우리는 오래된 집에 살아요.|We live in an old house.|3격 einem 뒤 -en.|After einem: -en.
+A2|형용사 어미|Er kauft ein ___ Auto.|neues|neue|neuen|neuer|그는 새 차를 사요.|He buys a new car.|중성 4격 ein -es.|Neuter accusative -es.
+A2|형용사 어미|Der ___ Mann ist mein Onkel.|große|großer|großen|großes|키 큰 남자가 삼촌이에요.|The tall man is my uncle.|der 뒤 남성 1격 -e.|After der: -e.
+A2|형용사 어미|Ich sehe den ___ Hund.|kleinen|kleine|kleiner|kleines|작은 개가 보여요.|I see the little dog.|den 뒤 -en.|After den: -en.
+A2|관계대명사|Der Mann, ___ dort steht, ist mein Chef.|der|den|dem|das|저기 서 있는 남자가 상사예요.|The man standing there is my boss.|관계절 주어, 남성 der.|Subject, masculine.
+A2|관계대명사|Das ist der Film, ___ ich gestern gesehen habe.|den|der|dem|das|이게 어제 본 영화예요.|This is the film I saw yesterday.|sehen의 목적어 4격 den.|Object of sehen: den.
+A2|관계대명사|Die Frau, ___ ich geholfen habe, ist nett.|der|die|den|dem|내가 도와준 여자분은 친절해요.|The woman I helped is kind.|helfen은 3격: 여성 der.|helfen: feminine dative der.
+A2|관계대명사|Das Kind, ___ da spielt, ist mein Sohn.|das|der|die|den|저기 노는 아이가 아들이에요.|The child playing there is my son.|Kind는 중성 das.|Neuter das.
+A2|접속법 II|Ich ___ gern einen Kaffee.|hätte|habe|hatte|haben|커피 한 잔 주세요.|I'd like a coffee.|공손한 주문 hätte gern.|Polite order: hätte gern.
+A2|접속법 II|___ Sie mir bitte helfen?|Könnten|Konnten|Kann|Könnt|도와주실 수 있을까요?|Could you help me?|공손한 부탁 könnten.|Polite request.
+A2|접속법 II|Wenn ich reich wäre, ___ ich viel reisen.|würde|werde|wurde|wird|부자라면 여행을 많이 할 텐데.|If I were rich, I'd travel a lot.|würde + 원형.|würde + infinitive.
+A2|접속법 II|Du ___ mehr schlafen.|solltest|solltes|solltet|sollten|잠을 더 자는 게 좋겠어.|You ought to sleep more.|조언 solltest.|Advice: solltest.
+A2|부정|Ich habe ___ Zeit.|keine|kein|nicht|keinen|시간이 없어요.|I have no time.|Zeit는 여성 keine.|keine before feminine.
+A2|부정|Er war noch ___ in Asien.|nie|kein|nichts|niemand|그는 아시아에 가 본 적 없어요.|He has never been to Asia.|noch nie = 한 번도.|noch nie = never yet.
+A2|부정|Hier ist ___ zu Hause.|niemand|nie|kein|nichts|여기 집에 아무도 없어요.|Nobody is at home here.|사람 '아무도'는 niemand.|nobody = niemand.
+A2|부정|Ich habe ___ gegessen.|nichts|niemand|kein|keinen|아무것도 안 먹었어요.|I haven't eaten anything.|사물 '아무것도'는 nichts.|nothing = nichts.
+A2|의문사|___ Buch liest du?|Welches|Welcher|Welche|Welchen|어느 책 읽어?|Which book are you reading?|중성 welches.|Neuter welches.
+A2|의문사|___ gehört diese Tasche?|Wem|Wen|Wer|Wessen|이 가방 누구 거예요?|Whose bag is this?|gehören + 3격 wem.|gehören + dative.
+A2|의문사|___ hast du gestern getroffen?|Wen|Wem|Wer|Was für|어제 누구 만났어?|Who did you meet yesterday?|treffen + 4격 wen.|treffen + accusative.
+A2|명령형|___ bitte das Fenster zu, Tom!|Mach|Machst|Macht|Machen|톰, 창문 좀 닫아.|Close the window, Tom!|du 명령형은 어간.|du-imperative is the stem.
+A2|명령형|Kinder, ___ leise!|seid|sei|sind|bist|얘들아, 조용히 해!|Children, be quiet!|sein의 ihr 명령형 seid.|ihr-imperative: seid.
+A2|zu 부정사|Ich versuche, früher ___.|aufzustehen|zu aufstehen|aufstehen zu|aufstehen|더 일찍 일어나려고 해요.|I'm trying to get up earlier.|분리동사 zu는 가운데.|zu goes inside separable verbs.
+A2|zu 부정사|Er hat keine Lust, heute ___.|zu kochen|kochen|gekocht|kocht|그는 오늘 요리하기 싫어해요.|He doesn't feel like cooking today.|Lust haben + zu 부정사.|Lust haben + zu-infinitive.
+A2|um … zu|Er lernt viel, um die Prüfung zu ___.|bestehen|besteht|bestanden|bestehe|그는 시험에 붙으려고 열심히 해요.|He studies hard to pass the exam.|um … zu + 원형.|um … zu + infinitive.
+A2|werden 수동|Das Haus ___ gerade gebaut.|wird|ist geworden|hat|will|집을 짓는 중이에요.|The house is being built.|수동 werden + 과거분사.|Passive: werden + participle.
+A2|2격|Das ist das Auto meines ___.|Vaters|Vater|Vatern|Väter|아버지의 차예요.|That is my father's car.|남성 2격은 명사에 -s.|Masculine genitive adds -s.
+A2|조동사 어순|Ich kann heute leider nicht ___.|mitkommen|komme mit|mitgekommen|mitkommt|오늘은 아쉽게도 같이 못 가.|I can't come along today, sorry.|조동사 뒤 분리동사는 붙인 원형.|After a modal the separable verb stays joined.
+A2|dass 어순|Ich denke, dass er recht ___.|hat|haben|habe|hast|그의 말이 맞다고 생각해요.|I think he's right.|dass절 끝의 동사는 er에 맞춤.|The final verb agrees with er.
+A2|복수 3격|Ich spiele mit den ___.|Kindern|Kinder|Kind|Kindes|아이들과 놀아요.|I'm playing with the children.|복수 3격은 -n을 붙여요.|The dative plural adds -n.
+A2|n-변화 명사|Ich kenne den ___ gut.|Studenten|Student|Students|Studentes|그 학생을 잘 알아요.|I know the student well.|Student는 4격에 -en.|Student adds -en in the accusative.
+A2|서수·날짜|Heute ist der ___ Mai.|erste|erster|ersten|eins|오늘은 5월 1일이에요.|Today is the first of May.|der + 서수 -e.|der + ordinal with -e.
+A2|서수·날짜|Ich habe am ___ März Geburtstag.|dritten|dritte|drei|dritter|제 생일은 3월 3일이에요.|My birthday is on the third of March.|am 뒤 서수는 -en.|After am the ordinal ends in -en.
+B1|과거(Präteritum)|Als er ankam, ___ alle schon zu Hause.|waren|sind|wären|seid|그가 도착했을 때 다들 집에 있었어요.|When he arrived, everyone was at home.|과거 이야기에는 waren.|Narrating the past: waren.
+B1|과거(Präteritum)|Er ___ in die Küche und machte Kaffee.|ging|gang|gehte|gegangen|그는 부엌에 가서 커피를 탔어요.|He went into the kitchen and made coffee.|gehen – ging.|gehen – ging.
+B1|과거(Präteritum)|Gestern ___ Anna lange auf den Bus.|wartete|wartet|gewartet|warteten|어제 안나는 버스를 오래 기다렸어요.|Yesterday Anna waited a long time for the bus.|어간이 -t면 -ete.|Stems in -t add -ete.
+B1|과거(Präteritum)|Er ___ mir einen Brief.|schrieb|schreibte|schriebt|geschrieben|그는 나에게 편지를 썼어요.|He wrote me a letter.|schreiben – schrieb.|schreiben – schrieb.
+B1|과거완료|Nachdem er ___ hatte, ging er ins Bett.|gegessen|isst|essen|aß|그는 식사를 한 뒤 잤어요.|After he had eaten, he went to bed.|과거완료: hatte + 과거분사.|Pluperfect: hatte + participle.
+B1|과거완료|Als wir ankamen, ___ der Film schon angefangen.|hatte|ist|wird|war|도착했을 때 영화는 이미 시작했어요.|When we arrived, the film had already started.|anfangen은 haben.|anfangen takes haben.
+B1|수동태|Der Brief ___ gestern geschickt.|wurde|war geworden|hat|würde|편지는 어제 보내졌어요.|The letter was sent yesterday.|과거 수동 wurde + 과거분사.|Past passive: wurde + participle.
+B1|수동태|Hier ___ Deutsch gesprochen.|wird|ist geworden|hat|will|여기서는 독일어를 써요.|German is spoken here.|현재 수동 wird.|Present passive: wird.
+B1|수동태|Das Formular muss ausgefüllt ___.|werden|worden|wird|geworden|서식을 작성해야 해요.|The form must be filled in.|조동사 수동: 과거분사 + werden.|Modal passive: participle + werden.
+B1|수동태|Die Stadt ist im Krieg zerstört ___.|worden|geworden|werden|wurde|도시는 전쟁 때 파괴됐어요.|The city was destroyed in the war.|완료 수동은 worden.|Perfect passive uses worden.
+B1|수동태|Das Haus wird ___ einem Architekten geplant.|von|durch|bei|um|집은 건축가가 설계해요.|The house is being designed by an architect.|행위자는 von.|The agent takes von.
+B1|관계대명사|Der Freund, mit ___ ich reise, heißt Jan.|dem|den|der|das|같이 여행하는 친구는 얀이에요.|The friend I travel with is called Jan.|mit + 3격.|mit + dative.
+B1|관계대명사|Die Stadt, in ___ ich geboren bin, ist klein.|der|die|den|dem|내가 태어난 도시는 작아요.|The town I was born in is small.|in + 3격 여성 der.|in + feminine dative.
+B1|관계대명사|Die Leute, ___ Auto dort steht, sind weg.|deren|dessen|denen|die|저기 차 주인들은 가 버렸어요.|The people whose car is there are gone.|복수 2격 deren.|Plural genitive deren.
+B1|관계대명사|Der Mann, ___ Frau Ärztin ist, kommt aus Kiel.|dessen|deren|dem|den|아내가 의사인 그 남자는 킬 출신이에요.|The man whose wife is a doctor is from Kiel.|남성 2격 dessen.|Masculine genitive dessen.
+B1|관계대명사|Das ist alles, ___ ich weiß.|was|das|wer|wo|내가 아는 건 그게 다예요.|That is all I know.|alles 뒤에는 was.|After alles: was.
+B1|접속법 II|Wenn ich mehr Geld ___, würde ich reisen.|hätte|habe|hatte|haben|돈이 더 있으면 여행할 텐데.|If I had more money, I'd travel.|비현실 가정 hätte.|Unreal condition: hätte.
+B1|접속법 II|Wenn ich du ___, würde ich gehen.|wäre|bin|war|sei|내가 너라면 갈 거야.|If I were you, I'd go.|sein의 접속법 wäre.|wäre.
+B1|접속법 II|Er ___ gern Musiker geworden.|wäre|hätte|würde|wird|그는 음악가가 됐으면 했어요.|He would have liked to be a musician.|werden 완료는 sein: wäre … geworden.|werden forms perfect with sein.
+B1|접속법 II|Ich ___ dir geholfen, wenn du gefragt hättest.|hätte|wäre|habe|würde|물어봤으면 도와줬을 텐데.|I'd have helped if you'd asked.|helfen 완료는 haben.|helfen uses haben.
+B1|접속법 II|Wenn er doch nur hier ___!|wäre|ist|sei geworden|war|그가 여기 있으면 좋을 텐데!|If only he were here!|소원 표현 wäre.|Wishes use wäre.
+B1|접속사|___ es kalt war, gingen wir schwimmen.|Obwohl|Weil|Damit|Dass|추웠는데도 수영하러 갔어요.|Although it was cold, we went swimming.|양보 obwohl.|Concession: obwohl.
+B1|접속사|Er ruft an, ___ er ankommt.|sobald|seitdem|ob|damit|그는 도착하는 대로 전화해요.|He calls as soon as he arrives.|sobald = ~하자마자.|sobald = as soon as.
+B1|접속사|Ich spreche laut, ___ alle mich verstehen.|damit|weil|obwohl|um|모두 알아듣게 크게 말해요.|I speak loudly so that everyone understands me.|목적 damit.|Purpose: damit.
+B1|접속사|___ ich in Bonn wohne, gehe ich oft am Rhein spazieren.|Seitdem|Bevor|Damit|Ob|본에 살게 된 뒤로 라인강을 자주 걸어요.|Since living in Bonn I often walk by the Rhine.|seitdem = ~한 이후.|seitdem = since.
+B1|접속사|Ruf mich an, ___ du losfährst.|bevor|seitdem|obwohl|dass|출발하기 전에 전화해.|Call me before you set off.|bevor = ~전에.|bevor = before.
+B1|접속사|___ sie kochte, deckte er den Tisch.|Während|Wegen|Trotz|Nachdem dass|그녀가 요리하는 동안 그는 상을 차렸어요.|While she cooked, he laid the table.|동시 동작 während.|Simultaneity: während.
+B1|접속부사|Es regnet; ___ bleiben wir drinnen.|deshalb|weil|dass|obwohl|비가 와서 안에 있어요.|It's raining, so we stay in.|deshalb 뒤 동사.|Verb follows deshalb.
+B1|접속부사|Er ist sehr müde, ___ arbeitet er weiter.|trotzdem|obwohl|weil|denn|그는 피곤한데도 계속 일해요.|He's very tired but keeps working.|trotzdem 뒤 동사.|Verb follows trotzdem.
+B1|2격 전치사|___ des schlechten Wetters fiel das Fest aus.|Wegen|Weil|Damit|Seit|날씨 때문에 축제가 취소됐어요.|The festival was cancelled because of the weather.|wegen + 2격.|wegen + genitive.
+B1|2격 전치사|___ der Ferien ist die Schule zu.|Während|Wenn|Weil|Als|방학 동안 학교는 닫아요.|The school is closed during the holidays.|während + 2격.|während + genitive.
+B1|2격 전치사|___ seines Alters ist er sehr fit.|Trotz|Obwohl|Weil|Außer|나이에도 그는 아주 건강해요.|Despite his age he is very fit.|trotz + 2격.|trotz + genitive.
+B1|전치사 지배|Er träumt ___ einer Reise.|von|über|an|für|그는 여행을 꿈꿔요.|He dreams of a trip.|träumen von + 3격.|träumen von + dative.
+B1|전치사 지배|Ich kümmere mich ___ die Kinder.|um|für|über|an|제가 아이들을 돌봐요.|I look after the children.|sich kümmern um.|sich kümmern um.
+B1|전치사 지배|Er hat Angst ___ der Prüfung.|vor|über|für|an|그는 시험이 두려워요.|He is afraid of the exam.|Angst vor.|Angst vor.
+B1|전치사 지배|Sie beschwert sich ___ den Lärm.|über|um|an|für|그녀는 소음에 불만이에요.|She complains about the noise.|sich beschweren über.|sich beschweren über.
+B1|전치사 지배|Er bewirbt sich ___ eine Stelle.|um|an|über|von|그는 일자리에 지원해요.|He is applying for a job.|sich bewerben um.|sich bewerben um.
+B1|전치사 지배|Ich bin ___ dem Ergebnis zufrieden.|mit|über|für|an|결과에 만족해요.|I am satisfied with the result.|zufrieden mit.|zufrieden mit.
+B1|전치사 지배|Wir nehmen ___ dem Kurs teil.|an|in|bei|auf|그 강좌에 참가해요.|We are taking part in the course.|teilnehmen an.|teilnehmen an.
+B1|전치사 지배|Er ist stolz ___ seinen Sohn.|auf|über|für|an|그는 아들이 자랑스러워요.|He is proud of his son.|stolz auf.|stolz auf.
+B1|전치사 지배|Sie ist verheiratet ___ einem Koreaner.|mit|an|zu|bei|그녀는 한국인과 결혼했어요.|She is married to a Korean.|verheiratet mit.|verheiratet mit.
+B1|da-/wo-|Morgen beginnt der Urlaub. Ich freue mich schon ___.|darauf|daran|dafür|davon|내일부터 휴가예요. 벌써 기다려져요.|The holiday starts tomorrow. I am already looking forward to it.|sich freuen auf → darauf.|auf → darauf.
+B1|da-/wo-|___ wartest du? – Auf den Bus.|Worauf|Womit|Wofür|Wovon|뭘 기다려? - 버스.|What are you waiting for? – The bus.|warten auf → worauf.|warten auf → worauf.
+B1|da-/wo-|___ denkst du? – An den Urlaub.|Woran|Worauf|Wovon|Womit|무슨 생각해? - 휴가.|What are you thinking about? – The holiday.|denken an → woran.|an → woran.
+B1|zu 부정사|Es ist wichtig, regelmäßig ___.|zu lernen|lernen|zu lernt|gelernt|규칙적으로 공부하는 게 중요해요.|It is important to study regularly.|es ist … + zu 부정사.|es ist … + zu-infinitive.
+B1|zu 부정사|Er hat vergessen, die Tür ___.|abzuschließen|zu abschließen|abschließen|abgeschlossen|그는 문 잠그는 걸 잊었어요.|He forgot to lock the door.|zu가 가운데.|zu goes inside.
+B1|zu 부정사|Sie ging, ohne ___.|zu fragen|fragen|gefragt|zu fragt|그녀는 묻지도 않고 갔어요.|She left without asking.|ohne … zu.|ohne … zu.
+B1|zu 부정사|Du brauchst nicht ___.|zu kommen|zu kommst|kommt|gekommen|올 필요 없어.|You needn't come.|nicht brauchen + zu.|nicht brauchen + zu.
+B1|이중 접속사|Er spricht ___ Englisch noch Deutsch.|weder|entweder|sowohl|nicht nur|그는 영어도 독일어도 못해요.|He speaks neither English nor German.|weder … noch.|weder … noch.
+B1|이중 접속사|___ du kommst jetzt, oder ich gehe allein.|Entweder|Weder|Sowohl|Zwar|지금 오든가 아니면 나 혼자 가.|Either come now or I'll go alone.|entweder … oder.|entweder … oder.
+B1|이중 접속사|Die Wohnung ist ___ klein, aber schön.|zwar|weder|entweder|sowohl|집은 작긴 하지만 예뻐요.|The flat is small but nice.|zwar … aber.|zwar … aber.
+B1|이중 접속사|___ früher du kommst, desto besser.|Je|Wenn|So|Als|일찍 올수록 좋아요.|The earlier you come, the better.|je … desto.|je … desto.
+B1|형용사 어미|Trotz ___ Wetters gingen wir raus.|schlechten|schlechtem|schlechte|schlecht|날씨가 나빠도 밖에 나갔어요.|Despite bad weather we went out.|2격 남성/중성 -en.|Genitive neuter: -en.
+B1|형용사 어미|Mit ___ Grüßen|freundlichen|freundliche|freundlicher|freundliches|감사합니다(편지 끝인사).|Kind regards|복수 3격 -en.|Dative plural: -en.
+B1|형용사 어미|Ich brauche ___ Wasser.|kaltes|kalten|kalter|kalte|찬물이 필요해요.|I need cold water.|중성 4격, 관사 없으면 -es.|No article, neuter: -es.
+B1|형용사 어미|Bei ___ Wetter bleibe ich zu Hause.|schlechtem|schlechten|schlechtes|schlechte|날씨가 나쁘면 집에 있어요.|In bad weather I stay home.|3격 중성 -em.|Dative neuter: -em.
+B1|형용사 어미|Er ist ein Mann mit ___ Herzen.|großem|großen|großes|großer|그는 마음이 넓은 사람이에요.|He is a man with a big heart.|3격 중성 -em.|Dative neuter: -em.
+B1|수량·대명사|Ich habe ___ gesehen, den ich kannte.|niemanden|niemandem|nichts|keine|아는 사람은 아무도 못 봤어요.|I saw no one I knew.|4격 niemanden.|Accusative niemanden.
+B1|수량·대명사|Hast du einen Stift? – Ja, ich habe ___.|einen|eins|ein|eine|펜 있어? - 응, 하나 있어.|Have you got a pen? – Yes, I have one.|남성 4격 einen.|Masculine accusative einen.
+B1|수량·대명사|Ein Auto? Ich brauche ___.|keins|keinen|keine|kein|차? 난 필요 없어.|A car? I don't need one.|중성 명사 대신 keins.|Neuter pronoun keins.
+B1|수량·대명사|___ der Studenten hat die Prüfung bestanden.|Jeder|Alle|Viele|Beide|학생 모두가 시험에 붙었어요.|Every student passed.|단수 동사 hat → jeder.|Singular verb hat → jeder.
+B1|어순(3·4격)|Kannst du ___ erklären?|es mir|mir es|mich es|es mich|그거 나한테 설명해 줄래?|Can you explain it to me?|대명사는 4격 → 3격.|Pronouns: accusative before dative.
+B1|어순(3·4격)|Ich gebe ___.|dem Mann das Buch|den Mann das Buch|dem Mann dem Buch|der Mann das Buch|그 남자에게 책을 줘요.|I give the man the book.|받는 사람 3격 + 물건 4격.|Dative recipient + accusative thing.
+B1|접속법 I|Er sagt, er ___ krank.|sei|sein|seien|bist|그는 아프다고 해요.|He says he's ill.|간접화법 sei.|Reported speech: sei.
+B1|접속법 I|Sie sagte, sie ___ keine Zeit.|habe|sei|hast|habt|그녀는 시간이 없다고 했어요.|She said she had no time.|간접화법 habe.|Reported speech: habe.
+B1|lassen|Ich ___ mir die Haare schneiden.|lasse|mache|tue|habe|머리를 자르러 가요(맡겨요).|I'm having my hair cut.|lassen + 원형 = 시키다.|lassen + infinitive.
+B1|brauchen/müssen|Du ___ nicht zu kommen.|brauchst|musst|sollst|darfst|올 필요 없어.|You don't need to come.|nicht brauchen … zu.|brauchen takes zu.
+B1|Konjunktiv/Modal|Er ___ krank sein – er sieht blass aus.|muss|darf|will|kann nicht|그는 아픈 게 틀림없어, 창백해.|He must be ill – he looks pale.|확신 있는 추측 muss.|Strong assumption: muss.
+B1|Modal|Er ___ sehr reich sein, sagt man.|soll|will|darf|mag nicht|그는 아주 부자라고들 해요.|He is said to be very rich.|소문 soll.|Hearsay: soll.
+B1|과거(Präteritum)|Er ___ um sieben auf und duschte.|stand|stehte|gestanden|steht|그는 7시에 일어나 샤워했어요.|He got up at seven and showered.|aufstehen – stand auf.|aufstehen – stand auf.
+B1|과거(Präteritum)|Wir ___ damals in Leipzig.|lebten|lebte|gelebt|lebtet|우리는 그때 라이프치히에 살았어요.|We lived in Leipzig then.|규칙 동사: -te.|Weak verbs add -te.
+B1|과거(Präteritum)|Er ___ sofort, was zu tun war.|wusste|wisste|weiß|gewusst|그는 뭘 해야 할지 바로 알았어요.|He knew at once what to do.|wissen – wusste.|wissen – wusste.
+B1|과거(Präteritum)|Anna ___ den ganzen Abend nichts.|sagte|sagtet|gesagt|sagten|안나는 저녁 내내 아무 말도 안 했어요.|Anna said nothing all evening.|단수: sagte.|Singular: sagte.
+B1|미래|Morgen ___ es regnen.|wird|wurde|ist|hat|내일은 비가 올 거예요.|It will rain tomorrow.|werden + 원형.|werden + infinitive.
+B1|미래|Er ___ wohl schon zu Hause sein.|wird|wurde|ist|hat|아마 벌써 집에 있을 거예요.|He'll probably be home already.|wohl과 함께 추측.|werden for guesses.
+B1|접속사|Ich weiß nicht, ___ er heute kommt oder nicht.|ob|dass|wenn|als|오늘 올지 안 올지 모르겠어요.|I don't know whether he's coming today.|oder nicht → ob.|whether = ob.
+B1|접속사|___ er das Fenster aufgemacht hatte, wurde es kalt.|Nachdem|Bevor|Während|Obwohl|창문을 열자 추워졌어요.|After he opened the window it got cold.|nachdem + 과거완료.|nachdem + pluperfect.
+B1|접속사|Du kannst bleiben, ___ du leise bist.|solange|seitdem|bevor|obwohl|조용히 하는 한 있어도 돼.|You can stay as long as you're quiet.|solange = ~하는 한.|solange = as long as.
+B1|접속사|___ er viel arbeitet, verdient er wenig.|Obwohl|Weil|Damit|Wenn nicht|일은 많이 하는데 돈은 적게 벌어요.|Although he works a lot, he earns little.|양보 obwohl.|Concession: obwohl.
+B1|접속사|Er geht früh ins Bett, ___ er morgen fit ist.|damit|um|dafür|deshalb|내일 컨디션이 좋게 일찍 자요.|He goes to bed early so that he's fit tomorrow.|주어+동사절: damit.|damit with a full clause.
+B1|um … zu|Er fährt nach Berlin, ___ Freunde zu besuchen.|um|damit|für|zum|친구들을 보러 베를린에 가요.|He goes to Berlin to visit friends.|주어가 같으면 um … zu.|Same subject: um … zu.
+B1|statt/ohne|Er ging, ___ sich zu verabschieden.|ohne|statt dass|um nicht|bevor|그는 인사도 없이 갔어요.|He left without saying goodbye.|ohne … zu.|ohne … zu.
+B1|관계대명사|Die Kinder, ___ ich geholfen habe, sind nett.|denen|die|den|deren|내가 도와준 아이들은 착해요.|The children I helped are nice.|복수 3격 denen.|Dative plural: denen.
+B1|관계대명사|Das Restaurant, ___ wir gestern gegessen haben, war gut.|in dem|in das|wo dem|das|어제 먹은 식당은 좋았어요.|The restaurant we ate in yesterday was good.|위치의 in + 3격.|in + dative.
+B1|관계대명사|Der Film, über ___ alle reden, ist neu.|den|dem|der|das|다들 얘기하는 영화는 새로 나온 거예요.|The film everyone talks about is new.|reden über + 4격.|über + accusative.
+B1|비교|Er ist ___ als sein Vater.|größer|am größten|so groß|groß|그는 아버지보다 커요.|He is taller than his father.|비교급 + als.|Comparative + als.
+B1|비교|Sie spricht ___ besser Deutsch als ich.|viel|sehr|viele|mehr|그녀는 나보다 훨씬 잘해요.|She speaks much better German than me.|비교급 강조는 viel.|Intensify comparatives with viel.
+B1|비교|Das ist das ___, was ich je gesehen habe.|Schönste|schönste|Schöner|am schönsten|내가 본 것 중 가장 아름다워요.|That's the most beautiful thing I've ever seen.|명사화한 최상급은 대문자.|A superlative noun is capitalised.
+B1|동사 위치|Weil er krank ist, ___ er nicht.|kommt|er kommt|kommen|gekommen|그는 아파서 안 와요.|Because he's ill, he's not coming.|주절은 동사 먼저.|Main clause starts with verb.
+B1|동사 위치|Ich frage mich, warum er so spät ___.|kommt|kommen|er kommt|gekommen|왜 이렇게 늦게 오는지 궁금해요.|I wonder why he's coming so late.|간접의문문 동사 끝.|Verb last in indirect question.
+B1|동사 위치|Ich glaube, er ___ recht.|hat|haben|habe|hast|그의 말이 맞는 것 같아요.|I think he's right.|dass 없으면 동사 두 번째.|Without dass the verb is second.
+B1|결합|Er hat sein Auto ___ lassen.|reparieren|repariert|repariere|zu reparieren|그는 차를 수리시켰어요.|He had his car repaired.|lassen 완료는 원형 lassen.|Perfect with lassen uses infinitives.
+B1|결합|Ich habe nicht kommen ___.|können|gekonnt|konnte|kann|올 수 없었어요.|I wasn't able to come.|조동사 완료: 원형 두 개.|Double infinitive with modals.
+B1|전치사|Er arbeitet ___ einer Bank.|bei|an|von|zu|그는 은행에서 일해요.|He works at a bank.|회사 근무는 bei.|Employer: bei.
+B1|전치사|Ich gratuliere dir ___ Geburtstag.|zum|am|für den|bei dem|생일 축하해.|Happy birthday.|gratulieren zu.|gratulieren zu.
+B1|전치사|Er bittet mich ___ Hilfe.|um|für|nach|auf|그는 나에게 도움을 청해요.|He asks me for help.|bitten um.|bitten um.
+B1|전치사|Das hängt ___ Wetter ab.|vom|am|auf|mit|그건 날씨에 달렸어요.|That depends on the weather.|abhängen von.|abhängen von.
+B1|전치사|Ich habe mich ___ die Stelle beworben.|um|an|für|auf den|그 자리에 지원했어요.|I applied for the job.|sich bewerben um.|sich bewerben um.
+B1|전치사|Sie ist ___ dem Zug gekommen.|mit|bei|an|durch|그녀는 기차로 왔어요.|She came by train.|교통수단 mit.|Transport: mit.
+B1|전치사|Er denkt ___ nach, umzuziehen.|darüber|daran|darauf|davon|그는 이사할지 생각 중이에요.|He is thinking about moving.|nachdenken über → darüber.|nachdenken über.
+B2|수동태 대체|Das Problem ___ sich leicht lösen.|lässt|lassen|lasst|gelassen|그 문제는 쉽게 풀 수 있어요.|The problem can easily be solved.|sich lassen + 원형 = 가능 수동.|sich lassen + infinitive = passive with can.
+B2|수동태 대체|Diese Aufgabe ist bis morgen ___.|zu erledigen|erledigen|erledigt zu|zu erledigt|이 과제는 내일까지 처리해야 해요.|This task has to be done by tomorrow.|sein + zu 부정사 = 해야 한다.|sein + zu-infinitive = must be done.
+B2|수동태 대체|Das Wasser ist nicht ___.|trinkbar|trinkend|getrinkt|trinklich|그 물은 마실 수 없어요.|The water isn't drinkable.|-bar = ~할 수 있는.|-bar = -able.
+B2|접속법 I|Der Sprecher sagte, die Lage ___ ernst.|sei|seid|seien|wart|대변인은 상황이 심각하다고 말했어요.|The spokesman said the situation was serious.|간접화법 sei.|Reported speech: sei.
+B2|접속법 I|Er behauptet, er ___ davon nichts gewusst.|habe|hätten|haben|hast|그는 아무것도 몰랐다고 주장해요.|He claims he knew nothing about it.|과거 간접화법: habe + 과거분사.|Past reported: habe + participle.
+B2|접속법 II|Wenn er früher gekommen ___, hätte er sie getroffen.|wäre|hätte|würde|sei|더 일찍 왔으면 그녀를 만났을 텐데.|Had he come earlier, he would have met her.|kommen은 sein.|kommen uses sein.
+B2|접속법 II|___ ich das gewusst, wäre ich nicht gekommen.|Hätte|Wäre|Habe|Würde|그걸 알았더라면 안 왔을 거야.|Had I known, I wouldn't have come.|wenn 생략 → 동사 먼저.|Omitting wenn puts the verb first.
+B2|접속법 II|Er tut so, als ___ er der Chef.|wäre|ist|wird|würde sein|그는 상사인 척해요.|He acts as if he were the boss.|als + 접속법 II(동사 바로 뒤).|als + Konjunktiv II.
+B2|분사 수식|Die ___ Kinder sind müde.|spielenden|gespielten|spielende|spielen|놀고 있는 아이들은 피곤해요.|The playing children are tired.|현재분사 + 형용사 어미.|Present participle with adjective ending.
+B2|분사 수식|Das ___ Auto steht vor der Werkstatt.|reparierte|reparierende|repariert|reparieren|수리된 차가 정비소 앞에 있어요.|The repaired car is in front of the garage.|완료 의미는 과거분사.|Past participle for completed action.
+B2|2격 전치사|___ der hohen Kosten wurde das Projekt gestoppt.|Aufgrund|Weil|Damit|Obwohl|높은 비용 때문에 사업이 중단됐어요.|The project was stopped due to high costs.|aufgrund + 2격.|aufgrund + genitive.
+B2|2격 전치사|___ des Vertrags dürfen Sie keine Tiere halten.|Laut|Nach dem|Weil|Trotzdem|계약에 따르면 동물을 키울 수 없어요.|Under the contract you may not keep animals.|laut + 2격 (또는 3격).|laut + genitive (or dative).
+B2|2격 전치사|___ der Sommerferien ist wenig los.|Während|Als|Wenn|Bevor|여름 방학 동안은 한산해요.|It is quiet during the summer holidays.|während + 2격.|während + genitive.
+B2|2격 전치사|___ eines Zeugen konnte die Polizei ihn finden.|Mithilfe|Damit|Weil|Ohne dass|목격자의 도움으로 경찰이 그를 찾았어요.|With a witness's help the police found him.|mithilfe + 2격.|mithilfe + genitive.
+B2|접속사|___ man Sport treibt, bleibt man gesund.|Indem|Damit|Ohne|Statt|운동함으로써 건강을 유지해요.|By doing sport you stay healthy.|indem = ~함으로써.|indem = by.
+B2|접속사|Er redet so schnell, ___ ich nichts verstehe.|dass|damit|als|ob|그가 너무 빨리 말해 하나도 못 알아들어요.|He talks so fast that I understand nothing.|so … dass.|so … dass.
+B2|접속사|___ ich weiß, ist er verreist.|Soweit|Solange|Sofern|Sobald|제가 알기로 그는 여행 중이에요.|As far as I know, he is away.|soweit = ~하는 한(정보).|soweit = as far as.
+B2|접속사|___ du mir nicht hilfst, schaffe ich es nicht.|Wenn|Ob|Als|Dass|네가 안 도와주면 못 해.|If you don't help me, I can't do it.|조건 wenn.|Condition: wenn.
+B2|접속사|Er hat den Job bekommen, ___ er keine Erfahrung hatte.|obwohl|weil|damit|sodass|경험이 없는데도 일자리를 얻었어요.|He got the job although he had no experience.|obwohl.|obwohl.
+B2|이중 접속사|___ mehr man übt, desto sicherer wird man.|Je|So|Wie|Um|많이 연습할수록 자신감이 붙어요.|The more you practise, the more confident you get.|je … desto.|je … desto.
+B2|전치사 결합|Das hängt davon ab, ___ du Zeit hast.|ob|obwohl|wenn|als|그건 네가 시간이 있는지에 달렸어.|That depends on whether you have time.|davon abhängen, ob.|davon abhängen, ob.
+B2|전치사 결합|Er besteht darauf, ___ er recht hat.|dass|ob|wenn|als|그는 자기 말이 옳다고 고집해요.|He insists that he is right.|bestehen auf → darauf, dass.|darauf, dass.
+B2|명사-동사|Wir müssen eine Entscheidung ___.|treffen|machen|nehmen|tun|우리는 결정을 내려야 해요.|We have to make a decision.|Entscheidung treffen.|eine Entscheidung treffen.
+B2|명사-동사|Er ___ großen Einfluss auf die Gruppe.|hat|macht|gibt|tut|그는 그 집단에 큰 영향을 줘요.|He has great influence on the group.|Einfluss haben auf.|Einfluss haben auf.
+B2|명사-동사|Das Thema steht zur ___.|Diskussion|Diskutieren|diskutiert|diskutierend|그 주제는 논의 중이에요.|The topic is up for discussion.|zur Diskussion stehen.|zur Diskussion stehen.
+B2|명사-동사|Die Polizei hat die Ermittlungen ___.|aufgenommen|angenommen|zugenommen|abgenommen|경찰이 수사를 시작했어요.|The police have started investigating.|Ermittlungen aufnehmen.|Ermittlungen aufnehmen.
+B2|명사-동사|Darf ich Ihnen eine Frage ___?|stellen|machen|tun|setzen|질문 하나 드려도 될까요?|May I ask you a question?|eine Frage stellen.|eine Frage stellen.
+B2|전치사 지배|Das Ergebnis hängt ___ vielen Faktoren ab.|von|an|auf|mit|결과는 여러 요인에 달렸어요.|The result depends on many factors.|abhängen von.|abhängen von.
+B2|전치사 지배|Ich bin ___ der Qualität überzeugt.|von|über|an|mit|품질을 확신해요.|I am convinced of the quality.|überzeugt von.|überzeugt von.
+B2|전치사 지배|Er ist ___ Fleisch allergisch.|gegen|für|vor|an|그는 고기에 알레르기가 있어요.|He is allergic to meat.|allergisch gegen.|allergisch gegen.
+B2|전치사 지배|Wir sind ___ Ihre Hilfe angewiesen.|auf|an|von|für|저희는 도움이 꼭 필요해요.|We depend on your help.|angewiesen auf.|angewiesen auf.
+B2|전치사 지배|Sie zweifelt ___ seiner Aussage.|an|auf|über|von|그녀는 그의 말을 의심해요.|She doubts his statement.|zweifeln an.|zweifeln an.
+B2|전치사 지배|Er leidet ___ Kopfschmerzen.|unter|über|von|auf|그는 두통에 시달려요.|He suffers from headaches.|leiden unter(증상의 고통).|leiden unter.
+B2|전치사 지배|Das Buch handelt ___ einer Familie.|von|auf|an|bei|그 책은 한 가족 이야기예요.|The book is about a family.|handeln von.|handeln von.
+B2|전치사 지배|Er hat sich ___ den Fehler entschuldigt.|für|um|auf|an|그는 실수를 사과했어요.|He apologised for the mistake.|sich entschuldigen für.|sich entschuldigen für.
+B2|형용사 어미|Trotz ___ Widerstands wurde das Gesetz beschlossen.|großen|großem|große|großer|거센 반발에도 법이 통과됐어요.|The law passed despite great resistance.|2격 남성 -en.|genitive masculine -en.
+B2|형용사 어미|Er spricht mit ___ Begeisterung.|großer|großen|große|großem|그는 큰 열정으로 말해요.|He speaks with great enthusiasm.|3격 여성 -er.|dative feminine -er.
+B2|형용사 어미|Wegen ___ Schneefalls fällt der Unterricht aus.|starken|starker|starkem|starke|폭설로 수업이 취소돼요.|Classes are cancelled due to heavy snow.|2격 남성 -en.|genitive -en.
+B2|형용사 명사화|Ein ___ aus Seoul arbeitet bei uns.|Angestellter|Angestellte|Angestellten|Angestelltes|서울 출신 직원이 우리와 일해요.|An employee from Seoul works with us.|ein + 남성 -er.|adjectival noun: ein …-er.
+B2|어순|Deshalb ___ wir früher los.|fahren|wir fahren|gefahren|zu fahren|그래서 더 일찍 출발해요.|That's why we leave earlier.|deshalb 뒤 동사.|verb after deshalb.
+B2|어순|Ich glaube nicht, dass er das hätte ___ können.|wissen|gewusst|weiß|wusste|그가 그걸 알 수 있었을 것 같지 않아요.|I don't think he could have known that.|이중 부정형 + können.|double infinitive.
+B2|어순|Weil er nicht hat ___ können, rief er an.|kommen|gekommen|kommt|komme|그는 올 수 없어서 전화했어요.|Because he couldn't come, he phoned.|종속절에서 hat이 원형 앞.|In subordinate clauses hat precedes double infinitives.
+B2|관계절|Die Gründe, ___ er nannte, waren klar.|die|denen|deren|den|그가 든 이유는 분명했어요.|The reasons he gave were clear.|nennen의 4격 복수 die.|object plural die.
+B2|관계절|Das ist etwas, ___ mich stört.|was|dass|wer|wo|그건 제게 거슬리는 점이에요.|That is something that bothers me.|etwas 뒤 was.|after etwas: was.
+B2|관계절|Er kam zu spät, ___ alle ärgerte.|was|das|wer|die|그는 늦게 왔고 그게 모두를 화나게 했어요.|He came late, which annoyed everyone.|앞 문장 전체는 was.|was refers to the whole clause.
+B2|관계절|Alle, ___ ich kenne, sind dafür.|die|was|deren|dem|내가 아는 사람은 모두 찬성해요.|Everyone I know is in favour.|alle(사람) → die.|alle (people) → die.
+B2|접속부사|Er ist reich; ___ lebt er bescheiden.|dennoch|obwohl|weil|sodass|그는 부자지만 검소하게 살아요.|He is rich; nevertheless he lives modestly.|dennoch = 그럼에도.|dennoch = nevertheless.
+B2|접속부사|Der Bus kam nicht; ___ nahm ich ein Taxi.|also|sodass|weil|obwohl|버스가 안 와서 택시를 탔어요.|The bus didn't come, so I took a taxi.|also = 그래서(동사 뒤).|also = so.
+B2|비교|Er arbeitet ___ als je zuvor.|härter|am härtesten|so hart|hart|그는 어느 때보다 열심히 일해요.|He works harder than ever.|비교급 + als je.|comparative + als je.
+B2|명사-동사|Er ___ sich große Mühe.|gibt|macht|tut|nimmt|그는 무척 애를 써요.|He makes a great effort.|sich Mühe geben.|sich Mühe geben.
+C1|접속법 II|___ er nur früher gekommen!|Wäre|Hätte|Würde|Sei|그가 일찍 왔더라면!|If only he had come earlier!|kommen은 sein: wäre … gekommen.|kommen takes sein.
+C1|접속법 II|Er sah aus, als ___ er die ganze Nacht nicht geschlafen.|hätte|wäre|würde|hatte|그는 밤새 못 잔 것처럼 보였어요.|He looked as if he had not slept all night.|schlafen은 haben: hätte.|schlafen takes haben.
+C1|조건문|___ Sie Fragen haben, wenden Sie sich an uns.|Sollten|Dürfen|Hätten|Wären|질문이 있으시면 문의해 주세요.|Should you have any questions, contact us.|sollten으로 시작하는 조건.|Conditional with sollten.
+C1|접속법 I|Der Minister erklärte, man ___ die Lage beobachten.|werde|werden|würden|wurde|장관은 상황을 지켜보겠다고 밝혔어요.|The minister said they would monitor the situation.|간접화법 werde.|Reported: werde.
+C1|접속법 I|Sie betonte, sie ___ von nichts gewusst.|habe|habt|sei|hast|그녀는 아무것도 몰랐다고 강조했어요.|She stressed that she had known nothing.|habe + 과거분사.|habe + participle.
+C1|수동태 대체|Die Kritik ist nicht von der Hand zu ___.|weisen|gewiesen|wies|weist|그 비판은 무시할 수 없어요.|The criticism cannot be dismissed.|sein + zu 부정사.|sein + zu-infinitive.
+C1|수동태 대체|Das Vorgehen ist kaum nachvollzieh___.|bar|lich|sam|ig|그 방식은 이해하기 어려워요.|The approach is hard to understand.|-bar = ~할 수 있는.|-bar = -able.
+C1|수동태 대체|Ihm ___ ein Preis verliehen.|wurde|wird sein|hatte|würde|그에게 상이 수여됐어요.|He was awarded a prize.|3격은 그대로, 수동 wurde.|Dative stays in the passive.
+C1|분사 구문|Die ___ Maßnahmen zeigen Wirkung.|ergriffenen|ergreifenden|ergriffene|ergreifen|취해진 조치가 효과를 내고 있어요.|The measures taken are working.|완료 분사 + -en.|Past participle + -en.
+C1|분사 구문|Ein zu ___ Problem ist der Fachkräftemangel.|lösendes|gelöstes|lösen|löst|해결해야 할 문제는 인력난이에요.|A problem to be solved is the skills shortage.|zu + 현재분사 = 해야 할.|zu + present participle = to be done.
+C1|전치사(2격)|___ der Umstände mussten wir absagen.|Angesichts|Obwohl|Damit|Weil|상황 때문에 취소해야 했어요.|Given the circumstances we had to cancel.|angesichts + 2격.|angesichts + genitive.
+C1|전치사(2격)|___ eines Fehlers wurde der Versand gestoppt.|Infolge|Infolgedessen|Weil|Damit|오류로 발송이 중단됐어요.|Shipping was stopped due to an error.|infolge + 2격.|infolge + genitive.
+C1|전치사(2격)|___ aller Warnungen fuhr er los.|Ungeachtet|Obwohl|Trotzdem|Dennoch|온갖 경고에도 그는 출발했어요.|Despite all warnings he set off.|ungeachtet + 2격.|ungeachtet + genitive.
+C1|전치사(2격)|___ der Frist können Sie noch widersprechen.|Innerhalb|Seit|Gegenüber|Bis|기한 안에는 이의를 낼 수 있어요.|Within the period you can still object.|innerhalb + 2격.|innerhalb + genitive.
+C1|접속사|___ die Zahlen stimmen, ist alles in Ordnung.|Sofern|Obschon|Sodass|Indessen|수치가 맞는 한 문제없어요.|As long as the figures are right, all is well.|sofern = ~하는 한.|sofern = provided that.
+C1|접속사|Er handelte, ___ vorher zu fragen.|ohne|indem|damit|sodass|그는 먼저 묻지 않고 행동했어요.|He acted without asking first.|ohne … zu.|ohne … zu.
+C1|접속사|Die Lage ist ernst, ___ Panik unangebracht wäre.|wenngleich|damit|indem|sodass|상황은 심각하지만 공황은 부적절해요.|The situation is serious, although panic would be out of place.|wenngleich = 비록.|wenngleich = although.
+C1|접속사|___ er auch ist, er bleibt bescheiden.|So reich|Obwohl reich|Sehr reich|Zu reich|그가 아무리 부자여도 겸손해요.|Rich as he is, he stays modest.|so + 형용사 … auch.|so + adjective … auch.
+C1|명사-동사|Er zog die Möglichkeit in ___.|Betracht|Betrachten|betrachtet|Betrachtung|그는 그 가능성을 고려했어요.|He considered the possibility.|in Betracht ziehen.|in Betracht ziehen.
+C1|명사-동사|Das steht außer ___.|Frage|Fragen|gefragt|fraglich|그건 의문의 여지가 없어요.|That is beyond question.|außer Frage stehen.|außer Frage stehen.
+C1|명사-동사|Wir stellen Ihnen die Daten zur ___.|Verfügung|Verfügen|verfügt|verfügbar|데이터를 제공해 드려요.|We make the data available to you.|zur Verfügung stellen.|zur Verfügung stellen.
+C1|명사-동사|Der Plan stieß auf ___.|Kritik|kritisch|kritisieren|kritisiert|계획은 비판에 부딪혔어요.|The plan met with criticism.|auf Kritik stoßen.|auf Kritik stoßen.
+C1|명사-동사|Er nimmt darauf keine ___.|Rücksicht|Sicht|Aussicht|Einsicht|그는 그걸 배려하지 않아요.|He shows no consideration for that.|Rücksicht nehmen auf.|Rücksicht nehmen.
+C1|명사-동사|Die Sache kommt zur ___.|Sprache|Sprechen|Spruch|gesprochen|그 일이 거론돼요.|The matter comes up.|zur Sprache kommen.|zur Sprache kommen.
+C1|관용|Er hat den Nagel auf den Kopf ___.|getroffen|geschlagen|gehauen|gemacht|그는 정곡을 찔렀어요.|He hit the nail on the head.|den Nagel auf den Kopf treffen.|idiom: treffen.
+C1|관용|Das liegt auf der ___.|Hand|Faust|Zunge|Nase|그건 명백해요.|That is obvious.|auf der Hand liegen.|idiom.
+C1|관용|Wir sollten die Kirche im ___ lassen.|Dorf|Haus|Land|Garten|과장하지 맙시다.|Let's not exaggerate.|die Kirche im Dorf lassen.|idiom: keep things in proportion.
+C1|관용|Er hat kein Blatt vor den ___ genommen.|Mund|Kopf|Hals|Tisch|그는 거리낌 없이 말했어요.|He didn't mince words.|kein Blatt vor den Mund nehmen.|idiom.
+C1|동사+전치사|Er beruft sich ___ das Gesetz.|auf|an|über|für|그는 법을 근거로 들어요.|He invokes the law.|sich berufen auf.|sich berufen auf.
+C1|동사+전치사|Alles deutet ___ einen Fehler hin.|auf|an|zu|für|모든 것이 실수를 가리켜요.|Everything points to an error.|hindeuten auf.|hindeuten auf.
+C1|동사+전치사|Die Summe beläuft sich ___ 500 Euro.|auf|an|um|für|금액은 500유로예요.|The sum amounts to 500 euros.|sich belaufen auf.|sich belaufen auf.
+C1|동사+전치사|Er neigt ___ Übertreibungen.|zu|an|auf|für|그는 과장하는 편이에요.|He tends to exaggerate.|neigen zu.|neigen zu.
+C1|동사+전치사|Ich rate dir ___ dem Kauf ab.|von|vor|an|zu|그 구매는 말리고 싶어.|I advise you against buying.|abraten von.|abraten von.
+C1|동사+전치사|Sie zeichnet sich ___ Geduld aus.|durch|mit|für|an|그녀는 인내심이 돋보여요.|She stands out for her patience.|sich auszeichnen durch.|sich auszeichnen durch.
+C1|부사·연결어|Die Zahlen sinken; ___ ist Vorsicht geboten.|demnach|obwohl|sofern|damit|수치가 줄어드니 조심해야 해요.|The figures are falling; accordingly caution is needed.|demnach = 따라서(동사 뒤).|demnach = accordingly.
+C1|부사·연결어|Er sagte zu; ___ sagte er wieder ab.|allerdings|obwohl|sodass|weil|그는 수락했지만 다시 취소했어요.|He accepted, but then cancelled.|allerdings = 하지만.|allerdings = however.
+C1|부사·연결어|Es ist teuer, ___ man bedenkt, was es bietet.|wenn|als|ob|wo|제공하는 걸 생각하면 비싸요.|It is expensive when you consider what it offers.|wenn man bedenkt.|wenn man bedenkt.
+C1|어순|Er hätte das wissen ___.|müssen|gemusst|muss|musste|그는 그걸 알았어야 해요.|He should have known.|이중 부정형.|double infinitive.
+C1|어순|Das Buch, dessen Autor ich kenne, ___ gut.|ist|sein|seid|zu sein|저자를 아는 그 책은 좋아요.|The book whose author I know is good.|관계절 뒤 주절 동사.|main verb after relative clause.
+C1|어순|Nicht nur ___ er klug, er ist auch fleißig.|ist|seid|wären|sein|그는 똑똑할 뿐 아니라 부지런해요.|Not only is he clever, he is also hard-working.|nicht nur가 앞이면 동사 두 번째.|verb second after nicht nur.
+C1|형용사·분사|Er ist dafür bekannt, ___ zu sein.|zuverlässig|zuverlässiger als|Zuverlässigkeit|zuverlässigen|그는 믿음직하기로 알려져 있어요.|He is known to be reliable.|sein 앞 형용사 무어미.|uninflected adjective.
+C1|형용사 지배|Sie ist mit den Abläufen ___.|vertraut|bekannt von|gewohnt an|kundig mit|그녀는 절차에 익숙해요.|She is familiar with the procedures.|vertraut mit.|vertraut mit.
+C1|형용사 지배|Er ist des Wartens ___.|müde|satt von|leid von|überdrüssig auf|그는 기다리는 데 지쳤어요.|He is tired of waiting.|müde + 2격.|müde + genitive.
+C1|형용사 지배|Das ist seiner nicht ___.|würdig|wert für|würdevoll|wertvoll|그건 그답지 않아요.|That is unworthy of him.|würdig + 2격.|würdig + genitive.
+C1|2격 동사|Er wurde des Betrugs ___.|beschuldigt|beschuldigt an|angeklagt für|bezichtigt von|그는 사기 혐의를 받았어요.|He was accused of fraud.|beschuldigen + 2격.|beschuldigen + genitive.
+C1|접속법 II|Ich wüsste nicht, was ___ zu tun wäre.|noch|sonst nie|nie|kein|뭘 더 해야 할지 모르겠어요.|I don't know what else could be done.|noch = 더.|noch = else.
+C1|뉘앙스|Das ist ___ schwierig, aber nicht unmöglich.|zwar|sondern|nämlich|denn|어렵긴 하지만 불가능하진 않아요.|It is difficult but not impossible.|zwar … aber.|zwar … aber.
+C1|뉘앙스|Komm ___ her!|doch mal|denn nie|aber nie|doch nie|이리 좀 와 봐!|Do come here!|doch mal = 부드러운 청.|softening particles.
+C1|뉘앙스|Was machst du ___ da?|denn|doch nicht mehr|eben nie|halt nie|거기서 뭐 해?|What on earth are you doing?|denn = 궁금함의 첨사.|denn for curiosity.
+C1|관용|Er hat mir reinen Wein ___.|eingeschenkt|gegossen|getrunken|gefüllt|그는 나에게 솔직히 털어놓았어요.|He told me the plain truth.|jemandem reinen Wein einschenken.|idiom: tell the truth.
+C2|접속법 I|Er behauptet, er ___ Zeuge des Unfalls gewesen.|sei|seit|wären|bist|그는 사고를 목격했다고 주장해요.|He claims he witnessed the accident.|간접화법 sei + gewesen.|Reported speech: sei … gewesen.
+C2|접속법 I|___ es, wie es wolle, wir fahren.|Sei|Sind|Bist|Seid|어찌 됐든 우리는 가요.|Be that as it may, we're going.|양보의 접속법 I.|Concessive Konjunktiv I.
+C2|접속법 I|Man ___ zwei Eier und etwas Mehl.|nehme|nimmst|nehmt|nahm|달걀 두 개와 밀가루를 준비하세요.|Take two eggs and some flour.|요리법의 접속법 I.|Recipe style Konjunktiv I.
+C2|접속법 II|Beinahe ___ ich den Zug verpasst.|hätte|habe|würde|bin|하마터면 기차를 놓칠 뻔했어요.|I almost missed the train.|beinahe + 과거 접속법.|beinahe + past Konjunktiv II.
+C2|접속법 II|Als ___ das so einfach!|wäre|ist|hätte|würde|그게 그렇게 쉬우면 좋게!|As if it were that easy!|als + 접속법 II.|als + Konjunktiv II.
+C2|명사-동사|Er nahm Abstand ___ seinem Plan.|von|an|aus|vor|그는 계획을 접었어요.|He abandoned his plan.|Abstand nehmen von.|Abstand nehmen von.
+C2|명사-동사|Die Frage steht zur ___.|Debatte|Debattieren|debattiert|Debattant|그 문제는 논의 대상이에요.|The question is up for debate.|zur Debatte stehen.|zur Debatte stehen.
+C2|명사-동사|Er legt großen Wert ___ Pünktlichkeit.|auf|an|für|in|그는 시간 엄수를 중시해요.|He attaches great importance to punctuality.|Wert legen auf.|Wert legen auf.
+C2|명사-동사|Sie leistete seinem Rat ___.|Folge|Folgen|folgend|Befolgung|그녀는 그의 조언을 따랐어요.|She followed his advice.|Folge leisten + 3격.|Folge leisten.
+C2|명사-동사|Das Gesetz tritt morgen in ___.|Kraft|Macht|Stärke|Gewalt|법은 내일 발효돼요.|The law comes into force tomorrow.|in Kraft treten.|in Kraft treten.
+C2|관용|Er hat die Katze aus dem Sack ___.|gelassen|geholt|gezogen|geworfen|그는 비밀을 털어놓았어요.|He let the cat out of the bag.|die Katze aus dem Sack lassen.|idiom.
+C2|관용|Sie ist mit allen Wassern ___.|gewaschen|gespült|getauft|geputzt|그녀는 산전수전 다 겪었어요.|She knows every trick.|mit allen Wassern gewaschen.|idiom.
+C2|관용|Wirf nicht gleich die Flinte ins ___!|Korn|Gras|Feld|Heu|바로 포기하지 마!|Don't throw in the towel right away!|die Flinte ins Korn werfen.|idiom.
+C2|관용|Da liegt der Hund ___.|begraben|vergraben|verscharrt|versteckt|거기가 핵심이에요.|That's the crux of it.|da liegt der Hund begraben.|idiom.
+C2|관용|Er sieht den Wald vor lauter ___ nicht.|Bäumen|Bäume|Blättern|Ästen|그는 숲을 못 보고 나무만 봐요.|He can't see the wood for the trees.|vor lauter Bäumen.|idiom.
+C2|관용|Ich drücke dir die ___.|Daumen|Finger|Hände|Zehen|행운을 빌어.|I'll keep my fingers crossed for you.|die Daumen drücken.|idiom: thumbs.
+C2|2격|Er erfreut sich bester ___.|Gesundheit|Gesundsein|gesund|Gesunden|그는 아주 건강해요.|He enjoys the best of health.|sich + 2격 erfreuen.|sich erfreuen + genitive.
+C2|2격|Sie bedarf ___ Hilfe.|unserer|unsere|unseren|unserem|그녀는 우리 도움이 필요해요.|She needs our help.|bedürfen + 2격.|bedürfen + genitive.
+C2|2격|Er rühmt sich ___ Erfolge.|seiner|seine|seinen|seinem|그는 성공을 자랑해요.|He boasts of his successes.|sich rühmen + 2격.|sich rühmen + genitive.
+C2|2격|Wir gedenken ___ Opfer.|der|die|den|dem|우리는 희생자를 추모해요.|We commemorate the victims.|gedenken + 2격 복수.|gedenken + genitive.
+C2|분사|___ gesagt, ich habe keine Lust.|Offen|Offenem|Offener|Öffnend|솔직히 말해 하기 싫어.|Frankly speaking, I don't feel like it.|offen gesagt.|offen gesagt.
+C2|분사|Streng ___ ist das verboten.|genommen|nehmend|nimmt|nehmen|엄밀히 말해 그건 금지예요.|Strictly speaking, that is forbidden.|streng genommen.|streng genommen.
+C2|분사|___ der Tatsache, dass es regnet, gehen wir.|Ungeachtet|Geachtet|Achtend|Beachtet|비가 옴에도 우리는 가요.|Regardless of the rain we go.|ungeachtet + 2격.|ungeachtet.
+C2|전치사|___ seiner Verdienste wurde er geehrt.|Ob|Seit|Gegen|Bis|그의 공로로 표창받았어요.|He was honoured for his merits.|ob + 2격(문어: ~때문에).|ob + genitive (literary).
+C2|전치사|Er handelte ___ besseres Wissen.|wider|mangels|trotz|gegenüber|그는 알면서도 그렇게 했어요.|He acted against his better knowledge.|wider + 4격: wider besseres Wissen.|wider + accusative: wider besseres Wissen.
+C2|접속사|___ er auch drohte, niemand gab nach.|Sosehr|Obgleich|Wiewohl|Sofern|아무리 위협해도 아무도 굽히지 않았어요.|However much he threatened, no one gave in.|sosehr … auch.|sosehr … auch.
+C2|접속사|Er schwieg, ___ er sich keiner Schuld bewusst war.|zumal|damit|sodass|als ob|그는 죄의식이 없었기에 특히 침묵했어요.|He kept silent, especially since he felt no guilt.|zumal = 특히 ~이므로.|zumal = especially since.
+C2|접속사|___ zu helfen, störte er nur.|Anstatt|Damit|Außer|Ob|돕기는커녕 방해만 했어요.|Instead of helping, he just got in the way.|anstatt … zu + 원형.|anstatt … zu + infinitive.
+C2|부사|Er hat sich ___ verrechnet.|gründlich|gründlicher als|Grund|gründend|그는 완전히 계산을 틀렸어요.|He miscalculated thoroughly.|gründlich = 완전히.|gründlich.
+C2|첨사|Das ist ___ die Höhe!|doch wohl|denn nie|mal nie|bloß nie|이건 도가 지나쳐!|That really is the limit!|das ist doch die Höhe.|idiom with particles.
+C2|첨사|Hätte ich ___ nichts gesagt!|bloß|denn|etwa|halt|말하지 말걸!|If only I hadn't said anything!|bloß = 소원의 첨사.|bloß in wishes.
+C2|첨사|Du bist ___ verrückt!|ja wohl|etwa denn|mal nie|halt nie|너 혹시 미쳤어?|Are you out of your mind, or what?|감탄의 첨사.|particles.
+C2|동사|Die Ergebnisse ___ zu wünschen übrig.|lassen|bleiben|geben|stehen|결과는 아쉬운 점이 많아요.|The results leave much to be desired.|zu wünschen übrig lassen.|idiom.
+C2|동사|Er ___ sich nicht anmerken, wie nervös er war.|ließ|machte|tat|wollte|그는 긴장을 드러내지 않았어요.|He didn't let his nervousness show.|sich nichts anmerken lassen.|sich anmerken lassen.
+C2|동사|Das ___ Zweifel auf.|wirft|legt|setzt|nimmt|그건 의문을 낳아요.|That raises doubts.|Zweifel aufwerfen.|Zweifel aufwerfen.
+C2|동사|Er ___ dem Druck nicht stand.|hielt|nahm|machte|gab|그는 압박을 못 견뎠어요.|He didn't withstand the pressure.|standhalten + 3격.|standhalten.
+C2|동사|Sie ___ ihm den Rücken gestärkt.|hat|ist|wird|war|그녀는 그를 뒷받침했어요.|She backed him up.|jemandem den Rücken stärken.|idiom with haben.
+C2|동사|Das ___ sich von selbst.|versteht|verstehe|verstanden|verstehen|그건 당연해요.|That goes without saying.|das versteht sich von selbst.|idiom.
+C2|뉘앙스|Er ist ___ reich als vielmehr sparsam.|weniger|mehr|nicht|kaum|그는 부자라기보다 검소해요.|He is less rich than thrifty.|weniger … als vielmehr.|less … than rather.
+C2|뉘앙스|Das ist ___ ein Anfang.|allenfalls|desto|sondern|nirgends|그건 기껏해야 시작이에요.|That is at most a beginning.|allenfalls = 기껏해야.|allenfalls = at most.
+C2|뉘앙스|___ Sie mir diese Bemerkung.|Verzeihen|Verzeiht|Verzeihst|Verzeih|이 말씀을 드려 죄송합니다.|Pardon me for this remark.|Sie 명령형.|Sie-imperative.
+C2|어순|So ___ er auch ist, er irrt hier.|klug|klüger als|Klugheit|kluger|그가 아무리 똑똑해도 여기선 틀렸어요.|Clever as he is, he is wrong here.|so + 원급 + auch.|so + adjective.
+C2|어순|Nie zuvor ___ ich so etwas gesehen.|hatte|war|wäre|gesehen|이런 건 본 적이 없었어요.|Never before had I seen such a thing.|부정 부사가 앞이면 동사 먼저.|Verb after nie zuvor.
+C2|어순|Ohne zu ___, ging er davon.|zögern|gezögert|zögert|zögere|그는 망설임 없이 가 버렸어요.|Without hesitating, he walked off.|ohne zu + 원형.|ohne zu + infinitive.
+C2|수식|Ein in ___ Weise vorbereiteter Plan.|jeder|jedem|jedes|jeden|모든 면에서 준비된 계획.|A plan prepared in every respect.|in jeder Weise.|in jeder Weise.
+C2|형용사 지배|Er ist des Lesens ___.|kundig|kennend|bekannt|wissend|그는 읽을 줄 알아요.|He is able to read.|kundig + 2격.|kundig + genitive.
+C2|형용사 지배|Sie ist sich der Gefahr ___.|bewusst|gewusst|wissend|bekannt|그녀는 위험을 알고 있어요.|She is aware of the danger.|sich + 2격 bewusst sein.|bewusst + genitive.
+C2|형용사 지배|Das ist aller Ehren ___.|wert|wichtig|wertvoll|teuer|그건 훌륭한 일이에요.|That is highly commendable.|aller Ehren wert.|idiom.
+C2|부정·강조|Das hat ___ damit zu tun.|nichts|keine|nie|kein|그건 아무 상관 없어요.|That has nothing to do with it.|nichts zu tun haben mit.|nichts zu tun.
+C2|부정·강조|Er ist alles andere ___ faul.|als|wie|denn|von|그는 결코 게으르지 않아요.|He is anything but lazy.|alles andere als.|alles andere als.

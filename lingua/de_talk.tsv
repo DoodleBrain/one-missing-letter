@@ -1,0 +1,59 @@
+# set|set ko|set en|speaker (M = me, Y = other)|line|ko|en|note ko|note en
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Entschuldigung, können Sie bitte etwas langsamer sprechen?|죄송한데 조금만 천천히 말씀해 주시겠어요?|Sorry, could you speak a bit more slowly?|etwas langsamer를 넣으면 정중하면서 구체적이에요.|etwas langsamer is polite and specific.
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Wie bitte? Können Sie das wiederholen?|네? 다시 말씀해 주시겠어요?|Pardon? Could you repeat that?|Was?는 무례하게 들릴 수 있어요. Wie bitte?가 안전해요.|Was? can sound rude; Wie bitte? is safe.
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Ich lerne noch Deutsch, haben Sie bitte etwas Geduld.|독일어를 배우는 중이에요. 조금만 기다려 주세요.|I'm still learning German, please bear with me.|처음에 말해 두면 상대가 속도를 늦춰요.|Say it early and people slow down.
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Was bedeutet das Wort?|그 단어는 무슨 뜻이에요?|What does that word mean?|뜻을 물을 때는 Was bedeutet …?를 써요.|Ask meaning with Was bedeutet …?
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Habe ich richtig verstanden: am Donnerstag?|제가 제대로 이해했나요, 목요일 맞죠?|Did I understand correctly: on Thursday?|핵심만 되물어 확인하면 실수가 줄어요.|Checking only the key point prevents mistakes.
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|M|Könnten Sie das bitte aufschreiben?|그걸 적어 주실 수 있어요?|Could you write that down?|전화가 아니라 대면일 때 가장 확실해요.|The surest way face to face.
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|Y|Kein Problem, ich sage es noch mal.|괜찮아요, 다시 말할게요.|No problem, I'll say it again.|noch mal은 noch einmal의 구어체. 빠르게 'nomal'처럼 들려요.|noch mal = noch einmal; sounds like 'nomal' when fast.
+save|대화 살리기: 못 알아들어도 끊기지 않게|Keep the conversation alive|Y|Alles klar, soweit verstanden?|알겠죠, 여기까지 이해됐어요?|Okay, clear so far?|soweit는 '여기까지'. 상대가 확인을 구하는 말이에요.|soweit = so far.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|Y|Willkommen beim Kundenservice. Drücken Sie die Eins für Deutsch.|고객 센터입니다. 독일어는 1번을 누르세요.|Welcome to customer service. Press one for German.|beim = bei dem. drücken Sie는 안내 멘트의 고정 말투.|beim = bei dem; standard phone menu phrasing.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|Y|Bitte bleiben Sie in der Leitung.|끊지 말고 기다려 주세요.|Please hold the line.|'Leitung'은 통화 회선. 대기 안내에서 자주 나와요.|Leitung = phone line.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|Y|Guten Tag, mein Name ist Becker. Was kann ich für Sie tun?|안녕하세요, 베커입니다. 무엇을 도와드릴까요?|Hello, my name is Becker. How can I help?|이름을 먼저 말하고 도움을 물어요. 빠르게 'was kann ich für Sie tun'이 한 덩어리처럼 들려요.|The agent gives a name then asks; often said very fast.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|M|Guten Tag, hier spricht Kim.|안녕하세요, 저는 김입니다.|Hello, this is Kim speaking.|전화에서는 ich bin보다 hier spricht나 이름만 말해요.|On the phone say hier spricht …
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|M|Ich rufe an, weil ich eine Frage habe.|여쭤볼 게 있어서 전화했어요.|I'm calling because I have a question.|weil절은 동사가 끝.|Verb last after weil.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|Y|Nennen Sie mir bitte Ihre Kundennummer.|고객 번호를 말씀해 주세요.|Please tell me your customer number.|nennen은 '말해 주다'. 숫자는 두 자리씩 묶어 말하기도 해요.|Numbers are often grouped in twos.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|Y|Einen Moment, ich schaue kurz nach.|잠시만요, 확인해 볼게요.|One moment, I'll have a quick look.|nachschauen 분리. 'kurz'는 '잠깐'.|nachschauen splits.
+start|전화 첫마디: 자동 안내와 상담원|Opening of a call|M|Ich warte, danke.|기다릴게요, 감사합니다.|I'll wait, thank you.|짧게 답하면 돼요.|A short reply is enough.
+net|전화: 인터넷 고장|Call: internet down|M|Seit gestern funktioniert mein Internet nicht.|어제부터 인터넷이 안 돼요.|My internet hasn't been working since yesterday.|seit + 현재형: 지금도 안 된다는 뜻.|seit + present: still ongoing.
+net|전화: 인터넷 고장|Call: internet down|Y|Haben Sie den Router schon neu gestartet?|공유기를 다시 켜 보셨어요?|Have you restarted the router?|neu starten = 재부팅. 'neugestartet'로 빠르게 들려요.|neu starten = reboot.
+net|전화: 인터넷 고장|Call: internet down|M|Ja, schon zweimal, aber es geht immer noch nicht.|네, 두 번이나 했는데 여전히 안 돼요.|Yes, twice already, but it still doesn't work.|immer noch nicht = 여전히 안.|immer noch nicht = still not.
+net|전화: 인터넷 고장|Call: internet down|Y|Leuchtet das rote Licht?|빨간 불이 켜져 있나요?|Is the red light on?|leuchten = 빛나다. 짧은 예/아니오 질문.|yes/no question.
+net|전화: 인터넷 고장|Call: internet down|M|Nein, nur die Lampe für das WLAN blinkt.|아니요, 와이파이 표시등만 깜빡여요.|No, only the Wi-Fi light is blinking.|das WLAN. blinken = 깜빡이다.|das WLAN.
+net|전화: 인터넷 고장|Call: internet down|Y|Dann liegt wahrscheinlich eine Störung vor.|그러면 아마 장애가 있는 것 같아요.|Then there is probably a fault.|eine Störung liegt vor: 분리동사 vorliegen.|vorliegen splits.
+net|전화: 인터넷 고장|Call: internet down|Y|Wir schicken Ihnen einen Techniker vorbei.|기사를 보내 드리겠습니다.|We'll send a technician round.|vorbeischicken 분리.|vorbeischicken splits.
+net|전화: 인터넷 고장|Call: internet down|M|Wann kommt er ungefähr?|대략 언제 오나요?|Roughly when will they come?|ungefähr = 대략.|ungefähr = roughly.
+net|전화: 인터넷 고장|Call: internet down|Y|Zwischen acht und zwölf Uhr.|8시에서 12시 사이예요.|Between eight and twelve.|독일 방문 예약은 보통 시간대로 알려 줘요.|Time windows are usual.
+doc|전화: 병원 예약|Call: doctor|M|Guten Morgen, ich hätte gern einen Termin.|안녕하세요, 예약을 하고 싶어요.|Good morning, I'd like an appointment.|hätte gern = 공손한 요청.|hätte gern is polite.
+doc|전화: 병원 예약|Call: doctor|Y|Sind Sie schon Patient bei uns?|저희 병원에 다닌 적 있으세요?|Are you already a patient with us?|bei uns = 저희 병원. 'Patient'는 성별에 따라 Patientin.|Patient/Patientin.
+doc|전화: 병원 예약|Call: doctor|M|Nein, ich bin neu hier.|아니요, 처음이에요.|No, I'm new here.|짧게 답해요.|short answer.
+doc|전화: 병원 예약|Call: doctor|Y|Was haben Sie denn für Beschwerden?|어디가 불편하세요?|What seems to be the trouble?|denn은 부드럽게 묻는 첨사. Beschwerden = 증상.|denn softens the question; Beschwerden = symptoms.
+doc|전화: 병원 예약|Call: doctor|M|Ich habe seit drei Tagen Halsschmerzen und Fieber.|3일째 목이 아프고 열이 나요.|I've had a sore throat and fever for three days.|seit + 3격 복수 Tagen.|seit + dative plural.
+doc|전화: 병원 예약|Call: doctor|Y|Passt Ihnen Freitag um halb zehn?|금요일 9시 30분 괜찮으세요?|Does Friday at half past nine suit you?|halb zehn은 9시 30분! 가장 헷갈리는 표현이에요.|halb zehn = 9:30, not 10:30.
+doc|전화: 병원 예약|Call: doctor|M|Geht es vielleicht auch früher?|혹시 더 일찍도 될까요?|Might an earlier time be possible?|vielleicht를 넣으면 부드러워요.|vielleicht softens it.
+doc|전화: 병원 예약|Call: doctor|Y|Dann kommen Sie morgen um acht, ohne Termin.|그럼 내일 8시에 예약 없이 오세요.|Then come tomorrow at eight without an appointment.|ohne Termin은 대기해야 할 수 있어요.|walk-in may mean waiting.
+doc|전화: 병원 예약|Call: doctor|M|Muss ich etwas mitbringen?|뭘 가져가야 하나요?|Do I need to bring anything?|mitbringen 분리(조동사 뒤 붙임).|joined after modal.
+doc|전화: 병원 예약|Call: doctor|Y|Ihre Versichertenkarte, bitte.|건강보험 카드 가져오세요.|Your health insurance card, please.|die Versichertenkarte = 보험 카드.|insurance card.
+post|전화: 택배 기사|Call: courier|Y|Hallo, ich habe ein Paket für Sie, sind Sie zu Hause?|여보세요, 소포가 왔는데 집에 계세요?|Hi, I've got a parcel for you, are you at home?|Hallo로 시작, 빠르게 말해요.|Couriers speak fast.
+post|전화: 택배 기사|Call: courier|M|Nein, ich bin gerade nicht da.|아니요, 지금은 없어요.|No, I'm not there at the moment.|gerade = 지금. nicht da = 자리에 없다.|gerade nicht da.
+post|전화: 택배 기사|Call: courier|Y|Kann ich es beim Nachbarn abgeben?|이웃집에 맡겨도 될까요?|Can I leave it with a neighbour?|beim = bei dem. abgeben = 맡기다.|abgeben = leave.
+post|전화: 택배 기사|Call: courier|M|Ja, bitte bei Frau Schulz im ersten Stock.|네, 2층 슐츠 씨에게 부탁드려요.|Yes, please with Ms Schulz on the first floor.|독일 erster Stock은 한국의 2층이에요.|German first floor = one above ground.
+post|전화: 택배 기사|Call: courier|Y|Alles klar, ich werfe eine Karte in den Briefkasten.|알겠습니다. 우편함에 안내 카드를 넣을게요.|All right, I'll put a card in your letterbox.|werfen in + 4격.|in + accusative.
+post|전화: 택배 기사|Call: courier|M|Wo kann ich das Paket sonst abholen?|아니면 소포를 어디서 찾을 수 있어요?|Where else can I pick up the parcel?|sonst = 아니면.|sonst = otherwise.
+post|전화: 택배 기사|Call: courier|Y|In der Filiale, ab morgen. Bitte den Ausweis mitbringen.|지점에서 내일부터요. 신분증 가져오세요.|At the branch from tomorrow. Please bring ID.|die Filiale = 지점.|Filiale = branch.
+bank|전화: 카드 분실|Call: lost card|M|Ich habe meine Karte verloren und möchte sie sperren lassen.|카드를 잃어버려서 정지하고 싶어요.|I've lost my card and want to have it blocked.|sperren lassen = 정지 요청.|sperren lassen = have blocked.
+bank|전화: 카드 분실|Call: lost card|Y|Wann haben Sie die Karte zuletzt benutzt?|카드를 마지막으로 언제 쓰셨어요?|When did you last use the card?|zuletzt = 마지막으로.|zuletzt = last.
+bank|전화: 카드 분실|Call: lost card|M|Gestern Abend im Supermarkt.|어제저녁 슈퍼에서요.|Yesterday evening at the supermarket.|짧은 답.|short answer.
+bank|전화: 카드 분실|Call: lost card|Y|Ich brauche zur Sicherheit Ihr Geburtsdatum.|본인 확인을 위해 생년월일이 필요해요.|For security I need your date of birth.|zur Sicherheit = 확인 차.|zur Sicherheit.
+bank|전화: 카드 분실|Call: lost card|M|Der dritte März neunzehnhundertneunzig.|1990년 3월 3일이에요.|The third of March, nineteen ninety.|날짜는 서수(der dritte). 연도 1990은 neunzehnhundertneunzig.|Dates use ordinals.
+bank|전화: 카드 분실|Call: lost card|Y|Die Karte ist jetzt gesperrt.|카드가 정지됐습니다.|The card is now blocked.|상태 수동 ist gesperrt.|state passive.
+bank|전화: 카드 분실|Call: lost card|Y|Eine neue Karte kommt in etwa einer Woche per Post.|새 카드는 약 일주일 후 우편으로 갑니다.|A new card will arrive by post in about a week.|in + 3격 = ~후에. per Post.|in = in (time).
+bank|전화: 카드 분실|Call: lost card|M|Kostet das etwas?|비용이 드나요?|Does that cost anything?|etwas = 얼마라도.|etwas = anything.
+home|전화: 온수 고장|Call: no hot water|M|Bei uns gibt es kein warmes Wasser.|저희 집에 온수가 안 나와요.|We have no hot water.|bei uns = 우리 집에. kein warmes Wasser.|bei uns = at our place.
+home|전화: 온수 고장|Call: no hot water|Y|Seit wann ist das so?|언제부터 그런가요?|Since when?|seit wann + 현재.|seit wann + present.
+home|전화: 온수 고장|Call: no hot water|M|Seit heute Morgen. Die Heizung ist auch kalt.|오늘 아침부터요. 난방도 차가워요.|Since this morning. The heating is cold too.|heute Morgen의 Morgen은 대문자.|Morgen capitalised.
+home|전화: 온수 고장|Call: no hot water|Y|Ist bei den Nachbarn alles in Ordnung?|이웃집은 괜찮나요?|Is everything okay at your neighbours'?|alles in Ordnung = 괜찮다.|alles in Ordnung = fine.
+home|전화: 온수 고장|Call: no hot water|M|Das weiß ich nicht, ich frage sie.|모르겠어요, 물어볼게요.|I don't know, I'll ask them.|das를 앞에 두면 weiß가 두 번째.|das first, verb second.
+home|전화: 온수 고장|Call: no hot water|Y|Ich gebe dem Hausmeister Bescheid.|관리인에게 알릴게요.|I'll let the caretaker know.|Bescheid geben + 3격 = 알리다.|Bescheid geben + dative.
+home|전화: 온수 고장|Call: no hot water|Y|Er ruft Sie in der nächsten Stunde zurück.|한 시간 안에 다시 전화할 거예요.|He'll call you back within the hour.|zurückrufen 분리.|zurückrufen splits.
+home|전화: 온수 고장|Call: no hot water|M|Vielen Dank, es ist wirklich dringend.|감사합니다, 정말 급해요.|Thank you, it's really urgent.|wirklich dringend는 급함을 분명히 해요.|makes urgency clear.

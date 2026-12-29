@@ -1,0 +1,1412 @@
+# word|example|ko|en|goes-with|ko|en   (every word in de.tsv needs one line)
+Wasser|Ich trinke viel Wasser.|물을 많이 마셔요.|I drink a lot of water.|ein Glas Wasser|물 한 잔|a glass of water
+Brot|Ich kaufe frisches Brot.|갓 구운 빵을 사요.|I buy fresh bread.|Brot mit Butter|버터 바른 빵|bread and butter
+Milch|Das Kind trinkt Milch.|아이가 우유를 마셔요.|The child drinks milk.|Kaffee mit Milch|우유 넣은 커피|coffee with milk
+Kaffee|Morgens trinke ich Kaffee.|아침마다 커피를 마셔요.|I drink coffee in the mornings.|eine Tasse Kaffee|커피 한 잔|a cup of coffee
+Tee|Möchtest du einen Tee?|차 한 잔 할래?|Would you like a tea?|grüner Tee|녹차|green tea
+Saft|Der Saft ist kalt.|주스가 차가워요.|The juice is cold.|ein Glas Saft|주스 한 잔|a glass of juice
+Bier|Er bestellt ein Bier.|그는 맥주 한 잔을 주문해요.|He orders a beer.|ein kaltes Bier|시원한 맥주|a cold beer
+Wein|Dieser Wein ist sehr gut.|이 와인은 아주 좋아요.|This wine is very good.|ein Glas Wein|와인 한 잔|a glass of wine
+Fleisch|Ich esse kein Fleisch.|저는 고기를 안 먹어요.|I don't eat meat.|Fleisch braten|고기를 굽다|to fry meat
+Fisch|Freitags essen wir Fisch.|금요일마다 생선을 먹어요.|We eat fish on Fridays.|frischer Fisch|신선한 생선|fresh fish
+Ei|Zum Frühstück esse ich ein Ei.|아침으로 달걀 하나를 먹어요.|I have an egg for breakfast.|ein gekochtes Ei|삶은 달걀|a boiled egg
+Käse|Der Käse schmeckt gut.|치즈가 맛있어요.|The cheese tastes good.|Brot mit Käse|치즈를 얹은 빵|bread with cheese
+Butter|Die Butter ist im Kühlschrank.|버터는 냉장고에 있어요.|The butter is in the fridge.|ein Stück Butter|버터 한 조각|a piece of butter
+Reis|Wir kochen Reis.|우리는 밥을 지어요.|We are cooking rice.|Reis mit Gemüse|채소를 곁들인 밥|rice with vegetables
+Kartoffel|Die Kartoffel ist noch heiß.|감자가 아직 뜨거워요.|The potato is still hot.|Kartoffeln schälen|감자 껍질을 벗기다|to peel potatoes
+Gemüse|Gemüse ist gesund.|채소는 건강에 좋아요.|Vegetables are healthy.|frisches Gemüse|신선한 채소|fresh vegetables
+Obst|Sie kauft Obst auf dem Markt.|그녀는 시장에서 과일을 사요.|She buys fruit at the market.|Obst und Gemüse|과일과 채소|fruit and vegetables
+Apfel|Der Apfel ist süß.|사과가 달아요.|The apple is sweet.|einen Apfel essen|사과를 먹다|to eat an apple
+Banane|Ich nehme eine Banane mit.|바나나 하나를 챙겨 가요.|I take a banana with me.|eine reife Banane|잘 익은 바나나|a ripe banana
+Suppe|Die Suppe ist zu salzig.|수프가 너무 짜요.|The soup is too salty.|eine heiße Suppe|뜨거운 수프|a hot soup
+Salz|Gibst du mir das Salz?|소금 좀 줄래?|Can you pass me the salt?|Salz und Pfeffer|소금과 후추|salt and pepper
+Zucker|Ich nehme keinen Zucker.|저는 설탕을 안 넣어요.|I don't take sugar.|ohne Zucker|설탕 없이|without sugar
+Kuchen|Meine Oma backt einen Kuchen.|할머니가 케이크를 구워요.|My grandma is baking a cake.|ein Stück Kuchen|케이크 한 조각|a piece of cake
+Frühstück|Das Frühstück ist fertig.|아침 식사가 준비됐어요.|Breakfast is ready.|zum Frühstück|아침 식사로|for breakfast
+Mittagessen|Das Mittagessen beginnt um zwölf.|점심은 열두 시에 시작해요.|Lunch starts at twelve.|beim Mittagessen|점심 먹을 때|at lunch
+Abendessen|Was gibt es zum Abendessen?|저녁에 뭐 먹어?|What's for dinner?|das Abendessen kochen|저녁을 짓다|to cook dinner
+Familie|Meine Familie wohnt in Seoul.|우리 가족은 서울에 살아요.|My family lives in Seoul.|eine große Familie|대가족|a big family
+Mutter|Meine Mutter arbeitet heute.|어머니는 오늘 일하세요.|My mother is working today.|die Mutter anrufen|어머니께 전화하다|to call one's mother
+Vater|Mein Vater liest die Zeitung.|아버지는 신문을 읽으세요.|My father is reading the newspaper.|Vater und Sohn|아버지와 아들|father and son
+Eltern|Meine Eltern sind zu Hause.|부모님은 집에 계세요.|My parents are at home.|bei den Eltern|부모님 댁에서|at one's parents'
+Kind|Das Kind spielt im Garten.|아이가 정원에서 놀아요.|The child is playing in the garden.|ein kleines Kind|어린아이|a small child
+Sohn|Ihr Sohn ist fünf Jahre alt.|그녀의 아들은 다섯 살이에요.|Her son is five years old.|mein ältester Sohn|내 큰아들|my oldest son
+Tochter|Unsere Tochter geht zur Schule.|우리 딸은 학교에 다녀요.|Our daughter goes to school.|eine erwachsene Tochter|다 큰 딸|a grown-up daughter
+Bruder|Mein Bruder studiert Medizin.|제 남자 형제는 의학을 공부해요.|My brother studies medicine.|mein großer Bruder|우리 형(오빠)|my big brother
+Schwester|Hast du eine Schwester?|여자 형제 있어?|Do you have a sister?|meine kleine Schwester|내 여동생|my little sister
+Großmutter|Die Großmutter erzählt eine Geschichte.|할머니가 이야기를 들려주세요.|Grandmother is telling a story.|bei der Großmutter|할머니 댁에서|at grandmother's
+Großvater|Mein Großvater ist achtzig.|할아버지는 여든이세요.|My grandfather is eighty.|der Garten vom Großvater|할아버지네 정원|grandfather's garden
+Mann|Der Mann dort ist mein Lehrer.|저기 있는 남자분은 제 선생님이에요.|The man over there is my teacher.|mein Mann|우리 남편|my husband
+Frau|Die Frau wartet auf den Bus.|그 여자는 버스를 기다려요.|The woman is waiting for the bus.|Frau Müller|뮐러 씨(여)|Mrs/Ms Müller
+Junge|Der Junge spielt Fußball.|남자아이가 축구를 해요.|The boy is playing football.|ein kleiner Junge|꼬마 남자아이|a little boy
+Mädchen|Das Mädchen liest ein Buch.|여자아이가 책을 읽어요.|The girl is reading a book.|ein nettes Mädchen|상냥한 여자아이|a nice girl
+Freund|Heute besuche ich einen Freund.|오늘은 친구를 만나러 가요.|Today I'm visiting a friend.|ein guter Freund|좋은 친구|a good friend
+Freundin|Meine Freundin kommt aus Berlin.|제 여자 친구는 베를린 출신이에요.|My friend comes from Berlin.|meine beste Freundin|나의 가장 친한 친구(여)|my best friend
+Name|Mein Name ist Minji.|제 이름은 민지예요.|My name is Minji.|der Vorname und der Nachname|이름과 성|first and last name
+Lehrer|Unser Lehrer spricht langsam.|우리 선생님은 천천히 말해요.|Our teacher speaks slowly.|den Lehrer fragen|선생님께 묻다|to ask the teacher
+Arzt|Ich muss zum Arzt.|병원에 가야 해요.|I have to see a doctor.|beim Arzt|병원에서|at the doctor's
+Haus|Das Haus ist alt.|그 집은 오래됐어요.|The house is old.|zu Hause|집에|at home
+Wohnung|Die Wohnung hat drei Zimmer.|그 집에는 방이 세 개 있어요.|The flat has three rooms.|eine Wohnung mieten|집을 빌리다|to rent a flat
+Zimmer|Mein Zimmer ist klein.|제 방은 작아요.|My room is small.|ein Zimmer buchen|방을 예약하다|to book a room
+Küche|Wir essen in der Küche.|우리는 부엌에서 먹어요.|We eat in the kitchen.|in der Küche helfen|부엌일을 돕다|to help in the kitchen
+Bad|Das Bad ist oben.|욕실은 위층에 있어요.|The bathroom is upstairs.|ein Bad nehmen|목욕하다|to take a bath
+Toilette|Wo ist die Toilette?|화장실이 어디예요?|Where is the toilet?|auf die Toilette gehen|화장실에 가다|to go to the toilet
+Tür|Bitte mach die Tür zu.|문 좀 닫아 줘.|Please close the door.|an der Tür|문 앞에|at the door
+Fenster|Das Fenster ist offen.|창문이 열려 있어요.|The window is open.|am Fenster|창가에|by the window
+Tisch|Das Buch liegt auf dem Tisch.|책이 탁자 위에 있어요.|The book is on the table.|am Tisch sitzen|식탁에 앉아 있다|to sit at the table
+Stuhl|Der Stuhl ist bequem.|그 의자는 편해요.|The chair is comfortable.|auf dem Stuhl|의자 위에|on the chair
+Bett|Ich gehe früh ins Bett.|저는 일찍 자러 가요.|I go to bed early.|ins Bett gehen|잠자리에 들다|to go to bed
+Schrank|Die Jacke hängt im Schrank.|재킷은 옷장에 걸려 있어요.|The jacket is hanging in the wardrobe.|im Schrank|장 안에|in the cupboard
+Lampe|Die Lampe ist kaputt.|등이 고장 났어요.|The lamp is broken.|die Lampe anmachen|등을 켜다|to switch on the lamp
+Garten|Im Garten blühen Rosen.|정원에 장미가 피어 있어요.|Roses are blooming in the garden.|im Garten arbeiten|정원을 가꾸다|to work in the garden
+Schlüssel|Ich finde meinen Schlüssel nicht.|열쇠를 못 찾겠어요.|I can't find my key.|den Schlüssel verlieren|열쇠를 잃어버리다|to lose the key
+Buch|Das Buch ist spannend.|그 책은 흥미진진해요.|The book is exciting.|ein Buch lesen|책을 읽다|to read a book
+Zeitung|Er liest jeden Morgen die Zeitung.|그는 매일 아침 신문을 읽어요.|He reads the newspaper every morning.|in der Zeitung|신문에|in the newspaper
+Brief|Ich schreibe einen Brief.|편지를 써요.|I am writing a letter.|einen Brief bekommen|편지를 받다|to get a letter
+Handy|Mein Handy ist leer.|휴대폰 배터리가 다 됐어요.|My phone is dead.|das Handy laden|휴대폰을 충전하다|to charge the phone
+Computer|Sie arbeitet am Computer.|그녀는 컴퓨터로 일해요.|She works on the computer.|den Computer anmachen|컴퓨터를 켜다|to turn on the computer
+Tasche|Die Tasche ist schwer.|가방이 무거워요.|The bag is heavy.|in der Tasche|가방 안에|in the bag
+Geld|Ich habe kein Geld dabei.|돈을 안 가져왔어요.|I have no money with me.|Geld wechseln|돈을 바꾸다|to change money
+Uhr|Es ist drei Uhr.|세 시예요.|It is three o'clock.|um acht Uhr|여덟 시에|at eight o'clock
+Zeit|Ich habe heute keine Zeit.|오늘은 시간이 없어요.|I have no time today.|viel Zeit|많은 시간|a lot of time
+Stunde|Die Fahrt dauert eine Stunde.|타고 가는 데 한 시간 걸려요.|The trip takes an hour.|eine halbe Stunde|30분|half an hour
+Minute|Ich komme in fünf Minuten.|5분 뒤에 갈게요.|I'll be there in five minutes.|zehn Minuten zu spät|10분 늦게|ten minutes late
+Tag|Heute ist ein schöner Tag.|오늘은 날이 좋아요.|Today is a lovely day.|den ganzen Tag|하루 종일|all day
+Woche|Die Woche war lang.|이번 주는 길었어요.|The week was long.|nächste Woche|다음 주에|next week
+Monat|Ein Monat hat etwa vier Wochen.|한 달은 약 4주예요.|A month has about four weeks.|jeden Monat|매달|every month
+Jahr|Ich lerne seit einem Jahr Deutsch.|독일어를 1년째 배우고 있어요.|I've been learning German for a year.|nächstes Jahr|내년에|next year
+Vormittag|Am Vormittag habe ich Unterricht.|오전에는 수업이 있어요.|I have class in the morning.|am Vormittag|오전에|in the morning
+Abend|Am Abend sehe ich fern.|저녁에는 TV를 봐요.|I watch TV in the evening.|Guten Abend|좋은 저녁이에요|good evening
+Nacht|In der Nacht ist es ruhig.|밤에는 조용해요.|It is quiet at night.|Gute Nacht|잘 자요|good night
+Montag|Am Montag beginnt der Kurs.|월요일에 수업이 시작돼요.|The course starts on Monday.|am Montag|월요일에|on Monday
+Wochenende|Am Wochenende schlafe ich lange.|주말에는 늦잠을 자요.|At the weekend I sleep in.|ein schönes Wochenende|즐거운 주말|a nice weekend
+Sonntag|Am Sonntag sind die Geschäfte zu.|일요일에는 가게들이 문을 닫아요.|The shops are closed on Sunday.|jeden Sonntag|일요일마다|every Sunday
+Sommer|Der Sommer in Korea ist heiß.|한국의 여름은 더워요.|Summer in Korea is hot.|im Sommer|여름에|in summer
+Winter|Im Winter fällt Schnee.|겨울에는 눈이 와요.|It snows in winter.|ein kalter Winter|추운 겨울|a cold winter
+Wetter|Das Wetter ist schön.|날씨가 좋아요.|The weather is nice.|schlechtes Wetter|나쁜 날씨|bad weather
+Sonne|Die Sonne scheint.|해가 비쳐요.|The sun is shining.|in der Sonne|햇볕에서|in the sun
+Regen|Der Regen hört nicht auf.|비가 그치지 않아요.|The rain won't stop.|im Regen|빗속에|in the rain
+Schnee|Der Schnee ist weiß.|눈은 하얘요.|Snow is white.|viel Schnee|많은 눈|a lot of snow
+Stadt|Die Stadt ist sehr groß.|그 도시는 아주 커요.|The city is very big.|in der Stadt|시내에|in town
+Dorf|Meine Tante lebt in einem Dorf.|이모는 작은 마을에 살아요.|My aunt lives in a village.|auf dem Dorf|시골 마을에서|in the village
+Straße|Die Straße ist nass.|길이 젖었어요.|The street is wet.|auf der Straße|길에서|in the street
+Platz|Ist dieser Platz frei?|이 자리 비었나요?|Is this seat free?|Platz nehmen|자리에 앉다|to take a seat
+Schule|Die Schule beginnt um acht.|학교는 8시에 시작해요.|School starts at eight.|in der Schule|학교에서|at school
+Arbeit|Die Arbeit macht Spaß.|일이 재미있어요.|The work is fun.|zur Arbeit fahren|출근하다|to go to work
+Büro|Er ist noch im Büro.|그는 아직 사무실에 있어요.|He is still at the office.|im Büro|사무실에서|in the office
+Geschäft|Das Geschäft öffnet um neun.|가게는 9시에 열어요.|The shop opens at nine.|ein kleines Geschäft|작은 가게|a small shop
+Supermarkt|Im Supermarkt ist es voll.|슈퍼마켓이 붐벼요.|The supermarket is crowded.|im Supermarkt einkaufen|슈퍼에서 장을 보다|to shop at the supermarket
+Markt|Samstags gehen wir auf den Markt.|토요일마다 시장에 가요.|On Saturdays we go to the market.|auf dem Markt|시장에서|at the market
+Bäckerei|Die Bäckerei ist um die Ecke.|빵집은 모퉁이를 돌면 있어요.|The bakery is around the corner.|in der Bäckerei|빵집에서|at the bakery
+Restaurant|Das Restaurant ist teuer.|그 식당은 비싸요.|The restaurant is expensive.|im Restaurant essen|식당에서 먹다|to eat at a restaurant
+Café|Wir treffen uns im Café.|우리는 카페에서 만나요.|We meet at the café.|ein gemütliches Café|아늑한 카페|a cosy café
+Hotel|Unser Hotel liegt am Bahnhof.|우리 호텔은 기차역 옆에 있어요.|Our hotel is by the station.|im Hotel übernachten|호텔에서 묵다|to stay at a hotel
+Bank|Die Bank ist heute geschlossen.|은행은 오늘 문을 닫았어요.|The bank is closed today.|auf der Bank sitzen|벤치에 앉아 있다|to sit on the bench
+Post|Ich bringe das Paket zur Post.|소포를 우체국에 가져가요.|I take the parcel to the post office.|mit der Post|우편으로|by post
+Apotheke|Die Apotheke ist neben der Bank.|약국은 은행 옆에 있어요.|The pharmacy is next to the bank.|in der Apotheke|약국에서|at the pharmacy
+Krankenhaus|Er liegt im Krankenhaus.|그는 병원에 입원해 있어요.|He is in hospital.|ins Krankenhaus fahren|병원에 가다|to go to hospital
+Kino|Heute Abend gehen wir ins Kino.|오늘 저녁에 영화 보러 가요.|Tonight we're going to the cinema.|im Kino|영화관에서|at the cinema
+Park|Die Kinder laufen im Park.|아이들이 공원에서 뛰어요.|The children are running in the park.|im Park spazieren gehen|공원을 산책하다|to take a walk in the park
+Bahnhof|Der Bahnhof ist weit.|기차역은 멀어요.|The station is far.|am Bahnhof|기차역에서|at the station
+Flughafen|Wir fahren zum Flughafen.|우리는 공항으로 가요.|We are going to the airport.|am Flughafen|공항에서|at the airport
+Zug|Der Zug kommt pünktlich.|기차가 제시간에 와요.|The train arrives on time.|mit dem Zug|기차로|by train
+Bus|Der Bus ist voll.|버스가 만원이에요.|The bus is full.|mit dem Bus fahren|버스를 타고 가다|to go by bus
+Auto|Unser Auto ist neu.|우리 차는 새 차예요.|Our car is new.|mit dem Auto|차로|by car
+Fahrrad|Ich fahre mit dem Fahrrad zur Arbeit.|자전거로 출근해요.|I cycle to work.|Fahrrad fahren|자전거를 타다|to ride a bike
+Flugzeug|Das Flugzeug landet um zehn.|비행기는 10시에 착륙해요.|The plane lands at ten.|mit dem Flugzeug|비행기로|by plane
+Fahrkarte|Ich brauche eine Fahrkarte.|승차권이 필요해요.|I need a ticket.|eine Fahrkarte kaufen|표를 사다|to buy a ticket
+Haltestelle|Die Haltestelle ist da drüben.|정류장은 저쪽에 있어요.|The stop is over there.|an der Haltestelle|정류장에서|at the stop
+Reise|Die Reise war sehr schön.|여행은 정말 좋았어요.|The trip was lovely.|eine Reise machen|여행을 하다|to take a trip
+Urlaub|Wir machen Urlaub am Meer.|우리는 바닷가에서 휴가를 보내요.|We are holidaying by the sea.|im Urlaub|휴가 중에|on holiday
+Koffer|Mein Koffer ist schwer.|제 여행 가방은 무거워요.|My suitcase is heavy.|den Koffer packen|짐을 싸다|to pack the suitcase
+Land|Korea ist ein schönes Land.|한국은 아름다운 나라예요.|Korea is a beautiful country.|auf dem Land|시골에서|in the countryside
+Meer|Das Meer ist ruhig.|바다가 잔잔해요.|The sea is calm.|am Meer|바닷가에서|by the sea
+Berg|Der Berg ist sehr hoch.|그 산은 아주 높아요.|The mountain is very high.|in den Bergen|산속에서|in the mountains
+Baum|Vor dem Haus steht ein Baum.|집 앞에 나무가 한 그루 있어요.|There is a tree in front of the house.|unter dem Baum|나무 아래에|under the tree
+Blume|Die Blume riecht gut.|꽃 냄새가 좋아요.|The flower smells nice.|Blumen schenken|꽃을 선물하다|to give flowers
+Hund|Der Hund bellt laut.|개가 크게 짖어요.|The dog is barking loudly.|mit dem Hund spazieren gehen|개를 산책시키다|to walk the dog
+Katze|Die Katze schläft auf dem Sofa.|고양이가 소파에서 자요.|The cat is sleeping on the sofa.|eine schwarze Katze|검은 고양이|a black cat
+Kopf|Mein Kopf tut weh.|머리가 아파요.|My head hurts.|den Kopf schütteln|고개를 젓다|to shake one's head
+Auge|Sie hat braune Augen.|그녀는 갈색 눈을 가졌어요.|She has brown eyes.|die Augen zumachen|눈을 감다|to close one's eyes
+Ohr|Mein linkes Ohr tut weh.|왼쪽 귀가 아파요.|My left ear hurts.|ins Ohr sagen|귀에 대고 말하다|to whisper in someone's ear
+Nase|Meine Nase ist zu.|코가 막혔어요.|My nose is blocked.|sich die Nase putzen|코를 풀다|to blow one's nose
+Mund|Mach den Mund auf.|입을 벌려 봐.|Open your mouth.|mit vollem Mund|입에 음식을 가득 문 채|with one's mouth full
+Zahn|Der Zahn tut weh.|이가 아파요.|The tooth hurts.|die Zähne putzen|이를 닦다|to brush one's teeth
+Hand|Er gibt mir die Hand.|그가 나와 악수해요.|He shakes my hand.|die Hände waschen|손을 씻다|to wash one's hands
+Fuß|Mein Fuß ist kalt.|발이 시려요.|My foot is cold.|zu Fuß|걸어서|on foot
+Bein|Er hat sich das Bein gebrochen.|그는 다리가 부러졌어요.|He has broken his leg.|das linke Bein|왼쪽 다리|the left leg
+Bauch|Mein Bauch tut weh.|배가 아파요.|My stomach hurts.|auf dem Bauch liegen|엎드려 있다|to lie on one's stomach
+Hose|Die Hose ist zu lang.|바지가 너무 길어요.|The trousers are too long.|eine kurze Hose|반바지|shorts
+Hemd|Er trägt ein weißes Hemd.|그는 흰 셔츠를 입었어요.|He is wearing a white shirt.|ein Hemd bügeln|셔츠를 다리다|to iron a shirt
+Jacke|Zieh deine Jacke an.|재킷 입어.|Put your jacket on.|eine warme Jacke|따뜻한 재킷|a warm jacket
+Kleid|Das Kleid steht dir gut.|그 원피스 너한테 잘 어울려.|The dress suits you.|ein rotes Kleid|빨간 원피스|a red dress
+Schuh|Der Schuh ist mir zu klein.|신발이 저한테 너무 작아요.|The shoe is too small for me.|neue Schuhe|새 신발|new shoes
+Farbe|Welche Farbe magst du?|무슨 색 좋아해?|Which colour do you like?|in allen Farben|온갖 색으로|in all colours
+sein|Ich bin müde.|저는 피곤해요.|I am tired.|zu Hause sein|집에 있다|to be at home
+haben|Wir haben einen Hund.|우리는 개를 키워요.|We have a dog.|Hunger haben|배가 고프다|to be hungry
+werden|Sie will Ärztin werden.|그녀는 의사가 되고 싶어 해요.|She wants to become a doctor.|alt werden|늙다|to get old
+machen|Was machst du heute?|오늘 뭐 해?|What are you doing today?|Hausaufgaben machen|숙제를 하다|to do homework
+gehen|Ich gehe jetzt nach Hause.|이제 집에 가요.|I am going home now.|spazieren gehen|산책하다|to go for a walk
+kommen|Woher kommst du?|어디에서 왔어?|Where do you come from?|nach Hause kommen|집에 오다|to come home
+fahren|Er fährt nach Berlin.|그는 베를린에 가요.|He is going to Berlin.|langsam fahren|천천히 운전하다|to drive slowly
+essen|Wir essen um sieben.|우리는 7시에 먹어요.|We eat at seven.|zu Mittag essen|점심을 먹다|to have lunch
+trinken|Was möchtest du trinken?|뭐 마실래?|What would you like to drink?|Tee trinken|차를 마시다|to drink tea
+schlafen|Das Baby schläft schon.|아기는 벌써 자요.|The baby is already asleep.|gut schlafen|잘 자다|to sleep well
+wohnen|Wo wohnst du?|어디 살아?|Where do you live?|in Berlin wohnen|베를린에 살다|to live in Berlin
+arbeiten|Sie arbeitet in einer Bank.|그녀는 은행에서 일해요.|She works in a bank.|viel arbeiten|일을 많이 하다|to work a lot
+lernen|Ich lerne Deutsch.|저는 독일어를 배워요.|I am learning German.|für die Prüfung lernen|시험공부를 하다|to study for the exam
+sprechen|Sprechen Sie Englisch?|영어 하세요?|Do you speak English?|langsam sprechen|천천히 말하다|to speak slowly
+sagen|Was hat er gesagt?|그가 뭐라고 했어?|What did he say?|Danke sagen|고맙다고 하다|to say thank you
+fragen|Darf ich etwas fragen?|뭐 좀 물어봐도 돼요?|May I ask something?|nach dem Weg fragen|길을 묻다|to ask the way
+antworten|Er antwortet nicht.|그는 대답이 없어요.|He doesn't answer.|auf eine Frage antworten|질문에 대답하다|to answer a question
+lesen|Ich lese gern Romane.|저는 소설 읽는 걸 좋아해요.|I like reading novels.|laut lesen|소리 내어 읽다|to read aloud
+schreiben|Schreib mir eine Nachricht.|나한테 메시지 보내 줘.|Write me a message.|eine E-Mail schreiben|이메일을 쓰다|to write an email
+hören|Ich höre gern Musik.|음악 듣는 걸 좋아해요.|I like listening to music.|Radio hören|라디오를 듣다|to listen to the radio
+sehen|Ich sehe dich nicht.|네가 안 보여.|I can't see you.|gut sehen|잘 보이다, 눈이 좋다|to see well
+geben|Gib mir bitte den Schlüssel.|열쇠 좀 줘.|Please give me the key.|es gibt|~이 있다|there is, there are
+nehmen|Ich nehme den Bus.|버스를 탈게요.|I'll take the bus.|sich Zeit nehmen|시간을 내다|to take the time
+bringen|Der Kellner bringt die Rechnung.|종업원이 계산서를 가져와요.|The waiter brings the bill.|nach Hause bringen|집에 바래다주다|to take home
+holen|Ich hole schnell Brot.|빵을 얼른 사 올게요.|I'll quickly fetch some bread.|Hilfe holen|도움을 청해 오다|to get help
+finden|Ich finde das Buch gut.|저는 그 책이 좋다고 생각해요.|I think the book is good.|eine Lösung finden|해결책을 찾다|to find a solution
+suchen|Ich suche meine Brille.|안경을 찾고 있어요.|I am looking for my glasses.|Arbeit suchen|일자리를 구하다|to look for work
+kaufen|Wir kaufen ein neues Sofa.|우리는 새 소파를 사요.|We are buying a new sofa.|billig kaufen|싸게 사다|to buy cheaply
+bezahlen|Kann ich mit Karte bezahlen?|카드로 계산할 수 있나요?|Can I pay by card?|bar bezahlen|현금으로 내다|to pay in cash
+kosten|Was kostet das?|이거 얼마예요?|How much is that?|viel kosten|돈이 많이 들다|to cost a lot
+öffnen|Er öffnet das Fenster.|그가 창문을 열어요.|He opens the window.|die Tür öffnen|문을 열다|to open the door
+schließen|Die Geschäfte schließen um acht.|가게들은 8시에 닫아요.|The shops close at eight.|die Augen schließen|눈을 감다|to close one's eyes
+spielen|Die Kinder spielen draußen.|아이들이 밖에서 놀아요.|The children are playing outside.|Klavier spielen|피아노를 치다|to play the piano
+kochen|Mein Vater kocht gern.|아버지는 요리를 좋아해요.|My father likes cooking.|Suppe kochen|국을 끓이다|to make soup
+helfen|Kannst du mir helfen?|나 좀 도와줄래?|Can you help me?|beim Kochen helfen|요리를 돕다|to help with the cooking
+warten|Ich warte auf den Zug.|기차를 기다려요.|I am waiting for the train.|lange warten|오래 기다리다|to wait a long time
+brauchen|Ich brauche Hilfe.|도움이 필요해요.|I need help.|Zeit brauchen|시간이 걸리다|to need time
+mögen|Ich mag Hunde.|저는 개를 좋아해요.|I like dogs.|sehr mögen|아주 좋아하다|to like very much
+lieben|Ich liebe meine Familie.|저는 가족을 사랑해요.|I love my family.|das Leben lieben|삶을 사랑하다|to love life
+wissen|Ich weiß es nicht.|모르겠어요.|I don't know.|Bescheid wissen|사정을 알고 있다|to be in the know
+kennen|Kennst du diese Frau?|이 여자분 알아?|Do you know this woman?|die Stadt gut kennen|그 도시를 잘 알다|to know the city well
+denken|Ich denke oft an dich.|네 생각을 자주 해.|I often think of you.|an die Zukunft denken|미래를 생각하다|to think of the future
+glauben|Ich glaube, er kommt morgen.|그는 내일 올 것 같아요.|I think he is coming tomorrow.|an Gott glauben|신을 믿다|to believe in God
+verstehen|Das verstehe ich nicht.|그건 이해가 안 돼요.|I don't understand that.|falsch verstehen|오해하다|to misunderstand
+können|Ich kann gut schwimmen.|저는 수영을 잘해요.|I can swim well.|Deutsch können|독일어를 할 줄 알다|to know German
+müssen|Ich muss jetzt gehen.|이제 가야 해요.|I have to go now.|früh aufstehen müssen|일찍 일어나야 하다|to have to get up early
+wollen|Er will Pilot werden.|그는 조종사가 되려 해요.|He wants to become a pilot.|mitkommen wollen|같이 가고 싶어 하다|to want to come along
+dürfen|Darf ich hier rauchen?|여기서 담배 피워도 되나요?|May I smoke here?|nicht dürfen|해서는 안 되다|not to be allowed
+sollen|Was soll ich tun?|어떻게 해야 하지?|What should I do?|anrufen sollen|전화하라는 말을 듣다|to be supposed to call
+möchten|Ich möchte einen Kaffee.|커피 한 잔 주세요.|I would like a coffee.|gern möchten|꼭 하고 싶다|would very much like
+stehen|Das Glas steht auf dem Tisch.|유리잔이 탁자 위에 있어요.|The glass is on the table.|Schlange stehen|줄을 서다|to queue
+sitzen|Wir sitzen im Garten.|우리는 정원에 앉아 있어요.|We are sitting in the garden.|bequem sitzen|편히 앉다|to sit comfortably
+liegen|Das Handy liegt auf dem Bett.|휴대폰이 침대 위에 있어요.|The phone is on the bed.|im Bett liegen|침대에 누워 있다|to lie in bed
+laufen|Er läuft jeden Morgen.|그는 매일 아침 달려요.|He runs every morning.|schnell laufen|빨리 달리다|to run fast
+schwimmen|Im Sommer schwimmen wir im See.|여름에는 호수에서 수영해요.|In summer we swim in the lake.|schwimmen gehen|수영하러 가다|to go swimming
+tanzen|Sie tanzt sehr gern.|그녀는 춤추는 걸 아주 좋아해요.|She loves dancing.|tanzen gehen|춤추러 가다|to go dancing
+singen|Die Kinder singen ein Lied.|아이들이 노래를 불러요.|The children are singing a song.|im Chor singen|합창단에서 노래하다|to sing in a choir
+lachen|Alle lachen laut.|모두 크게 웃어요.|Everyone laughs loudly.|über einen Witz lachen|농담에 웃다|to laugh at a joke
+gut|Das Essen ist sehr gut.|음식이 아주 맛있어요.|The food is very good.|Alles Gute|행운을 빌어요|all the best
+schlecht|Mir ist schlecht.|속이 안 좋아요.|I feel sick.|schlechte Laune|나쁜 기분|a bad mood
+groß|Berlin ist eine große Stadt.|베를린은 큰 도시예요.|Berlin is a big city.|groß und klein|크고 작은|big and small
+klein|Wir haben eine kleine Küche.|우리 부엌은 작아요.|We have a small kitchen.|ein kleiner Hund|작은 개|a small dog
+neu|Ich habe ein neues Handy.|새 휴대폰이 생겼어요.|I have a new phone.|ganz neu|완전히 새로운|brand new
+alt|Wie alt bist du?|몇 살이야?|How old are you?|eine alte Kirche|오래된 교회|an old church
+jung|Meine Lehrerin ist noch jung.|우리 선생님(여)은 아직 젊어요.|My teacher is still young.|jung und alt|젊은이와 노인|young and old
+schön|Was für ein schöner Garten!|정원이 정말 예쁘네요!|What a beautiful garden!|schönes Wetter|좋은 날씨|nice weather
+heiß|Der Tee ist noch heiß.|차가 아직 뜨거워요.|The tea is still hot.|ein heißer Tag|더운 날|a hot day
+kalt|Mir ist kalt.|추워요.|I am cold.|kaltes Wasser|찬물|cold water
+warm|Heute ist es warm.|오늘은 따뜻해요.|It is warm today.|warm anziehen|따뜻하게 입다|to dress warmly
+teuer|Die Schuhe sind zu teuer.|신발이 너무 비싸요.|The shoes are too expensive.|ein teures Auto|비싼 차|an expensive car
+billig|Das Ticket war billig.|표는 쌌어요.|The ticket was cheap.|billig einkaufen|싸게 장을 보다|to shop cheaply
+schnell|Der Zug ist sehr schnell.|그 기차는 아주 빨라요.|The train is very fast.|so schnell wie möglich|가능한 한 빨리|as fast as possible
+langsam|Bitte sprechen Sie langsam.|천천히 말씀해 주세요.|Please speak slowly.|langsam gehen|천천히 걷다|to walk slowly
+lang|Der Film ist sehr lang.|영화가 아주 길어요.|The film is very long.|lange Haare|긴 머리|long hair
+kurz|Die Pause war kurz.|쉬는 시간이 짧았어요.|The break was short.|kurze Haare|짧은 머리|short hair
+leicht|Die Aufgabe ist leicht.|그 문제는 쉬워요.|The exercise is easy.|leicht wie eine Feder|깃털처럼 가벼운|light as a feather
+schwer|Deutsch ist nicht so schwer.|독일어는 그렇게 어렵지 않아요.|German isn't that hard.|ein schwerer Koffer|무거운 여행 가방|a heavy suitcase
+richtig|Deine Antwort ist richtig.|네 대답이 맞아.|Your answer is correct.|richtig schreiben|바르게 쓰다|to write correctly
+falsch|Die Nummer ist falsch.|번호가 틀려요.|The number is wrong.|falsch liegen|잘못 생각하다|to be mistaken
+müde|Nach der Arbeit bin ich müde.|일이 끝나면 피곤해요.|I am tired after work.|todmüde|녹초가 된|dead tired
+krank|Mein Kind ist krank.|우리 아이가 아파요.|My child is ill.|krank werden|병이 나다|to fall ill
+gesund|Obst ist gesund.|과일은 몸에 좋아요.|Fruit is healthy.|gesund bleiben|건강을 유지하다|to stay healthy
+glücklich|Sie ist sehr glücklich.|그녀는 아주 행복해요.|She is very happy.|glücklich sein|행복하다|to be happy
+traurig|Warum bist du so traurig?|왜 그렇게 슬퍼?|Why are you so sad?|ein trauriger Film|슬픈 영화|a sad film
+nett|Die Nachbarn sind nett.|이웃들이 친절해요.|The neighbours are nice.|Das ist nett von dir|친절하기도 해라|that's kind of you
+ruhig|Unsere Straße ist ruhig.|우리 길은 조용해요.|Our street is quiet.|ruhig bleiben|침착하게 있다|to stay calm
+laut|Die Musik ist zu laut.|음악 소리가 너무 커요.|The music is too loud.|laut sprechen|크게 말하다|to speak loudly
+voll|Der Bus ist schon voll.|버스는 벌써 만원이에요.|The bus is already full.|voll von Menschen|사람으로 가득한|full of people
+leer|Die Flasche ist leer.|병이 비었어요.|The bottle is empty.|ein leeres Zimmer|빈방|an empty room
+offen|Die Tür ist offen.|문이 열려 있어요.|The door is open.|offen bleiben|열린 채로 있다|to stay open
+fertig|Ich bin gleich fertig.|곧 끝나요.|I'll be ready in a moment.|mit der Arbeit fertig|일을 끝낸|finished with work
+frei|Morgen habe ich frei.|내일은 쉬는 날이에요.|I have tomorrow off.|freie Zeit|여가|free time
+heute|Heute bleibe ich zu Hause.|오늘은 집에 있어요.|Today I'm staying at home.|heute Abend|오늘 저녁|this evening
+morgen|Morgen fahre ich nach Hamburg.|내일 함부르크에 가요.|Tomorrow I'm going to Hamburg.|bis morgen|내일 봐|see you tomorrow
+gestern|Gestern war ich im Kino.|어제 영화관에 갔어요.|Yesterday I was at the cinema.|gestern Abend|어제저녁|last night
+jetzt|Ich habe jetzt Pause.|지금 쉬는 시간이에요.|I have a break now.|jetzt gleich|지금 당장|right now
+immer|Er kommt immer zu spät.|그는 항상 늦어요.|He is always late.|immer wieder|자꾸만|again and again
+oft|Wir gehen oft spazieren.|우리는 자주 산책해요.|We often go for walks.|wie oft|얼마나 자주|how often
+manchmal|Manchmal koche ich koreanisch.|가끔 한식을 해요.|Sometimes I cook Korean food.|manchmal auch|때로는 ~도|sometimes also
+nie|Ich rauche nie.|저는 담배를 절대 안 피워요.|I never smoke.|noch nie|한 번도 ~한 적 없이|never yet
+hier|Hier ist mein Ausweis.|여기 제 신분증이 있어요.|Here is my ID.|hier und da|여기저기|here and there
+dort|Dort steht mein Auto.|저기 제 차가 있어요.|My car is over there.|von dort|거기에서|from there
+links|Gehen Sie hier links.|여기서 왼쪽으로 가세요.|Turn left here.|links abbiegen|좌회전하다|to turn left
+rechts|Die Post ist rechts.|우체국은 오른쪽에 있어요.|The post office is on the right.|rechts abbiegen|우회전하다|to turn right
+geradeaus|Fahren Sie immer geradeaus.|계속 직진하세요.|Keep going straight ahead.|immer geradeaus|계속 곧장|straight on
+gern|Ich trinke gern Tee.|저는 차 마시는 걸 좋아해요.|I like drinking tea.|sehr gern|기꺼이|with pleasure
+sehr|Das ist sehr interessant.|그거 아주 흥미롭네요.|That is very interesting.|sehr viel|아주 많이|very much
+viel|Er liest viel.|그는 책을 많이 읽어요.|He reads a lot.|viel Glück|행운을 빌어|good luck
+wenig|Ich habe wenig Geld.|저는 돈이 별로 없어요.|I have little money.|ein wenig|조금|a little
+auch|Ich komme auch mit.|나도 같이 갈게.|I'm coming too.|ich auch|나도|me too
+noch|Er ist noch nicht da.|그는 아직 안 왔어요.|He is not here yet.|noch einmal|한 번 더|once more
+schon|Ich habe schon gegessen.|벌써 먹었어요.|I have already eaten.|schon wieder|또, 벌써 다시|yet again
+bitte|Einen Kaffee, bitte.|커피 한 잔 주세요.|A coffee, please.|Wie bitte?|네? 뭐라고요?|Pardon?
+danke|Danke für deine Hilfe.|도와줘서 고마워.|Thanks for your help.|danke schön|정말 고마워요|thank you very much
+hallo|Hallo, wie geht's?|안녕, 잘 지내?|Hi, how are you?|Hallo sagen|인사하다|to say hello
+tschüss|Tschüss, bis morgen!|안녕, 내일 봐!|Bye, see you tomorrow!|Tschüss sagen|작별 인사를 하다|to say goodbye
+Entschuldigung|Entschuldigung, wo ist der Bahnhof?|실례지만 기차역이 어디예요?|Excuse me, where is the station?|um Entschuldigung bitten|사과하다|to apologise
+Frage|Ich habe eine Frage.|질문이 하나 있어요.|I have a question.|eine Frage stellen|질문하다|to ask a question
+Antwort|Die Antwort ist einfach.|대답은 간단해요.|The answer is simple.|eine Antwort geben|대답하다|to give an answer
+Wort|Was bedeutet dieses Wort?|이 단어는 무슨 뜻이에요?|What does this word mean?|ein neues Wort|새 단어|a new word
+Sprache|Deutsch ist eine schöne Sprache.|독일어는 아름다운 언어예요.|German is a beautiful language.|eine Fremdsprache lernen|외국어를 배우다|to learn a foreign language
+Gemüsesuppe|Heute koche ich eine Gemüsesuppe.|오늘은 채소 수프를 끓여요.|Today I'm making a vegetable soup.|eine warme Gemüsesuppe|따뜻한 채소 수프|a warm vegetable soup
+Rechnung|Die Rechnung, bitte.|계산서 주세요.|The bill, please.|die Rechnung bezahlen|계산하다|to pay the bill
+Trinkgeld|Wir geben dem Kellner Trinkgeld.|우리는 종업원에게 팁을 줘요.|We give the waiter a tip.|Trinkgeld geben|팁을 주다|to give a tip
+Speisekarte|Kann ich die Speisekarte haben?|메뉴판 좀 주시겠어요?|Can I have the menu?|auf der Speisekarte|메뉴판에|on the menu
+Vorspeise|Als Vorspeise nehme ich Salat.|전채로는 샐러드를 할게요.|I'll have salad as a starter.|eine leichte Vorspeise|가벼운 전채|a light starter
+Nachtisch|Zum Nachtisch gibt es Eis.|후식은 아이스크림이에요.|There is ice cream for dessert.|zum Nachtisch|후식으로|for dessert
+Getränk|Welches Getränk möchten Sie?|어떤 음료를 드릴까요?|Which drink would you like?|ein kaltes Getränk|차가운 음료|a cold drink
+Gabel|Mir fehlt eine Gabel.|포크가 하나 없어요.|I'm missing a fork.|Messer und Gabel|나이프와 포크|knife and fork
+Messer|Das Messer ist sehr scharf.|칼이 아주 잘 들어요.|The knife is very sharp.|ein scharfes Messer|잘 드는 칼|a sharp knife
+Löffel|Ich esse Suppe mit dem Löffel.|수프는 숟가락으로 먹어요.|I eat soup with a spoon.|ein Löffel Zucker|설탕 한 숟갈|a spoonful of sugar
+Teller|Der Teller ist noch schmutzig.|접시가 아직 더러워요.|The plate is still dirty.|ein voller Teller|가득 담은 접시|a full plate
+Hunger|Ich habe großen Hunger.|배가 많이 고파요.|I'm very hungry.|vor Hunger sterben|배고파 죽겠다|to be starving
+Durst|Hast du Durst?|목말라?|Are you thirsty?|den Durst löschen|갈증을 풀다|to quench one's thirst
+Geschmack|Die Soße hat einen guten Geschmack.|소스 맛이 좋아요.|The sauce has a good taste.|nach meinem Geschmack|내 취향에 맞게|to my taste
+Einkauf|Der Einkauf war teuer.|장 본 게 비쌌어요.|The shopping was expensive.|den Einkauf erledigen|장보기를 마치다|to get the shopping done
+Verkäufer|Der Verkäufer hilft mir.|판매원이 저를 도와줘요.|The sales assistant helps me.|den Verkäufer fragen|판매원에게 묻다|to ask the sales assistant
+Kunde|Der Kunde möchte bezahlen.|손님이 계산하려고 해요.|The customer wants to pay.|ein guter Kunde|단골손님|a good customer
+Preis|Der Preis ist zu hoch.|가격이 너무 높아요.|The price is too high.|zum halben Preis|반값에|at half price
+Angebot|Die Butter ist heute im Angebot.|버터가 오늘 할인해요.|Butter is on offer today.|im Angebot|할인 중인|on offer
+Größe|Welche Größe tragen Sie?|몇 사이즈 입으세요?|What size do you wear?|in meiner Größe|내 치수로|in my size
+Kasse|Bitte zahlen Sie an der Kasse.|계산대에서 내 주세요.|Please pay at the checkout.|an der Kasse|계산대에서|at the checkout
+Quittung|Brauchen Sie eine Quittung?|영수증 필요하세요?|Do you need a receipt?|eine Quittung ausstellen|영수증을 발행하다|to issue a receipt
+Münze|Ich habe nur Münzen.|동전밖에 없어요.|I only have coins.|eine alte Münze|옛날 동전|an old coin
+Konto|Ich eröffne ein Konto.|계좌를 만들어요.|I'm opening an account.|Geld auf dem Konto|계좌의 돈|money in the account
+Gehalt|Das Gehalt kommt am Monatsende.|월급은 월말에 들어와요.|The salary comes at the end of the month.|ein hohes Gehalt|높은 월급|a high salary
+Miete|Die Miete ist gestiegen.|집세가 올랐어요.|The rent has gone up.|die Miete zahlen|집세를 내다|to pay the rent
+Nachbar|Unser Nachbar ist sehr hilfsbereit.|우리 이웃은 잘 도와줘요.|Our neighbour is very helpful.|beim Nachbarn|이웃집에서|at the neighbour's
+Aufzug|Der Aufzug ist kaputt.|엘리베이터가 고장 났어요.|The lift is broken.|mit dem Aufzug|엘리베이터로|by lift
+Treppe|Ich nehme lieber die Treppe.|저는 계단이 더 좋아요.|I'd rather take the stairs.|die Treppe hochgehen|계단을 올라가다|to go up the stairs
+Boden|Das Spielzeug liegt auf dem Boden.|장난감이 바닥에 있어요.|The toy is lying on the floor.|auf den Boden fallen|바닥에 떨어지다|to fall on the floor
+Wand|An der Wand hängt ein Bild.|벽에 그림이 걸려 있어요.|A picture hangs on the wall.|an der Wand|벽에|on the wall
+Decke|Gib mir bitte eine Decke.|담요 하나 줘.|Please give me a blanket.|eine warme Decke|따뜻한 담요|a warm blanket
+Kissen|Das Kissen ist weich.|베개가 푹신해요.|The pillow is soft.|ein weiches Kissen|푹신한 베개|a soft pillow
+Kühlschrank|Stell die Milch in den Kühlschrank.|우유를 냉장고에 넣어.|Put the milk in the fridge.|im Kühlschrank|냉장고에|in the fridge
+Herd|Der Topf steht auf dem Herd.|냄비가 가스레인지 위에 있어요.|The pot is on the cooker.|den Herd ausmachen|레인지를 끄다|to turn off the cooker
+Waschmaschine|Die Waschmaschine läuft.|세탁기가 돌아가고 있어요.|The washing machine is running.|die Waschmaschine einschalten|세탁기를 켜다|to start the washing machine
+Müll|Bring bitte den Müll raus.|쓰레기 좀 내다 놔.|Please take the rubbish out.|den Müll trennen|쓰레기를 분리하다|to sort rubbish
+Seife|Wasch dir die Hände mit Seife.|비누로 손 씻어.|Wash your hands with soap.|ein Stück Seife|비누 한 개|a bar of soap
+Handtuch|Ich brauche ein frisches Handtuch.|깨끗한 수건이 필요해요.|I need a fresh towel.|sich mit dem Handtuch abtrocknen|수건으로 몸을 닦다|to dry oneself with a towel
+Spiegel|Er schaut in den Spiegel.|그는 거울을 봐요.|He looks in the mirror.|in den Spiegel schauen|거울을 보다|to look in the mirror
+Regenschirm|Vergiss deinen Regenschirm nicht.|우산 잊지 마.|Don't forget your umbrella.|den Regenschirm aufmachen|우산을 펴다|to open the umbrella
+Brille|Ich suche meine Brille.|안경을 찾고 있어요.|I'm looking for my glasses.|eine Brille tragen|안경을 쓰다|to wear glasses
+Geschenk|Das ist ein Geschenk für dich.|이건 네 선물이야.|This is a present for you.|ein Geschenk einpacken|선물을 포장하다|to wrap a present
+Geburtstag|Wann hast du Geburtstag?|생일이 언제야?|When is your birthday?|zum Geburtstag gratulieren|생일을 축하하다|to wish someone a happy birthday
+Feier|Die Feier beginnt um sieben.|파티는 7시에 시작해요.|The party starts at seven.|zur Feier einladen|파티에 초대하다|to invite to the party
+Weihnachten|An Weihnachten ist die ganze Familie da.|크리스마스에는 온 가족이 모여요.|The whole family is here at Christmas.|an Weihnachten|크리스마스에|at Christmas
+Hochzeit|Die Hochzeit findet im Mai statt.|결혼식은 5월에 있어요.|The wedding takes place in May.|zur Hochzeit einladen|결혼식에 초대하다|to invite to the wedding
+Gast|Heute Abend kommen Gäste.|오늘 저녁에 손님이 와요.|Guests are coming tonight.|ein Gast aus Korea|한국에서 온 손님|a guest from Korea
+Termin|Ich habe morgen einen Termin beim Zahnarzt.|내일 치과 예약이 있어요.|I have a dentist's appointment tomorrow.|einen Termin vereinbaren|약속을 잡다|to make an appointment
+Besuch|Am Wochenende habe ich Besuch.|주말에 손님이 와요.|I have visitors at the weekend.|zu Besuch kommen|놀러 오다|to come to visit
+Kalender|Ich schreibe den Termin in den Kalender.|약속을 달력에 적어요.|I put the appointment in the calendar.|in den Kalender eintragen|달력에 적다|to enter in the calendar
+Frühling|Im Frühling blühen die Kirschbäume.|봄에는 벚꽃이 펴요.|Cherry trees blossom in spring.|ein warmer Frühling|따뜻한 봄|a warm spring
+Herbst|Im Herbst werden die Blätter gelb.|가을에는 잎이 노래져요.|In autumn the leaves turn yellow.|im Herbst|가을에|in autumn
+Wind|Heute weht ein starker Wind.|오늘은 바람이 세게 불어요.|There's a strong wind today.|starker Wind|강한 바람|strong wind
+Wolke|Am Himmel ist keine Wolke.|하늘에 구름 한 점 없어요.|There isn't a cloud in the sky.|eine dunkle Wolke|먹구름|a dark cloud
+Himmel|Der Himmel ist blau.|하늘이 파래요.|The sky is blue.|am Himmel|하늘에|in the sky
+Fluss|Der Fluss fließt durch die Stadt.|강이 도시를 지나 흘러요.|The river flows through the city.|am Fluss spazieren gehen|강가를 산책하다|to walk along the river
+See|Wir fahren an den See.|우리는 호수에 가요.|We are going to the lake.|am See|호숫가에서|by the lake
+Wald|Am Sonntag gehen wir in den Wald.|일요일에 숲에 가요.|On Sunday we're going into the woods.|im Wald|숲속에서|in the forest
+Insel|Jeju ist eine schöne Insel.|제주는 아름다운 섬이에요.|Jeju is a beautiful island.|auf der Insel|섬에서|on the island
+Strand|Wir liegen am Strand.|우리는 해변에 누워 있어요.|We are lying on the beach.|am Strand|해변에서|on the beach
+Grenze|Wir fahren über die Grenze.|우리는 국경을 넘어요.|We drive across the border.|an der Grenze|국경에서|at the border
+Ausweis|Zeigen Sie bitte Ihren Ausweis.|신분증을 보여 주세요.|Please show your ID.|den Ausweis zeigen|신분증을 보여 주다|to show ID
+Reisepass|Mein Reisepass ist abgelaufen.|제 여권이 만료됐어요.|My passport has expired.|den Reisepass verlängern|여권을 갱신하다|to renew one's passport
+Gepäck|Wo kann ich mein Gepäck abgeben?|짐은 어디에 맡길 수 있어요?|Where can I drop off my luggage?|das Gepäck aufgeben|짐을 부치다|to check in luggage
+Fahrplan|Schau im Fahrplan nach.|시간표를 확인해 봐.|Check the timetable.|laut Fahrplan|시간표에 따르면|according to the timetable
+Gleis|Der Zug fährt von Gleis drei.|기차는 3번 승강장에서 출발해요.|The train leaves from platform three.|auf Gleis drei|3번 선로에서|on platform three
+Verspätung|Der Zug hat zehn Minuten Verspätung.|기차가 10분 지연됐어요.|The train is ten minutes late.|mit Verspätung|지연되어|late
+Ampel|An der Ampel müssen wir warten.|신호등에서 기다려야 해요.|We have to wait at the lights.|bei Rot|빨간불에|at a red light
+Brücke|Wir gehen über die Brücke.|다리를 건너요.|We walk across the bridge.|über die Brücke|다리를 건너|across the bridge
+Ecke|Die Apotheke ist an der Ecke.|약국은 모퉁이에 있어요.|The pharmacy is on the corner.|um die Ecke|모퉁이를 돌아|around the corner
+Kirche|Die Kirche ist sehr alt.|그 교회는 아주 오래됐어요.|The church is very old.|in die Kirche gehen|교회에 가다|to go to church
+Museum|Das Museum ist montags geschlossen.|박물관은 월요일에 닫아요.|The museum is closed on Mondays.|ins Museum gehen|박물관에 가다|to go to the museum
+Bibliothek|Ich lerne in der Bibliothek.|도서관에서 공부해요.|I study in the library.|ein Buch ausleihen|책을 빌리다|to borrow a book
+Universität|Er studiert an der Universität Heidelberg.|그는 하이델베르크 대학교에서 공부해요.|He studies at Heidelberg University.|an der Universität|대학에서|at university
+Student|Der Student wohnt im Wohnheim.|그 대학생은 기숙사에 살아요.|The student lives in the hall of residence.|ein ausländischer Student|외국인 학생|a foreign student
+Prüfung|Morgen habe ich eine Prüfung.|내일 시험이 있어요.|I have an exam tomorrow.|eine Prüfung bestehen|시험에 합격하다|to pass an exam
+Fehler|Ich habe einen Fehler gemacht.|실수를 했어요.|I made a mistake.|einen Fehler machen|실수하다|to make a mistake
+Beispiel|Kannst du ein Beispiel geben?|예를 하나 들어 줄래?|Can you give an example?|zum Beispiel|예를 들어|for example
+Kurs|Der Deutschkurs ist sehr gut.|그 독일어 강좌는 아주 좋아요.|The German course is very good.|einen Kurs besuchen|수업을 듣다|to attend a course
+Aufgabe|Die Aufgabe ist schwierig.|그 과제는 어려워요.|The task is difficult.|eine Aufgabe lösen|과제를 풀다|to solve a task
+Kollege|Mein Kollege ist heute krank.|동료가 오늘 아파요.|My colleague is ill today.|ein netter Kollege|친절한 동료|a nice colleague
+Chef|Der Chef ist in einer Besprechung.|사장님은 회의 중이에요.|The boss is in a meeting.|mit dem Chef sprechen|상사와 이야기하다|to speak with the boss
+Besprechung|Die Besprechung dauert eine Stunde.|회의는 한 시간 걸려요.|The meeting takes an hour.|in einer Besprechung|회의 중|in a meeting
+Firma|Sie arbeitet bei einer großen Firma.|그녀는 큰 회사에 다녀요.|She works for a large company.|bei einer Firma|회사에|at a company
+Beruf|Was sind Sie von Beruf?|직업이 뭐예요?|What do you do for a living?|von Beruf|직업이|by profession
+Stelle|Er sucht eine neue Stelle.|그는 새 일자리를 찾아요.|He is looking for a new job.|sich um eine Stelle bewerben|일자리에 지원하다|to apply for a job
+Gesundheit|Gesundheit ist wichtig.|건강은 중요해요.|Health is important.|auf die Gesundheit achten|건강에 신경 쓰다|to look after one's health
+Krankheit|Die Krankheit ist nicht gefährlich.|그 병은 위험하지 않아요.|The illness isn't dangerous.|an einer Krankheit leiden|병을 앓다|to suffer from an illness
+Fieber|Das Kind hat Fieber.|아이가 열이 나요.|The child has a fever.|hohes Fieber|높은 열|a high fever
+Husten|Ich habe seit gestern Husten.|어제부터 기침이 나요.|I've had a cough since yesterday.|Husten haben|기침하다|to have a cough
+Schnupfen|Er hat Schnupfen.|그는 코감기에 걸렸어요.|He has a runny nose.|einen Schnupfen bekommen|코감기에 걸리다|to catch a cold
+Schmerz|Ich habe starke Schmerzen im Rücken.|등이 많이 아파요.|I have severe back pain.|starke Schmerzen|심한 통증|severe pain
+Rücken|Mein Rücken tut weh.|허리가 아파요.|My back hurts.|auf dem Rücken liegen|등을 대고 눕다|to lie on one's back
+Hals|Mein Hals tut weh.|목이 아파요.|My throat hurts.|Halsschmerzen haben|목이 아프다|to have a sore throat
+Arm|Er hat das Kind auf dem Arm.|그는 아이를 안고 있어요.|He is holding the child in his arms.|den Arm heben|팔을 들다|to raise one's arm
+Finger|Ich habe mir in den Finger geschnitten.|손가락을 베였어요.|I've cut my finger.|mit dem Finger zeigen|손가락으로 가리키다|to point
+Knie|Mein Knie ist geschwollen.|무릎이 부었어요.|My knee is swollen.|auf den Knien|무릎을 꿇고|on one's knees
+Herz|Sein Herz schlägt schnell.|그의 심장이 빨리 뛰어요.|His heart is beating fast.|von ganzem Herzen|진심으로|with all one's heart
+Blut|Ich sehe Blut.|피가 보여요.|I can see blood.|Blut abnehmen|피를 뽑다|to take blood
+Tablette|Nimm eine Tablette nach dem Essen.|식후에 한 알 먹어.|Take a tablet after eating.|eine Tablette nehmen|알약을 먹다|to take a tablet
+Rezept|Der Arzt schreibt mir ein Rezept.|의사가 처방전을 써 줘요.|The doctor writes me a prescription.|ein Rezept ausprobieren|요리법을 시도하다|to try a recipe
+Zahnarzt|Ich muss zum Zahnarzt.|치과에 가야 해요.|I have to go to the dentist.|beim Zahnarzt|치과에서|at the dentist's
+Musik|Ich höre gern klassische Musik.|클래식 듣는 걸 좋아해요.|I like listening to classical music.|klassische Musik|클래식 음악|classical music
+Lied|Das Lied kenne ich.|그 노래 알아요.|I know that song.|ein Lied singen|노래를 부르다|to sing a song
+Bild|Das Bild ist sehr schön.|그 그림은 아주 예뻐요.|The picture is very nice.|ein Bild malen|그림을 그리다|to paint a picture
+Foto|Darf ich ein Foto machen?|사진 찍어도 돼요?|May I take a photo?|ein Foto machen|사진을 찍다|to take a photo
+Film|Der Film beginnt um acht.|영화는 8시에 시작해요.|The film starts at eight.|einen Film sehen|영화를 보다|to watch a film
+Spiel|Das Spiel war spannend.|경기가 흥미진진했어요.|The game was exciting.|ein Spiel gewinnen|경기에 이기다|to win a game
+Sport|Er treibt viel Sport.|그는 운동을 많이 해요.|He does a lot of sport.|Sport treiben|운동하다|to do sport
+Ball|Der Hund bringt den Ball.|개가 공을 가져와요.|The dog brings the ball.|den Ball werfen|공을 던지다|to throw the ball
+Nachricht|Hast du meine Nachricht bekommen?|내 메시지 받았어?|Did you get my message?|eine Nachricht schicken|메시지를 보내다|to send a message
+Internet|Ich suche das im Internet.|인터넷에서 찾아볼게요.|I'll look it up on the internet.|im Internet|인터넷에서|on the internet
+Passwort|Ich habe mein Passwort vergessen.|비밀번호를 잊어버렸어요.|I've forgotten my password.|das Passwort ändern|비밀번호를 바꾸다|to change the password
+Bildschirm|Der Bildschirm ist zu dunkel.|화면이 너무 어두워요.|The screen is too dark.|am Bildschirm arbeiten|화면 앞에서 일하다|to work at a screen
+Fernseher|Der Fernseher steht im Wohnzimmer.|텔레비전은 거실에 있어요.|The TV is in the living room.|den Fernseher ausmachen|TV를 끄다|to turn off the TV
+Wohnzimmer|Wir sitzen im Wohnzimmer.|우리는 거실에 앉아 있어요.|We're sitting in the living room.|im Wohnzimmer|거실에서|in the living room
+Schlafzimmer|Das Schlafzimmer ist ruhig.|침실은 조용해요.|The bedroom is quiet.|im Schlafzimmer|침실에서|in the bedroom
+Keller|Die Fahrräder stehen im Keller.|자전거는 지하실에 있어요.|The bikes are in the cellar.|im Keller|지하실에|in the cellar
+Balkon|Wir frühstücken auf dem Balkon.|우리는 발코니에서 아침을 먹어요.|We have breakfast on the balcony.|auf dem Balkon|발코니에서|on the balcony
+Umzug|Der Umzug ist anstrengend.|이사는 힘들어요.|Moving is exhausting.|beim Umzug helfen|이사를 돕다|to help with the move
+Vermieter|Ich rufe den Vermieter an.|집주인에게 전화해요.|I'm calling the landlord.|mit dem Vermieter|집주인과|with the landlord
+Vertrag|Bitte lesen Sie den Vertrag.|계약서를 읽어 주세요.|Please read the contract.|einen Vertrag unterschreiben|계약서에 서명하다|to sign a contract
+Formular|Füllen Sie bitte dieses Formular aus.|이 서식을 작성해 주세요.|Please fill in this form.|ein Formular ausfüllen|서식을 작성하다|to fill in a form
+Unterschrift|Hier fehlt Ihre Unterschrift.|여기에 서명이 빠졌어요.|Your signature is missing here.|mit Unterschrift|서명과 함께|signed
+Anmeldung|Für den Kurs ist eine Anmeldung nötig.|강좌는 등록이 필요해요.|Registration is needed for the course.|die Anmeldung zum Kurs|수업 등록|course registration
+aufstehen|Ich stehe um sechs auf.|6시에 일어나요.|I get up at six.|früh aufstehen|일찍 일어나다|to get up early
+anfangen|Der Film fängt gleich an.|영화가 곧 시작해요.|The film is about to start.|mit der Arbeit anfangen|일을 시작하다|to start work
+aufhören|Hör bitte auf!|그만해!|Please stop!|mit dem Rauchen aufhören|담배를 끊다|to quit smoking
+einkaufen|Ich kaufe samstags ein.|저는 토요일에 장을 봐요.|I shop on Saturdays.|groß einkaufen|장을 많이 보다|to do a big shop
+anrufen|Ich rufe dich später an.|나중에 전화할게.|I'll call you later.|bei der Bank anrufen|은행에 전화하다|to ring the bank
+einladen|Wir laden euch zum Essen ein.|너희를 식사에 초대할게.|We're inviting you to dinner.|zum Geburtstag einladen|생일에 초대하다|to invite to a birthday
+abholen|Ich hole dich um sieben ab.|7시에 데리러 갈게.|I'll pick you up at seven.|vom Bahnhof abholen|역으로 마중 가다|to meet at the station
+mitbringen|Soll ich etwas mitbringen?|뭐 좀 가져갈까?|Shall I bring anything?|Blumen mitbringen|꽃을 가져오다|to bring flowers
+ankommen|Wann kommst du an?|언제 도착해?|When do you arrive?|am Bahnhof ankommen|역에 도착하다|to arrive at the station
+abfahren|Der Bus fährt gleich ab.|버스가 곧 출발해요.|The bus is about to leave.|pünktlich abfahren|정시에 출발하다|to leave on time
+umsteigen|In Köln müssen wir umsteigen.|쾰른에서 갈아타야 해요.|We have to change in Cologne.|in Köln umsteigen|쾰른에서 갈아타다|to change in Cologne
+einsteigen|Bitte steigen Sie ein.|타세요.|Please get on board.|in den Zug einsteigen|기차에 타다|to board the train
+aussteigen|An der nächsten Haltestelle steigen wir aus.|다음 정류장에서 내려요.|We get off at the next stop.|aus dem Bus aussteigen|버스에서 내리다|to get off the bus
+ausgeben|Ich gebe zu viel Geld aus.|저는 돈을 너무 많이 써요.|I spend too much money.|Geld ausgeben|돈을 쓰다|to spend money
+sparen|Wir sparen für eine Reise.|여행을 위해 저축해요.|We're saving for a trip.|Geld sparen|돈을 모으다|to save money
+verdienen|Er verdient gut.|그는 돈을 잘 벌어요.|He earns well.|viel Geld verdienen|돈을 많이 벌다|to earn a lot
+leihen|Kannst du mir dein Rad leihen?|자전거 좀 빌려줄래?|Can you lend me your bike?|sich Geld leihen|돈을 빌리다|to borrow money
+schicken|Ich schicke dir die Fotos.|사진 보내 줄게.|I'll send you the photos.|per E-Mail schicken|이메일로 보내다|to send by email
+bekommen|Ich bekomme viele E-Mails.|저는 이메일을 많이 받아요.|I get a lot of emails.|eine Antwort bekommen|답을 받다|to get an answer
+vergessen|Ich habe meinen Termin vergessen.|약속을 깜빡했어요.|I forgot my appointment.|nicht vergessen|잊지 않다|not to forget
+erinnern|Erinnere mich bitte an den Termin.|약속을 알려 줘.|Please remind me of the appointment.|sich an die Kindheit erinnern|어린 시절을 기억하다|to remember one's childhood
+erklären|Kannst du mir das erklären?|그거 설명해 줄래?|Can you explain that to me?|die Grammatik erklären|문법을 설명하다|to explain the grammar
+erzählen|Erzähl mir von deiner Reise.|여행 얘기 해 줘.|Tell me about your trip.|eine Geschichte erzählen|이야기를 들려주다|to tell a story
+zeigen|Zeig mir bitte das Foto.|사진 좀 보여 줘.|Please show me the photo.|den Weg zeigen|길을 알려 주다|to show the way
+bestellen|Wir möchten jetzt bestellen.|이제 주문할게요.|We'd like to order now.|eine Pizza bestellen|피자를 주문하다|to order a pizza
+reservieren|Ich möchte einen Tisch reservieren.|자리를 예약하고 싶어요.|I'd like to reserve a table.|einen Tisch reservieren|테이블을 예약하다|to book a table
+anprobieren|Kann ich die Jacke anprobieren?|재킷 입어 봐도 돼요?|Can I try the jacket on?|die Schuhe anprobieren|신발을 신어 보다|to try on the shoes
+passen|Die Hose passt mir nicht.|바지가 저한테 안 맞아요.|The trousers don't fit me.|gut passen|잘 맞다|to fit well
+gefallen|Gefällt dir die Stadt?|이 도시 마음에 들어?|Do you like the city?|mir gefällt es|마음에 들어|I like it
+schmecken|Schmeckt es dir?|맛있어?|Does it taste good?|gut schmecken|맛있다|to taste good
+putzen|Ich putze das Bad.|욕실을 청소해요.|I'm cleaning the bathroom.|die Fenster putzen|창문을 닦다|to clean the windows
+waschen|Er wäscht sein Auto.|그는 차를 닦아요.|He is washing his car.|Wäsche waschen|빨래하다|to do the laundry
+aufräumen|Räum bitte dein Zimmer auf.|방 좀 치워.|Please tidy your room.|die Wohnung aufräumen|집을 정리하다|to tidy the flat
+reparieren|Er repariert das Fahrrad.|그는 자전거를 고쳐요.|He is repairing the bike.|das Auto reparieren lassen|차를 수리 맡기다|to have the car repaired
+studieren|Sie studiert Jura in Bonn.|그녀는 본에서 법학을 공부해요.|She studies law in Bonn.|Medizin studieren|의학을 전공하다|to study medicine
+heiraten|Sie heiraten im Juni.|그들은 6월에 결혼해요.|They are getting married in June.|bald heiraten|곧 결혼하다|to marry soon
+reisen|Wir reisen gern durch Europa.|우리는 유럽 여행을 좋아해요.|We like travelling around Europe.|ins Ausland reisen|해외여행을 가다|to travel abroad
+fliegen|Morgen fliege ich nach Seoul.|내일 비행기로 서울에 가요.|Tomorrow I fly to Seoul.|nach Korea fliegen|비행기로 한국에 가다|to fly to Korea
+übernachten|Wir übernachten bei Freunden.|친구 집에서 자요.|We're staying overnight with friends.|bei Freunden übernachten|친구 집에서 자다|to sleep over at friends'
+wandern|Im Urlaub wandern wir viel.|휴가 때 많이 걸어요.|We hike a lot on holiday.|in den Alpen wandern|알프스를 걷다|to hike in the Alps
+wünschen|Ich wünsche dir viel Erfolg.|성공을 빌어.|I wish you every success.|viel Erfolg wünschen|성공을 빌다|to wish success
+hoffen|Ich hoffe, du kommst.|네가 오면 좋겠어.|I hope you'll come.|auf gutes Wetter hoffen|좋은 날씨를 바라다|to hope for good weather
+freuen|Ich freue mich auf den Urlaub.|휴가가 기다려져요.|I'm looking forward to the holiday.|sich über ein Geschenk freuen|선물을 받고 기뻐하다|to be pleased with a present
+ärgern|Ich ärgere mich über den Lärm.|소음 때문에 짜증 나요.|I'm annoyed about the noise.|sich über den Chef ärgern|상사 때문에 화나다|to be annoyed with the boss
+treffen|Ich treffe heute meine Freunde.|오늘 친구들을 만나요.|I'm meeting my friends today.|sich mit Freunden treffen|친구들과 만나다|to meet up with friends
+besuchen|Wir besuchen unsere Tante.|우리는 이모를 찾아뵈어요.|We are visiting our aunt.|einen Freund besuchen|친구를 찾아가다|to visit a friend
+rauchen|Hier darf man nicht rauchen.|여기서는 흡연 금지예요.|Smoking is not allowed here.|auf dem Balkon rauchen|발코니에서 담배 피우다|to smoke on the balcony
+schwierig|Die Prüfung war schwierig.|시험은 어려웠어요.|The exam was difficult.|eine schwierige Frage|어려운 질문|a difficult question
+einfach|Das ist ganz einfach.|그건 아주 간단해요.|That is quite simple.|eine einfache Fahrt|편도|a one-way trip
+wichtig|Schlaf ist sehr wichtig.|잠은 아주 중요해요.|Sleep is very important.|für mich wichtig|나에게 중요한|important to me
+interessant|Das Buch ist sehr interessant.|그 책은 아주 흥미로워요.|The book is very interesting.|eine interessante Idee|흥미로운 생각|an interesting idea
+langweilig|Der Vortrag war langweilig.|강연은 지루했어요.|The talk was boring.|ein langweiliger Film|지루한 영화|a boring film
+lustig|Das ist aber lustig!|정말 웃기다!|That's funny!|ein lustiger Abend|즐거운 저녁|a fun evening
+fleißig|Sie ist eine fleißige Studentin.|그녀는 성실한 학생이에요.|She is a hard-working student.|fleißig lernen|열심히 공부하다|to study hard
+faul|Sonntags bin ich faul.|일요일에는 게을러져요.|I'm lazy on Sundays.|ein fauler Tag|게으른 하루|a lazy day
+freundlich|Die Verkäuferin ist sehr freundlich.|점원이 아주 친절해요.|The shop assistant is very friendly.|freundlich grüßen|상냥하게 인사하다|to greet kindly
+höflich|Er ist immer höflich.|그는 늘 예의 발라요.|He is always polite.|höflich fragen|공손히 묻다|to ask politely
+ehrlich|Sag mir ehrlich deine Meinung.|솔직하게 의견을 말해 줘.|Tell me your opinion honestly.|ehrlich gesagt|솔직히 말해서|to be honest
+pünktlich|Bitte sei pünktlich.|시간 맞춰 와.|Please be on time.|pünktlich kommen|제시간에 오다|to come on time
+spät|Es ist schon spät.|벌써 늦었어요.|It's late already.|zu spät kommen|지각하다|to be late
+früh|Ich stehe gern früh auf.|저는 일찍 일어나는 걸 좋아해요.|I like getting up early.|morgen früh|내일 아침 일찍|early tomorrow
+nah|Der Park ist ganz nah.|공원은 아주 가까워요.|The park is very near.|in der Nähe|근처에|nearby
+weit|Ist es weit bis zum Zentrum?|시내까지 멀어요?|Is it far to the centre?|weit weg|멀리 떨어진|far away
+hoch|Die Preise sind sehr hoch.|물가가 아주 높아요.|Prices are very high.|ein hoher Turm|높은 탑|a high tower
+dunkel|Im Keller ist es dunkel.|지하실은 어두워요.|It's dark in the cellar.|dunkle Haare|짙은 색 머리|dark hair
+hell|Das Zimmer ist sehr hell.|방이 아주 밝아요.|The room is very bright.|ein helles Zimmer|밝은 방|a bright room
+sauber|Die Küche ist sauber.|부엌이 깨끗해요.|The kitchen is clean.|sauber machen|청소하다|to clean
+schmutzig|Meine Schuhe sind schmutzig.|제 신발이 더러워요.|My shoes are dirty.|schmutzige Wäsche|더러운 빨래|dirty laundry
+nass|Meine Jacke ist nass.|재킷이 젖었어요.|My jacket is wet.|nass werden|젖다|to get wet
+trocken|Die Wäsche ist schon trocken.|빨래가 벌써 말랐어요.|The washing is already dry.|trockene Luft|건조한 공기|dry air
+weich|Das Brot ist noch weich.|빵이 아직 부드러워요.|The bread is still soft.|ein weiches Bett|푹신한 침대|a soft bed
+hart|Das Bett ist zu hart.|침대가 너무 딱딱해요.|The bed is too hard.|hart arbeiten|힘들게 일하다|to work hard
+frisch|Die Brötchen sind frisch.|빵이 갓 구워졌어요.|The rolls are fresh.|frische Luft|맑은 공기|fresh air
+süß|Die Erdbeeren sind sehr süß.|딸기가 아주 달아요.|The strawberries are very sweet.|ein süßes Baby|귀여운 아기|a sweet baby
+sauer|Die Zitrone ist sauer.|레몬은 셔요.|The lemon is sour.|auf jemanden sauer sein|누구에게 화나다|to be cross with someone
+scharf|Koreanisches Essen ist oft scharf.|한국 음식은 자주 매워요.|Korean food is often spicy.|scharfes Essen|매운 음식|spicy food
+salzig|Die Suppe ist salzig.|국이 짜요.|The soup is salty.|zu salzig|너무 짠|too salty
+Erfahrung|Er hat viel Erfahrung im Verkauf.|그는 판매 경험이 많아요.|He has a lot of experience in sales.|Erfahrung sammeln|경험을 쌓다|to gain experience
+Bewerbung|Ich habe meine Bewerbung abgeschickt.|지원서를 보냈어요.|I've sent off my application.|eine Bewerbung schreiben|지원서를 쓰다|to write an application
+Lebenslauf|Bitte schicken Sie Ihren Lebenslauf mit.|이력서도 함께 보내 주세요.|Please enclose your CV.|ein tabellarischer Lebenslauf|표 형식 이력서|a tabular CV
+Vorstellungsgespräch|Morgen habe ich ein Vorstellungsgespräch.|내일 면접이 있어요.|I have a job interview tomorrow.|zum Vorstellungsgespräch einladen|면접에 부르다|to invite to an interview
+Ausbildung|Sie macht eine Ausbildung zur Köchin.|그녀는 요리사 직업 교육을 받아요.|She is training to be a cook.|eine Ausbildung machen|직업 교육을 받다|to do an apprenticeship
+Abschluss|Ohne Abschluss ist es schwer.|학위가 없으면 어려워요.|Without a qualification it's hard.|einen Abschluss machen|졸업하다|to graduate
+Zeugnis|Er bringt sein Zeugnis mit.|그는 성적 증명서를 가져와요.|He brings his certificate along.|ein gutes Zeugnis|좋은 성적표|a good report
+Arbeitsplatz|Mein Arbeitsplatz ist sehr hell.|제 자리는 아주 밝아요.|My workstation is very bright.|den Arbeitsplatz verlieren|일자리를 잃다|to lose one's job
+Überstunde|Diese Woche mache ich viele Überstunden.|이번 주는 야근이 많아요.|I'm doing a lot of overtime this week.|Überstunden machen|초과 근무를 하다|to work overtime
+Gewerkschaft|Er ist in der Gewerkschaft.|그는 노조원이에요.|He is in the union.|in eine Gewerkschaft eintreten|노조에 가입하다|to join a union
+Kündigung|Sie hat die Kündigung bekommen.|그녀는 해고 통보를 받았어요.|She received her notice.|die Kündigung einreichen|사직서를 내다|to hand in one's notice
+Rente|Mein Vater geht bald in Rente.|아버지는 곧 은퇴하세요.|My father is retiring soon.|in Rente gehen|은퇴하다|to retire
+Versicherung|Die Versicherung zahlt den Schaden.|보험사가 손해를 보상해요.|The insurance pays for the damage.|eine Versicherung abschließen|보험에 들다|to take out insurance
+Steuer|Die Steuer ist schon abgezogen.|세금은 이미 공제됐어요.|The tax has already been deducted.|Steuern zahlen|세금을 내다|to pay taxes
+Behörde|Die Behörde antwortet erst nächste Woche.|관청은 다음 주에야 답해요.|The authority won't reply until next week.|bei der Behörde|관청에서|at the office
+Antrag|Ich stelle einen Antrag auf ein Visum.|비자를 신청해요.|I'm applying for a visa.|einen Antrag stellen|신청하다|to file an application
+Genehmigung|Dafür braucht man eine Genehmigung.|그러려면 허가가 필요해요.|You need a permit for that.|eine Genehmigung erteilen|허가를 내주다|to grant a permit
+Aufenthalt|Der Aufenthalt war sehr angenehm.|체류는 아주 편안했어요.|The stay was very pleasant.|während des Aufenthalts|체류 중에|during the stay
+Staatsangehörigkeit|Er hat die deutsche Staatsangehörigkeit.|그는 독일 국적이에요.|He has German nationality.|die Staatsangehörigkeit beantragen|국적을 신청하다|to apply for citizenship
+Gesellschaft|Die Gesellschaft verändert sich.|사회가 변하고 있어요.|Society is changing.|in der Gesellschaft|사회에서|in society
+Regierung|Die Regierung plant neue Gesetze.|정부가 새 법을 준비해요.|The government is planning new laws.|die neue Regierung|새 정부|the new government
+Wahl|Im Herbst ist die Wahl.|가을에 선거가 있어요.|The election is in autumn.|die Wahl haben|선택권이 있다|to have the choice
+Gesetz|Das neue Gesetz gilt ab Januar.|새 법은 1월부터 적용돼요.|The new law applies from January.|gegen das Gesetz verstoßen|법을 어기다|to break the law
+Recht|Jeder hat das Recht auf Bildung.|누구나 교육받을 권리가 있어요.|Everyone has the right to education.|im Recht sein|옳다(권리가 있다)|to be in the right
+Freiheit|Freiheit ist ihm sehr wichtig.|그에게는 자유가 아주 중요해요.|Freedom is very important to him.|in Freiheit leben|자유롭게 살다|to live in freedom
+Sicherheit|Sicherheit geht vor.|안전이 먼저예요.|Safety comes first.|aus Sicherheitsgründen|안전상의 이유로|for safety reasons
+Umwelt|Wir müssen die Umwelt schützen.|환경을 보호해야 해요.|We must protect the environment.|die Umwelt schonen|환경을 아끼다|to protect the environment
+Klima|Das Klima wird wärmer.|기후가 따뜻해지고 있어요.|The climate is getting warmer.|das Klima schützen|기후를 보호하다|to protect the climate
+Verschmutzung|Die Verschmutzung der Luft ist ein Problem.|대기 오염은 문제예요.|Air pollution is a problem.|die Verschmutzung der Meere|바다 오염|pollution of the seas
+Abfall|Der Abfall wird getrennt.|폐기물은 분리해요.|The waste is separated.|Abfall vermeiden|쓰레기를 줄이다|to avoid waste
+Energie|Wir sparen Energie.|우리는 에너지를 아껴요.|We save energy.|erneuerbare Energie|재생 에너지|renewable energy
+Verkehr|Der Verkehr in der Stadt ist stark.|시내 교통이 심해요.|Traffic in town is heavy.|öffentlicher Verkehr|대중교통|public transport
+Stau|Wir stehen im Stau.|우리는 길이 막혀 서 있어요.|We're stuck in a jam.|im Stau stehen|길이 막히다|to be stuck in traffic
+Unfall|Auf der Autobahn gab es einen Unfall.|고속도로에서 사고가 났어요.|There was an accident on the motorway.|einen Unfall haben|사고를 당하다|to have an accident
+Polizei|Ruf sofort die Polizei.|당장 경찰을 불러.|Call the police at once.|die Polizei rufen|경찰을 부르다|to call the police
+Feuerwehr|Die Feuerwehr kam schnell.|소방대가 빨리 왔어요.|The fire brigade came quickly.|bei der Feuerwehr|소방서에서|in the fire brigade
+Notfall|Im Notfall wählen Sie 112.|비상시에는 112를 누르세요.|In an emergency dial 112.|im Notfall|비상시에|in an emergency
+Untersuchung|Die Untersuchung dauert nicht lange.|검진은 오래 안 걸려요.|The examination won't take long.|eine Untersuchung machen|검사를 하다|to carry out an examination
+Behandlung|Die Behandlung hat gut geholfen.|치료가 효과가 있었어요.|The treatment helped a lot.|in Behandlung sein|치료 중이다|to be under treatment
+Medikament|Nehmen Sie das Medikament dreimal täglich.|이 약을 하루 세 번 드세요.|Take the medicine three times a day.|ein Medikament verschreiben|약을 처방하다|to prescribe a medicine
+Impfung|Vor der Reise brauche ich eine Impfung.|여행 전에 예방 접종이 필요해요.|I need a vaccination before the trip.|eine Impfung bekommen|접종을 받다|to get vaccinated
+Operation|Die Operation ist gut verlaufen.|수술은 잘 끝났어요.|The operation went well.|nach der Operation|수술 후에|after the operation
+Ernährung|Eine gesunde Ernährung ist wichtig.|건강한 식생활이 중요해요.|A healthy diet is important.|auf die Ernährung achten|식생활에 신경 쓰다|to watch one's diet
+Gewohnheit|Das ist eine schlechte Gewohnheit.|그건 나쁜 습관이에요.|That is a bad habit.|aus Gewohnheit|습관적으로|out of habit
+Stress|Im Moment habe ich viel Stress.|요즘 스트레스가 많아요.|I'm under a lot of stress at the moment.|unter Stress stehen|스트레스를 받다|to be under stress
+Entspannung|Musik hilft bei der Entspannung.|음악은 긴장을 푸는 데 도움이 돼요.|Music helps you relax.|zur Entspannung|긴장을 풀기 위해|to relax
+Beziehung|Sie haben eine gute Beziehung.|그들은 사이가 좋아요.|They have a good relationship.|eine Beziehung führen|연애를 하다|to be in a relationship
+Vertrauen|Ohne Vertrauen geht nichts.|신뢰 없이는 아무것도 안 돼요.|Nothing works without trust.|Vertrauen haben|믿다|to trust
+Streit|Sie hatten einen Streit.|그들은 다퉜어요.|They had a quarrel.|einen Streit beenden|다툼을 끝내다|to end a quarrel
+Meinung|Was ist deine Meinung dazu?|이것에 대한 네 의견은 뭐야?|What's your opinion on this?|meiner Meinung nach|내 생각에는|in my opinion
+Vorschlag|Ich habe einen Vorschlag.|제안이 하나 있어요.|I have a suggestion.|einen Vorschlag machen|제안하다|to make a suggestion
+Entscheidung|Die Entscheidung war nicht leicht.|결정은 쉽지 않았어요.|The decision wasn't easy.|eine Entscheidung treffen|결정하다|to make a decision
+Lösung|Wir suchen nach einer Lösung.|해결책을 찾고 있어요.|We are looking for a solution.|nach einer Lösung suchen|해결책을 찾다|to look for a solution
+Ziel|Mein Ziel ist B2.|제 목표는 B2예요.|My goal is B2.|ein Ziel erreichen|목표를 이루다|to reach a goal
+Grund|Aus welchem Grund?|무슨 이유로요?|For what reason?|aus diesem Grund|이런 이유로|for this reason
+Folge|Das hat ernste Folgen.|그건 심각한 결과를 가져와요.|That has serious consequences.|zur Folge haben|결과를 낳다|to result in
+Vorteil|Der Vorteil ist der niedrige Preis.|장점은 낮은 가격이에요.|The advantage is the low price.|von Vorteil sein|유리하다|to be an advantage
+Nachteil|Jede Lösung hat auch Nachteile.|모든 해결책에는 단점도 있어요.|Every solution has drawbacks too.|zum Nachteil von|~에게 불리하게|to the detriment of
+Unterschied|Was ist der Unterschied zwischen beiden?|둘의 차이가 뭐예요?|What's the difference between the two?|einen Unterschied machen|차이를 만들다|to make a difference
+Gefühl|Ich habe ein gutes Gefühl.|느낌이 좋아요.|I have a good feeling.|ein komisches Gefühl|이상한 느낌|a strange feeling
+Angst|Das Kind hat Angst vor Hunden.|아이는 개를 무서워해요.|The child is afraid of dogs.|Angst haben vor|~을 두려워하다|to be afraid of
+Freude|Das macht mir große Freude.|그건 저에게 큰 기쁨이에요.|That gives me great pleasure.|vor Freude weinen|기뻐서 울다|to cry with joy
+Ärger|Er hat Ärger mit dem Chef.|그는 상사와 문제가 있어요.|He is in trouble with the boss.|Ärger bekommen|혼나다, 곤란해지다|to get into trouble
+Sorge|Mach dir keine Sorgen.|걱정하지 마.|Don't worry.|sich Sorgen machen|걱정하다|to worry
+Überraschung|Was für eine Überraschung!|정말 뜻밖이네요!|What a surprise!|eine Überraschung planen|깜짝 파티를 준비하다|to plan a surprise
+Erinnerung|Ich habe schöne Erinnerungen an die Reise.|그 여행의 좋은 추억이 있어요.|I have lovely memories of the trip.|in Erinnerung bleiben|기억에 남다|to stay in one's memory
+Traum|Es ist mein Traum, in Japan zu leben.|일본에서 사는 게 제 꿈이에요.|It's my dream to live in Japan.|einen Traum erfüllen|꿈을 이루다|to fulfil a dream
+Zukunft|In Zukunft will ich mehr reisen.|앞으로는 더 여행하고 싶어요.|In future I want to travel more.|in Zukunft|앞으로|in future
+Vergangenheit|Das gehört zur Vergangenheit.|그건 과거의 일이에요.|That belongs to the past.|in der Vergangenheit|과거에|in the past
+Gelegenheit|Nutze die Gelegenheit!|기회를 잡아!|Seize the opportunity!|bei Gelegenheit|기회가 되면|when the chance arises
+Erfolg|Das Projekt war ein großer Erfolg.|그 프로젝트는 큰 성공이었어요.|The project was a great success.|Erfolg haben|성공하다|to be successful
+Leistung|Seine Leistung ist beeindruckend.|그의 성과는 인상적이에요.|His performance is impressive.|eine gute Leistung|좋은 성과|a good performance
+Fähigkeit|Sie hat die Fähigkeit, gut zuzuhören.|그녀는 잘 듣는 능력이 있어요.|She has the ability to listen well.|sprachliche Fähigkeiten|언어 능력|language skills
+Kenntnis|Er hat gute Deutschkenntnisse.|그는 독일어를 잘 알아요.|He has a good knowledge of German.|zur Kenntnis nehmen|알아두다|to take note of
+Übung|Übung macht den Meister.|연습이 달인을 만들어요.|Practice makes perfect.|aus der Übung sein|감이 떨어지다|to be out of practice
+Forschung|Die Forschung macht Fortschritte.|연구가 진전되고 있어요.|Research is making progress.|in der Forschung arbeiten|연구직에서 일하다|to work in research
+Wissenschaft|Sie interessiert sich für die Wissenschaft.|그녀는 과학에 관심이 있어요.|She is interested in science.|die Wissenschaft fördern|학문을 지원하다|to promote science
+Technik|Die Technik entwickelt sich schnell.|기술은 빠르게 발전해요.|Technology develops fast.|moderne Technik|현대 기술|modern technology
+Gerät|Dieses Gerät funktioniert nicht.|이 기기는 작동하지 않아요.|This device doesn't work.|ein Gerät bedienen|기기를 다루다|to operate a device
+Daten|Meine Daten sind gespeichert.|제 데이터는 저장돼 있어요.|My data is saved.|persönliche Daten|개인 정보|personal data
+Datei|Ich kann die Datei nicht öffnen.|파일이 안 열려요.|I can't open the file.|eine Datei speichern|파일을 저장하다|to save a file
+Netzwerk|Das Netzwerk ist heute langsam.|오늘 네트워크가 느려요.|The network is slow today.|soziale Netzwerke|소셜 미디어|social networks
+Werbung|Die Werbung nervt mich.|광고가 짜증 나요.|The advert annoys me.|Werbung machen|광고하다|to advertise
+Sendung|Die Sendung läuft um acht.|그 방송은 8시에 해요.|The programme is on at eight.|eine Sendung verfolgen|배송을 추적하다|to track a shipment
+Zuschauer|Die Zuschauer klatschen.|관객들이 박수를 쳐요.|The audience applaud.|viele Zuschauer|많은 관객|a large audience
+Ausstellung|Die Ausstellung ist sehr beliebt.|전시회가 아주 인기예요.|The exhibition is very popular.|eine Ausstellung besuchen|전시회에 가다|to visit an exhibition
+Veranstaltung|Die Veranstaltung findet draußen statt.|행사는 야외에서 열려요.|The event takes place outdoors.|an einer Veranstaltung teilnehmen|행사에 참가하다|to take part in an event
+Verein|Er ist Mitglied in einem Verein.|그는 동호회 회원이에요.|He is a member of a club.|in einem Verein sein|동호회에 속해 있다|to belong to a club
+Mitglied|Jedes Mitglied bezahlt einen Beitrag.|회원은 모두 회비를 내요.|Every member pays a fee.|Mitglied werden|회원이 되다|to become a member
+Ehrenamt|Im Ehrenamt hilft sie alten Menschen.|그녀는 자원봉사로 어르신을 도와요.|As a volunteer she helps old people.|ein Ehrenamt übernehmen|봉사직을 맡다|to take on voluntary work
+Bedingung|Unter einer Bedingung komme ich mit.|조건 하나만 들어주면 같이 갈게.|I'll come on one condition.|unter der Bedingung|~라는 조건으로|on the condition that
+Vereinbarung|Wir haben eine Vereinbarung getroffen.|우리는 합의를 했어요.|We have reached an agreement.|nach Vereinbarung|약속에 따라, 예약제|by arrangement
+Frist|Die Frist endet am Freitag.|기한은 금요일까지예요.|The deadline ends on Friday.|eine Frist einhalten|기한을 지키다|to meet a deadline
+Gebühr|Für die Anmeldung gibt es eine Gebühr.|등록에는 수수료가 있어요.|There is a fee for registration.|gegen Gebühr|유료로|for a fee
+Beschwerde|Ich habe eine Beschwerde.|불만이 하나 있어요.|I have a complaint.|sich beschweren über|~에 불만을 말하다|to complain about
+Schaden|Der Schaden ist zum Glück klein.|다행히 피해는 작아요.|Luckily the damage is small.|einen Schaden melden|피해를 신고하다|to report damage
+Ersatz|Ich brauche Ersatz für das Gerät.|그 기기를 대신할 게 필요해요.|I need a replacement for the device.|als Ersatz|대신으로|as a replacement
+Lieferung|Die Lieferung kommt morgen.|배송은 내일 와요.|The delivery arrives tomorrow.|kostenlose Lieferung|무료 배송|free delivery
+Ware|Die Ware ist beschädigt.|상품이 파손됐어요.|The goods are damaged.|die Ware umtauschen|상품을 교환하다|to exchange goods
+Umtausch|Ein Umtausch ist innerhalb von 14 Tagen möglich.|14일 안에 교환할 수 있어요.|Exchange is possible within 14 days.|zum Umtausch bringen|교환하러 가져가다|to bring in for exchange
+Gutschein|Zum Geburtstag bekommt er einen Gutschein.|그는 생일에 상품권을 받아요.|He gets a voucher for his birthday.|einen Gutschein einlösen|상품권을 쓰다|to redeem a voucher
+Überweisung|Die Überweisung dauert zwei Tage.|이체는 이틀 걸려요.|The transfer takes two days.|per Überweisung|계좌 이체로|by bank transfer
+Kredit|Sie nimmt einen Kredit für das Haus auf.|그녀는 집 때문에 대출을 받아요.|She is taking out a loan for the house.|einen Kredit aufnehmen|대출을 받다|to take out a loan
+Schulden|Er hat keine Schulden.|그는 빚이 없어요.|He has no debts.|Schulden machen|빚을 지다|to run up debts
+Einkommen|Ihr Einkommen ist gestiegen.|그들의 소득이 늘었어요.|Their income has risen.|ein festes Einkommen|고정 수입|a steady income
+Ausgabe|Die Ausgaben sind höher als geplant.|지출이 계획보다 많아요.|Expenses are higher than planned.|die Ausgaben senken|지출을 줄이다|to cut expenses
+vorstellen|Darf ich mich vorstellen?|제 소개를 해도 될까요?|May I introduce myself?|sich etwas vorstellen|상상하다|to imagine something
+bewerben|Er bewirbt sich um ein Stipendium.|그는 장학금에 지원해요.|He is applying for a scholarship.|sich online bewerben|온라인으로 지원하다|to apply online
+kündigen|Ich will den Vertrag kündigen.|계약을 해지하고 싶어요.|I want to cancel the contract.|die Wohnung kündigen|임대 해지를 통보하다|to give notice on the flat
+entscheiden|Du musst dich entscheiden.|결정해야 해.|You have to decide.|sich für etwas entscheiden|~로 정하다|to decide on something
+verbessern|Ich will mein Deutsch verbessern.|독일어 실력을 늘리고 싶어요.|I want to improve my German.|sich verbessern|나아지다|to get better
+verändern|Das Internet hat die Welt verändert.|인터넷이 세상을 바꿨어요.|The internet has changed the world.|sich verändern|변하다|to change
+entwickeln|Die Firma entwickelt neue Produkte.|회사는 새 제품을 개발해요.|The company develops new products.|sich gut entwickeln|잘 자라다, 발전하다|to develop well
+empfehlen|Kannst du mir ein Buch empfehlen?|책 하나 추천해 줄래?|Can you recommend me a book?|ein Restaurant empfehlen|식당을 추천하다|to recommend a restaurant
+beschreiben|Beschreiben Sie bitte den Täter.|범인의 인상착의를 말해 주세요.|Please describe the offender.|den Weg beschreiben|길을 설명하다|to give directions
+vergleichen|Vergleich die Preise, bevor du kaufst.|사기 전에 가격을 비교해.|Compare prices before you buy.|Preise vergleichen|가격을 비교하다|to compare prices
+überzeugen|Du hast mich überzeugt.|네 말에 설득됐어.|You've convinced me.|jemanden überzeugen|누구를 설득하다|to convince someone
+vorschlagen|Ich schlage vor, wir gehen jetzt.|지금 가는 게 어때.|I suggest we go now.|einen Termin vorschlagen|날짜를 제안하다|to suggest a date
+zustimmen|Ich stimme dir zu.|네 말에 동의해.|I agree with you.|dem Plan zustimmen|계획에 동의하다|to agree to the plan
+ablehnen|Er hat das Angebot abgelehnt.|그는 제안을 거절했어요.|He turned down the offer.|eine Einladung ablehnen|초대를 거절하다|to decline an invitation
+erlauben|Meine Eltern erlauben das nicht.|부모님은 그걸 허락하지 않으세요.|My parents don't allow that.|den Besuch erlauben|면회를 허락하다|to allow visitors
+verbieten|Der Arzt verbietet ihm den Alkohol.|의사는 그에게 술을 금지해요.|The doctor forbids him alcohol.|streng verboten|엄금|strictly forbidden
+vermeiden|Wir sollten Fehler vermeiden.|실수를 피해야 해요.|We should avoid mistakes.|Stress vermeiden|스트레스를 피하다|to avoid stress
+verlangen|Er verlangt eine Erklärung.|그는 설명을 요구해요.|He demands an explanation.|Geld verlangen|돈을 요구하다|to ask for money
+versprechen|Ich verspreche dir, pünktlich zu sein.|시간 맞춰 올게, 약속해.|I promise you I'll be on time.|ein Versprechen halten|약속을 지키다|to keep a promise
+erreichen|Ich kann ihn nicht erreichen.|그와 연락이 안 돼요.|I can't get hold of him.|den Zug erreichen|기차를 잡다|to catch the train
+verpassen|Wir haben den Bus verpasst.|버스를 놓쳤어요.|We missed the bus.|eine Chance verpassen|기회를 놓치다|to miss a chance
+gewinnen|Wer hat gewonnen?|누가 이겼어?|Who won?|einen Preis gewinnen|상을 타다|to win a prize
+verlieren|Ich habe mein Handy verloren.|휴대폰을 잃어버렸어요.|I've lost my phone.|die Geduld verlieren|인내심을 잃다|to lose patience
+schützen|Die Creme schützt vor der Sonne.|크림은 햇볕을 막아 줘요.|The cream protects against the sun.|sich vor Kälte schützen|추위를 막다|to protect oneself from cold
+spenden|Viele Menschen spenden für Kinder.|많은 사람이 아이들을 위해 기부해요.|Many people donate for children.|Blut spenden|헌혈하다|to give blood
+unterstützen|Meine Familie unterstützt mich.|가족이 저를 응원해요.|My family supports me.|ein Projekt unterstützen|프로젝트를 지원하다|to support a project
+teilnehmen|Ich nehme an dem Kurs teil.|그 강좌에 참가해요.|I'm taking part in the course.|an einem Wettbewerb teilnehmen|대회에 참가하다|to enter a competition
+erledigen|Ich muss noch viel erledigen.|처리할 일이 아직 많아요.|I still have a lot to get done.|Einkäufe erledigen|장보기를 마치다|to do errands
+beantragen|Ich beantrage einen neuen Pass.|새 여권을 신청해요.|I'm applying for a new passport.|Urlaub beantragen|휴가를 신청하다|to request leave
+überweisen|Ich überweise die Miete am Ersten.|1일에 집세를 이체해요.|I transfer the rent on the first.|Geld überweisen|돈을 이체하다|to transfer money
+verlängern|Ich möchte das Visum verlängern.|비자를 연장하고 싶어요.|I want to extend my visa.|den Vertrag verlängern|계약을 연장하다|to extend the contract
+zuverlässig|Er ist sehr zuverlässig.|그는 아주 믿음직해요.|He is very reliable.|ein zuverlässiger Partner|믿을 만한 파트너|a reliable partner
+selbstständig|Seit Mai ist er selbstständig.|그는 5월부터 자영업이에요.|He has been self-employed since May.|sich selbstständig machen|자영업을 시작하다|to set up on one's own
+arbeitslos|Er war ein Jahr arbeitslos.|그는 1년 동안 실직 상태였어요.|He was unemployed for a year.|arbeitslos werden|실직하다|to become unemployed
+berufstätig|Beide Eltern sind berufstätig.|부모 둘 다 일을 해요.|Both parents work.|berufstätige Mütter|일하는 어머니들|working mothers
+verantwortlich|Wer ist dafür verantwortlich?|이건 누구 책임이에요?|Who is responsible for this?|verantwortlich für|~을 책임지는|responsible for
+zufrieden|Ich bin mit dem Ergebnis zufrieden.|결과에 만족해요.|I am satisfied with the result.|zufrieden mit|~에 만족하는|satisfied with
+stolz|Die Eltern sind stolz auf ihn.|부모님은 그를 자랑스러워해요.|His parents are proud of him.|stolz auf|~을 자랑스러워하는|proud of
+neugierig|Die Katze ist sehr neugierig.|고양이는 호기심이 많아요.|The cat is very curious.|neugierig auf|~이 궁금한|curious about
+geduldig|Die Lehrerin ist sehr geduldig.|선생님은 아주 참을성이 있어요.|The teacher is very patient.|geduldig warten|참을성 있게 기다리다|to wait patiently
+möglich|Ist das heute noch möglich?|오늘 안에 가능해요?|Is that still possible today?|so bald wie möglich|가능한 한 빨리|as soon as possible
+nötig|Das ist nicht nötig.|그럴 필요 없어요.|That isn't necessary.|falls nötig|필요하면|if necessary
+üblich|In Deutschland ist das üblich.|독일에서는 그게 보통이에요.|That is usual in Germany.|wie üblich|평소처럼|as usual
+dringend|Ich muss dringend mit dir reden.|너랑 급히 얘기해야 해.|I urgently need to talk to you.|ein dringender Fall|급한 건|an urgent case
+erlaubt|Parken ist hier nicht erlaubt.|여기는 주차가 안 돼요.|Parking isn't allowed here.|nicht erlaubt|허용되지 않는|not allowed
+kostenlos|Der Eintritt ist kostenlos.|입장은 무료예요.|Admission is free.|kostenloses WLAN|무료 와이파이|free Wi-Fi
+öffentlich|Die Bibliothek ist öffentlich.|그 도서관은 공공 도서관이에요.|The library is public.|öffentliche Verkehrsmittel|대중교통수단|public transport
+Nebenkosten|Die Nebenkosten sind nicht inklusive.|관리비는 별도예요.|The service charges aren't included.|Miete plus Nebenkosten|월세와 관리비|rent plus charges
+Haushalt|Er hilft im Haushalt.|그는 집안일을 도와요.|He helps with the housework.|den Haushalt führen|살림을 하다|to run the household
+Möbel|Die neuen Möbel kommen am Montag.|새 가구는 월요일에 와요.|The new furniture arrives on Monday.|Möbel aufbauen|가구를 조립하다|to assemble furniture
+Nachbarschaft|In der Nachbarschaft gibt es viele Familien.|동네에 가족들이 많이 살아요.|There are many families in the neighbourhood.|gute Nachbarschaft|좋은 이웃 관계|good neighbourliness
+Verantwortung|Er trägt die Verantwortung für das Team.|그는 팀을 책임져요.|He is responsible for the team.|Verantwortung übernehmen|책임을 지다|to take responsibility
+Kultur|Ich interessiere mich für die koreanische Kultur.|저는 한국 문화에 관심이 있어요.|I'm interested in Korean culture.|die deutsche Kultur|독일 문화|German culture
+Fortschritt|Du machst große Fortschritte.|실력이 많이 늘었어.|You're making great progress.|Fortschritte machen|발전하다|to make progress
+Mehrheit|Die Mehrheit ist dafür.|다수가 찬성해요.|The majority is in favour.|die Mehrheit der Menschen|대부분의 사람들|the majority of people
+Bevölkerung|Die Bevölkerung wird älter.|인구가 고령화되고 있어요.|The population is ageing.|die Bevölkerung der Stadt|도시 주민|the population of the city
+Ausland|Sie hat im Ausland studiert.|그녀는 외국에서 공부했어요.|She studied abroad.|ins Ausland gehen|외국에 가다|to go abroad
+Wirtschaft|Die Wirtschaft wächst langsam.|경제가 천천히 성장해요.|The economy is growing slowly.|die Wirtschaft stärken|경제를 살리다|to strengthen the economy
+Unternehmen|Das Unternehmen sucht Mitarbeiter.|그 기업은 직원을 구해요.|The company is looking for staff.|ein großes Unternehmen|대기업|a large company
+Mitarbeiter|Unsere Mitarbeiter sprechen Englisch.|우리 직원들은 영어를 해요.|Our staff speak English.|neue Mitarbeiter einstellen|새 직원을 뽑다|to hire new staff
+Gehaltserhöhung|Er bittet um eine Gehaltserhöhung.|그는 급여 인상을 요청해요.|He is asking for a pay rise.|um eine Gehaltserhöhung bitten|급여 인상을 요청하다|to ask for a raise
+Teilzeit|Sie arbeitet in Teilzeit.|그녀는 시간제로 일해요.|She works part-time.|in Teilzeit arbeiten|시간제로 일하다|to work part-time
+Herausforderung|Die neue Stelle ist eine echte Herausforderung.|새 자리는 진짜 도전이에요.|The new job is a real challenge.|eine Herausforderung annehmen|도전을 받아들이다|to accept a challenge
+Voraussetzung|Deutschkenntnisse sind Voraussetzung.|독일어 실력이 필수예요.|German skills are a prerequisite.|unter der Voraussetzung|~라는 전제하에|on the assumption that
+Anforderung|Die Anforderungen sind sehr hoch.|요구 수준이 아주 높아요.|The requirements are very high.|den Anforderungen entsprechen|요건을 충족하다|to meet the requirements
+Zusammenhang|In diesem Zusammenhang gibt es eine Frage.|이와 관련해 질문이 있어요.|There is a question in this connection.|in diesem Zusammenhang|이와 관련하여|in this context
+Auswirkung|Die Auswirkungen sind noch unklar.|영향은 아직 불분명해요.|The effects are still unclear.|negative Auswirkungen|부정적 영향|negative effects
+Einfluss|Er hat großen Einfluss auf mich.|그는 저에게 큰 영향을 줘요.|He has a great influence on me.|Einfluss nehmen auf|~에 영향을 미치다|to exert influence on
+Maßnahme|Die Regierung plant neue Maßnahmen.|정부는 새 조치를 준비해요.|The government is planning new measures.|Maßnahmen ergreifen|조치를 취하다|to take measures
+Verfahren|Das Verfahren dauert mehrere Monate.|그 절차는 몇 달 걸려요.|The procedure takes several months.|ein neues Verfahren|새 방식|a new method
+Vorschrift|Das ist gegen die Vorschriften.|그건 규정 위반이에요.|That is against the regulations.|sich an die Vorschriften halten|규정을 지키다|to follow the rules
+Verbot|Ein Verbot wäre sinnvoll.|금지하는 게 타당해요.|A ban would make sense.|ein Verbot aufheben|금지를 풀다|to lift a ban
+Zustimmung|Dafür brauche ich deine Zustimmung.|그러려면 네 동의가 필요해.|I need your consent for that.|mit Zustimmung|동의를 얻어|with consent
+Widerspruch|Das ist ein Widerspruch.|그건 모순이에요.|That is a contradiction.|Widerspruch einlegen|이의를 제기하다|to lodge an objection
+Kritik|Die Kritik war berechtigt.|그 비판은 타당했어요.|The criticism was justified.|Kritik üben|비판하다|to criticise
+Argument|Das ist ein gutes Argument.|좋은 논거예요.|That is a good argument.|ein Argument widerlegen|논거를 반박하다|to refute an argument
+Debatte|Die Debatte war sehr lebhaft.|토론이 아주 활발했어요.|The debate was very lively.|eine Debatte führen|토론하다|to hold a debate
+Standpunkt|Ich verstehe deinen Standpunkt.|네 입장은 이해해.|I understand your point of view.|auf dem Standpunkt stehen|~라는 입장이다|to take the view
+Ansicht|Nach meiner Ansicht ist das falsch.|제 견해로는 그건 틀렸어요.|In my view that is wrong.|meiner Ansicht nach|내 생각에는|in my view
+Behauptung|Diese Behauptung ist nicht bewiesen.|이 주장은 입증되지 않았어요.|This claim has not been proven.|eine Behauptung aufstellen|주장을 내세우다|to make a claim
+Beweis|Dafür gibt es keinen Beweis.|그것에 대한 증거는 없어요.|There is no proof of that.|als Beweis|증거로|as proof
+Tatsache|Das ist eine Tatsache.|그건 사실이에요.|That is a fact.|die Tatsache, dass|~라는 사실|the fact that
+Verdacht|Ich habe einen Verdacht.|짚이는 데가 있어요.|I have a suspicion.|unter Verdacht stehen|의심을 받다|to be under suspicion
+Vermutung|Das ist nur eine Vermutung.|그건 추측일 뿐이에요.|That is only a guess.|eine Vermutung äußern|추측을 말하다|to voice a guess
+Erwartung|Der Film hat meine Erwartungen übertroffen.|영화는 기대 이상이었어요.|The film exceeded my expectations.|die Erwartungen erfüllen|기대에 부응하다|to meet expectations
+Befürchtung|Meine Befürchtungen waren unbegründet.|제 우려는 기우였어요.|My fears were unfounded.|Befürchtungen haben|우려하다|to have concerns
+Zweifel|Ich habe große Zweifel.|저는 크게 의심스러워요.|I have serious doubts.|ohne Zweifel|의심할 여지 없이|without doubt
+Risiko|Das Risiko ist überschaubar.|위험은 감당할 만해요.|The risk is manageable.|ein Risiko eingehen|위험을 감수하다|to take a risk
+Gefahr|Es besteht keine Gefahr.|위험은 없어요.|There is no danger.|außer Gefahr sein|위험에서 벗어나다|to be out of danger
+Krise|Das Land steckt in einer Krise.|그 나라는 위기에 빠져 있어요.|The country is in a crisis.|in der Krise stecken|위기에 처하다|to be in crisis
+Konflikt|Der Konflikt dauert an.|갈등이 계속되고 있어요.|The conflict continues.|einen Konflikt lösen|갈등을 해결하다|to resolve a conflict
+Kompromiss|Wir haben einen Kompromiss gefunden.|타협점을 찾았어요.|We have found a compromise.|einen Kompromiss eingehen|타협하다|to make a compromise
+Verhandlung|Die Verhandlungen laufen noch.|협상이 아직 진행 중이에요.|Negotiations are still under way.|in Verhandlungen treten|협상에 들어가다|to enter negotiations
+Abkommen|Das Abkommen wurde unterzeichnet.|협정이 체결됐어요.|The agreement has been signed.|ein Abkommen schließen|협정을 맺다|to conclude an agreement
+Bündnis|Sie haben ein Bündnis gebildet.|그들은 동맹을 맺었어요.|They formed an alliance.|ein Bündnis schließen|동맹을 맺다|to form an alliance
+Verfassung|Die Verfassung schützt die Grundrechte.|헌법은 기본권을 보호해요.|The constitution protects basic rights.|in guter Verfassung|컨디션이 좋은|in good shape
+Parlament|Das Parlament hat das Gesetz beschlossen.|의회가 그 법을 의결했어요.|Parliament has passed the law.|im Parlament|의회에서|in parliament
+Abgeordnete|Ein Abgeordneter hat Kritik geäußert.|한 의원이 비판을 했어요.|A member of parliament voiced criticism.|die Abgeordneten wählen|의원을 뽑다|to elect MPs
+Partei|Welche Partei hat gewonnen?|어느 당이 이겼어요?|Which party won?|einer Partei beitreten|정당에 가입하다|to join a party
+Wähler|Viele Wähler sind unentschlossen.|많은 유권자가 마음을 못 정했어요.|Many voters are undecided.|die Wähler überzeugen|유권자를 설득하다|to win over voters
+Minderheit|Die Rechte der Minderheiten sind wichtig.|소수자의 권리는 중요해요.|Minority rights are important.|eine nationale Minderheit|소수 민족|a national minority
+Gleichberechtigung|Sie kämpft für die Gleichberechtigung.|그녀는 평등권을 위해 싸워요.|She campaigns for equal rights.|für Gleichberechtigung eintreten|평등을 지지하다|to stand up for equality
+Gerechtigkeit|Gerechtigkeit ist ein großes Wort.|정의는 무거운 말이에요.|Justice is a big word.|soziale Gerechtigkeit|사회 정의|social justice
+Armut|Viele Kinder leben in Armut.|많은 아이가 빈곤 속에 살아요.|Many children live in poverty.|Armut bekämpfen|빈곤과 싸우다|to fight poverty
+Wohlstand|Wohlstand ist nicht selbstverständlich.|풍요는 당연한 게 아니에요.|Prosperity can't be taken for granted.|in Wohlstand leben|풍요롭게 살다|to live in prosperity
+Wachstum|Das Wachstum hat sich verlangsamt.|성장이 둔화됐어요.|Growth has slowed.|wirtschaftliches Wachstum|경제 성장|economic growth
+Inflation|Die Inflation ist hoch.|물가가 많이 올랐어요.|Inflation is high.|die Inflation bremsen|물가를 잡다|to curb inflation
+Arbeitslosigkeit|Die Arbeitslosigkeit sinkt.|실업률이 내려가요.|Unemployment is falling.|hohe Arbeitslosigkeit|높은 실업률|high unemployment
+Nachfrage|Die Nachfrage ist gestiegen.|수요가 늘었어요.|Demand has risen.|Angebot und Nachfrage|수요와 공급|supply and demand
+Konkurrenz|Die Konkurrenz ist groß.|경쟁이 치열해요.|The competition is fierce.|Konkurrenz machen|경쟁 상대가 되다|to compete with
+Wettbewerb|Der Wettbewerb wird härter.|경쟁이 더 치열해져요.|Competition is getting tougher.|im Wettbewerb stehen|경쟁하다|to be in competition
+Umsatz|Der Umsatz ist um zehn Prozent gestiegen.|매출이 10% 늘었어요.|Turnover has risen by ten percent.|den Umsatz steigern|매출을 올리다|to increase sales
+Gewinn|Die Firma macht Gewinn.|회사는 이익을 내요.|The company is making a profit.|Gewinn machen|이익을 내다|to make a profit
+Verlust|Der Verlust war enorm.|손실이 엄청났어요.|The loss was enormous.|Verluste erleiden|손실을 입다|to suffer losses
+Investition|Bildung ist eine gute Investition.|교육은 좋은 투자예요.|Education is a good investment.|eine Investition tätigen|투자하다|to make an investment
+Vertrieb|Sie arbeitet im Vertrieb.|그녀는 영업 부서에서 일해요.|She works in sales.|im Vertrieb|영업 부서에서|in sales
+Abteilung|Er leitet die Abteilung.|그는 부서를 이끌어요.|He heads the department.|in der Abteilung|부서에서|in the department
+Vorgesetzte|Sprich zuerst mit deinem Vorgesetzten.|먼저 상사와 이야기해.|Talk to your superior first.|mein Vorgesetzter|내 상사|my superior
+Zusammenarbeit|Vielen Dank für die Zusammenarbeit.|협력해 주셔서 감사합니다.|Thank you for your cooperation.|in enger Zusammenarbeit|긴밀히 협력하여|in close cooperation
+Zuständigkeit|Das liegt nicht in meiner Zuständigkeit.|그건 제 담당이 아니에요.|That is not my responsibility.|in die Zuständigkeit fallen|담당에 속하다|to fall within the remit
+Arbeitsbedingung|Die Arbeitsbedingungen sind gut.|근로 조건이 좋아요.|Working conditions are good.|bessere Arbeitsbedingungen|더 나은 근로 조건|better working conditions
+Fachkraft|Fachkräfte werden dringend gesucht.|전문 인력이 급히 필요해요.|Skilled workers are urgently needed.|der Fachkräftemangel|전문 인력 부족|skills shortage
+Fortbildung|Ich mache eine Fortbildung.|직무 교육을 받아요.|I'm doing further training.|an einer Fortbildung teilnehmen|교육에 참가하다|to attend a training course
+Studium|Das Studium dauert fünf Jahre.|학업 기간은 5년이에요.|The degree takes five years.|das Studium abschließen|학업을 마치다|to finish one's studies
+Hausarbeit|Ich schreibe eine Hausarbeit.|리포트를 쓰고 있어요.|I'm writing a term paper.|eine Hausarbeit abgeben|리포트를 내다|to hand in a paper
+Vorlesung|Die Vorlesung fällt heute aus.|오늘 강의는 휴강이에요.|The lecture is cancelled today.|eine Vorlesung besuchen|강의를 듣다|to attend a lecture
+Stipendium|Sie hat ein Stipendium bekommen.|그녀는 장학금을 받았어요.|She got a scholarship.|sich um ein Stipendium bewerben|장학금에 지원하다|to apply for a scholarship
+Gegenstand|Das ist Gegenstand der Diskussion.|그건 논의 대상이에요.|That is the subject of the discussion.|wertvolle Gegenstände|귀중품|valuable objects
+Forscher|Forscher haben das untersucht.|연구자들이 그걸 조사했어요.|Researchers have investigated it.|ein führender Forscher|저명한 연구자|a leading researcher
+Studie|Eine Studie zeigt das Gegenteil.|한 연구는 반대를 보여 줘요.|A study shows the opposite.|laut einer Studie|한 연구에 따르면|according to a study
+Ergebnis|Die Ergebnisse liegen noch nicht vor.|결과는 아직 안 나왔어요.|The results are not available yet.|zu einem Ergebnis kommen|결론에 이르다|to reach a conclusion
+Umfrage|Laut Umfrage sind viele unzufrieden.|설문에 따르면 많은 이가 불만이에요.|According to a survey many are dissatisfied.|an einer Umfrage teilnehmen|설문에 참여하다|to take part in a survey
+Statistik|Die Statistik ist eindeutig.|통계는 분명해요.|The statistics are clear.|laut Statistik|통계에 따르면|according to statistics
+Anteil|Der Anteil der Frauen steigt.|여성 비율이 늘고 있어요.|The proportion of women is rising.|einen Anteil an etwas haben|~에 몫이 있다|to have a share in
+Zunahme|Die Zunahme des Verkehrs ist deutlich.|교통량 증가가 뚜렷해요.|The increase in traffic is clear.|eine starke Zunahme|급증|a sharp increase
+Rückgang|Es gibt einen Rückgang der Geburten.|출생이 줄고 있어요.|There is a decline in births.|ein leichter Rückgang|소폭 감소|a slight decline
+Entwicklung|Die Entwicklung ist positiv.|전개는 긍정적이에요.|The development is positive.|die weitere Entwicklung|향후 전개|further developments
+Zustand|Das Haus ist in schlechtem Zustand.|그 집은 상태가 나빠요.|The house is in bad condition.|in gutem Zustand|상태가 좋은|in good condition
+Eigenschaft|Geduld ist eine wichtige Eigenschaft.|인내는 중요한 특성이에요.|Patience is an important quality.|gute Eigenschaften|좋은 성품|good qualities
+Verhalten|Sein Verhalten war unmöglich.|그의 행동은 말도 안 됐어요.|His behaviour was impossible.|sein Verhalten ändern|행동을 바꾸다|to change one's behaviour
+Einstellung|Er hat eine positive Einstellung.|그는 태도가 긍정적이에요.|He has a positive attitude.|die Einstellungen ändern|설정을 바꾸다|to change the settings
+Haltung|Seine Haltung dazu ist klar.|이에 대한 그의 태도는 분명해요.|His stance on this is clear.|eine klare Haltung|분명한 태도|a clear stance
+Bewusstsein|Das Bewusstsein für die Umwelt wächst.|환경 의식이 커지고 있어요.|Environmental awareness is growing.|das Bewusstsein verlieren|의식을 잃다|to lose consciousness
+Gedächtnis|Er hat ein gutes Gedächtnis.|그는 기억력이 좋아요.|He has a good memory.|aus dem Gedächtnis|기억을 더듬어|from memory
+Verstand|Benutz deinen Verstand!|머리를 써!|Use your head!|den Verstand verlieren|정신이 나가다|to lose one's mind
+Vernunft|Die Vernunft hat gesiegt.|이성이 이겼어요.|Reason has won.|zur Vernunft kommen|정신을 차리다|to come to one's senses
+Überzeugung|Das ist meine feste Überzeugung.|그건 제 확고한 신념이에요.|That is my firm conviction.|aus Überzeugung|신념에서|out of conviction
+Begeisterung|Er spricht mit Begeisterung davon.|그는 열정적으로 이야기해요.|He talks about it with enthusiasm.|mit Begeisterung|열정적으로|enthusiastically
+Enttäuschung|Das Ergebnis war eine Enttäuschung.|결과는 실망스러웠어요.|The result was a disappointment.|eine große Enttäuschung|큰 실망|a great disappointment
+Erleichterung|Zu meiner Erleichterung ging alles gut.|다행히 다 잘됐어요.|To my relief everything went well.|zu meiner Erleichterung|다행히도|to my relief
+Sehnsucht|Ich habe Sehnsucht nach Korea.|한국이 그리워요.|I'm longing for Korea.|Sehnsucht haben nach|~을 그리워하다|to long for
+Neid|Er wurde vor Neid ganz blass.|그는 부러워서 얼굴이 하얘졌어요.|He turned pale with envy.|aus Neid|질투심에서|out of envy
+Eifersucht|Eifersucht kann alles zerstören.|질투는 모든 걸 망칠 수 있어요.|Jealousy can destroy everything.|aus Eifersucht|질투 때문에|out of jealousy
+Gewissen|Ich habe ein schlechtes Gewissen.|양심에 찔려요.|I have a guilty conscience.|ein schlechtes Gewissen|양심의 가책|a guilty conscience
+Schuld|Das ist nicht deine Schuld.|그건 네 잘못이 아니야.|It isn't your fault.|schuld sein an|~의 탓이다|to be to blame for
+Verzeihung|Ich bitte um Verzeihung.|용서를 구합니다.|I beg your pardon.|um Verzeihung bitten|용서를 구하다|to ask forgiveness
+Rücksicht|Nimm bitte Rücksicht auf die Nachbarn.|이웃을 배려해 줘.|Please be considerate to the neighbours.|Rücksicht nehmen auf|~을 배려하다|to show consideration for
+Vertrautheit|Es gibt eine große Vertrautheit zwischen ihnen.|둘 사이는 아주 친숙해요.|There is great familiarity between them.|eine gewisse Vertrautheit|어느 정도의 친숙함|a certain familiarity
+Gegensatz|Im Gegensatz zu dir bin ich ruhig.|너와 달리 나는 차분해.|Unlike you I am calm.|im Gegensatz zu|~와 달리|in contrast to
+Vergleich|Im Vergleich zu früher ist es besser.|전에 비하면 나아졌어요.|Compared with before it's better.|im Vergleich zu|~에 비해|compared with
+Ausnahme|Keine Regel ohne Ausnahme.|예외 없는 규칙은 없어요.|There is no rule without exception.|mit Ausnahme von|~을 제외하고|with the exception of
+Regel|In der Regel komme ich um neun.|보통은 9시에 와요.|As a rule I come at nine.|in der Regel|보통|as a rule
+Zweck|Zu welchem Zweck brauchst du das?|무슨 목적으로 그게 필요해?|For what purpose do you need it?|zu diesem Zweck|이 목적으로|for this purpose
+Mittel|Er nutzt jedes Mittel.|그는 모든 수단을 써요.|He uses every means.|mit allen Mitteln|온갖 수단으로|by all means
+Aufwand|Der Aufwand lohnt sich.|수고할 만해요.|The effort is worth it.|mit großem Aufwand|큰 공을 들여|at great effort
+Nutzen|Der Nutzen ist größer als der Aufwand.|이득이 수고보다 커요.|The benefit outweighs the effort.|von Nutzen sein|도움이 되다|to be of use
+Zugang|Alle sollten Zugang zu Bildung haben.|모두가 교육에 접근할 수 있어야 해요.|Everyone should have access to education.|Zugang haben zu|~에 접근할 수 있다|to have access to
+Verfügung|Das Auto steht mir zur Verfügung.|그 차를 제가 쓸 수 있어요.|The car is at my disposal.|zur Verfügung stehen|이용할 수 있다|to be available
+Bereich|In diesem Bereich bin ich neu.|이 분야는 처음이에요.|I'm new in this field.|im Bereich|~분야에서|in the field of
+Gebiet|Das Gebiet ist dünn besiedelt.|그 지역은 인구가 적어요.|The area is sparsely populated.|auf diesem Gebiet|이 분야에서|in this field
+Umgebung|Die Umgebung ist sehr schön.|주변이 아주 아름다워요.|The surroundings are very beautiful.|in der Umgebung|근처에서|in the area
+Landschaft|Die Landschaft ist herrlich.|풍경이 멋져요.|The landscape is magnificent.|eine hügelige Landschaft|구릉 지대|a hilly landscape
+Lebensraum|Viele Tiere verlieren ihren Lebensraum.|많은 동물이 서식지를 잃어요.|Many animals are losing their habitat.|den Lebensraum schützen|서식지를 보호하다|to protect the habitat
+Artenvielfalt|Die Artenvielfalt nimmt ab.|생물 다양성이 줄고 있어요.|Biodiversity is declining.|die Artenvielfalt erhalten|다양성을 지키다|to preserve biodiversity
+Treibhausgas|Treibhausgase erwärmen die Erde.|온실가스가 지구를 데워요.|Greenhouse gases warm the earth.|Treibhausgase reduzieren|온실가스를 줄이다|to cut greenhouse gases
+Klimawandel|Der Klimawandel betrifft alle.|기후 변화는 모두에게 영향을 줘요.|Climate change affects everyone.|den Klimawandel bekämpfen|기후 변화에 맞서다|to fight climate change
+Rohstoff|Rohstoffe werden knapp.|원자재가 부족해지고 있어요.|Raw materials are becoming scarce.|knappe Rohstoffe|희소 원자재|scarce raw materials
+Nachhaltigkeit|Nachhaltigkeit ist kein Modewort.|지속 가능성은 유행어가 아니에요.|Sustainability is not a buzzword.|auf Nachhaltigkeit achten|지속 가능성에 신경 쓰다|to pay attention to sustainability
+Fahrzeug|Das Fahrzeug wurde abgeschleppt.|차가 견인됐어요.|The vehicle was towed away.|ein elektrisches Fahrzeug|전기차|an electric vehicle
+Strecke|Die Strecke ist gesperrt.|그 구간은 통제됐어요.|The route is closed.|auf der Strecke|구간에서|on the route
+Umleitung|Wegen der Baustelle gibt es eine Umleitung.|공사 때문에 우회해야 해요.|There is a diversion because of the roadworks.|eine Umleitung fahren|우회하다|to take a detour
+Baustelle|Die Baustelle macht viel Lärm.|공사장이 시끄러워요.|The building site is very noisy.|auf der Baustelle|공사 현장에서|on the building site
+Lärm|Der Lärm ist unerträglich.|소음을 못 견디겠어요.|The noise is unbearable.|Lärm machen|시끄럽게 하다|to make noise
+Mieter|Die Mieter wehren sich.|세입자들이 반발해요.|The tenants are fighting back.|neue Mieter|새 세입자|new tenants
+Eigentum|Das ist fremdes Eigentum.|그건 남의 재산이에요.|That is someone else's property.|das Eigentum an|~의 소유권|ownership of
+Grundstück|Sie haben ein Grundstück gekauft.|그들은 땅을 샀어요.|They bought a plot of land.|auf dem Grundstück|부지 위에|on the plot
+Anwalt|Sprich mit einem Anwalt.|변호사와 상담해.|Talk to a lawyer.|einen Anwalt einschalten|변호사를 선임하다|to engage a lawyer
+Gericht|Der Fall geht vor Gericht.|그 사건은 법정으로 가요.|The case is going to court.|vor Gericht|법정에서|in court
+Urteil|Das Urteil ist rechtskräftig.|판결이 확정됐어요.|The verdict is final.|ein Urteil fällen|판결을 내리다|to pass judgement
+Strafe|Er muss eine Strafe zahlen.|그는 벌금을 내야 해요.|He has to pay a fine.|zur Strafe|벌로|as punishment
+Zeuge|Der Zeuge hat alles gesehen.|목격자가 다 봤어요.|The witness saw everything.|als Zeuge aussagen|증인으로 진술하다|to testify as a witness
+Täter|Der Täter ist geflohen.|범인이 달아났어요.|The perpetrator fled.|den Täter fassen|범인을 잡다|to catch the offender
+Opfer|Die Opfer bekommen Hilfe.|피해자들은 도움을 받아요.|The victims are getting help.|zum Opfer fallen|희생되다|to fall victim to
+Einbruch|Bei uns gab es einen Einbruch.|우리 집에 도둑이 들었어요.|We had a burglary.|ein Einbruch in die Wohnung|주거 침입|a break-in
+Betrug|Das ist eindeutig Betrug.|그건 명백한 사기예요.|That is clearly fraud.|wegen Betrugs|사기 혐의로|for fraud
+Haftung|Die Haftung ist ausgeschlossen.|책임은 지지 않아요.|Liability is excluded.|die Haftung übernehmen|책임을 지다|to accept liability
+Datenschutz|Der Datenschutz ist in Europa streng.|유럽은 개인정보 보호가 엄격해요.|Data protection is strict in Europe.|aus Datenschutzgründen|개인정보 보호를 위해|for data protection reasons
+Einwilligung|Ohne Ihre Einwilligung geht das nicht.|동의 없이는 안 돼요.|That is not possible without your consent.|die Einwilligung widerrufen|동의를 철회하다|to withdraw consent
+Zugriff|Ich habe keinen Zugriff auf die Datei.|파일에 접근할 수 없어요.|I have no access to the file.|Zugriff haben auf|~에 접근하다|to have access to
+Medien|Die Medien berichten darüber.|언론이 보도해요.|The media are reporting it.|in den Medien|언론에서|in the media
+Bericht|Er schreibt einen Bericht.|그는 보고서를 써요.|He is writing a report.|Bericht erstatten|보고하다|to report
+Berichterstattung|Die Berichterstattung war einseitig.|보도가 편파적이었어요.|The coverage was one-sided.|die Berichterstattung über|~에 대한 보도|coverage of
+Schlagzeile|Das steht in allen Schlagzeilen.|그건 모든 머리기사에 났어요.|It's in all the headlines.|Schlagzeilen machen|화제가 되다|to make headlines
+Öffentlichkeit|Die Öffentlichkeit erfuhr es erst später.|대중은 나중에야 알았어요.|The public only learned of it later.|in der Öffentlichkeit|공공장소에서|in public
+Publikum|Das Publikum war begeistert.|관객은 열광했어요.|The audience was thrilled.|vor Publikum|관객 앞에서|in front of an audience
+Aufführung|Die Aufführung beginnt um acht.|공연은 8시에 시작해요.|The performance starts at eight.|eine Aufführung besuchen|공연을 보다|to see a performance
+Gemälde|Das Gemälde ist unbezahlbar.|그 그림은 값을 매길 수 없어요.|The painting is priceless.|ein berühmtes Gemälde|유명한 그림|a famous painting
+Roman|Der Roman ist spannend geschrieben.|그 소설은 흥미진진해요.|The novel is grippingly written.|einen Roman lesen|소설을 읽다|to read a novel
+Verlag|Der Verlag hat das Buch veröffentlicht.|출판사가 그 책을 냈어요.|The publisher brought out the book.|bei einem Verlag|출판사에서|at a publisher
+Auflage|Das Buch erscheint in zweiter Auflage.|그 책은 2판이 나와요.|The book is appearing in its second edition.|in hoher Auflage|많은 부수로|in large numbers
+beeinflussen|Die Werbung beeinflusst uns.|광고는 우리에게 영향을 줘요.|Advertising influences us.|die Entscheidung beeinflussen|결정에 영향을 주다|to influence the decision
+berücksichtigen|Wir berücksichtigen Ihre Wünsche.|원하시는 바를 고려할게요.|We will take your wishes into account.|alle Faktoren berücksichtigen|모든 요인을 고려하다|to consider all factors
+behaupten|Er behauptet, nicht da gewesen zu sein.|그는 거기 없었다고 주장해요.|He claims he wasn't there.|das Gegenteil behaupten|반대를 주장하다|to claim the opposite
+begründen|Bitte begründen Sie Ihre Meinung.|의견의 근거를 말해 주세요.|Please give reasons for your opinion.|die Entscheidung begründen|결정의 이유를 대다|to justify the decision
+widersprechen|Ich muss dir widersprechen.|네 말에 반대해야겠어.|I must contradict you.|der Regel widersprechen|규칙에 어긋나다|to conflict with the rule
+überlegen|Ich muss mir das noch überlegen.|좀 더 생각해 봐야겠어.|I need to think it over.|es sich anders überlegen|마음을 바꾸다|to change one's mind
+betrachten|Ich betrachte das als Fehler.|저는 그걸 실수로 봐요.|I regard that as a mistake.|genau betrachten|자세히 살피다|to look closely
+bewerten|Die Jury bewertet die Arbeiten.|심사위원이 작품을 평가해요.|The jury assesses the work.|positiv bewerten|긍정적으로 평가하다|to rate positively
+beurteilen|Das kann ich nicht beurteilen.|그건 제가 판단할 수 없어요.|I can't judge that.|die Lage beurteilen|상황을 판단하다|to assess the situation
+feststellen|Ich habe festgestellt, dass etwas fehlt.|뭔가 빠진 걸 알아챘어요.|I noticed that something is missing.|einen Fehler feststellen|오류를 확인하다|to detect an error
+untersuchen|Die Polizei untersucht den Fall.|경찰이 사건을 조사해요.|The police are investigating the case.|den Patienten untersuchen|환자를 진찰하다|to examine the patient
+nachweisen|Man konnte ihm nichts nachweisen.|그에게서 아무것도 입증하지 못했어요.|Nothing could be proven against him.|eine Wirkung nachweisen|효과를 입증하다|to prove an effect
+bezweifeln|Ich bezweifle, dass das stimmt.|그게 맞는지 의심스러워요.|I doubt that is true.|den Nutzen bezweifeln|효용을 의심하다|to question the benefit
+befürworten|Viele befürworten die Reform.|많은 이가 그 개혁을 지지해요.|Many support the reform.|eine Maßnahme befürworten|조치를 지지하다|to favour a measure
+fordern|Die Gewerkschaft fordert höhere Löhne.|노조는 임금 인상을 요구해요.|The union is demanding higher wages.|Rechte fordern|권리를 요구하다|to demand rights
+fördern|Die Stadt fördert junge Künstler.|시는 젊은 예술가를 지원해요.|The city supports young artists.|die Kreativität fördern|창의력을 키우다|to foster creativity
+verhindern|Wir müssen das verhindern.|우리는 그걸 막아야 해요.|We have to prevent that.|einen Unfall verhindern|사고를 막다|to prevent an accident
+bewirken|Die Kampagne hat viel bewirkt.|캠페인은 많은 걸 이뤄 냈어요.|The campaign achieved a lot.|eine Änderung bewirken|변화를 이끌다|to bring about a change
+führen|Stress führt oft zu Krankheiten.|스트레스는 흔히 병으로 이어져요.|Stress often leads to illness.|zu Problemen führen|문제로 이어지다|to lead to problems
+beitragen|Jeder kann zum Erfolg beitragen.|누구나 성공에 기여할 수 있어요.|Everyone can contribute to success.|zum Frieden beitragen|평화에 기여하다|to contribute to peace
+beruhen|Das beruht auf einem Missverständnis.|그건 오해에서 비롯됐어요.|That is based on a misunderstanding.|auf Tatsachen beruhen|사실에 근거하다|to be based on facts
+entstehen|Dabei entstehen hohe Kosten.|그 과정에서 큰 비용이 생겨요.|This gives rise to high costs.|neu entstehen|새로 생기다|to newly arise
+bestehen|Das Team besteht aus fünf Personen.|팀은 다섯 명이에요.|The team consists of five people.|bestehen aus|~로 이루어지다|to consist of
+gelten|Die Regel gilt für alle.|그 규칙은 모두에게 적용돼요.|The rule applies to everyone.|als Experte gelten|전문가로 여겨지다|to be considered an expert
+betreffen|Das betrifft uns alle.|그건 우리 모두의 일이에요.|That concerns us all.|was mich betrifft|나로 말하자면|as far as I'm concerned
+verzichten|Ich verzichte auf Fleisch.|저는 고기를 끊었어요.|I'm giving up meat.|auf etwas verzichten|~을 포기하다|to forgo something
+sich eignen|Er eignet sich für diese Aufgabe.|그는 이 일에 적합해요.|He is suited to this task.|sich gut eignen|잘 맞다|to be well suited
+sich verlassen|Du kannst dich auf mich verlassen.|나를 믿어도 돼.|You can rely on me.|sich auf jemanden verlassen|누구를 믿다|to rely on someone
+sich beteiligen|Viele beteiligen sich an der Aktion.|많은 사람이 캠페인에 참여해요.|Many take part in the campaign.|sich an den Kosten beteiligen|비용을 분담하다|to share the costs
+sich bemühen|Sie bemüht sich um eine Lösung.|그녀는 해결책을 찾으려 애써요.|She is trying to find a solution.|sich um Arbeit bemühen|일자리를 구하려 애쓰다|to seek work
+sich auswirken|Das wirkt sich negativ aus.|그건 나쁜 영향을 줘요.|That has a negative effect.|sich positiv auswirken|긍정적 영향을 주다|to have a positive effect
+erheblich|Die Kosten sind erheblich gestiegen.|비용이 상당히 올랐어요.|Costs have risen considerably.|ein erheblicher Unterschied|상당한 차이|a considerable difference
+wesentlich|Das ist ein wesentlicher Punkt.|그건 핵심이에요.|That is an essential point.|im Wesentlichen|본질적으로|essentially
+bedeutend|Er ist ein bedeutender Forscher.|그는 저명한 연구자예요.|He is an important researcher.|ein bedeutender Schritt|중요한 진전|a significant step
+entscheidend|Das war der entscheidende Moment.|그게 결정적 순간이었어요.|That was the decisive moment.|von entscheidender Bedeutung|결정적으로 중요한|of vital importance
+angemessen|Die Strafe ist nicht angemessen.|그 벌은 적절하지 않아요.|The punishment isn't appropriate.|ein angemessener Preis|적정 가격|a fair price
+sinnvoll|Das wäre nicht sinnvoll.|그건 타당하지 않아요.|That wouldn't make sense.|eine sinnvolle Aufgabe|의미 있는 일|a meaningful task
+umstritten|Das Projekt ist sehr umstritten.|그 사업은 논란이 많아요.|The project is very controversial.|ein umstrittenes Thema|논쟁적 주제|a controversial topic
+offensichtlich|Das war offensichtlich ein Fehler.|그건 분명 실수였어요.|That was obviously a mistake.|ganz offensichtlich|아주 분명히|quite obviously
+ausführlich|Er hat alles ausführlich erklärt.|그는 모든 걸 자세히 설명했어요.|He explained everything in detail.|eine ausführliche Antwort|자세한 답변|a detailed answer
+vielfältig|Das Angebot ist vielfältig.|선택지가 다양해요.|The range is diverse.|vielfältige Möglichkeiten|다양한 가능성|many possibilities
+vorläufig|Das ist nur eine vorläufige Lösung.|그건 임시 해결책일 뿐이에요.|That is only a provisional solution.|bis auf Weiteres|당분간|until further notice
+Wohnungsmarkt|Der Wohnungsmarkt ist angespannt.|주택 시장이 빡빡해요.|The housing market is tight.|auf dem Wohnungsmarkt|주택 시장에서|on the housing market
+Kaution|Die Kaution beträgt drei Monatsmieten.|보증금은 석 달치 월세예요.|The deposit is three months' rent.|eine Kaution hinterlegen|보증금을 맡기다|to pay a deposit
+Mietvertrag|Ich habe den Mietvertrag unterschrieben.|임대 계약서에 서명했어요.|I've signed the tenancy agreement.|den Mietvertrag kündigen|임대 계약을 해지하다|to terminate the lease
+Heizung|Die Heizung funktioniert nicht.|난방이 안 돼요.|The heating isn't working.|die Heizung aufdrehen|난방을 올리다|to turn up the heating
+Strom|Der Strom ist teurer geworden.|전기가 비싸졌어요.|Electricity has become more expensive.|Strom sparen|전기를 아끼다|to save electricity
+Reparatur|Die Reparatur kostet viel.|수리비가 많이 들어요.|The repair costs a lot.|in Reparatur|수리 중|being repaired
+Handwerker|Der Handwerker kommt am Dienstag.|수리 기사는 화요일에 와요.|The tradesman is coming on Tuesday.|einen Handwerker bestellen|기사를 부르다|to call a tradesman
+Termindruck|Wir arbeiten unter Termindruck.|우리는 마감에 쫓기며 일해요.|We work under deadline pressure.|unter Termindruck|마감에 쫓겨|under deadline pressure
+Feierabend|Endlich Feierabend!|드디어 퇴근이다!|Finally, work is over!|nach Feierabend|퇴근 후에|after work
+Elternzeit|Er nimmt zwei Monate Elternzeit.|그는 육아 휴직 두 달을 써요.|He is taking two months' parental leave.|in Elternzeit sein|육아 휴직 중이다|to be on parental leave
+Probezeit|Die Probezeit dauert sechs Monate.|수습 기간은 6개월이에요.|The probation period lasts six months.|in der Probezeit|수습 중에|during probation
+Krankenkasse|Die Krankenkasse übernimmt die Kosten.|건강보험에서 비용을 내줘요.|The health insurer covers the cost.|bei der Krankenkasse|건강보험에서|with the health insurer
+Sprechstunde|Die Sprechstunde ist von neun bis zwölf.|진료 시간은 9시부터 12시예요.|Consultation hours are from nine to twelve.|in die Sprechstunde kommen|상담 시간에 오다|to come during office hours
+Nebenwirkung|Das Medikament hat wenige Nebenwirkungen.|이 약은 부작용이 적어요.|The medicine has few side effects.|ohne Nebenwirkungen|부작용 없이|without side effects
+Vorsorge|Vorsorge ist besser als Nachsorge.|예방이 치료보다 나아요.|Prevention is better than cure.|zur Vorsorge gehen|검진을 받으러 가다|to go for a check-up
+Überweisungsschein|Für den Facharzt brauche ich einen Überweisungsschein.|전문의에게 가려면 의뢰서가 필요해요.|I need a referral for the specialist.|ein Überweisungsschein vom Hausarzt|주치의의 의뢰서|a referral from the GP
+Facharzt|Der Facharzt hat keine Zeit vor Mai.|전문의는 5월 전엔 시간이 없어요.|The specialist has no time before May.|zum Facharzt gehen|전문의에게 가다|to see a specialist
+Geschwindigkeit|Er fährt mit hoher Geschwindigkeit.|그는 빠른 속도로 달려요.|He is driving at high speed.|mit voller Geschwindigkeit|전속력으로|at full speed
+Führerschein|Sie hat den Führerschein gemacht.|그녀는 운전면허를 땄어요.|She has got her driving licence.|den Führerschein machen|면허를 따다|to take driving lessons
+Parkplatz|Ich finde keinen Parkplatz.|주차 자리가 없어요.|I can't find a parking space.|auf dem Parkplatz|주차장에서|in the car park
+Anschluss|Ich habe den Anschluss verpasst.|환승편을 놓쳤어요.|I missed my connection.|den Anschluss erreichen|환승편을 타다|to make the connection
+Reiseziel|Unser Reiseziel ist Portugal.|우리 여행지는 포르투갈이에요.|Our destination is Portugal.|ein beliebtes Reiseziel|인기 여행지|a popular destination
+Unterkunft|Die Unterkunft war sauber.|숙소는 깨끗했어요.|The accommodation was clean.|eine Unterkunft suchen|숙소를 찾다|to look for accommodation
+Buchung|Die Buchung wurde bestätigt.|예약이 확인됐어요.|The booking has been confirmed.|eine Buchung stornieren|예약을 취소하다|to cancel a booking
+Rückerstattung|Ich beantrage eine Rückerstattung.|환불을 신청해요.|I'm applying for a refund.|Anspruch auf Rückerstattung|환불받을 권리|entitlement to a refund
+Anspruch|Sie haben Anspruch auf Urlaub.|휴가를 받을 권리가 있어요.|You are entitled to holiday.|Anspruch haben auf|~의 권리가 있다|to be entitled to
+Kenntnisnahme|Zur Kenntnisnahme.|참고 바랍니다.|For your information.|mit der Bitte um Kenntnisnahme|확인 부탁드립니다|please take note
+Anlage|Die Rechnung finden Sie in der Anlage.|청구서는 첨부에 있어요.|You will find the invoice attached.|in der Anlage|첨부에|attached
+Rückfrage|Bei Rückfragen melden Sie sich bitte.|문의 사항이 있으면 연락 주세요.|If you have any queries, please get in touch.|bei Rückfragen|문의 시|in case of queries
+Absender|Der Absender fehlt.|보낸 사람이 없어요.|The sender's name is missing.|an den Absender zurück|발신인에게 반송|return to sender
+Empfänger|Der Empfänger ist nicht zu Hause.|받는 사람이 집에 없어요.|The recipient is not at home.|der Empfänger der E-Mail|메일 수신자|the recipient of the email
+Verständnis|Vielen Dank für Ihr Verständnis.|양해해 주셔서 감사합니다.|Thank you for your understanding.|Verständnis haben für|~을 이해하다|to be understanding about
+Entschädigung|Wir verlangen eine Entschädigung.|우리는 보상을 요구해요.|We are demanding compensation.|als Entschädigung|보상으로|as compensation
+Vertragsbedingung|Lies die Vertragsbedingungen genau.|계약 조건을 꼼꼼히 읽어.|Read the terms carefully.|zu den Vertragsbedingungen|계약 조건에|on the terms
+Mahnung|Ich habe eine Mahnung bekommen.|독촉장을 받았어요.|I've received a reminder.|eine Mahnung schicken|독촉장을 보내다|to send a reminder
+Kontoauszug|Prüf deinen Kontoauszug.|계좌 명세서를 확인해.|Check your bank statement.|auf dem Kontoauszug|명세서에|on the statement
+Zinsen|Die Zinsen sind gestiegen.|이자가 올랐어요.|Interest rates have risen.|Zinsen zahlen|이자를 내다|to pay interest
+Spende|Jede Spende hilft.|기부 하나하나가 도움이 돼요.|Every donation helps.|um Spenden bitten|기부를 부탁하다|to ask for donations
+Freiwillige|Ein Freiwilliger hilft uns.|자원봉사자 한 명이 도와줘요.|A volunteer is helping us.|als Freiwilliger|자원봉사자로|as a volunteer
+Gemeinschaft|Sport fördert die Gemeinschaft.|스포츠는 공동체를 단단히 해요.|Sport builds community.|in der Gemeinschaft|공동체 안에서|in the community
+Integration|Sprache ist der Schlüssel zur Integration.|언어가 통합의 열쇠예요.|Language is the key to integration.|die Integration fördern|통합을 돕다|to promote integration
+Einwanderung|Die Einwanderung ist ein Thema.|이민은 화젯거리예요.|Immigration is a topic.|Einwanderung regeln|이민을 규제하다|to regulate immigration
+Heimat|Berlin ist jetzt meine Heimat.|이제 베를린이 내 고향이에요.|Berlin is my home now.|in der Heimat|고향에서|back home
+Herkunft|Herkunft spielt keine Rolle.|출신은 상관없어요.|Origin doesn't matter.|unbekannter Herkunft|출처 불명의|of unknown origin
+Rolle|Das spielt keine Rolle.|그건 상관없어요.|That doesn't matter.|eine Rolle spielen|역할을 하다|to play a role
+Alltag|Im Alltag spreche ich Deutsch.|일상에서는 독일어를 써요.|In everyday life I speak German.|im Alltag|일상에서|in everyday life
+Gewohnheitssache|Das ist nur Gewohnheitssache.|그건 익숙해지면 돼요.|It's just a matter of habit.|reine Gewohnheitssache|순전히 습관 문제|purely a matter of habit
+Selbstvertrauen|Übung stärkt das Selbstvertrauen.|연습하면 자신감이 커져요.|Practice builds self-confidence.|mehr Selbstvertrauen|더 큰 자신감|more self-confidence
+Aufmerksamkeit|Vielen Dank für Ihre Aufmerksamkeit.|경청해 주셔서 감사합니다.|Thank you for your attention.|Aufmerksamkeit erregen|관심을 끌다|to attract attention
+Konzentration|Lärm stört die Konzentration.|소음은 집중을 방해해요.|Noise disturbs concentration.|mit voller Konzentration|온전히 집중해|with full concentration
+Geduld|Hab noch etwas Geduld.|조금만 더 참아.|Have a bit more patience.|Geduld haben|참을성을 갖다|to be patient
+Vorwurf|Mach ihm keine Vorwürfe.|그를 탓하지 마.|Don't reproach him.|jemandem Vorwürfe machen|누구를 탓하다|to blame someone
+Ausrede|Das ist nur eine Ausrede.|그건 핑계일 뿐이야.|That is just an excuse.|eine Ausrede erfinden|핑계를 대다|to make up an excuse
+Gerücht|Das ist nur ein Gerücht.|그건 소문일 뿐이에요.|That is just a rumour.|ein Gerücht verbreiten|소문을 퍼뜨리다|to spread a rumour
+Geheimnis|Kannst du ein Geheimnis bewahren?|비밀 지킬 수 있어?|Can you keep a secret?|ein Geheimnis verraten|비밀을 누설하다|to give away a secret
+Missverständnis|Das war ein Missverständnis.|그건 오해였어요.|That was a misunderstanding.|ein Missverständnis aufklären|오해를 풀다|to clear up a misunderstanding
+Rückmeldung|Ich warte auf Ihre Rückmeldung.|회신을 기다릴게요.|I look forward to your reply.|eine Rückmeldung geben|피드백을 주다|to give feedback
+Anregung|Danke für die Anregung.|좋은 의견 감사해요.|Thanks for the suggestion.|Anregungen sammeln|아이디어를 모으다|to gather suggestions
+Ablauf|Der Ablauf ist klar geregelt.|진행 순서는 정해져 있어요.|The procedure is clearly set.|der Ablauf der Frist|기한 만료|expiry of the deadline
+Überblick|Ich habe den Überblick verloren.|전체 상황을 놓쳤어요.|I've lost track.|den Überblick behalten|상황을 파악하고 있다|to keep track
+Schwerpunkt|Der Schwerpunkt liegt auf Grammatik.|중점은 문법이에요.|The focus is on grammar.|den Schwerpunkt legen auf|~에 중점을 두다|to focus on
+Hinweis|Bitte beachten Sie den Hinweis.|안내를 확인해 주세요.|Please note the information.|einen Hinweis geben|귀띔하다|to give a hint
+Ratschlag|Das war ein guter Ratschlag.|좋은 조언이었어.|That was good advice.|einen Ratschlag befolgen|조언을 따르다|to follow advice
+Fähre|Wir fahren mit der Fähre.|우리는 페리를 타고 가요.|We take the ferry.|die Fähre nehmen|페리를 타다|to take the ferry
+Gegenwart|In der Gegenwart ist vieles anders.|요즘은 많은 게 달라요.|Much is different today.|in der Gegenwart|현재에|in the present
+Mangel|Es herrscht Mangel an Personal.|인력이 부족해요.|There is a shortage of staff.|Mangel an|~의 부족|lack of
+Überfluss|Sie leben im Überfluss.|그들은 넘치게 살아요.|They live in abundance.|im Überfluss|넘치게|in abundance
+Vielfalt|Die Vielfalt ist groß.|다양성이 커요.|The variety is great.|kulturelle Vielfalt|문화 다양성|cultural diversity
+Grundlage|Das ist die Grundlage der Arbeit.|그게 작업의 기초예요.|That is the basis of the work.|auf der Grundlage|~를 바탕으로|on the basis of
+Vorbild|Meine Lehrerin ist mein Vorbild.|선생님이 제 롤모델이에요.|My teacher is my role model.|ein Vorbild sein|본보기가 되다|to set an example
+Leidenschaft|Musik ist meine Leidenschaft.|음악은 제 열정이에요.|Music is my passion.|mit Leidenschaft|열정을 다해|passionately
+Ehrgeiz|Er hat großen Ehrgeiz.|그는 의욕이 대단해요.|He is very ambitious.|aus Ehrgeiz|야망 때문에|out of ambition
+Abwägung|Nach sorgfältiger Abwägung sagte er zu.|신중히 따져 본 끝에 그는 수락했어요.|After careful consideration he accepted.|nach Abwägung aller Argumente|모든 논거를 따져 본 뒤|after weighing all arguments
+Ansatz|Wir brauchen einen neuen Ansatz.|새로운 접근이 필요해요.|We need a new approach.|ein vielversprechender Ansatz|유망한 접근법|a promising approach
+Aspekt|Diesen Aspekt haben wir übersehen.|이 측면은 놓쳤어요.|We overlooked this aspect.|unter diesem Aspekt|이런 관점에서|from this angle
+Annahme|Diese Annahme ist falsch.|이 가정은 틀렸어요.|This assumption is wrong.|von der Annahme ausgehen|~라는 가정에서 출발하다|to proceed on the assumption
+Befund|Der Befund war eindeutig.|소견은 분명했어요.|The finding was clear.|ein ärztlicher Befund|의학적 소견|a medical finding
+Befugnis|Dafür habe ich keine Befugnis.|그럴 권한이 없어요.|I have no authority for that.|die Befugnis überschreiten|권한을 넘다|to exceed one's authority
+Bedenken|Ich habe erhebliche Bedenken.|저는 상당한 우려가 있어요.|I have serious reservations.|Bedenken äußern|우려를 표하다|to express reservations
+Beharrlichkeit|Mit Beharrlichkeit kam sie ans Ziel.|끈기로 그녀는 목표에 이르렀어요.|With persistence she reached her goal.|mit großer Beharrlichkeit|끈질기게|with great persistence
+Belastung|Die Belastung war sehr hoch.|부담이 아주 컸어요.|The burden was very high.|eine psychische Belastung|심리적 부담|psychological strain
+Bereicherung|Die Reise war eine echte Bereicherung.|여행은 정말 값진 경험이었어요.|The trip was a real enrichment.|eine Bereicherung für alle|모두에게 유익한 것|an enrichment for all
+Beschluss|Der Beschluss wurde einstimmig gefasst.|결의는 만장일치였어요.|The resolution was passed unanimously.|einen Beschluss fassen|결의하다|to pass a resolution
+Bestandteil|Sport ist ein fester Bestandteil meines Alltags.|운동은 제 일상의 일부예요.|Sport is an integral part of my life.|ein fester Bestandteil|빠질 수 없는 부분|an integral part
+Beurteilung|Seine Beurteilung fiel gut aus.|그의 평가는 좋게 나왔어요.|His assessment was good.|eine objektive Beurteilung|객관적 평가|an objective assessment
+Bezug|In Bezug auf Ihre Frage kann ich Folgendes sagen.|질문에 관해서는 이렇게 말씀드릴 수 있어요.|Regarding your question, I can say this.|in Bezug auf|~에 관하여|with regard to
+Bilanz|Die Bilanz ist positiv.|결산은 긍정적이에요.|The result is positive.|Bilanz ziehen|결산하다, 돌아보다|to take stock
+Brisanz|Das Thema hat große Brisanz.|그 주제는 아주 민감해요.|The topic is highly charged.|politische Brisanz|정치적 민감성|political explosiveness
+Charakteristikum|Das ist ein typisches Charakteristikum.|그건 전형적인 특징이에요.|That is a typical characteristic.|ein wesentliches Charakteristikum|본질적 특징|an essential feature
+Dimension|Die Krise hat eine neue Dimension erreicht.|위기는 새로운 국면에 이르렀어요.|The crisis has reached a new dimension.|eine globale Dimension|세계적 차원|a global dimension
+Diskrepanz|Zwischen Theorie und Praxis gibt es eine Diskrepanz.|이론과 실제에는 괴리가 있어요.|There is a discrepancy between theory and practice.|eine große Diskrepanz|큰 괴리|a large discrepancy
+Ermessen|Das liegt in Ihrem Ermessen.|그건 당신 재량이에요.|That is at your discretion.|nach eigenem Ermessen|자기 재량으로|at one's discretion
+Eingriff|Der Eingriff dauerte eine Stunde.|수술은 한 시간 걸렸어요.|The procedure took an hour.|ein Eingriff in die Privatsphäre|사생활 침해|an intrusion into privacy
+Einschätzung|Nach meiner Einschätzung reicht das.|제 판단으로는 그거면 충분해요.|In my estimation that is enough.|eine realistische Einschätzung|현실적 판단|a realistic assessment
+Einschränkung|Ich stimme mit Einschränkungen zu.|단서를 달고 동의해요.|I agree with reservations.|ohne Einschränkung|무조건|without restriction
+Erkenntnis|Das ist eine neue Erkenntnis.|그건 새로운 발견이에요.|That is a new finding.|zu der Erkenntnis gelangen|깨닫게 되다|to come to realise
+Erörterung|Die Frage bedarf näherer Erörterung.|그 문제는 더 깊은 검토가 필요해요.|The question needs closer discussion.|eine sachliche Erörterung|객관적 논의|an objective discussion
+Fassung|Er verlor die Fassung.|그는 평정을 잃었어요.|He lost his composure.|die Fassung bewahren|침착을 유지하다|to keep one's composure
+Folgerung|Daraus ergibt sich eine wichtige Folgerung.|거기서 중요한 결론이 나와요.|An important conclusion follows from this.|eine logische Folgerung|논리적 귀결|a logical conclusion
+Gefüge|Das soziale Gefüge ist stabil.|사회 구조는 안정적이에요.|The social fabric is stable.|das Gefüge der Gesellschaft|사회 구조|the fabric of society
+Gegebenheit|Man muss sich an die Gegebenheiten anpassen.|여건에 맞춰야 해요.|One has to adapt to the circumstances.|örtliche Gegebenheiten|현지 여건|local conditions
+Gewichtung|Die Gewichtung der Themen ist unklar.|주제별 비중이 불분명해요.|The weighting of the topics is unclear.|eine andere Gewichtung|다른 비중|a different weighting
+Grundsatz|Er hält an seinen Grundsätzen fest.|그는 원칙을 고수해요.|He sticks to his principles.|im Grundsatz|원칙적으로|in principle
+Gutachten|Ein Gutachten hat den Verdacht bestätigt.|감정서가 의심을 확인해 줬어요.|An expert report confirmed the suspicion.|ein Gutachten erstellen|감정서를 작성하다|to prepare a report
+Hemmnis|Bürokratie ist ein Hemmnis.|관료주의는 걸림돌이에요.|Bureaucracy is an obstacle.|ein großes Hemmnis|큰 장애|a major obstacle
+Hierarchie|Die Firma hat flache Hierarchien.|그 회사는 위계가 낮아요.|The company has flat hierarchies.|flache Hierarchien|수평적 조직|flat hierarchies
+Indiz|Das ist nur ein Indiz.|그건 정황일 뿐이에요.|That is only an indication.|ein Indiz für|~의 징후|a sign of
+Initiative|Er ergriff die Initiative.|그가 먼저 나섰어요.|He took the initiative.|auf Initiative von|~의 발의로|on the initiative of
+Instanz|Der Fall ging in die zweite Instanz.|사건은 항소심으로 갔어요.|The case went to appeal.|in letzter Instanz|최종적으로|in the last instance
+Intention|Das war nicht meine Intention.|그건 제 의도가 아니었어요.|That was not my intention.|mit der Intention|~할 의도로|with the intention
+Konsens|Darüber herrscht Konsens.|그 점에는 공감대가 있어요.|There is consensus on that.|einen Konsens finden|합의를 찾다|to reach a consensus
+Konsequenz|Das wird Konsequenzen haben.|그건 후과가 있을 거예요.|That will have consequences.|Konsequenzen ziehen|대응 조치를 취하다|to draw the consequences
+Kontroverse|Die Kontroverse dauert an.|논쟁은 계속돼요.|The controversy continues.|eine heftige Kontroverse|격렬한 논쟁|a fierce controversy
+Kriterium|Der Preis ist nicht das einzige Kriterium.|가격이 유일한 기준은 아니에요.|Price is not the only criterion.|ein Kriterium erfüllen|기준을 충족하다|to meet a criterion
+Legitimation|Ihm fehlt die Legitimation.|그에게는 정당성이 없어요.|He lacks legitimacy.|demokratische Legitimation|민주적 정당성|democratic legitimacy
+Maßstab|Er setzt neue Maßstäbe.|그는 새 기준을 세워요.|He sets new standards.|im großen Maßstab|대규모로|on a large scale
+Mentalität|Das hat mit Mentalität zu tun.|그건 사고방식과 관련 있어요.|That has to do with mentality.|eine typische Mentalität|전형적 사고방식|a typical mentality
+Missbrauch|Der Missbrauch von Daten ist strafbar.|데이터 악용은 처벌 대상이에요.|Misuse of data is punishable.|Missbrauch verhindern|남용을 막다|to prevent abuse
+Nachweis|Bitte bringen Sie einen Nachweis mit.|증빙 서류를 가져오세요.|Please bring proof.|ein Nachweis über|~에 대한 증명|proof of
+Neigung|Er hat eine Neigung zur Übertreibung.|그는 과장하는 경향이 있어요.|He tends to exaggerate.|eine Neigung zu|~하는 성향|a tendency to
+Niveau|Das Niveau ist sehr hoch.|수준이 아주 높아요.|The level is very high.|auf hohem Niveau|높은 수준으로|at a high level
+Optimierung|Die Optimierung der Abläufe spart Zeit.|절차 최적화는 시간을 아껴요.|Optimising processes saves time.|die Optimierung der Prozesse|공정 최적화|process optimisation
+Paradigma|Das Paradigma hat sich verschoben.|패러다임이 바뀌었어요.|The paradigm has shifted.|ein Paradigmenwechsel|패러다임 전환|a paradigm shift
+Perspektive|Aus dieser Perspektive sieht es anders aus.|이 관점에서는 다르게 보여요.|From this perspective it looks different.|berufliche Perspektiven|직업 전망|career prospects
+Präzedenzfall|Das Urteil schafft einen Präzedenzfall.|그 판결은 선례를 만들어요.|The ruling sets a precedent.|einen Präzedenzfall schaffen|선례를 만들다|to set a precedent
+Prävention|Prävention ist billiger als Heilung.|예방이 치료보다 싸요.|Prevention is cheaper than cure.|zur Prävention|예방을 위해|for prevention
+Priorität|Sicherheit hat oberste Priorität.|안전이 최우선이에요.|Safety has top priority.|Prioritäten setzen|우선순위를 정하다|to set priorities
+Prognose|Die Prognose ist düster.|전망은 어두워요.|The forecast is bleak.|eine Prognose wagen|예측해 보다|to venture a forecast
+Ressource|Wir haben nur begrenzte Ressourcen.|자원이 한정돼 있어요.|We have only limited resources.|natürliche Ressourcen|천연자원|natural resources
+Restriktion|Die Restriktionen wurden gelockert.|규제가 완화됐어요.|The restrictions were relaxed.|strenge Restriktionen|엄격한 제한|strict restrictions
+Rahmen|Das geht über den Rahmen hinaus.|그건 범위를 벗어나요.|That goes beyond the scope.|im Rahmen von|~의 일환으로|as part of
+Relevanz|Die Frage hat große Relevanz.|그 문제는 중요해요.|The question is highly relevant.|von Relevanz sein|중요하다|to be relevant
+Resonanz|Der Aufruf stieß auf große Resonanz.|호소는 큰 반향을 얻었어요.|The appeal met with a strong response.|große Resonanz finden|큰 호응을 얻다|to get a great response
+Sachverhalt|Der Sachverhalt ist komplex.|사실관계가 복잡해요.|The facts are complex.|den Sachverhalt klären|사실관계를 규명하다|to clarify the facts
+Souveränität|Er meisterte die Aufgabe mit Souveränität.|그는 능숙하게 과제를 해냈어요.|He mastered the task with assurance.|die nationale Souveränität|국가 주권|national sovereignty
+Spannungsfeld|Wir stehen im Spannungsfeld zwischen Freiheit und Sicherheit.|자유와 안전 사이의 긴장에 놓여 있어요.|We are in the tension between freedom and security.|im Spannungsfeld zwischen|~ 사이의 긴장 속에서|in the tension between
+Strategie|Die Firma ändert ihre Strategie.|회사가 전략을 바꿔요.|The company is changing its strategy.|eine langfristige Strategie|장기 전략|a long-term strategy
+Tendenz|Die Tendenz ist steigend.|추세는 상승 중이에요.|The trend is rising.|mit steigender Tendenz|상승세로|on the rise
+These|Er belegt seine These mit Zahlen.|그는 수치로 주장을 뒷받침해요.|He supports his thesis with figures.|eine These vertreten|주장을 펴다|to put forward a thesis
+Tragweite|Er begriff die Tragweite nicht.|그는 중대성을 깨닫지 못했어요.|He didn't grasp the implications.|von großer Tragweite|파장이 큰|far-reaching
+Transparenz|Transparenz schafft Vertrauen.|투명성은 신뢰를 만들어요.|Transparency creates trust.|mehr Transparenz|더 큰 투명성|more transparency
+Umstand|Unter diesen Umständen geht das nicht.|이런 상황에서는 안 돼요.|Under these circumstances it won't work.|unter Umständen|경우에 따라서는|possibly
+Verfügbarkeit|Die Verfügbarkeit ist begrenzt.|이용 가능 수량이 한정돼요.|Availability is limited.|je nach Verfügbarkeit|재고에 따라|subject to availability
+Verflechtung|Die Verflechtung der Märkte nimmt zu.|시장의 연계가 늘어요.|Markets are increasingly interconnected.|wirtschaftliche Verflechtung|경제적 연계|economic ties
+Verhältnis|Die Kosten stehen in keinem Verhältnis zum Nutzen.|비용이 효과에 비해 터무니없어요.|The costs are out of proportion to the benefit.|im Verhältnis zu|~에 비해|in relation to
+Verhältnismäßigkeit|Die Verhältnismäßigkeit muss gewahrt bleiben.|비례의 원칙은 지켜져야 해요.|Proportionality must be maintained.|der Grundsatz der Verhältnismäßigkeit|비례 원칙|the principle of proportionality
+Versäumnis|Das war ein schweres Versäumnis.|그건 심각한 태만이었어요.|That was a serious omission.|Versäumnisse einräumen|과실을 인정하다|to admit failings
+Vorbehalt|Ich sage zu, aber unter Vorbehalt.|수락하지만 조건부예요.|I accept, but with reservations.|unter Vorbehalt|유보 조건으로|with reservations
+Vorurteil|Reisen hilft gegen Vorurteile.|여행은 편견을 줄여 줘요.|Travelling helps against prejudice.|Vorurteile abbauen|편견을 없애다|to break down prejudices
+Wahrnehmung|Die Wahrnehmung ist oft verzerrt.|인식은 종종 왜곡돼요.|Perception is often distorted.|in der öffentlichen Wahrnehmung|대중의 인식에서|in public perception
+Widerstand|Der Plan stieß auf Widerstand.|계획은 반발에 부딪혔어요.|The plan met resistance.|Widerstand leisten|저항하다|to resist
+Zielsetzung|Die Zielsetzung ist klar.|목표는 분명해요.|The objective is clear.|eine klare Zielsetzung|분명한 목표|a clear objective
+Zugeständnis|Beide Seiten machten Zugeständnisse.|양측이 양보했어요.|Both sides made concessions.|Zugeständnisse machen|양보하다|to make concessions
+Zusammenspiel|Das Zusammenspiel der Faktoren ist wichtig.|요인들의 상호작용이 중요해요.|The interplay of factors is important.|das Zusammenspiel von|~의 상호작용|the interplay of
+Zuverlässigkeit|Seine Zuverlässigkeit ist bekannt.|그의 믿음직함은 알려져 있어요.|His reliability is well known.|an Zuverlässigkeit gewinnen|신뢰성이 높아지다|to become more reliable
+Zwiespalt|Ich stecke in einem Zwiespalt.|저는 마음이 갈려요.|I am torn.|im Zwiespalt sein|마음이 갈리다|to be torn
+abwägen|Man muss Vor- und Nachteile abwägen.|장단점을 따져 봐야 해요.|One must weigh pros and cons.|Risiken abwägen|위험을 따지다|to weigh the risks
+anerkennen|Er will seine Niederlage nicht anerkennen.|그는 패배를 인정하려 하지 않아요.|He won't accept his defeat.|Leistungen anerkennen|성과를 인정하다|to acknowledge achievements
+anstreben|Wir streben eine Lösung an.|우리는 해결을 지향해요.|We are seeking a solution.|ein Ziel anstreben|목표를 추구하다|to pursue a goal
+aufheben|Heb bitte die Rechnung auf.|영수증 잘 보관해 줘.|Please keep the receipt.|sich gegenseitig aufheben|서로 상쇄되다|to cancel each other out
+aufschlussreich|Das Gespräch war sehr aufschlussreich.|그 대화는 아주 시사적이었어요.|The conversation was very revealing.|ein aufschlussreicher Bericht|유익한 보고서|an informative report
+ausschlaggebend|Seine Stimme war ausschlaggebend.|그의 표가 결정적이었어요.|His vote was decisive.|von ausschlaggebender Bedeutung|결정적으로 중요한|of decisive importance
+beabsichtigen|Was beabsichtigen Sie damit?|그걸로 무엇을 하시려는 거예요?|What do you intend by that?|die beabsichtigte Wirkung|의도한 효과|the intended effect
+beanspruchen|Die Arbeit beansprucht viel Zeit.|일이 시간을 많이 잡아먹어요.|The work takes up a lot of time.|ein Recht beanspruchen|권리를 주장하다|to claim a right
+bedingen|Das eine bedingt das andere.|하나가 다른 하나를 낳아요.|The one determines the other.|sich gegenseitig bedingen|서로 영향을 주다|to be interdependent
+befassen|Wir befassen uns mit dem Thema.|우리는 그 주제를 다뤄요.|We are dealing with the topic.|sich mit etwas befassen|~을 다루다|to deal with something
+belegen|Zahlen belegen den Trend.|수치가 그 추세를 뒷받침해요.|Figures prove the trend.|einen Kurs belegen|수업을 수강하다|to enrol in a course
+bemängeln|Er bemängelt die schlechte Qualität.|그는 낮은 품질을 지적해요.|He criticises the poor quality.|das Fehlen bemängeln|부재를 지적하다|to deplore the lack
+berufen|Sie beruft sich auf ihr Recht.|그녀는 자신의 권리를 내세워요.|She invokes her right.|sich auf das Gesetz berufen|법을 근거로 들다|to invoke the law
+bestreiten|Er bestreitet die Vorwürfe.|그는 혐의를 부인해요.|He denies the accusations.|die Kosten bestreiten|비용을 충당하다|to cover the costs
+bezichtigen|Man bezichtigt ihn des Betrugs.|그를 사기 혐의로 몰아요.|He is accused of fraud.|jemanden des Diebstahls bezichtigen|누구를 도둑으로 몰다|to accuse of theft
+durchsetzen|Er konnte seine Idee durchsetzen.|그는 자기 생각을 관철했어요.|He managed to push through his idea.|sich durchsetzen|우위를 차지하다|to prevail
+einbeziehen|Wir sollten die Anwohner einbeziehen.|주민도 참여시켜야 해요.|We should involve the residents.|in die Planung einbeziehen|계획에 포함시키다|to include in planning
+einräumen|Er räumte seinen Fehler ein.|그는 실수를 인정했어요.|He admitted his mistake.|ein Versäumnis einräumen|과실을 인정하다|to admit an omission
+einschätzen|Wie schätzt du die Lage ein?|상황을 어떻게 봐?|How do you assess the situation?|richtig einschätzen|정확히 판단하다|to judge correctly
+erachten|Ich erachte das als notwendig.|저는 그것이 필요하다고 봐요.|I consider that necessary.|meines Erachtens|제 생각에는|in my opinion
+erfordern|Die Aufgabe erfordert Geduld.|그 일은 인내가 필요해요.|The task requires patience.|besondere Kenntnisse erfordern|특별한 지식을 요하다|to require special knowledge
+erläutern|Er erläutert den Plan im Detail.|그는 계획을 자세히 설명해요.|He explains the plan in detail.|näher erläutern|더 자세히 설명하다|to elaborate
+ermitteln|Die Polizei ermittelt gegen ihn.|경찰이 그를 수사 중이에요.|The police are investigating him.|den Sieger ermitteln|우승자를 가리다|to determine the winner
+ermöglichen|Das Stipendium ermöglicht ihr das Studium.|장학금 덕분에 그녀는 공부할 수 있어요.|The grant enables her to study.|jemandem etwas ermöglichen|누구에게 가능하게 해 주다|to enable someone
+erörtern|Das Thema wurde ausführlich erörtert.|그 주제는 자세히 논의됐어요.|The topic was discussed in detail.|eine Frage erörtern|문제를 논하다|to discuss a question
+erschließen|Die Firma erschließt neue Märkte.|회사는 새 시장을 개척해요.|The company is opening up new markets.|neue Märkte erschließen|새 시장을 개척하다|to tap new markets
+ersuchen|Wir ersuchen um Verständnis.|양해를 부탁드립니다.|We request your understanding.|um Auskunft ersuchen|안내를 요청하다|to request information
+gewährleisten|Die Sicherheit muss gewährleistet sein.|안전이 보장돼야 해요.|Safety must be guaranteed.|den Betrieb gewährleisten|운영을 보장하다|to ensure operation
+heranziehen|Wir ziehen Experten heran.|우리는 전문가를 동원해요.|We call in experts.|zum Vergleich heranziehen|비교에 활용하다|to use for comparison
+hervorheben|Er hob die Vorteile hervor.|그는 장점을 강조했어요.|He highlighted the advantages.|besonders hervorheben|특히 강조하다|to stress particularly
+hinterfragen|Man sollte alles hinterfragen.|모든 것을 따져 봐야 해요.|One should question everything.|kritisch hinterfragen|비판적으로 따지다|to scrutinise
+implizieren|Das impliziert eine Kritik.|그건 비판을 함축해요.|That implies criticism.|stillschweigend implizieren|암암리에 뜻하다|to imply tacitly
+nachvollziehen|Ich kann deine Sorge nachvollziehen.|네 걱정은 이해가 가.|I can understand your concern.|gut nachvollziehen können|충분히 이해하다|to fully understand
+obliegen|Die Aufsicht obliegt dem Amt.|감독은 관청의 책임이에요.|Supervision is the office's responsibility.|dem Vorstand obliegen|이사회의 책임이다|to be the board's duty
+offenlegen|Die Firma legt ihre Zahlen offen.|회사가 수치를 공개해요.|The company discloses its figures.|die Gründe offenlegen|이유를 공개하다|to disclose the reasons
+relativieren|Er relativiert seine Aussage.|그는 자기 말의 수위를 낮춰요.|He qualifies his statement.|eine Aussage relativieren|발언을 한정하다|to qualify a statement
+unterstellen|Du unterstellst mir böse Absichten.|너는 내가 나쁜 의도라고 몰아.|You're insinuating bad intentions.|jemandem etwas unterstellen|누구에게 ~라고 뒤집어씌우다|to impute to someone
+veranlassen|Was hat dich dazu veranlasst?|뭐가 너를 그렇게 하게 했어?|What made you do that?|alles Nötige veranlassen|필요한 조치를 하다|to arrange what's needed
+verdeutlichen|Das Beispiel verdeutlicht das Problem.|그 예는 문제를 분명히 보여 줘요.|The example makes the problem clear.|anhand von Beispielen verdeutlichen|예로 분명히 하다|to illustrate with examples
+vermitteln|Er vermittelt zwischen den Parteien.|그는 양측을 중재해요.|He mediates between the parties.|Wissen vermitteln|지식을 전달하다|to impart knowledge
+veranschaulichen|Die Grafik veranschaulicht den Rückgang.|그래프가 감소를 보여 줘요.|The graph illustrates the decline.|grafisch veranschaulichen|그래프로 보여 주다|to show in a chart
+verschärfen|Die Regierung verschärft die Regeln.|정부는 규정을 강화해요.|The government is tightening the rules.|den Konflikt verschärfen|갈등을 악화시키다|to aggravate the conflict
+vertreten|Er vertritt die Interessen der Mieter.|그는 세입자의 이익을 대변해요.|He represents tenants' interests.|die Ansicht vertreten|견해를 지니다|to take the view
+voranbringen|Das Projekt wird uns voranbringen.|그 사업은 우리를 진전시킬 거예요.|The project will advance us.|die Forschung voranbringen|연구를 진척시키다|to advance research
+widerlegen|Die Studie widerlegt diese Meinung.|그 연구는 이 견해를 반박해요.|The study refutes this opinion.|eine Theorie widerlegen|이론을 반박하다|to disprove a theory
+zurückführen|Man führt das auf Stress zurück.|그건 스트레스 탓으로 봐요.|This is attributed to stress.|auf eine Ursache zurückführen|원인으로 귀착시키다|to trace to a cause
+zuschreiben|Man schreibt ihm große Verdienste zu.|그의 큰 공으로 평가해요.|Great merit is ascribed to him.|jemandem Verdienste zuschreiben|누구의 공으로 하다|to credit someone
+Eigenverantwortung|Die Firma setzt auf Eigenverantwortung.|회사는 자기 책임을 중시해요.|The company relies on personal responsibility.|mehr Eigenverantwortung|더 큰 자율 책임|more personal responsibility
+Selbstbestimmung|Selbstbestimmung ist ein Grundrecht.|자기 결정은 기본권이에요.|Self-determination is a basic right.|das Recht auf Selbstbestimmung|자기 결정권|the right to self-determination
+Teilhabe|Teilhabe an der Gesellschaft ist wichtig.|사회 참여는 중요해요.|Participation in society is important.|gesellschaftliche Teilhabe|사회 참여|social participation
+Chancengleichheit|Chancengleichheit beginnt in der Schule.|기회 균등은 학교에서 시작돼요.|Equal opportunity starts at school.|für Chancengleichheit sorgen|기회 균등을 보장하다|to ensure equal opportunity
+Wertschätzung|Er vermisst Wertschätzung im Job.|그는 직장에서 인정받지 못한다고 느껴요.|He misses appreciation at work.|Wertschätzung zeigen|존중을 보이다|to show appreciation
+Unmut|Unter den Angestellten wächst der Unmut.|직원 사이에 불만이 커져요.|Discontent is growing among staff.|seinen Unmut äußern|불만을 토로하다|to voice displeasure
+Zuversicht|Sie blickt mit Zuversicht in die Zukunft.|그녀는 미래를 낙관해요.|She looks to the future with confidence.|voller Zuversicht|희망에 차서|full of confidence
+Gelassenheit|Er reagiert mit großer Gelassenheit.|그는 아주 여유롭게 반응해요.|He reacts with great composure.|mit Gelassenheit|느긋하게|calmly
+Aufgeschlossenheit|Aufgeschlossenheit hilft beim Lernen.|열린 마음은 배움에 도움이 돼요.|Open-mindedness helps learning.|große Aufgeschlossenheit|큰 개방성|great openness
+Zurückhaltung|Er übt Zurückhaltung in dieser Frage.|그는 이 문제에 신중해요.|He is reserved on this question.|Zurückhaltung üben|자제하다|to exercise restraint
+Verzicht|Verzicht fällt vielen schwer.|포기는 많은 이에게 어려워요.|Doing without is hard for many.|der Verzicht auf Fleisch|육식 포기|giving up meat
+Zumutung|Das ist eine Zumutung!|그건 너무해요!|That's an imposition!|eine Zumutung für alle|모두에게 무리|an imposition on everyone
+Willkür|Das Gesetz schützt vor Willkür.|법은 자의적 행위를 막아 줘요.|The law protects against arbitrariness.|staatliche Willkür|국가의 전횡|state arbitrariness
+Sorgfalt|Er arbeitet mit großer Sorgfalt.|그는 아주 꼼꼼하게 일해요.|He works with great care.|mit Sorgfalt|신중하게|with care
+Fahrlässigkeit|Das war grobe Fahrlässigkeit.|그건 중대한 과실이었어요.|That was gross negligence.|grobe Fahrlässigkeit|중과실|gross negligence
+Vorsatz|Er handelte ohne Vorsatz.|그는 고의가 아니었어요.|He acted without intent.|gute Vorsätze|새해 결심|good resolutions
+Rechtsstaat|Der Rechtsstaat schützt jeden.|법치국가는 모두를 보호해요.|The rule of law protects everyone.|im Rechtsstaat|법치국가에서|under the rule of law
+Gewaltenteilung|Gewaltenteilung verhindert Machtmissbrauch.|권력 분립은 권력 남용을 막아요.|Separation of powers prevents abuse.|das Prinzip der Gewaltenteilung|권력 분립 원칙|the principle of separation of powers
+Meinungsfreiheit|Meinungsfreiheit gilt für alle.|표현의 자유는 모두에게 적용돼요.|Freedom of speech applies to all.|die Meinungsfreiheit einschränken|표현의 자유를 제한하다|to restrict free speech
+Zivilcourage|Zivilcourage kann Leben retten.|시민의 용기는 생명을 구할 수 있어요.|Civil courage can save lives.|Zivilcourage zeigen|용기를 내다|to show civil courage
+Ehrenamtliche|Ein Ehrenamtlicher leitet die Gruppe.|자원봉사자가 모임을 이끌어요.|A volunteer leads the group.|viele Ehrenamtliche|많은 자원봉사자|many volunteers
+Daseinsvorsorge|Wasser gehört zur Daseinsvorsorge.|수도는 공공 서비스에 속해요.|Water is part of public provision.|öffentliche Daseinsvorsorge|공공 생활 서비스|public services
+Strukturwandel|Der Strukturwandel trifft die Region hart.|구조 변화가 지역에 큰 타격이에요.|Structural change hits the region hard.|den Strukturwandel bewältigen|구조 변화를 극복하다|to manage structural change
+Digitalisierung|Die Digitalisierung verändert die Arbeit.|디지털화가 일을 바꿔요.|Digitalisation is changing work.|die Digitalisierung vorantreiben|디지털화를 추진하다|to push digitalisation
+Globalisierung|Die Globalisierung hat Vor- und Nachteile.|세계화에는 장단점이 있어요.|Globalisation has pros and cons.|im Zuge der Globalisierung|세계화 흐름 속에서|in the course of globalisation
+Verstädterung|Die Verstädterung schreitet voran.|도시화가 진행돼요.|Urbanisation is advancing.|rasche Verstädterung|빠른 도시화|rapid urbanisation
+Alterung|Die Alterung der Gesellschaft ist spürbar.|사회의 고령화가 느껴져요.|The ageing of society is noticeable.|die demografische Alterung|인구 고령화|demographic ageing
+Wohlfahrt|Die Wohlfahrt hilft Bedürftigen.|복지는 어려운 사람을 도와요.|Welfare helps the needy.|die freie Wohlfahrt|민간 복지|voluntary welfare
+Bedürftige|Die Tafel hilft Bedürftigen.|푸드뱅크는 어려운 이웃을 도와요.|The food bank helps people in need.|für Bedürftige|어려운 이를 위해|for the needy
+Solidarität|Solidarität ist in Krisen wichtig.|위기에는 연대가 중요해요.|Solidarity matters in crises.|sich solidarisch zeigen|연대를 보이다|to show solidarity
+Eigentümer|Der Eigentümer will das Haus verkaufen.|주인이 집을 팔려고 해요.|The owner wants to sell the house.|der rechtmäßige Eigentümer|정당한 소유주|the rightful owner
+Treuhänder|Ein Treuhänder verwaltet das Vermögen.|수탁자가 재산을 관리해요.|A trustee manages the assets.|als Treuhänder|수탁자로|as trustee
+Vermögen|Er hat sein Vermögen verloren.|그는 재산을 잃었어요.|He lost his fortune.|ein großes Vermögen|막대한 재산|a great fortune
+Haushaltsplan|Der Haushaltsplan wurde beschlossen.|예산안이 의결됐어요.|The budget has been passed.|im Haushaltsplan|예산안에|in the budget
+Subvention|Die Subventionen werden gekürzt.|보조금이 삭감돼요.|Subsidies are being cut.|staatliche Subventionen|국가 보조금|state subsidies
+Zoll|Die Ware liegt beim Zoll.|물건이 세관에 있어요.|The goods are at customs.|Zölle erheben|관세를 매기다|to levy tariffs
+Lieferkette|Die Lieferketten sind gestört.|공급망이 흔들려요.|Supply chains are disrupted.|globale Lieferketten|글로벌 공급망|global supply chains
+Fachgebiet|Das ist nicht mein Fachgebiet.|그건 제 전문이 아니에요.|That is not my field.|mein Fachgebiet|내 전문 분야|my field
+Lehrstuhl|Sie hat einen Lehrstuhl in Jena.|그녀는 예나에 교수직이 있어요.|She holds a chair in Jena.|auf einen Lehrstuhl berufen|교수로 임용하다|to appoint to a chair
+Veröffentlichung|Die Veröffentlichung verzögert sich.|발표가 늦어져요.|Publication is delayed.|wissenschaftliche Veröffentlichung|학술 논문|scholarly publication
+Quelle|Bitte geben Sie die Quelle an.|출처를 밝혀 주세요.|Please cite your source.|aus zuverlässiger Quelle|믿을 만한 출처에서|from a reliable source
+Zitat|Das Zitat stammt von Goethe.|그 인용은 괴테의 말이에요.|The quotation is from Goethe.|ein Zitat belegen|인용 출처를 밝히다|to cite a quotation
+Fragestellung|Die Fragestellung ist zu weit gefasst.|연구 문제가 너무 넓어요.|The question is framed too broadly.|eine klare Fragestellung|명확한 문제 설정|a clear research question
+Methodik|Die Methodik ist umstritten.|방법론은 논란이 있어요.|The methodology is disputed.|die Methodik erläutern|방법을 설명하다|to explain the method
+Stichprobe|Die Stichprobe war zu klein.|표본이 너무 작았어요.|The sample was too small.|eine repräsentative Stichprobe|대표 표본|a representative sample
+Versuch|Der Versuch ist gescheitert.|시도는 실패했어요.|The attempt failed.|beim ersten Versuch|첫 시도에|at the first attempt
+Hypothese|Die Hypothese wurde bestätigt.|가설이 확인됐어요.|The hypothesis was confirmed.|eine Hypothese prüfen|가설을 검증하다|to test a hypothesis
+Wirksamkeit|Die Wirksamkeit ist nicht belegt.|효과는 입증되지 않았어요.|Effectiveness is unproven.|die Wirksamkeit prüfen|효과를 검증하다|to test effectiveness
+Bedeutung|Das Wort hat mehrere Bedeutungen.|그 단어는 뜻이 여럿이에요.|The word has several meanings.|an Bedeutung gewinnen|중요해지다|to gain importance
+Auffassung|Nach allgemeiner Auffassung ist das richtig.|일반적 견해로는 그게 맞아요.|In the general view that is right.|die Auffassung vertreten|견해를 갖다|to hold the view
+Ausmaß|Das Ausmaß der Schäden ist unklar.|피해 규모는 불분명해요.|The extent of damage is unclear.|in vollem Ausmaß|전면적으로|to the full extent
+Umfang|Der Umfang der Arbeit ist groß.|작업 분량이 많아요.|The scope of the work is large.|in vollem Umfang|전부|in full
+Höhepunkt|Das war der Höhepunkt des Abends.|그날 밤의 절정이었어요.|That was the highlight of the evening.|seinen Höhepunkt erreichen|절정에 이르다|to peak
+Tiefpunkt|Die Stimmung erreichte einen Tiefpunkt.|분위기는 바닥이었어요.|The mood reached a low.|am Tiefpunkt|바닥에서|at rock bottom
+Wendepunkt|Das war ein Wendepunkt in ihrem Leben.|그건 그녀 인생의 전환점이었어요.|That was a turning point in her life.|an einem Wendepunkt stehen|기로에 서다|to be at a turning point
+Weichenstellung|Das ist eine wichtige Weichenstellung.|그건 중요한 방향 결정이에요.|That is an important decision on course.|die Weichen stellen|방향을 정하다|to set the course
+Errungenschaft|Das ist eine große Errungenschaft.|그건 큰 성취예요.|That is a great achievement.|soziale Errungenschaften|사회적 성과|social achievements
+Vorreiter|Deutschland ist bei Solar ein Vorreiter.|독일은 태양광에서 앞서 있어요.|Germany is a pioneer in solar.|eine Vorreiterrolle|선구적 역할|a pioneering role
+Nachholbedarf|Beim Netzausbau gibt es Nachholbedarf.|망 구축은 따라잡아야 해요.|There is catching up to do on the network.|großen Nachholbedarf haben|뒤처져 있다|to lag far behind
+Spielraum|Uns bleibt wenig Spielraum.|여지가 거의 없어요.|We have little leeway.|finanzieller Spielraum|재정 여력|financial leeway
+Engpass|Es gibt einen Engpass bei den Terminen.|예약이 밀려 있어요.|There is a shortage of appointments.|in einen Engpass geraten|부족에 빠지다|to run short
+Störung|Wir melden eine technische Störung.|기술적 장애를 알립니다.|We report a technical fault.|eine Störung beheben|장애를 해결하다|to fix a fault
+Ausfall|Der Ausfall kostete viel Geld.|그 고장은 큰 비용이 들었어요.|The failure cost a lot.|wegen Ausfalls|결항 때문에|due to cancellation
+Verzögerung|Die Verzögerung war unvermeidbar.|지연은 불가피했어요.|The delay was unavoidable.|mit einer Verzögerung|지연되어|with a delay
+Vorwand|Er kam unter einem Vorwand.|그는 구실을 만들어 왔어요.|He came on a pretext.|unter dem Vorwand|~라는 구실로|under the pretext
+Verheimlichung|Die Verheimlichung flog auf.|은폐가 드러났어요.|The concealment was exposed.|die Verheimlichung von Daten|데이터 은폐|concealment of data
+Glaubwürdigkeit|Seine Glaubwürdigkeit hat gelitten.|그의 신뢰도가 떨어졌어요.|His credibility has suffered.|an Glaubwürdigkeit verlieren|신뢰를 잃다|to lose credibility
+Unvoreingenommenheit|Ein Richter braucht Unvoreingenommenheit.|판사는 편견이 없어야 해요.|A judge needs impartiality.|mit Unvoreingenommenheit|선입견 없이|without bias
+Sachlichkeit|Er argumentiert mit Sachlichkeit.|그는 객관적으로 논증해요.|He argues objectively.|bei aller Sachlichkeit|아무리 객관적이어도|for all the objectivity
+Ironie|Das sagte er ohne Ironie.|그는 반어 없이 말했어요.|He said that without irony.|die Ironie des Schicksals|운명의 장난|the irony of fate
+Anspielung|Ich verstand die Anspielung nicht.|그 암시를 못 알아들었어요.|I didn't get the allusion.|eine Anspielung auf|~을 빗댄 말|an allusion to
+Redewendung|Diese Redewendung ist sehr alt.|이 관용구는 아주 오래됐어요.|This idiom is very old.|eine deutsche Redewendung|독일어 관용구|a German idiom
+Sprichwort|Ein altes Sprichwort sagt das.|옛 속담이 그렇게 말해요.|An old proverb says so.|wie das Sprichwort sagt|속담대로|as the saying goes
+Mehrdeutigkeit|Die Mehrdeutigkeit ist gewollt.|중의성은 의도된 거예요.|The ambiguity is intentional.|jede Mehrdeutigkeit vermeiden|모호함을 피하다|to avoid ambiguity
+Gepflogenheit|Das entspricht den Gepflogenheiten.|그건 관례에 맞아요.|That is in line with custom.|nach den Gepflogenheiten|관례에 따라|by custom
+Höflichkeit|Aus Höflichkeit sagte sie nichts.|그녀는 예의상 아무 말 안 했어요.|She said nothing out of politeness.|aus Höflichkeit|예의상|out of politeness
+Umgangsformen|Er hat gute Umgangsformen.|그는 예의가 발라요.|He has good manners.|gepflegte Umgangsformen|세련된 예절|refined manners
+nachhaltig|Wir wollen nachhaltig wirtschaften.|우리는 지속 가능하게 경영하려 해요.|We want to run things sustainably.|nachhaltige Landwirtschaft|지속 가능한 농업|sustainable farming
+umfassend|Die Reform ist umfassend.|그 개혁은 포괄적이에요.|The reform is comprehensive.|eine umfassende Beratung|포괄적 상담|comprehensive advice
+unerlässlich|Gute Planung ist unerlässlich.|좋은 계획은 필수예요.|Good planning is indispensable.|unerlässlich für|~에 필수인|essential for
+zwangsläufig|Das führt zwangsläufig zu Fehlern.|그건 필연적으로 실수를 낳아요.|That inevitably leads to mistakes.|eine zwangsläufige Folge|필연적 결과|an inevitable consequence
+maßgeblich|Er war maßgeblich beteiligt.|그는 주도적으로 참여했어요.|He played a major part.|einen maßgeblichen Anteil haben|큰 몫을 하다|to have a major share
+beträchtlich|Der Schaden ist beträchtlich.|피해가 상당해요.|The damage is considerable.|eine beträchtliche Summe|상당한 금액|a considerable sum
+fragwürdig|Seine Methoden sind fragwürdig.|그의 방법은 의심스러워요.|His methods are questionable.|von fragwürdigem Nutzen|효용이 의문인|of questionable benefit
+widersprüchlich|Die Aussagen sind widersprüchlich.|진술이 모순돼요.|The statements are contradictory.|widersprüchliche Angaben|엇갈리는 정보|conflicting information
+nachvollziehbar|Deine Sorge ist nachvollziehbar.|네 걱정은 이해가 가.|Your concern is understandable.|eine nachvollziehbare Begründung|납득할 근거|a comprehensible reason
+unverzichtbar|Das Handy ist für viele unverzichtbar.|휴대폰은 많은 이에게 필수예요.|Phones are indispensable for many.|ein unverzichtbarer Teil|필수 요소|an essential part
+zweckmäßig|Das ist eine zweckmäßige Lösung.|그건 실용적인 해법이에요.|That is a practical solution.|zweckmäßige Kleidung|실용적인 옷|practical clothing
+beiläufig|Er erwähnte es beiläufig.|그는 지나가듯 말했어요.|He mentioned it in passing.|eine beiläufige Bemerkung|지나가는 한마디|a passing remark
+geläufig|Der Ausdruck ist mir geläufig.|그 표현은 익숙해요.|I'm familiar with the expression.|ein geläufiges Wort|흔히 쓰는 말|a common word
+ambivalent|Ich sehe das ambivalent.|저는 그걸 양면적으로 봐요.|I have mixed feelings about it.|ambivalente Gefühle|복잡한 감정|mixed feelings
+vehement|Er widersprach vehement.|그는 격렬히 반대했어요.|He objected vehemently.|vehement ablehnen|단호히 거부하다|to reject vehemently
+prekär|Die Lage ist prekär.|상황이 위태로워요.|The situation is precarious.|prekäre Arbeit|불안정 노동|precarious work
+obsolet|Die Technik ist längst obsolet.|그 기술은 오래전에 쓸모없어졌어요.|The technology has long been obsolete.|obsolet werden|구식이 되다|to become obsolete
+restriktiv|Die Regeln sind sehr restriktiv.|규정이 아주 제한적이에요.|The rules are very restrictive.|eine restriktive Politik|엄격한 정책|a restrictive policy
+pragmatisch|Wir gehen pragmatisch vor.|우리는 실용적으로 접근해요.|We are taking a pragmatic approach.|eine pragmatische Lösung|실용적 해결|a pragmatic solution
+differenziert|Man sollte das differenziert sehen.|세분해서 봐야 해요.|One should see this in a nuanced way.|eine differenzierte Analyse|다각적 분석|a nuanced analysis
+exemplarisch|Der Fall ist exemplarisch.|그 사례는 전형적이에요.|The case is typical.|exemplarisch für|~의 전형인|exemplary of
+stichhaltig|Das Argument ist nicht stichhaltig.|그 논거는 타당하지 않아요.|The argument doesn't hold up.|stichhaltige Beweise|확실한 증거|solid evidence
+schlüssig|Die Erklärung ist schlüssig.|설명이 앞뒤가 맞아요.|The explanation is coherent.|eine schlüssige Antwort|조리 있는 대답|a coherent answer
+akribisch|Sie arbeitet akribisch.|그녀는 아주 꼼꼼하게 일해요.|She works meticulously.|akribisch prüfen|샅샅이 검토하다|to check meticulously
+tiefgreifend|Es gab tiefgreifende Veränderungen.|근본적인 변화가 있었어요.|There were profound changes.|tiefgreifender Wandel|근본적 변화|profound change
+hinreichend|Die Beweise sind nicht hinreichend.|증거가 충분하지 않아요.|The evidence is not sufficient.|hinreichende Gründe|충분한 이유|sufficient grounds
+seitens|Seitens der Behörde gab es keine Antwort.|관청 측에서는 답이 없었어요.|There was no reply from the authority.|seitens der Firma|회사 측에서|on the company's part
+hinsichtlich|Hinsichtlich der Kosten bin ich unsicher.|비용에 관해서는 확신이 없어요.|As for the costs, I'm unsure.|hinsichtlich der Frage|그 질문에 관해|regarding the question
+angesichts|Angesichts der Lage warten wir.|상황을 감안해 기다려요.|In view of the situation we'll wait.|angesichts der Kosten|비용을 고려하면|in view of the costs
+zwecks|Er rief zwecks Terminvereinbarung an.|그는 예약 잡으러 전화했어요.|He rang to arrange an appointment.|zwecks Prüfung|검토를 위해|for review
+infolge|Infolge des Sturms fiel der Strom aus.|폭풍 때문에 정전이 됐어요.|As a result of the storm the power failed.|infolge des Unfalls|사고의 여파로|due to the accident
+zugunsten|Er verzichtete zugunsten seiner Kollegin.|그는 동료를 위해 양보했어요.|He stepped aside in favour of his colleague.|zugunsten der Kinder|아이들을 위해|for the benefit of the children
+anhand|Anhand der Daten sieht man das.|데이터를 보면 알 수 있어요.|You can see it from the data.|anhand eines Beispiels|예를 들어|by way of an example
+mangels|Mangels Beweisen wurde er freigesprochen.|증거 부족으로 무죄가 됐어요.|He was acquitted for lack of evidence.|mangels Interesse|관심 부족으로|for lack of interest
+inmitten|Inmitten der Stadt liegt ein Park.|도심 한가운데 공원이 있어요.|There is a park in the middle of the city.|inmitten der Menge|군중 속에서|amid the crowd
+jenseits|Jenseits des Flusses beginnt der Wald.|강 너머에서 숲이 시작돼요.|The forest begins beyond the river.|jenseits der Grenze|국경 너머|beyond the border
+kraft|Er handelt kraft seines Amtes.|그는 직권으로 행동해요.|He acts by virtue of his office.|kraft Gesetzes|법에 의해|by law
+obgleich|Obgleich er müde war, las er weiter.|피곤했지만 계속 읽었어요.|Although tired, he read on.|obgleich es spät war|늦었지만|although it was late
+sodass|Es regnete stark, sodass wir blieben.|비가 많이 와서 우리는 남았어요.|It rained heavily, so we stayed.|sodass alle hören|모두 들리게|so that all hear
+indessen|Die anderen gingen; er indessen blieb.|다른 이는 갔지만 그는 남았어요.|The others left; he, however, stayed.|er indessen|그러나 그는|he, however
+gleichwohl|Die Zahlen sind gut; gleichwohl bleibt Vorsicht.|수치는 좋지만 주의는 필요해요.|The figures are good; nonetheless caution remains.|gleichwohl bleibt|여전히 남다|yet there remains
+Fachwissen|Für die Stelle braucht man Fachwissen.|그 자리는 전문 지식이 필요해요.|The job requires specialist knowledge.|fundiertes Fachwissen|탄탄한 전문 지식|sound specialist knowledge
+Gratwanderung|Die Reform ist eine Gratwanderung.|개혁은 아슬아슬한 줄타기예요.|The reform is a balancing act.|eine schwierige Gratwanderung|어려운 줄타기|a difficult balancing act
+Binsenweisheit|Dass Schlaf wichtig ist, ist eine Binsenweisheit.|잠이 중요하다는 건 뻔한 말이에요.|That sleep matters is a truism.|eine alte Binsenweisheit|뻔한 옛말|an old truism
+Augenwischerei|Die Zahlen sind reine Augenwischerei.|그 수치는 순전히 눈속임이에요.|The figures are pure window dressing.|reine Augenwischerei|순전한 눈속임|pure eyewash
+Fingerspitzengefühl|Das erfordert Fingerspitzengefühl.|그건 세심한 감각이 필요해요.|That calls for a delicate touch.|viel Fingerspitzengefühl|뛰어난 눈치|great tact
+Spitzfindigkeit|Lass die Spitzfindigkeiten.|말꼬리 잡지 마.|Stop splitting hairs.|juristische Spitzfindigkeiten|법률적 말장난|legal hair-splitting
+Unbehagen|Ein leises Unbehagen blieb.|희미한 불편함이 남았어요.|A faint unease remained.|wachsendes Unbehagen|커지는 불안|growing unease
+Wehmut|Mit Wehmut dachte er an früher.|그는 아련하게 옛날을 떠올렸어요.|He thought wistfully of the past.|ein Anflug von Wehmut|스치는 아련함|a touch of wistfulness
+Fernweh|Im Frühling packt mich das Fernweh.|봄이면 어디론가 떠나고 싶어져요.|In spring I get wanderlust.|unstillbares Fernweh|달랠 수 없는 방랑벽|insatiable wanderlust
+Heimweh|Am Anfang hatte sie Heimweh.|처음에 그녀는 향수병이 있었어요.|At first she was homesick.|starkes Heimweh|심한 향수병|bad homesickness
+Schadenfreude|Seine Schadenfreude war unverkennbar.|그의 고소해함이 뻔히 보였어요.|His gloating was unmistakable.|hämische Schadenfreude|심술궂은 고소함|malicious glee
+Zeitgeist|Das Werk trifft den Zeitgeist.|그 작품은 시대정신을 담았어요.|The work captures the spirit of the age.|der Zeitgeist der Epoche|시대의 정신|the spirit of the era
+Weltschmerz|Sein Weltschmerz klingt in den Gedichten an.|그의 비애가 시에 드러나요.|His world-weariness echoes in the poems.|jugendlicher Weltschmerz|청춘의 비애|youthful world-weariness
+Feierlichkeit|Die Feierlichkeiten dauerten drei Tage.|행사는 사흘간 이어졌어요.|The celebrations lasted three days.|mit großer Feierlichkeit|엄숙하게|with great solemnity
+Kleinod|Die Kapelle ist ein Kleinod.|그 예배당은 숨은 보석이에요.|The chapel is a gem.|ein architektonisches Kleinod|건축의 보석|an architectural gem
+Sinnbild|Die Mauer war ein Sinnbild der Teilung.|장벽은 분단의 상징이었어요.|The wall was a symbol of division.|zum Sinnbild werden|상징이 되다|to become a symbol
+Überlieferung|Der Überlieferung nach lebte er hier.|전승에 따르면 그는 여기 살았어요.|According to tradition he lived here.|mündliche Überlieferung|구전|oral tradition
+Vermächtnis|Sein Werk ist ein großes Vermächtnis.|그의 작품은 큰 유산이에요.|His work is a great legacy.|sein geistiges Vermächtnis|정신적 유산|his intellectual legacy
+Nachlass|Die Briefe stammen aus dem Nachlass.|그 편지는 유품에서 나왔어요.|The letters come from the estate.|aus dem Nachlass|유고에서|from the estate
+Sachlage|Die Sachlage ist eindeutig.|상황은 분명해요.|The situation is clear.|bei dieser Sachlage|이런 상황에서|given the situation
+Unterfangen|Das ist ein gewagtes Unterfangen.|그건 대담한 시도예요.|That is a bold undertaking.|ein aussichtsloses Unterfangen|가망 없는 시도|a hopeless undertaking
+Gepräge|Die Stadt hat ein eigenes Gepräge.|그 도시는 고유한 색이 있어요.|The town has a character of its own.|ein besonderes Gepräge|독특한 특색|a distinctive character
+Gebaren|Sein Gebaren war seltsam.|그의 행동거지가 이상했어요.|His conduct was strange.|ein seltsames Gebaren|이상한 태도|strange behaviour
+Gebärde|Er machte eine hilflose Gebärde.|그는 난감한 몸짓을 했어요.|He made a helpless gesture.|eine abwehrende Gebärde|막는 몸짓|a defensive gesture
+Duktus|Der Duktus des Textes ist ironisch.|글의 어조는 반어적이에요.|The tone of the text is ironic.|im Duktus der Zeit|시대 문체로|in the style of the time
+Impetus|Aus diesem Impetus entstand das Buch.|이 동력에서 책이 나왔어요.|The book arose from this impetus.|kritischer Impetus|비판적 동인|critical impetus
+Aphorismus|Er sammelt Aphorismen.|그는 경구를 모아요.|He collects aphorisms.|ein kluger Aphorismus|현명한 경구|a clever aphorism
+Allegorie|Die Erzählung ist eine Allegorie.|그 이야기는 우화예요.|The story is an allegory.|eine Allegorie auf|~에 대한 비유|an allegory of
+Metapher|Die Metapher wirkt abgenutzt.|그 은유는 진부해요.|The metaphor feels worn.|eine treffende Metapher|딱 맞는 은유|an apt metaphor
+Paradoxon|Es ist ein Paradoxon der Moderne.|그건 현대의 역설이에요.|It is a paradox of modernity.|ein scheinbares Paradoxon|겉보기 역설|a seeming paradox
+Dilemma|Er steckt in einem Dilemma.|그는 딜레마에 빠졌어요.|He is in a dilemma.|ein moralisches Dilemma|도덕적 딜레마|a moral dilemma
+Ambivalenz|Die Ambivalenz der Figur fasziniert.|인물의 양면성이 매력적이에요.|The character's ambivalence fascinates.|eine tiefe Ambivalenz|깊은 양면성|deep ambivalence
+Skepsis|Sie betrachtet das mit Skepsis.|그녀는 회의적으로 봐요.|She views it with scepticism.|gesunde Skepsis|건전한 회의|healthy scepticism
+Polemik|Seine Polemik half niemandem.|그의 독설은 아무에게도 도움이 안 됐어요.|His polemic helped no one.|scharfe Polemik|날카로운 공격|sharp polemic
+Euphorie|Die Euphorie ist verflogen.|열광은 식었어요.|The euphoria has faded.|in Euphorie verfallen|들뜨다|to fall into euphoria
+Lethargie|Er versank in Lethargie.|그는 무기력에 빠졌어요.|He sank into lethargy.|aus der Lethargie reißen|무기력에서 깨우다|to shake out of lethargy
+Akribie|Sie recherchierte mit Akribie.|그녀는 철저히 조사했어요.|She researched meticulously.|mit großer Akribie|극도로 꼼꼼하게|with great meticulousness
+Nonchalance|Mit Nonchalance überging er die Kritik.|그는 태연히 비판을 넘겼어요.|He brushed off the criticism nonchalantly.|mit gespielter Nonchalance|짐짓 태연하게|with feigned nonchalance
+Integrität|Seine Integrität steht außer Frage.|그의 청렴함은 의심의 여지가 없어요.|His integrity is beyond question.|persönliche Integrität|개인의 진실성|personal integrity
+Demut|Er nahm den Preis mit Demut an.|그는 겸허하게 상을 받았어요.|He accepted the prize with humility.|in aller Demut|겸허히|in all humility
+Hochmut|Hochmut kommt vor dem Fall.|교만은 패망의 앞잡이예요.|Pride comes before a fall.|aus Hochmut|교만해서|out of arrogance
+Muße|Endlich habe ich Muße zum Lesen.|드디어 책 읽을 여유가 생겼어요.|At last I have leisure to read.|in aller Muße|여유롭게|at leisure
+Besonnenheit|Mit Besonnenheit löste er die Krise.|그는 침착하게 위기를 풀었어요.|He resolved the crisis prudently.|zur Besonnenheit mahnen|신중을 당부하다|to urge prudence
+Gleichmut|Sie ertrug es mit Gleichmut.|그녀는 담담히 견뎠어요.|She bore it with equanimity.|mit stoischem Gleichmut|초연하게|with stoic calm
+Argwohn|Er beobachtete alles mit Argwohn.|그는 모든 걸 의심스럽게 봤어요.|He watched everything with suspicion.|Argwohn hegen|의심을 품다|to harbour suspicion
+Groll|Er hegt keinen Groll.|그는 원한을 품지 않아요.|He bears no grudge.|Groll hegen|원한을 품다|to harbour resentment
+Häme|Er erntete Häme im Netz.|그는 인터넷에서 조롱을 받았어요.|He reaped scorn online.|voller Häme|비아냥에 차서|full of malice
+Aufruhr|Die Stadt war in Aufruhr.|도시가 술렁였어요.|The city was in uproar.|in Aufruhr geraten|술렁이다|to be thrown into uproar
+Zerwürfnis|Es kam zum Zerwürfnis.|결국 사이가 틀어졌어요.|It came to a rift.|ein tiefes Zerwürfnis|깊은 불화|a deep rift
+Eintracht|Sie leben in Eintracht.|그들은 화목하게 살아요.|They live in harmony.|in trauter Eintracht|화기애애하게|in close harmony
+Zwist|Der alte Zwist flammte auf.|오래된 반목이 다시 일었어요.|The old quarrel flared up.|einen Zwist beilegen|반목을 끝내다|to settle a quarrel
+Beschwichtigung|Beschwichtigungen halfen nicht mehr.|달래는 말은 소용없었어요.|Placating no longer helped.|zur Beschwichtigung|달래려고|by way of appeasement
+Ungemach|Ihm drohte neues Ungemach.|그에게 새 곤란이 닥칠 참이었어요.|Fresh trouble loomed for him.|großes Ungemach|큰 곤경|great hardship
+Schlamassel|Da haben wir den Schlamassel.|이게 웬 난장판이야.|Now we're in a fine mess.|im Schlamassel stecken|곤경에 빠지다|to be in a mess
+Kuddelmuddel|Auf dem Schreibtisch herrscht Kuddelmuddel.|책상이 뒤죽박죽이에요.|The desk is a muddle.|ein großes Kuddelmuddel|엉망진창|a big muddle
+Sammelsurium|Die Sammlung ist ein Sammelsurium.|그 모음은 잡동사니예요.|The collection is a hotchpotch.|ein buntes Sammelsurium|가지각색 잡동사니|a motley assortment
+Spagat|Sie schafft den Spagat zwischen Beruf und Familie.|그녀는 일과 가정을 양립해요.|She manages to balance work and family.|der Spagat zwischen|~ 사이의 균형|balancing between
+Drahtseilakt|Die Verhandlung war ein Drahtseilakt.|협상은 줄타기였어요.|The negotiation was a tightrope act.|ein politischer Drahtseilakt|정치적 줄타기|a political tightrope
+Zankapfel|Das Erbe wurde zum Zankapfel.|유산이 다툼거리가 됐어요.|The inheritance became a bone of contention.|zum Zankapfel werden|분쟁거리가 되다|to become a bone of contention
+Stolperstein|Die Sprache war ein Stolperstein.|언어가 걸림돌이었어요.|Language was a stumbling block.|ein großer Stolperstein|큰 걸림돌|a big stumbling block
+Lichtblick|Sein Anruf war ein Lichtblick.|그의 전화는 한 줄기 빛이었어요.|His call was a ray of hope.|der einzige Lichtblick|유일한 낙|the only bright spot
+Schattenseite|Jede Medaille hat eine Schattenseite.|모든 것에는 어두운 면이 있어요.|Everything has a downside.|die Schattenseiten des Ruhms|명성의 그늘|the downside of fame
+Kehrseite|Das ist die Kehrseite der Medaille.|그건 동전의 뒷면이에요.|That is the flip side of the coin.|die Kehrseite der Medaille|동전의 뒷면|the other side of the coin
+Widerhall|Seine Rede fand Widerhall.|그의 연설은 반향을 얻었어요.|His speech found an echo.|Widerhall finden|호응을 얻다|to resonate
+Nachklang|Der Abend hatte einen schönen Nachklang.|그날 저녁은 여운이 좋았어요.|The evening left a lovely echo.|ein wehmütiger Nachklang|아련한 여운|a wistful echo
+Vorbote|Die Schwalben sind Vorboten des Frühlings.|제비는 봄의 전령이에요.|Swallows herald spring.|erste Vorboten|첫 조짐|first harbingers
+Menetekel|Der Börsencrash war ein Menetekel.|주가 폭락은 불길한 신호였어요.|The crash was a warning sign.|wie ein Menetekel|경고처럼|like an omen
+Kassandraruf|Seine Kassandrarufe verhallten.|그의 경고는 흘려들렸어요.|His warnings went unheeded.|den Kassandrarufen glauben|경고를 믿다|to heed the warnings
+Schlaglicht|Der Fall wirft ein Schlaglicht auf das Problem.|그 사건은 문제를 부각해요.|The case throws a spotlight on the problem.|ein Schlaglicht werfen auf|~를 조명하다|to highlight
+Scheideweg|Wir stehen am Scheideweg.|우리는 갈림길에 서 있어요.|We are at a crossroads.|am Scheideweg stehen|기로에 서다|to stand at a crossroads
+Gründlichkeit|Deutsche Gründlichkeit ist sprichwörtlich.|독일식 철저함은 유명해요.|German thoroughness is proverbial.|mit deutscher Gründlichkeit|철저하게|with German thoroughness
+Kurzweil|Der Abend verging in Kurzweil.|저녁은 즐겁게 지나갔어요.|The evening passed pleasantly.|zur Kurzweil|심심풀이로|as a pastime
+Überschwang|Im Überschwang versprach er zu viel.|그는 들떠서 너무 많이 약속했어요.|In his exuberance he promised too much.|jugendlicher Überschwang|젊은 혈기|youthful exuberance
+Gutdünken|Er entscheidet nach Gutdünken.|그는 마음대로 정해요.|He decides as he sees fit.|nach Gutdünken|마음 내키는 대로|as one pleases
+Ermangelung|In Ermangelung eines Stuhls stand er.|의자가 없어서 그는 서 있었어요.|For want of a chair he stood.|in Ermangelung|~이 없어서|for want of
+Zuhilfenahme|Unter Zuhilfenahme einer Karte fanden wir es.|지도를 이용해 찾았어요.|With the aid of a map we found it.|unter Zuhilfenahme|~의 도움으로|with the aid of
+Inanspruchnahme|Die Inanspruchnahme ist freiwillig.|이용은 자율이에요.|Use is voluntary.|die Inanspruchnahme von Leistungen|급여 이용|claiming benefits
+Außerachtlassung|Die Außerachtlassung der Regel hatte Folgen.|규칙 무시는 결과를 낳았어요.|Disregarding the rule had consequences.|unter Außerachtlassung|무시한 채|disregarding
+Vorwegnahme|Das ist eine Vorwegnahme des Ergebnisses.|그건 결과를 앞당겨 말하는 거예요.|That anticipates the result.|eine Vorwegnahme von|~의 선취|an anticipation of
+Unterschätzung|Die Unterschätzung der Gefahr war fatal.|위험을 얕본 게 치명적이었어요.|Underestimating the danger was fatal.|eine grobe Unterschätzung|심한 과소평가|a gross underestimate
+Mäßigung|Er mahnte zur Mäßigung.|그는 절제를 당부했어요.|He urged moderation.|zur Mäßigung mahnen|자제를 당부하다|to urge moderation
+Fügung|Durch eine glückliche Fügung trafen sie sich.|행운의 인연으로 만났어요.|By a happy chance they met.|eine glückliche Fügung|운 좋은 우연|a happy twist of fate
+Habgier|Habgier trieb ihn an.|탐욕이 그를 움직였어요.|Greed drove him.|aus Habgier|탐욕 때문에|out of greed
+Anmaßung|Das ist eine Anmaßung.|그건 주제넘은 짓이에요.|That is presumptuous.|eine unerhörte Anmaßung|어처구니없는 월권|an outrageous presumption
+beschwichtigen|Er versuchte, sie zu beschwichtigen.|그는 그녀를 달래려 했어요.|He tried to placate her.|die Gemüter beschwichtigen|흥분을 가라앉히다|to calm tempers
+bezirzen|Er versucht, die Chefin zu bezirzen.|그는 상사를 구슬리려 해요.|He is trying to charm the boss.|sich bezirzen lassen|홀리다|to be charmed
+brüskieren|Er wollte niemanden brüskieren.|그는 누구도 무시하려 하지 않았어요.|He did not want to snub anyone.|jemanden brüskieren|누구를 모욕하다|to snub someone
+desavouieren|Er desavouierte seinen Vertreter.|그는 대리인의 체면을 깎았어요.|He disowned his representative.|öffentlich desavouieren|공개적으로 부정하다|to disavow publicly
+echauffieren|Sie echauffiert sich über Kleinigkeiten.|그녀는 사소한 일에 흥분해요.|She gets worked up over trifles.|sich echauffieren über|~에 열을 올리다|to get worked up about
+evozieren|Der Duft evoziert Erinnerungen.|향기는 추억을 불러요.|The scent evokes memories.|Bilder evozieren|이미지를 떠올리게 하다|to evoke images
+exemplifizieren|Er exemplifiziert das an einem Fall.|그는 한 사례로 보여 줘요.|He exemplifies it with a case.|an einem Beispiel exemplifizieren|예로 들다|to illustrate by example
+goutieren|Das Publikum goutierte den Witz nicht.|관객은 그 농담을 반기지 않았어요.|The audience didn't appreciate the joke.|etwas nicht goutieren|달갑게 여기지 않다|not to appreciate something
+hadern|Er hadert mit seinem Schicksal.|그는 운명을 원망해요.|He is at odds with his fate.|mit dem Schicksal hadern|운명을 탓하다|to quarrel with fate
+kaschieren|Die Farbe kaschiert die Risse.|페인트가 금을 가려요.|The paint hides the cracks.|Schwächen kaschieren|약점을 감추다|to conceal weaknesses
+konstatieren|Er konstatierte einen Fehler.|그는 오류를 지적했어요.|He noted an error.|nüchtern konstatieren|담담히 지적하다|to note soberly
+kolportieren|Man kolportiert, er gehe bald.|그가 곧 떠난다는 소문이 돌아요.|Rumour has it he'll leave soon.|Gerüchte kolportieren|소문을 퍼뜨리다|to spread rumours
+lamentieren|Er lamentiert über die Preise.|그는 물가를 한탄해요.|He laments the prices.|ständig lamentieren|끊임없이 푸념하다|to complain constantly
+laborieren|Er laboriert an einer Verletzung.|그는 부상으로 고생 중이에요.|He is nursing an injury.|an einer Grippe laborieren|독감으로 고생하다|to be laid up with flu
+lavieren|Die Politik laviert zwischen den Lagern.|정치는 진영 사이를 눈치 봐요.|Politics steers between the camps.|geschickt lavieren|요령 있게 처신하다|to manoeuvre skilfully
+mokieren|Er mokiert sich über ihre Aussprache.|그는 그녀의 발음을 비웃어요.|He makes fun of her accent.|sich mokieren über|~를 비웃다|to sneer at
+monieren|Sie moniert die Rechnung.|그녀는 청구서에 이의를 해요.|She objects to the bill.|Mängel monieren|결함을 지적하다|to complain of defects
+nivellieren|Das System nivelliert Unterschiede.|그 제도는 차이를 없애요.|The system levels out differences.|Unterschiede nivellieren|격차를 평평하게 하다|to level differences
+oktroyieren|Er will niemandem etwas oktroyieren.|그는 아무에게도 강요하지 않아요.|He won't impose anything on anyone.|jemandem etwas oktroyieren|누구에게 강요하다|to impose on someone
+paraphrasieren|Bitte paraphrasiere den Satz.|그 문장을 바꿔 말해 줘.|Please paraphrase the sentence.|einen Text paraphrasieren|글을 풀어 쓰다|to paraphrase a text
+perpetuieren|Das perpetuiert die Ungleichheit.|그건 불평등을 고착시켜요.|That perpetuates inequality.|Klischees perpetuieren|고정관념을 이어 가다|to perpetuate clichés
+pikieren|Er war sichtlich pikiert.|그는 눈에 띄게 언짢았어요.|He was visibly piqued.|pikiert reagieren|언짢아하다|to react touchily
+porträtieren|Der Film porträtiert eine Familie.|영화는 한 가족을 그려요.|The film portrays a family.|eine Figur porträtieren|인물을 그려 내다|to portray a character
+rekapitulieren|Lass uns kurz rekapitulieren.|잠깐 되짚어 보자.|Let's briefly recap.|die Ereignisse rekapitulieren|사건을 되짚다|to recap events
+reüssieren|Als Autor reüssierte er nicht.|작가로는 성공하지 못했어요.|As a writer he did not succeed.|in einer Branche reüssieren|업계에서 성공하다|to make it in a field
+sinnieren|Er sinnierte über das Leben.|그는 인생을 곰곰이 생각했어요.|He mused about life.|über etwas sinnieren|~을 사색하다|to muse on something
+sondieren|Die Parteien sondieren eine Koalition.|당들이 연정을 타진해요.|The parties are sounding out a coalition.|die Lage sondieren|상황을 살피다|to sound out the situation
+süffisant|Er lächelte süffisant.|그는 잘난 척 비웃었어요.|He smiled smugly.|ein süffisanter Ton|비꼬는 말투|a smug tone
+lapidar|„Nein“, sagte er lapidar.|그는 짧게 “아니”라고 했어요.|"No," he said tersely.|eine lapidare Antwort|짤막한 대답|a terse answer
+larmoyant|Der Brief klingt larmoyant.|편지가 신세타령 같아요.|The letter sounds whiny.|in larmoyantem Ton|징징대는 투로|in a whining tone
+profund|Er hat profunde Kenntnisse.|그는 지식이 깊어요.|He has profound knowledge.|profundes Wissen|깊은 지식|profound knowledge
+diffus|Er hat ein diffuses Gefühl der Angst.|그는 막연한 불안을 느껴요.|He has a vague sense of fear.|diffuses Licht|은은한 빛|diffuse light
+eklatant|Das ist ein eklatanter Widerspruch.|그건 노골적인 모순이에요.|That is a glaring contradiction.|ein eklatanter Mangel|심각한 결함|a glaring lack
+frappierend|Die Ähnlichkeit ist frappierend.|닮은 게 놀라워요.|The resemblance is striking.|frappierende Ähnlichkeit|놀라운 유사성|a striking likeness
+fulminant|Er gab ein fulminantes Debüt.|그는 눈부신 데뷔를 했어요.|He made a brilliant debut.|ein fulminanter Start|화려한 출발|a spectacular start
+lakonisch|Sein Stil ist lakonisch.|그의 문체는 간결해요.|His style is laconic.|lakonisch bemerken|간단히 말하다|to remark laconically
+opulent|Es gab ein opulentes Mahl.|진수성찬이 차려졌어요.|There was a lavish meal.|eine opulente Ausstattung|화려한 장식|lavish decor
+perfide|Das war eine perfide Falle.|그건 음흉한 함정이었어요.|That was a treacherous trap.|eine perfide Methode|악랄한 수법|a perfidious method
+pointiert|Er schreibt pointiert.|그는 핵심을 찌르게 써요.|He writes pointedly.|eine pointierte Kritik|날카로운 비평|a pointed critique
+renitent|Der Schüler war renitent.|그 학생은 반항적이었어요.|The pupil was unruly.|renitentes Verhalten|반항 행동|unruly behaviour
+sakrosankt|Nichts ist sakrosankt.|신성불가침은 없어요.|Nothing is sacrosanct.|als sakrosankt gelten|성역으로 여겨지다|to be considered sacrosanct
+subtil|Der Humor ist sehr subtil.|유머가 아주 미묘해요.|The humour is very subtle.|subtile Unterschiede|미묘한 차이|subtle differences
+süffig|Der Wein ist süffig.|와인이 술술 넘어가요.|The wine goes down easily.|ein süffiges Bier|부드러운 맥주|a smooth beer
+tunlichst|Das solltest du tunlichst vermeiden.|그건 가급적 피해.|You should avoid that at all costs.|tunlichst schweigen|가급적 입 다물다|to keep quiet if possible
+unumwunden|Er gab es unumwunden zu.|그는 솔직히 인정했어요.|He admitted it outright.|unumwunden zugeben|솔직히 시인하다|to admit frankly
+vermeintlich|Der vermeintliche Täter war unschuldig.|범인으로 여겨진 이는 무고했어요.|The supposed culprit was innocent.|ein vermeintlicher Vorteil|착각한 이점|a supposed advantage
+vollmundig|Er machte vollmundige Versprechen.|그는 거창한 약속을 했어요.|He made grand promises.|vollmundige Versprechen|호언장담|grandiose promises
+weidlich|Er nutzte die Lage weidlich aus.|그는 상황을 실컷 이용했어요.|He took full advantage.|weidlich ausnutzen|한껏 이용하다|to exploit fully
+wohlweislich|Er hat wohlweislich geschwiegen.|그는 현명하게 입을 다물었어요.|He wisely kept quiet.|wohlweislich verschweigen|일부러 말 안 하다|to deliberately omit
+augenscheinlich|Er ist augenscheinlich müde.|그는 눈에 띄게 피곤해요.|He is evidently tired.|augenscheinlich falsch|분명히 틀린|obviously wrong
+beileibe|Das ist beileibe nicht einfach.|그건 결코 쉽지 않아요.|That is by no means easy.|beileibe nicht|결코 아니다|by no means
+geflissentlich|Er übersah sie geflissentlich.|그는 일부러 못 본 척했어요.|He studiously ignored her.|geflissentlich übersehen|일부러 외면하다|to overlook deliberately
+gemeinhin|Das gilt gemeinhin als sicher.|흔히 안전하다고들 해요.|It is commonly considered safe.|wie gemeinhin bekannt|흔히 알려진 대로|as is commonly known
+hinlänglich|Das ist hinlänglich bekannt.|그건 충분히 알려졌어요.|That is well known.|hinlänglich bekannt|익히 아는|sufficiently known
+mitnichten|Das ist mitnichten so.|전혀 그렇지 않아요.|It is by no means so.|mitnichten der Fall|전혀 사실이 아닌|not the case at all
+peu à peu|Peu à peu gewöhnt man sich daran.|조금씩 익숙해져요.|Little by little you get used to it.|sich peu à peu gewöhnen|차츰 익숙해지다|to get used gradually
+Behelf|Der Karton diente als Behelf.|상자가 임시로 쓰였어요.|The box served as a makeshift.|als Behelf|임시로|as a stopgap
+Notbehelf|Das Zelt war nur ein Notbehelf.|천막은 궁여지책이었어요.|The tent was only a stopgap.|als Notbehelf|임시방편으로|as an emergency measure
+Zwickmühle|Jetzt sitze ich in der Zwickmühle.|진퇴양난이에요.|Now I'm in a quandary.|in der Zwickmühle stecken|진퇴양난에 빠지다|to be in a bind
+Zerreißprobe|Die Krise war eine Zerreißprobe.|위기는 혹독한 시험이었어요.|The crisis was a severe test.|eine Zerreißprobe für die Koalition|연정의 시험대|a test for the coalition
+Unwägbarkeit|Es gibt viele Unwägbarkeiten.|변수가 많아요.|There are many imponderables.|alle Unwägbarkeiten|온갖 변수|all the imponderables
+Gemengelage|Die Gemengelage ist unübersichtlich.|상황이 복잡하게 얽혔어요.|The situation is confused.|eine komplizierte Gemengelage|복잡한 정세|a complicated mix
+Tragik|Die Tragik liegt im Detail.|비극은 세부에 있어요.|The tragedy lies in the detail.|die Tragik der Geschichte|이야기의 비극|the tragedy of the story
+Komik|Die Szene hat eine eigene Komik.|그 장면에는 묘한 웃음이 있어요.|The scene has a comic quality.|unfreiwillige Komik|의도치 않은 웃음|unintentional comedy
+Pathos|Die Rede war voller Pathos.|연설은 비장감이 넘쳤어요.|The speech was full of pathos.|falsches Pathos|거짓 감상|false pathos
+Ethos|Sein Ethos als Arzt ist stark.|의사로서의 윤리 의식이 강해요.|His medical ethos is strong.|ein Berufsethos|직업 윤리|professional ethics
+Kontemplation|Er suchte Ruhe und Kontemplation.|그는 고요와 관조를 찾았어요.|He sought calm and contemplation.|in Kontemplation versunken|관조에 잠겨|lost in contemplation
+Introspektion|Introspektion ist schwer.|자기 성찰은 어려워요.|Introspection is difficult.|durch Introspektion|성찰을 통해|through introspection
+Autonomie|Die Region fordert mehr Autonomie.|지역은 더 큰 자율을 원해요.|The region demands more autonomy.|die Autonomie wahren|자율을 지키다|to preserve autonomy
+Hegemonie|Das Land strebt nach Hegemonie.|그 나라는 패권을 노려요.|The country seeks hegemony.|kulturelle Hegemonie|문화 패권|cultural hegemony
+Ideologie|Er lehnt jede Ideologie ab.|그는 모든 이념을 거부해요.|He rejects all ideology.|eine starre Ideologie|경직된 이념|a rigid ideology
+Dogma|Das ist kein Dogma.|그건 교리가 아니에요.|That is not dogma.|ein starres Dogma|굳은 교조|a rigid dogma
+Utopie|Friede für alle ist keine Utopie.|모두의 평화는 공상이 아니에요.|Peace for all is not a utopia.|eine schöne Utopie|아름다운 이상|a beautiful utopia
+Dystopie|Der Roman ist eine Dystopie.|그 소설은 디스토피아예요.|The novel is a dystopia.|eine düstere Dystopie|어두운 미래상|a bleak dystopia
+Narrativ|Dieses Narrativ greift zu kurz.|이 서사는 단순해요.|This narrative falls short.|ein neues Narrativ|새 이야기 틀|a new narrative
+Deutungshoheit|Alle streiten um die Deutungshoheit.|모두 해석권을 다퉈요.|Everyone fights over who defines it.|um die Deutungshoheit ringen|해석권을 두고 다투다|to struggle for the narrative
+Gemeinplatz|Seine Rede bestand aus Gemeinplätzen.|그의 연설은 상투어 투성이였어요.|His speech consisted of platitudes.|leere Gemeinplätze|공허한 상투어|empty platitudes
+Euphemismus|„Freisetzung“ ist ein Euphemismus.|‘인력 방출’은 완곡어예요.|"Release" is a euphemism.|ein beschönigender Euphemismus|미화하는 표현|a sugar-coating euphemism
+Hyperbel|Die Werbung arbeitet mit Hyperbeln.|광고는 과장법을 써요.|Advertising uses hyperbole.|eine bewusste Hyperbel|의도한 과장|deliberate hyperbole
+Zynismus|Sein Zynismus verletzt andere.|그의 냉소가 남을 다치게 해요.|His cynicism hurts others.|beißender Zynismus|신랄한 냉소|biting cynicism
+Sarkasmus|Sie antwortete mit Sarkasmus.|그녀는 비꼬아 답했어요.|She replied with sarcasm.|bitterer Sarkasmus|쓴 빈정거림|bitter sarcasm
+Entrüstung|Die Entrüstung war groß.|분개가 컸어요.|The indignation was great.|ein Sturm der Entrüstung|분노의 폭풍|a storm of protest
+Ohnmacht|Er spürte eine tiefe Ohnmacht.|그는 깊은 무력감을 느꼈어요.|He felt utter powerlessness.|in Ohnmacht fallen|실신하다|to faint
+Resignation|Aus Resignation blieb er stumm.|체념해서 말이 없었어요.|In resignation he stayed silent.|in Resignation verfallen|체념에 빠지다|to give up hope
+Unerschrockenheit|Seine Unerschrockenheit beeindruckte.|그의 담대함이 인상적이었어요.|His fearlessness impressed.|mit Unerschrockenheit|겁 없이|fearlessly
+Weitsicht|Mit Weitsicht plante er voraus.|그는 멀리 내다보고 계획했어요.|He planned ahead with foresight.|politische Weitsicht|정치적 혜안|political foresight
+Kurzsichtigkeit|Das war Kurzsichtigkeit.|그건 근시안이었어요.|That was short-sightedness.|aus Kurzsichtigkeit|근시안으로|out of short-sightedness
+Scharfsinn|Mit Scharfsinn erkannte er den Fehler.|예리하게 오류를 알아챘어요.|With acumen he spotted the error.|analytischer Scharfsinn|분석적 통찰|analytical acumen
+Starrsinn|Sein Starrsinn macht alles schwer.|그의 옹고집이 일을 어렵게 해요.|His obstinacy makes things hard.|aus Starrsinn|고집 때문에|out of obstinacy
+Leichtsinn|Das war purer Leichtsinn.|그건 순전한 경솔함이었어요.|That was sheer recklessness.|aus Leichtsinn|경솔하게|carelessly
+Wagemut|Ihr Wagemut zahlte sich aus.|그녀의 대담함이 보답받았어요.|Her daring paid off.|mit großem Wagemut|과감하게|boldly
+Wankelmut|Sein Wankelmut nervt alle.|그의 변덕이 모두를 지치게 해요.|His fickleness annoys everyone.|der Wankelmut der Menge|대중의 변덕|the fickleness of the crowd
+Gleichgültigkeit|Gleichgültigkeit ist gefährlich.|무관심은 위험해요.|Indifference is dangerous.|aus Gleichgültigkeit|무관심해서|out of indifference
+Selbstgefälligkeit|Seine Selbstgefälligkeit stört.|그의 자아도취가 거슬려요.|His complacency is annoying.|voller Selbstgefälligkeit|자아도취에 빠져|full of complacency
+Hartnäckigkeit|Mit Hartnäckigkeit bekam er recht.|끈질기게 해서 인정받았어요.|Through tenacity he was proven right.|mit Hartnäckigkeit|끈질기게|tenaciously
+Gutgläubigkeit|Er nutzte ihre Gutgläubigkeit aus.|그는 그녀의 순진함을 이용했어요.|He exploited her credulity.|die Gutgläubigkeit ausnutzen|순진함을 이용하다|to exploit credulity
+Redlichkeit|Seine Redlichkeit ist bekannt.|그의 정직함은 알려져 있어요.|His probity is well known.|wissenschaftliche Redlichkeit|학문적 정직|academic integrity
+Unsitte|Das ist eine verbreitete Unsitte.|그건 흔한 악습이에요.|That is a widespread bad habit.|eine verbreitete Unsitte|퍼진 악습|a common bad habit
+Gepränge|Die Hochzeit fand mit viel Gepränge statt.|결혼식은 화려하게 열렸어요.|The wedding was held with great pomp.|mit großem Gepränge|성대하게|with great pomp
+Wirrwarr|Im Wirrwarr ging das Paket verloren.|혼란 속에서 소포가 사라졌어요.|The parcel was lost in the chaos.|ein Wirrwarr von Regeln|규정의 난맥|a tangle of rules
+Palaver|Genug Palaver, fangen wir an.|말은 그만하고 시작하자.|Enough talk, let's begin.|endloses Palaver|끝없는 잡담|endless palaver
+Gewimmel|Er verschwand im Gewimmel.|그는 인파 속으로 사라졌어요.|He vanished into the throng.|ein buntes Gewimmel|북적이는 인파|a colourful throng
+Gewähr|Alle Angaben ohne Gewähr.|모든 정보는 보증 없음.|All information without guarantee.|ohne Gewähr|보증 없이|without guarantee
+Obhut|Das Kind ist in guter Obhut.|아이는 잘 돌보아지고 있어요.|The child is in good care.|in die Obhut geben|맡기다|to place in someone's care
+Geheiß|Er kam auf ihr Geheiß.|그녀의 분부로 왔어요.|He came at her behest.|auf Geheiß|분부에 따라|at the behest
+Ansinnen|Er wies das Ansinnen zurück.|그는 요구를 거절했어요.|He rejected the demand.|ein seltsames Ansinnen|이상한 요청|a strange request
+Vorbedacht|Er handelte mit Vorbedacht.|그는 미리 따져 행동했어요.|He acted with forethought.|mit Vorbedacht|의도적으로|deliberately
+abwiegeln|Die Firma wiegelt ab.|회사는 대수롭지 않다고 해요.|The company plays it down.|Kritik abwiegeln|비판을 일축하다|to brush off criticism
+anprangern|Er prangert die Zustände an.|그는 실태를 규탄해요.|He denounces the conditions.|Missstände anprangern|부조리를 고발하다|to denounce abuses
+beschönigen|Er will nichts beschönigen.|그는 꾸밀 생각이 없어요.|He won't sugar-coat it.|die Lage beschönigen|상황을 미화하다|to gloss over the situation
+einlenken|Am Ende lenkte er ein.|결국 그가 양보했어요.|In the end he relented.|rechtzeitig einlenken|제때 물러서다|to back down in time
+entkräften|Er konnte den Vorwurf entkräften.|그는 혐의를 해명했어요.|He managed to refute the charge.|Bedenken entkräften|우려를 불식하다|to allay concerns
+ergründen|Er will die Ursachen ergründen.|그는 원인을 캐려 해요.|He wants to fathom the causes.|ein Geheimnis ergründen|비밀을 밝히다|to fathom a secret
+erheischen|Das erheischt Respekt.|그건 경의를 요구해요.|That commands respect.|Beachtung erheischen|주목을 요하다|to demand attention
+fabulieren|Er fabuliert gern.|그는 이야기 지어내길 좋아해요.|He likes spinning yarns.|wild fabulieren|마음껏 지어내다|to invent wildly
+frönen|Er frönt seiner Leidenschaft.|그는 취미에 푹 빠져요.|He indulges his passion.|einem Laster frönen|악습에 빠지다|to indulge a vice
+gängeln|Er will sich nicht gängeln lassen.|그는 간섭받기 싫어해요.|He won't be bossed around.|sich gängeln lassen|휘둘리다|to let oneself be bossed
+hintertreiben|Man versuchte, das zu hintertreiben.|누군가 몰래 막으려 했어요.|Someone tried to thwart it.|einen Plan hintertreiben|계획을 방해하다|to sabotage a plan
+kredenzen|Er kredenzte den besten Wein.|그는 가장 좋은 와인을 내왔어요.|He served the finest wine.|ein Glas kredenzen|한 잔 대접하다|to offer a glass
+maßregeln|Der Lehrer maßregelte den Schüler.|선생님이 학생을 훈계했어요.|The teacher reprimanded the pupil.|öffentlich maßregeln|공개 질책하다|to reprimand publicly
+nachgerade|Das ist nachgerade absurd.|그야말로 어이없어요.|That is downright absurd.|nachgerade unmöglich|거의 불가능한|virtually impossible
+preisgeben|Er will nichts preisgeben.|그는 아무것도 말하지 않으려 해요.|He will reveal nothing.|Geheimnisse preisgeben|비밀을 누설하다|to reveal secrets
+räsonieren|Er räsoniert über die Zeiten.|그는 세태를 늘어놓아 불평해요.|He goes on about the times.|über alles räsonieren|매사에 따지다|to hold forth on everything
+sinnfällig|Das Bild macht es sinnfällig.|그림이 그것을 분명히 보여 줘요.|The image makes it evident.|sinnfällig darstellen|알기 쉽게 보여 주다|to show clearly
+stutzig|Seine Antwort machte mich stutzig.|그의 대답에 의아했어요.|His answer made me wonder.|stutzig werden|의심이 들다|to become suspicious
+tradieren|Werte werden in Familien tradiert.|가치는 가족 안에서 전해져요.|Values are handed down in families.|Wissen tradieren|지식을 전하다|to pass down knowledge
+verbrämen|Er verbrämt Kritik mit Lob.|그는 칭찬으로 비판을 감싸요.|He wraps criticism in praise.|geschickt verbrämen|교묘히 포장하다|to disguise skilfully
+verhehlen|Er verhehlte seine Freude nicht.|그는 기쁨을 숨기지 않았어요.|He did not hide his joy.|nicht verhehlen können|감출 수 없다|cannot conceal
+verprellen|So verprellt man Kunden.|그러면 손님이 떨어져 나가요.|That is how you alienate customers.|Wähler verprellen|유권자를 잃다|to alienate voters
+verbrieft|Das ist ein verbrieftes Recht.|그건 문서로 보장된 권리예요.|That is a guaranteed right.|ein verbrieftes Recht|보장된 권리|an established right
+vonnöten|Hier ist Geduld vonnöten.|여기서는 인내가 필요해요.|Patience is needed here.|dringend vonnöten|절실히 필요한|urgently needed
+vortäuschen|Er täuschte Krankheit vor.|그는 아픈 척했어요.|He faked illness.|Interesse vortäuschen|관심 있는 척하다|to feign interest
+zaudern|Er zauderte zu lange.|그는 너무 오래 망설였어요.|He dithered too long.|ohne zu zaudern|주저 없이|without hesitating
+zementieren|Das Urteil zementiert den Status.|판결은 현 상태를 굳혀요.|The ruling cements the status quo.|Vorurteile zementieren|편견을 굳히다|to entrench prejudice
+zerreden|Man sollte das nicht zerreden.|말만 하다 망치지 말아야 해요.|One shouldn't talk it to death.|ein Thema zerreden|주제를 지겹게 말하다|to talk a topic to death
+zuvorkommend|Das Personal ist sehr zuvorkommend.|직원이 아주 세심해요.|The staff are very obliging.|zuvorkommend bedienen|정성껏 대접하다|to serve attentively
+kurzerhand|Er sagte kurzerhand ab.|그는 곧바로 거절했어요.|He cancelled without ado.|kurzerhand entscheiden|즉석에서 정하다|to decide on the spot
+allenthalben|Allenthalben wird gespart.|곳곳에서 아껴요.|Cuts are being made everywhere.|allenthalben bekannt|널리 알려진|known everywhere
+mitunter|Mitunter irrt auch er.|그도 때때로 틀려요.|Even he is occasionally wrong.|mitunter auch|때로는 ~도|sometimes too
+schlechterdings|Das ist schlechterdings unmöglich.|그건 도무지 불가능해요.|That is utterly impossible.|schlechterdings nicht|전혀 아니다|not at all
+freilich|Das ist freilich nur ein Teil.|물론 그건 일부일 뿐이에요.|That is admittedly only part.|ja freilich|그럼요|of course
+Lippenbekenntnis|Das bleibt ein Lippenbekenntnis.|그건 말뿐이에요.|That remains lip service.|reine Lippenbekenntnisse|순전한 말치레|mere lip service
+Trugschluss|Das ist ein Trugschluss.|그건 잘못된 추론이에요.|That is a fallacy.|einem Trugschluss erliegen|착각에 빠지다|to fall for a fallacy
+Augenmaß|Er regiert mit Augenmaß.|그는 균형 감각 있게 다스려요.|He governs with a sense of proportion.|mit Augenmaß|균형 있게|with a sense of proportion
+Gegenwind|Der Plan stößt auf Gegenwind.|계획은 역풍을 맞아요.|The plan faces headwind.|politischer Gegenwind|정치적 역풍|political headwind
+Rückenwind|Die Umfrage gibt ihm Rückenwind.|여론조사가 힘을 실어 줘요.|The poll gives him a boost.|Rückenwind bekommen|탄력을 받다|to get a tailwind
+Stillstand|Die Verhandlungen sind zum Stillstand gekommen.|협상이 멈췄어요.|Talks have come to a standstill.|zum Stillstand kommen|멈추다|to come to a halt
+Aufbruch|Vor dem Aufbruch tranken wir noch einen Tee.|출발하기 전에 차를 한 잔 마셨어요.|Before setting off we had a tea.|eine Zeit des Aufbruchs|새 출발의 시대|a time of new beginnings
+Umbruch|Wir leben in Zeiten des Umbruchs.|우리는 격변기에 살아요.|We live in times of upheaval.|im Umbruch sein|격변 중이다|to be in upheaval
+Verfall|Der Verfall der Sitten wird beklagt.|풍속의 쇠퇴를 탄식해요.|People lament the decline of morals.|dem Verfall preisgeben|황폐하게 두다|to leave to decay
+Niedergang|Er beschreibt den Niedergang der Stadt.|그는 도시의 몰락을 묘사해요.|He describes the city's decline.|der Niedergang einer Branche|산업의 쇠퇴|the decline of an industry
+Sachzwang|Er beruft sich auf Sachzwänge.|그는 현실 제약을 내세워요.|He cites practical constraints.|unter Sachzwängen|현실 제약 속에서|under constraints
+Dünkel|Sein Dünkel stößt ab.|그의 거만함이 정떨어지게 해요.|His conceit is off-putting.|akademischer Dünkel|학자적 우월감|academic snobbery
+Befindlichkeit|Man nimmt Rücksicht auf Befindlichkeiten.|예민한 감정을 배려해요.|People consider sensitivities.|persönliche Befindlichkeiten|개인 감정|personal sensitivities
+Deutung|Seine Deutung ist gewagt.|그의 해석은 대담해요.|His interpretation is bold.|eine neue Deutung|새로운 해석|a new interpretation
+Mutmaßung|Das sind bloße Mutmaßungen.|그건 단순한 추측이에요.|Those are mere conjectures.|Mutmaßungen anstellen|추측하다|to speculate
+Zerrbild|Er zeichnet ein Zerrbild der Lage.|그는 상황을 왜곡해 그려요.|He paints a distorted picture.|ein Zerrbild zeichnen|왜곡해 그리다|to paint a caricature
+Gegenentwurf|Das Buch ist ein Gegenentwurf zur Konsumwelt.|그 책은 소비 세계의 대안이에요.|The book is an alternative to consumerism.|ein Gegenentwurf zu|~의 대안|a counter-model to
+Schieflage|Die Firma geriet in Schieflage.|회사가 위기에 기울었어요.|The company got into difficulty.|in Schieflage geraten|기울다|to run into trouble
+Flickwerk|Die Reform ist Flickwerk.|그 개혁은 땜질이에요.|The reform is patchwork.|reines Flickwerk|순전한 땜질|mere patchwork
+Stückwerk|Ohne Plan bleibt alles Stückwerk.|계획이 없으면 조각에 그쳐요.|Without a plan it remains piecemeal.|bloßes Stückwerk|조각난 일|mere piecemeal work
+Augenweide|Der Garten ist eine Augenweide.|정원은 눈이 즐거워요.|The garden is a feast for the eyes.|eine wahre Augenweide|진정한 볼거리|a real treat to see
+Ohrwurm|Das Lied ist ein Ohrwurm.|그 노래는 귀에 맴돌아요.|The song is an earworm.|ein echter Ohrwurm|중독성 노래|a real earworm
+Feingefühl|Sie ging mit Feingefühl vor.|그녀는 섬세하게 접근했어요.|She proceeded with sensitivity.|mit viel Feingefühl|아주 섬세하게|with great sensitivity
+Schicksalsschlag|Er überwand mehrere Schicksalsschläge.|그는 여러 시련을 이겨 냈어요.|He overcame several blows of fate.|ein schwerer Schicksalsschlag|큰 시련|a severe blow
+Ebenbild|Er ist das Ebenbild seines Vaters.|그는 아버지를 빼닮았어요.|He is the image of his father.|nach seinem Ebenbild|자기 모습대로|in one's image
+Weltanschauung|Jeder hat seine Weltanschauung.|누구나 세계관이 있어요.|Everyone has a worldview.|eine offene Weltanschauung|열린 세계관|an open worldview
+Erwartungshaltung|Die Erwartungshaltung ist hoch.|기대 심리가 높아요.|Expectations are high.|eine hohe Erwartungshaltung|높은 기대|high expectations
+Zweischneidigkeit|Die Zweischneidigkeit der Technik ist klar.|기술의 양날이 분명해요.|The double-edged nature of technology is clear.|ein zweischneidiges Schwert|양날의 검|a double-edged sword
+Stimmung|Die Stimmung im Team ist gut.|팀 분위기가 좋아요.|The mood in the team is good.|gute Stimmung|좋은 분위기|a good atmosphere
+Absage|Ich habe leider eine Absage bekommen.|아쉽게도 거절 통지를 받았어요.|Unfortunately I got a rejection.|eine Absage bekommen|거절 통지를 받다|to be turned down
+Öffnungszeiten|Die Öffnungszeiten stehen an der Tür.|영업시간은 문에 적혀 있어요.|The opening hours are on the door.|außerhalb der Öffnungszeiten|영업시간 외에|outside opening hours
+Stromausfall|Gestern gab es einen Stromausfall.|어제 정전이 있었어요.|There was a power cut yesterday.|bei Stromausfall|정전 시에|in a power cut
+Warteschlange|Die Warteschlange reicht bis auf die Straße.|대기 줄이 길까지 이어져요.|The queue reaches into the street.|in der Warteschlange|대기 줄에서|in the queue
+Fundbüro|Vielleicht liegt dein Schirm im Fundbüro.|네 우산은 분실물 센터에 있을지도 몰라.|Your umbrella may be at the lost property office.|im Fundbüro nachfragen|분실물 센터에 문의하다|to ask at lost property
+Ratenzahlung|Ist auch eine Ratenzahlung möglich?|할부도 가능한가요?|Is payment by instalments also possible?|in Raten zahlen|할부로 내다|to pay in instalments
+Kundendienst|Der Kundendienst ist nur werktags erreichbar.|고객 서비스는 평일에만 연락돼요.|Customer service can only be reached on weekdays.|den Kundendienst anrufen|고객 서비스에 전화하다|to ring customer service
+Zustellung|Die Zustellung erfolgt am nächsten Werktag.|배달은 다음 영업일에 돼요.|Delivery takes place on the next working day.|bei der Zustellung|배달 시에|on delivery
+Wartezeit|Die Wartezeit beträgt etwa zwanzig Minuten.|대기 시간은 약 20분이에요.|The waiting time is about twenty minutes.|eine lange Wartezeit|긴 대기 시간|a long wait
+Wohngemeinschaft|Sie wohnt in einer Wohngemeinschaft.|그녀는 셰어하우스에 살아요.|She lives in a shared flat.|in eine Wohngemeinschaft ziehen|셰어하우스로 이사하다|to move into a shared flat
+Mülltrennung|Die Mülltrennung ist in Deutschland sehr wichtig.|독일에서는 분리배출이 아주 중요해요.|Waste separation is very important in Germany.|auf Mülltrennung achten|분리배출에 신경 쓰다|to take care to separate waste

@@ -12,7 +12,9 @@ const site=(document.currentScript&&document.currentScript.dataset.site)||'unkno
 // link from each language game to the numbers practice for its target language
 const NUMS={'en-ko':'ko','ru-ko':'ko','pl-ko':'ko','fr-ko':'ko','pl-ko-en':'pl','it-en':'it','it-ko':'it','it-pl':'it','es-en':'es','es-ko':'es','el-ko':'el'}[site];
 const numURL=NUMS&&new URL('numbers/',document.currentScript.src).href+'?l='+NUMS+(['es-ko','el-ko','it-ko'].includes(site)?'&ui=ko':'')+'&from='+(location.pathname.replace(/index\.html$/,'').split('/').filter(Boolean).pop()||'');
-const START=NUMS&&new URL('start/',document.currentScript.src).href+'?l='+NUMS+(['es-ko','el-ko','it-ko'].includes(site)?'&ui=ko':['en-ko','ru-ko','pl-ko','fr-ko','it-en','it-pl','es-en'].includes(site)?'&ui=en':'')+'&from='+(location.pathname.replace(/index\.html$/,'').split('/').filter(Boolean).pop()||'');
+// German has no numbers page yet, only the first steps
+const A0L=NUMS||{'de-ko':'de'}[site];
+const START=A0L&&new URL('start/',document.currentScript.src).href+'?l='+A0L+(['es-ko','el-ko','it-ko','de-ko'].includes(site)?'&ui=ko':['en-ko','ru-ko','pl-ko','fr-ko','it-en','it-pl','es-en'].includes(site)?'&ui=en':'')+'&from='+(location.pathname.replace(/index\.html$/,'').split('/').filter(Boolean).pop()||'');
 // linked from the contact field, where personal data would be typed
 const PRIV=new URL('privacy/',document.currentScript.src).href;
 // touch targets of at least 48px on every page; the game card shrinks a little so the choices stay on the first screen
@@ -93,13 +95,14 @@ $('#voc-f').addEventListener('submit',async e=>{
     $('#voc-m').textContent=L('GitHub 화면이 열렸어요. 거기서 "Submit new issue"를 눌러야 전송돼요.','A GitHub issue page opened. Press "Submit new issue" there to send.');
   }
 });
+const topCss='position:absolute;left:92px;top:6px;z-index:5;min-width:48px;min-height:48px;display:flex;align-items:center;justify-content:center;border:2px solid #8886;border-radius:999px;color:inherit;text-decoration:none;font:700 14px system-ui,sans-serif';
 const n=numURL&&document.createElement('a');
 if(n){n.id='num-b';n.href=numURL;n.textContent='123';n.setAttribute('aria-label',L('숫자 공부','Numbers practice'));
-  n.style.cssText='position:absolute;left:92px;top:6px;z-index:5;min-width:48px;min-height:48px;display:flex;align-items:center;justify-content:center;border:2px solid #8886;border-radius:999px;color:inherit;text-decoration:none;font:700 14px system-ui,sans-serif';document.body.appendChild(n)}
+  n.style.cssText=topCss;document.body.appendChild(n)}
 // A0 (alphabet, first words): a button, and the first entry of the level list
 const a0=START&&document.createElement('a');
 if(a0){a0.id='a0-b';a0.href=START;a0.textContent='A0';a0.setAttribute('aria-label',L('첫걸음: 알파벳과 기본어','First steps: letters and basic words'));
-  a0.style.cssText=n.style.cssText;a0.style.left='144px';document.body.appendChild(a0)}
+  a0.style.cssText=topCss;if(n)a0.style.left='144px';document.body.appendChild(a0)}
 const sel=START&&document.getElementById('lvls'),addA0=()=>{if(sel&&!sel.querySelector('[value="A0"]'))sel.insertBefore(new Option('A0','A0'),sel.firstChild)};
 const goA0=e=>{if(e.target===sel&&sel.value==='A0'){e.stopImmediatePropagation();const was=[...sel.options].find(o=>o.defaultSelected);if(was)sel.value=was.value;location.href=START}};
 const mo=sel&&new MutationObserver(addA0);

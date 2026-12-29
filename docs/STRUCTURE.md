@@ -8,7 +8,7 @@
 | `mock-test/` | 폴란드어 모의고사 (`polish/` 데이터를 읽음) | 직접 |
 | `korean/` → `korean-for-*/` | 한국어 배우기 4종 | `korean/`에서 고치고 `build.py` |
 | `italian/` → `italian-for-*/` | 이탈리아어 3종 | `italian/`에서 고치고 `build.py` |
-| `lingua/` → `spanish-for-*/`, `greek-for-korean/` | 스페인어·그리스어 | `lingua/`에서 고치고 `build.py` |
+| `lingua/` → `spanish-for-*/`, `greek-for-korean/`, `german-for-korean/` | 스페인어·그리스어·독일어 | `lingua/`에서 고치고 `build.py` |
 | `hanja/` | 한자 1800자 | `template.html`, `build.py` |
 | `privacy/` | 개인정보처리방침 | 직접 |
 | `srs.js`, `voc.js`, `sw.js` | 공통: 복습·홈 버튼, 의견 버튼, 오프라인 | 직접 |

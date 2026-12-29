@@ -1,7 +1,7 @@
 // Smoke test: every page loads without errors, a word can be played through, and the VOC widget opens.
 const {chromium}=require('playwright');const path=require('path');
 const root=path.resolve(__dirname,'..');
-const pages=[['polish/index.html','pl-ko-en'],...['english','russian','polish','french'].map(l=>[`korean-for-${l}/index.html`,l]),...['korean','polish','english'].map(l=>[`italian-for-${l}/index.html`,'it']),['spanish-for-korean/index.html','es-ko'],['spanish-for-english/index.html','es-en'],['greek-for-korean/index.html','el-ko']];
+const pages=[['polish/index.html','pl-ko-en'],...['english','russian','polish','french'].map(l=>[`korean-for-${l}/index.html`,l]),...['korean','polish','english'].map(l=>[`italian-for-${l}/index.html`,'it']),['spanish-for-korean/index.html','es-ko'],['spanish-for-english/index.html','es-en'],['greek-for-korean/index.html','el-ko'],['german-for-korean/index.html','de-ko']];
 (async()=>{const b=await chromium.launch();let fail=0;
 for(const [f,site] of pages){
   const p=await (await b.newContext({viewport:{width:360,height:740}})).newPage();const errs=[];
@@ -117,7 +117,7 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     ok=!bad.length&&!!before&&before===after&&!errs.length;why=JSON.stringify({bad:bad.slice(0,2),kept:before===after,errs})}
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL','numbers '+l,ok?'':why);if(!ok)fail++}
-  for(const [dir,key] of [['spanish-for-korean','oml-es-ko'],['greek-for-korean','oml-el-ko']])for(const m of ['p','s']){const p=await (await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));await p.route(/gc\.zgo\.at|fonts\./,r=>r.abort());
+  for(const [dir,key] of [['spanish-for-korean','oml-es-ko'],['greek-for-korean','oml-el-ko'],['german-for-korean','oml-de-ko']])for(const m of ['p','s']){const p=await (await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'})).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));await p.route(/gc\.zgo\.at|fonts\./,r=>r.abort());
   let ok=false,why='';
   try{await p.goto('file://'+path.join(root,dir,'index.html'));await p.click('[data-m="'+m+'"]');await p.click('#b');
     const get=()=>p.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);let S=await get();const word=S.cur.w.k,first=S.cur.holes.length;let n=0;
@@ -142,7 +142,7 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     await p.selectOption('#lvls','A0');await p.waitForURL(/start\//);const went=p.url().includes('l=es');
     // the A0 page has the same level list: picking a level continues in the course at that level
     const offered=await p.$$eval('#lvls option',a=>a.map(o=>o.value));await p.selectOption('#lvls','B1');await p.waitForURL(/spanish-for-korean/);await p.waitForSelector('#lvls option[value="A0"]',{state:'attached'});const lv=await p.$eval('#lvls',x=>[x.value,[...x.options].map(o=>o.value)]);if(lv[0]!=='B1'||String(lv[1])!==String(offered)||p.url().includes('lv='))bad.push(['level not carried',lv,offered,p.url()]);
-    for(const [l,ui,dir] of [['es','ko','spanish-for-korean'],['pl','ko','polish'],['el','ko','greek-for-korean'],['it','ko','italian-for-korean'],['ko','en','korean-for-english']]){const o=[];for(const u of ['http://app.test/start/?l='+l+'&ui='+ui,'http://app.test/'+dir+'/']){await p.goto(u);await p.waitForSelector('#lvls option[value="A0"]',{state:'attached'});o.push(await p.$$eval('#lvls option',a=>a.map(x=>x.value).join()))}if(o[0]!==o[1])bad.push(['level list differs',dir,o])}
+    for(const [l,ui,dir] of [['es','ko','spanish-for-korean'],['pl','ko','polish'],['el','ko','greek-for-korean'],['de','ko','german-for-korean'],['it','ko','italian-for-korean'],['ko','en','korean-for-english']]){const o=[];for(const u of ['http://app.test/start/?l='+l+'&ui='+ui,'http://app.test/'+dir+'/']){await p.goto(u);await p.waitForSelector('#lvls option[value="A0"]',{state:'attached'});o.push(await p.$$eval('#lvls option',a=>a.map(x=>x.value).join()))}if(o[0]!==o[1])bad.push(['level list differs',dir,o])}
     await p.goto('http://app.test/spanish-for-korean/');await p.waitForSelector('#lvls option[value="A0"]',{state:'attached'});await p.selectOption('#lvls','A0');await p.waitForURL(/start\//);
     await p.goBack();await p.waitForURL(/spanish-for-korean/);await p.waitForSelector('#lvls');const lv2=await p.$eval('#lvls',x=>x.value);if(lv2==='A0')bad.push(['level stuck on A0']);
     await p.click('#num-b');await p.waitForURL(/numbers/);await p.click('#back');await p.waitForURL(/spanish-for-korean/);errs.length=own;

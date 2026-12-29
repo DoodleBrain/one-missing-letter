@@ -8,7 +8,7 @@ SITE = 'https://doodlebrain.github.io/one-missing-letter/'
 GROUPS = [
     ('한국어 사용자', 'ko', [('polish/', '폴란드어'), ('mock-test/', '폴란드어 모의고사'),
         ('italian-for-korean/', '이탈리아어'), ('spanish-for-korean/', '스페인어'),
-        ('greek-for-korean/', '그리스어'), ('hanja/', '한자 1800자')]),
+        ('greek-for-korean/', '그리스어'), ('german-for-korean/', '독일어'), ('hanja/', '한자 1800자')]),
     ('For English speakers', 'en', [('polish/', 'Polish'), ('mock-test/', 'Polish mock test'),
         ('korean-for-english/', 'Korean'), ('italian-for-english/', 'Italian'), ('spanish-for-english/', 'Spanish')]),
     ('Dla Polaków', 'pl', [('korean-for-polish/', 'Koreański'), ('italian-for-polish/', 'Włoski')]),

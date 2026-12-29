@@ -1,0 +1,2998 @@
+# word|article|ko|en   sections: #W words, #P phrases, #S sentences, then level
+# AI-written, not yet reviewed by a native speaker
+#W A1
+Wasser|das|물|water
+Brot|das|빵|bread
+Milch|die|우유|milk
+Kaffee|der|커피|coffee
+Tee|der|차|tea
+Saft|der|주스|juice
+Bier|das|맥주|beer
+Wein|der|포도주|wine
+Fleisch|das|고기|meat
+Fisch|der|생선, 물고기|fish
+Ei|das|달걀|egg
+Käse|der|치즈|cheese
+Butter|die|버터|butter
+Reis|der|쌀, 밥|rice
+Kartoffel|die|감자|potato
+Gemüse|das|채소|vegetables
+Obst|das|과일|fruit
+Apfel|der|사과|apple
+Banane|die|바나나|banana
+Suppe|die|수프, 국|soup
+Salz|das|소금|salt
+Zucker|der|설탕|sugar
+Kuchen|der|케이크|cake
+Frühstück|das|아침 식사|breakfast
+Mittagessen|das|점심 식사|lunch
+Abendessen|das|저녁 식사|dinner
+Familie|die|가족|family
+Mutter|die|어머니|mother
+Vater|der|아버지|father
+Eltern|die|부모님|parents
+Kind|das|아이|child
+Sohn|der|아들|son
+Tochter|die|딸|daughter
+Bruder|der|형제(오빠, 남동생)|brother
+Schwester|die|자매(언니, 여동생)|sister
+Großmutter|die|할머니|grandmother
+Großvater|der|할아버지|grandfather
+Mann|der|남자, 남편|man, husband
+Frau|die|여자, 아내|woman, wife
+Junge|der|소년|boy
+Mädchen|das|소녀|girl
+Freund|der|친구(남), 남자친구|friend, boyfriend
+Freundin|die|친구(여), 여자친구|friend, girlfriend
+Name|der|이름|name
+Lehrer|der|선생님|teacher
+Arzt|der|의사|doctor
+Haus|das|집(건물)|house
+Wohnung|die|아파트, 집|flat
+Zimmer|das|방|room
+Küche|die|부엌|kitchen
+Bad|das|욕실, 목욕|bathroom, bath
+Toilette|die|화장실|toilet
+Tür|die|문|door
+Fenster|das|창문|window
+Tisch|der|탁자, 식탁|table
+Stuhl|der|의자|chair
+Bett|das|침대|bed
+Schrank|der|장, 옷장|cupboard, wardrobe
+Lampe|die|등, 램프|lamp
+Garten|der|정원|garden
+Schlüssel|der|열쇠|key
+Buch|das|책|book
+Zeitung|die|신문|newspaper
+Brief|der|편지|letter
+Handy|das|휴대폰|mobile phone
+Computer|der|컴퓨터|computer
+Tasche|die|가방, 주머니|bag, pocket
+Geld|das|돈|money
+Uhr|die|시계, ~시|clock, o'clock
+Zeit|die|시간|time
+Stunde|die|한 시간, 수업 시간|hour, lesson
+Minute|die|분|minute
+Tag|der|날, 하루|day
+Woche|die|주|week
+Monat|der|달, 월|month
+Jahr|das|해, 년|year
+Vormittag|der|오전|late morning
+Abend|der|저녁|evening
+Nacht|die|밤|night
+Montag|der|월요일|Monday
+Wochenende|das|주말|weekend
+Sonntag|der|일요일|Sunday
+Sommer|der|여름|summer
+Winter|der|겨울|winter
+Wetter|das|날씨|weather
+Sonne|die|해, 태양|sun
+Regen|der|비|rain
+Schnee|der|눈|snow
+Stadt|die|도시|city
+Dorf|das|마을|village
+Straße|die|거리, 길|street
+Platz|der|광장, 자리|square, seat
+Schule|die|학교|school
+Arbeit|die|일, 직장|work, job
+Büro|das|사무실|office
+Geschäft|das|가게|shop
+Supermarkt|der|슈퍼마켓|supermarket
+Markt|der|시장|market
+Bäckerei|die|빵집|bakery
+Restaurant|das|식당|restaurant
+Café|das|카페|café
+Hotel|das|호텔|hotel
+Bank|die|은행, 벤치|bank, bench
+Post|die|우체국, 우편|post office, mail
+Apotheke|die|약국|pharmacy
+Krankenhaus|das|병원|hospital
+Kino|das|영화관|cinema
+Park|der|공원|park
+Bahnhof|der|기차역|railway station
+Flughafen|der|공항|airport
+Zug|der|기차|train
+Bus|der|버스|bus
+Auto|das|자동차|car
+Fahrrad|das|자전거|bicycle
+Flugzeug|das|비행기|plane
+Fahrkarte|die|승차권|ticket
+Haltestelle|die|정류장|stop
+Reise|die|여행|trip
+Urlaub|der|휴가|holiday
+Koffer|der|여행 가방|suitcase
+Land|das|나라, 시골|country, countryside
+Meer|das|바다|sea
+Berg|der|산|mountain
+Baum|der|나무|tree
+Blume|die|꽃|flower
+Hund|der|개|dog
+Katze|die|고양이|cat
+Kopf|der|머리|head
+Auge|das|눈(신체)|eye
+Ohr|das|귀|ear
+Nase|die|코|nose
+Mund|der|입|mouth
+Zahn|der|이, 치아|tooth
+Hand|die|손|hand
+Fuß|der|발|foot
+Bein|das|다리(신체)|leg
+Bauch|der|배(신체)|belly, stomach
+Hose|die|바지|trousers
+Hemd|das|셔츠|shirt
+Jacke|die|재킷|jacket
+Kleid|das|원피스|dress
+Schuh|der|신발|shoe
+Farbe|die|색|colour
+sein||~이다, 있다|to be
+haben||가지다|to have
+werden||되다|to become
+machen||하다, 만들다|to do, to make
+gehen||가다(걸어서)|to go
+kommen||오다|to come
+fahren||(타고) 가다, 운전하다|to go, to drive
+essen||먹다|to eat
+trinken||마시다|to drink
+schlafen||자다|to sleep
+wohnen||살다, 거주하다|to live, reside
+arbeiten||일하다|to work
+lernen||배우다, 공부하다|to learn
+sprechen||말하다|to speak
+sagen||말하다(~라고 하다)|to say
+fragen||묻다|to ask
+antworten||대답하다|to answer
+lesen||읽다|to read
+schreiben||쓰다|to write
+hören||듣다|to hear, to listen
+sehen||보다|to see
+geben||주다|to give
+nehmen||가져가다, (교통편을) 타다|to take
+bringen||가져다주다|to bring
+holen||가져오다, 사 오다|to fetch
+finden||찾다, ~라고 생각하다|to find
+suchen||찾다(찾는 중)|to look for
+kaufen||사다|to buy
+bezahlen||지불하다|to pay
+kosten||(값이) ~이다|to cost
+öffnen||열다|to open
+schließen||닫다|to close
+spielen||놀다, (운동·악기를) 하다|to play
+kochen||요리하다|to cook
+helfen||돕다|to help
+warten||기다리다|to wait
+brauchen||필요하다|to need
+mögen||좋아하다|to like
+lieben||사랑하다|to love
+wissen||(사실을) 알다|to know (a fact)
+kennen||(사람·장소를) 알다|to know, be acquainted
+denken||생각하다|to think
+glauben||믿다, ~인 것 같다|to believe, think
+verstehen||이해하다|to understand
+können||할 수 있다|can
+müssen||해야 한다|must, have to
+wollen||원하다, ~하려 하다|to want
+dürfen||해도 된다|may, be allowed
+sollen||~해야 한다(권유·지시)|should, be supposed to
+möchten||~하고 싶다(공손)|would like
+stehen||서 있다|to stand
+sitzen||앉아 있다|to sit
+liegen||누워 있다, 놓여 있다|to lie
+laufen||달리다, 걷다|to run, walk
+schwimmen||수영하다|to swim
+tanzen||춤추다|to dance
+singen||노래하다|to sing
+lachen||웃다|to laugh
+gut||좋은, 잘|good, well
+schlecht||나쁜|bad
+groß||큰|big, tall
+klein||작은|small
+neu||새로운|new
+alt||오래된, 늙은|old
+jung||젊은|young
+schön||아름다운, 좋은|beautiful, nice
+heiß||뜨거운, 더운|hot
+kalt||차가운, 추운|cold
+warm||따뜻한|warm
+teuer||비싼|expensive
+billig||싼|cheap
+schnell||빠른, 빨리|fast
+langsam||느린, 천천히|slow
+lang||긴|long
+kurz||짧은|short
+leicht||쉬운, 가벼운|easy, light
+schwer||무거운, 어려운|heavy, difficult
+richtig||맞는, 올바른|right, correct
+falsch||틀린|wrong
+müde||피곤한|tired
+krank||아픈|ill
+gesund||건강한|healthy
+glücklich||행복한|happy
+traurig||슬픈|sad
+nett||친절한, 상냥한|nice, kind
+ruhig||조용한|quiet, calm
+laut||시끄러운, 큰 소리의|loud
+voll||가득 찬|full
+leer||빈|empty
+offen||열린|open
+fertig||준비된, 끝난|ready, finished
+frei||비어 있는, 자유로운|free
+heute||오늘|today
+morgen||내일|tomorrow
+gestern||어제|yesterday
+jetzt||지금|now
+immer||항상|always
+oft||자주|often
+manchmal||가끔|sometimes
+nie||결코 ~않다|never
+hier||여기|here
+dort||거기, 저기|there
+links||왼쪽에|left
+rechts||오른쪽에|right
+geradeaus||곧장|straight ahead
+gern||즐겨, 기꺼이|gladly, like to
+sehr||아주|very
+viel||많은, 많이|much, a lot
+wenig||적은, 조금|little, few
+auch||~도|also
+noch||아직, 더|still, another
+schon||벌써, 이미|already
+bitte||제발, 부탁해요, 천만에요|please, you're welcome
+danke||고마워요|thank you
+hallo||안녕(만날 때)|hello
+tschüss||안녕(헤어질 때)|bye
+Entschuldigung|die|실례합니다, 사과|excuse me, apology
+Frage|die|질문|question
+Antwort|die|대답|answer
+Wort|das|단어, 말|word
+Sprache|die|언어|language
+#W A2
+Gemüsesuppe|die|채소 수프|vegetable soup
+Rechnung|die|계산서, 청구서|bill
+Trinkgeld|das|팁|tip
+Speisekarte|die|메뉴판|menu
+Vorspeise|die|전채 요리|starter
+Nachtisch|der|후식|dessert
+Getränk|das|음료|drink
+Gabel|die|포크|fork
+Messer|das|칼|knife
+Löffel|der|숟가락|spoon
+Teller|der|접시|plate
+Hunger|der|배고픔|hunger
+Durst|der|갈증|thirst
+Geschmack|der|맛, 취향|taste
+Einkauf|der|장보기, 산 물건|shopping
+Verkäufer|der|판매원|sales assistant
+Kunde|der|손님, 고객|customer
+Preis|der|가격, 상|price, prize
+Angebot|das|할인, 제안|offer
+Größe|die|크기, 치수|size
+Kasse|die|계산대|checkout
+Quittung|die|영수증|receipt
+Münze|die|동전|coin
+Konto|das|계좌|bank account
+Gehalt|das|월급|salary
+Miete|die|집세|rent
+Nachbar|der|이웃|neighbour
+Aufzug|der|엘리베이터|lift
+Treppe|die|계단|stairs
+Boden|der|바닥, 땅|floor, ground
+Wand|die|벽|wall
+Decke|die|천장, 이불|ceiling, blanket
+Kissen|das|베개, 쿠션|pillow
+Kühlschrank|der|냉장고|fridge
+Herd|der|가스레인지, 조리대|cooker
+Waschmaschine|die|세탁기|washing machine
+Müll|der|쓰레기|rubbish
+Seife|die|비누|soap
+Handtuch|das|수건|towel
+Spiegel|der|거울|mirror
+Regenschirm|der|우산|umbrella
+Brille|die|안경|glasses
+Geschenk|das|선물|present
+Geburtstag|der|생일|birthday
+Feier|die|파티, 축하 모임|celebration
+Weihnachten|das|크리스마스|Christmas
+Hochzeit|die|결혼식|wedding
+Gast|der|손님|guest
+Termin|der|약속, 예약|appointment
+Besuch|der|방문, 손님|visit, visitors
+Kalender|der|달력|calendar
+Frühling|der|봄|spring
+Herbst|der|가을|autumn
+Wind|der|바람|wind
+Wolke|die|구름|cloud
+Himmel|der|하늘|sky
+Fluss|der|강|river
+See|der|호수|lake
+Wald|der|숲|forest
+Insel|die|섬|island
+Strand|der|해변|beach
+Grenze|die|국경, 한계|border, limit
+Ausweis|der|신분증|ID card
+Reisepass|der|여권|passport
+Gepäck|das|짐|luggage
+Fahrplan|der|시간표|timetable
+Gleis|das|승강장, 선로|platform, track
+Verspätung|die|지연|delay
+Ampel|die|신호등|traffic lights
+Brücke|die|다리(교량)|bridge
+Ecke|die|모퉁이|corner
+Kirche|die|교회|church
+Museum|das|박물관|museum
+Bibliothek|die|도서관|library
+Universität|die|대학교|university
+Student|der|대학생|student
+Prüfung|die|시험|exam
+Fehler|der|실수, 오류|mistake
+Beispiel|das|예|example
+Kurs|der|강좌, 수업|course
+Aufgabe|die|과제, 업무|task, exercise
+Kollege|der|동료|colleague
+Chef|der|상사, 사장|boss
+Besprechung|die|회의|meeting
+Firma|die|회사|company
+Beruf|der|직업|profession
+Stelle|die|일자리, 자리|job, place
+Gesundheit|die|건강|health
+Krankheit|die|병|illness
+Fieber|das|열|fever
+Husten|der|기침|cough
+Schnupfen|der|콧물, 코감기|runny nose, cold
+Schmerz|der|통증|pain
+Rücken|der|등, 허리|back
+Hals|der|목|neck, throat
+Arm|der|팔|arm
+Finger|der|손가락|finger
+Knie|das|무릎|knee
+Herz|das|심장, 마음|heart
+Blut|das|피|blood
+Tablette|die|알약|tablet
+Rezept|das|처방전, 요리법|prescription, recipe
+Zahnarzt|der|치과 의사|dentist
+Musik|die|음악|music
+Lied|das|노래|song
+Bild|das|그림, 사진|picture
+Foto|das|사진|photo
+Film|der|영화|film
+Spiel|das|게임, 경기|game
+Sport|der|운동, 스포츠|sport
+Ball|der|공|ball
+Nachricht|die|소식, 메시지|news, message
+Internet|das|인터넷|internet
+Passwort|das|비밀번호|password
+Bildschirm|der|화면|screen
+Fernseher|der|텔레비전|television set
+Wohnzimmer|das|거실|living room
+Schlafzimmer|das|침실|bedroom
+Keller|der|지하실|cellar
+Balkon|der|발코니|balcony
+Umzug|der|이사|move
+Vermieter|der|집주인|landlord
+Vertrag|der|계약(서)|contract
+Formular|das|서식, 신청서|form
+Unterschrift|die|서명|signature
+Anmeldung|die|등록, 신고|registration
+aufstehen||일어나다|to get up
+anfangen||시작하다|to begin
+aufhören||그만두다|to stop
+einkaufen||장을 보다|to shop
+anrufen||전화하다|to phone
+einladen||초대하다|to invite
+abholen||데리러 가다, 찾아오다|to pick up
+mitbringen||가져오다|to bring along
+ankommen||도착하다|to arrive
+abfahren||출발하다|to depart
+umsteigen||갈아타다|to change (trains)
+einsteigen||(차에) 타다|to get in, board
+aussteigen||내리다|to get off
+ausgeben||(돈을) 쓰다|to spend
+sparen||저축하다, 아끼다|to save
+verdienen||(돈을) 벌다|to earn
+leihen||빌려주다, 빌리다|to lend, borrow
+schicken||보내다|to send
+bekommen||받다, 얻다|to get, receive
+vergessen||잊다|to forget
+erinnern||상기시키다, 기억하다|to remind, remember
+erklären||설명하다|to explain
+erzählen||이야기하다|to tell
+zeigen||보여 주다|to show
+bestellen||주문하다|to order
+reservieren||예약하다|to reserve
+anprobieren||입어 보다|to try on
+passen||(치수·시간이) 맞다|to fit, suit
+gefallen||마음에 들다|to please
+schmecken||맛이 나다|to taste
+putzen||닦다, 청소하다|to clean
+waschen||씻다, 빨다|to wash
+aufräumen||정리하다|to tidy up
+reparieren||수리하다|to repair
+studieren||(대학에서) 전공하다|to study at university
+heiraten||결혼하다|to marry
+reisen||여행하다|to travel
+fliegen||비행기를 타고 가다, 날다|to fly
+übernachten||묵다|to stay overnight
+wandern||하이킹하다|to hike
+wünschen||바라다|to wish
+hoffen||바라다, 희망하다|to hope
+freuen||기쁘게 하다|to be glad
+ärgern||화나게 하다|to annoy
+treffen||만나다|to meet
+besuchen||방문하다|to visit
+rauchen||담배를 피우다|to smoke
+schwierig||어려운|difficult
+einfach||간단한, 쉬운|simple
+wichtig||중요한|important
+interessant||흥미로운|interesting
+langweilig||지루한|boring
+lustig||웃긴, 재미있는|funny
+fleißig||부지런한|hard-working
+faul||게으른|lazy
+freundlich||친절한|friendly
+höflich||예의 바른|polite
+ehrlich||솔직한, 정직한|honest
+pünktlich||시간을 잘 지키는|punctual
+spät||늦은|late
+früh||이른|early
+nah||가까운|near
+weit||먼|far
+hoch||높은|high
+dunkel||어두운|dark
+hell||밝은|bright, light
+sauber||깨끗한|clean
+schmutzig||더러운|dirty
+nass||젖은|wet
+trocken||마른, 건조한|dry
+weich||부드러운|soft
+hart||딱딱한, 힘든|hard
+frisch||신선한|fresh
+süß||달콤한, 귀여운|sweet
+sauer||신, 화난|sour, cross
+scharf||매운, 날카로운|spicy, sharp
+salzig||짠|salty
+#W B1
+Erfahrung|die|경험|experience
+Bewerbung|die|지원(서)|application
+Lebenslauf|der|이력서|CV
+Vorstellungsgespräch|das|면접|job interview
+Ausbildung|die|직업 교육|vocational training
+Abschluss|der|졸업, 학위|degree, qualification
+Zeugnis|das|성적표, 증명서|report card, certificate
+Arbeitsplatz|der|일자리, 근무처|workplace, job
+Überstunde|die|초과 근무|overtime
+Gewerkschaft|die|노동조합|trade union
+Kündigung|die|해고, 해지 통보|notice, termination
+Rente|die|연금, 은퇴|pension, retirement
+Versicherung|die|보험|insurance
+Steuer|die|세금|tax
+Behörde|die|관청|authority
+Antrag|der|신청(서)|application, request
+Genehmigung|die|허가|permit
+Aufenthalt|der|체류|stay
+Staatsangehörigkeit|die|국적|nationality
+Gesellschaft|die|사회, 회사|society, company
+Regierung|die|정부|government
+Wahl|die|선거, 선택|election, choice
+Gesetz|das|법|law
+Recht|das|권리, 법|right, law
+Freiheit|die|자유|freedom
+Sicherheit|die|안전|safety, security
+Umwelt|die|환경|environment
+Klima|das|기후|climate
+Verschmutzung|die|오염|pollution
+Abfall|der|폐기물|waste
+Energie|die|에너지|energy
+Verkehr|der|교통|traffic
+Stau|der|교통 체증|traffic jam
+Unfall|der|사고|accident
+Polizei|die|경찰|police
+Feuerwehr|die|소방대|fire brigade
+Notfall|der|비상사태, 응급|emergency
+Untersuchung|die|검진, 조사|examination
+Behandlung|die|치료|treatment
+Medikament|das|약|medicine
+Impfung|die|예방 접종|vaccination
+Operation|die|수술|operation
+Ernährung|die|식생활, 영양|diet, nutrition
+Gewohnheit|die|습관|habit
+Stress|der|스트레스|stress
+Entspannung|die|휴식, 긴장 완화|relaxation
+Beziehung|die|관계|relationship
+Vertrauen|das|신뢰|trust
+Streit|der|다툼|quarrel
+Meinung|die|의견|opinion
+Vorschlag|der|제안|suggestion
+Entscheidung|die|결정|decision
+Lösung|die|해결책|solution
+Ziel|das|목표, 목적지|goal, destination
+Grund|der|이유|reason
+Folge|die|결과, (연속물) 회|consequence, episode
+Vorteil|der|장점|advantage
+Nachteil|der|단점|disadvantage
+Unterschied|der|차이|difference
+Gefühl|das|감정, 느낌|feeling
+Angst|die|두려움|fear
+Freude|die|기쁨|joy
+Ärger|der|짜증, 말썽|annoyance, trouble
+Sorge|die|걱정|worry
+Überraschung|die|놀라움, 깜짝 선물|surprise
+Erinnerung|die|기억, 추억|memory
+Traum|der|꿈|dream
+Zukunft|die|미래|future
+Vergangenheit|die|과거|past
+Gelegenheit|die|기회|opportunity
+Erfolg|der|성공|success
+Leistung|die|성과, 능력|performance
+Fähigkeit|die|능력|ability
+Kenntnis|die|지식|knowledge
+Übung|die|연습|practice
+Forschung|die|연구|research
+Wissenschaft|die|학문, 과학|science
+Technik|die|기술|technology, technique
+Gerät|das|기기|device
+Daten|die|데이터|data
+Datei|die|파일|file
+Netzwerk|das|네트워크|network
+Werbung|die|광고|advertising
+Sendung|die|방송, 배송물|programme, shipment
+Zuschauer|der|시청자, 관객|viewer, spectator
+Ausstellung|die|전시회|exhibition
+Veranstaltung|die|행사|event
+Verein|der|동호회, 협회|club
+Mitglied|das|회원|member
+Ehrenamt|das|자원봉사직|voluntary post
+Bedingung|die|조건|condition
+Vereinbarung|die|합의, 약속|agreement
+Frist|die|기한|deadline
+Gebühr|die|요금, 수수료|fee
+Beschwerde|die|불만, 항의|complaint
+Schaden|der|손해, 파손|damage
+Ersatz|der|대체(물), 보상|replacement
+Lieferung|die|배송, 납품|delivery
+Ware|die|상품|goods
+Umtausch|der|교환|exchange (of goods)
+Gutschein|der|상품권, 쿠폰|voucher
+Überweisung|die|계좌 이체|bank transfer
+Kredit|der|대출|loan
+Schulden|die|빚|debts
+Einkommen|das|소득|income
+Ausgabe|die|지출, (간행물) 호|expense, issue
+vorstellen||소개하다, 상상하다|to introduce, imagine
+bewerben||지원하다|to apply
+kündigen||해지하다, 사직하다|to cancel, resign
+entscheiden||결정하다|to decide
+verbessern||개선하다|to improve
+verändern||바꾸다|to change
+entwickeln||개발하다, 발전시키다|to develop
+empfehlen||추천하다|to recommend
+beschreiben||묘사하다|to describe
+vergleichen||비교하다|to compare
+überzeugen||설득하다|to convince
+vorschlagen||제안하다|to propose
+zustimmen||동의하다|to agree
+ablehnen||거절하다|to refuse
+erlauben||허락하다|to allow
+verbieten||금지하다|to forbid
+vermeiden||피하다|to avoid
+verlangen||요구하다|to demand
+versprechen||약속하다|to promise
+erreichen||도달하다, 연락이 닿다|to reach
+verpassen||놓치다|to miss
+gewinnen||이기다, 얻다|to win
+verlieren||잃다, 지다|to lose
+schützen||보호하다|to protect
+spenden||기부하다|to donate
+unterstützen||지원하다, 돕다|to support
+teilnehmen||참가하다|to take part
+erledigen||처리하다|to get done
+beantragen||신청하다|to apply for
+überweisen||이체하다|to transfer money
+verlängern||연장하다|to extend
+zuverlässig||믿음직한|reliable
+selbstständig||독립적인, 자영업의|independent, self-employed
+arbeitslos||실직한|unemployed
+berufstätig||직업이 있는|working, employed
+verantwortlich||책임이 있는|responsible
+zufrieden||만족한|satisfied
+stolz||자랑스러운|proud
+neugierig||호기심 많은|curious
+geduldig||참을성 있는|patient
+möglich||가능한|possible
+nötig||필요한|necessary
+üblich||흔한, 통상의|usual
+dringend||급한|urgent
+erlaubt||허용된|allowed
+kostenlos||무료의|free of charge
+öffentlich||공공의|public
+Nebenkosten|die|관리비, 부대 비용|additional costs
+Haushalt|der|집안일, 가정|household
+Möbel|die|가구|furniture
+Nachbarschaft|die|이웃, 동네|neighbourhood
+Verantwortung|die|책임|responsibility
+Kultur|die|문화|culture
+Fortschritt|der|진전, 발전|progress
+Mehrheit|die|다수|majority
+Bevölkerung|die|인구, 주민|population
+Ausland|das|외국|abroad
+Wirtschaft|die|경제|economy
+Unternehmen|das|기업|company
+Mitarbeiter|der|직원|employee
+Gehaltserhöhung|die|급여 인상|pay rise
+Teilzeit|die|시간제 근무|part-time work
+Stimmung|die|기분, 분위기|mood, atmosphere
+Absage|die|거절 통지, 취소|rejection, cancellation
+Öffnungszeiten|die|영업시간|opening hours
+#W B2
+Herausforderung|die|도전, 난제|challenge
+Voraussetzung|die|전제 조건|prerequisite
+Anforderung|die|요구 사항|requirement
+Zusammenhang|der|연관, 맥락|connection, context
+Auswirkung|die|영향|effect
+Einfluss|der|영향(력)|influence
+Maßnahme|die|조치|measure
+Verfahren|das|절차, 방식|procedure, method
+Vorschrift|die|규정|regulation
+Verbot|das|금지|ban
+Zustimmung|die|동의|consent
+Widerspruch|der|모순, 이의|contradiction, objection
+Kritik|die|비판|criticism
+Argument|das|논거|argument
+Debatte|die|토론, 논쟁|debate
+Standpunkt|der|관점, 입장|point of view
+Ansicht|die|견해|view
+Behauptung|die|주장|claim
+Beweis|der|증거|proof
+Tatsache|die|사실|fact
+Verdacht|der|의심, 혐의|suspicion
+Vermutung|die|추측|assumption
+Erwartung|die|기대|expectation
+Befürchtung|die|우려|fear, concern
+Zweifel|der|의심|doubt
+Risiko|das|위험|risk
+Gefahr|die|위험|danger
+Krise|die|위기|crisis
+Konflikt|der|갈등|conflict
+Kompromiss|der|타협|compromise
+Verhandlung|die|협상|negotiation
+Abkommen|das|협정|agreement
+Bündnis|das|동맹|alliance
+Verfassung|die|헌법, 상태|constitution, condition
+Parlament|das|의회|parliament
+Abgeordnete|der|국회의원|member of parliament
+Partei|die|정당|party (political)
+Wähler|der|유권자|voter
+Minderheit|die|소수(자)|minority
+Gleichberechtigung|die|평등권|equal rights
+Gerechtigkeit|die|정의|justice
+Armut|die|빈곤|poverty
+Wohlstand|der|번영, 부|prosperity
+Wachstum|das|성장|growth
+Inflation|die|물가 상승|inflation
+Arbeitslosigkeit|die|실업|unemployment
+Nachfrage|die|수요|demand
+Konkurrenz|die|경쟁(자)|competition
+Wettbewerb|der|경쟁, 대회|competition, contest
+Umsatz|der|매출|turnover
+Gewinn|der|이익, 당첨|profit, prize
+Verlust|der|손실|loss
+Investition|die|투자|investment
+Vertrieb|der|영업, 유통|sales, distribution
+Abteilung|die|부서|department
+Vorgesetzte|der|상사|superior
+Zusammenarbeit|die|협력|cooperation
+Zuständigkeit|die|담당, 관할|responsibility
+Arbeitsbedingung|die|근로 조건|working conditions
+Fachkraft|die|전문 인력|skilled worker
+Fortbildung|die|직무 교육|further training
+Studium|das|대학 공부|university studies
+Hausarbeit|die|과제 리포트, 집안일|term paper, housework
+Vorlesung|die|강의|lecture
+Stipendium|das|장학금|scholarship
+Gegenstand|der|물건, 대상|object, subject
+Forscher|der|연구자|researcher
+Studie|die|연구, 조사|study
+Ergebnis|das|결과|result
+Umfrage|die|설문 조사|survey
+Statistik|die|통계|statistics
+Anteil|der|비율, 몫|share, proportion
+Zunahme|die|증가|increase
+Rückgang|der|감소|decline
+Entwicklung|die|발전, 전개|development
+Zustand|der|상태|state, condition
+Eigenschaft|die|특성|characteristic
+Verhalten|das|행동, 태도|behaviour
+Einstellung|die|태도, 설정|attitude, setting
+Haltung|die|자세, 태도|posture, attitude
+Bewusstsein|das|의식|awareness, consciousness
+Gedächtnis|das|기억력|memory
+Verstand|der|이성, 분별|reason, mind
+Vernunft|die|이성|reason
+Überzeugung|die|확신, 신념|conviction
+Begeisterung|die|열광, 열정|enthusiasm
+Enttäuschung|die|실망|disappointment
+Erleichterung|die|안도|relief
+Sehnsucht|die|그리움|longing
+Neid|der|질투, 부러움|envy
+Eifersucht|die|질투(연애)|jealousy
+Gewissen|das|양심|conscience
+Schuld|die|잘못, 책임|guilt, fault
+Verzeihung|die|용서|forgiveness, pardon
+Rücksicht|die|배려|consideration
+Vertrautheit|die|친숙함|familiarity
+Gegensatz|der|대립, 반대|contrast
+Vergleich|der|비교|comparison
+Ausnahme|die|예외|exception
+Regel|die|규칙|rule
+Zweck|der|목적|purpose
+Mittel|das|수단, 약|means, remedy
+Aufwand|der|수고, 비용|effort, expense
+Nutzen|der|이득, 효용|benefit
+Zugang|der|접근(권)|access
+Verfügung|die|이용 가능, 처분|disposal
+Bereich|der|분야, 영역|area, field
+Gebiet|das|지역, 분야|region, field
+Umgebung|die|주변|surroundings
+Landschaft|die|풍경|landscape
+Lebensraum|der|서식지|habitat
+Artenvielfalt|die|생물 다양성|biodiversity
+Treibhausgas|das|온실가스|greenhouse gas
+Klimawandel|der|기후 변화|climate change
+Rohstoff|der|원자재|raw material
+Nachhaltigkeit|die|지속 가능성|sustainability
+Fahrzeug|das|차량|vehicle
+Strecke|die|구간, 노선|route, stretch
+Umleitung|die|우회로|diversion
+Baustelle|die|공사장|building site
+Lärm|der|소음|noise
+Mieter|der|세입자|tenant
+Eigentum|das|소유(물)|property
+Grundstück|das|부지|plot of land
+Anwalt|der|변호사|lawyer
+Gericht|das|법원, 요리|court, dish
+Urteil|das|판결, 판단|verdict, judgement
+Strafe|die|벌, 벌금|punishment, fine
+Zeuge|der|증인|witness
+Täter|der|범인|perpetrator
+Opfer|das|피해자, 희생|victim, sacrifice
+Einbruch|der|침입 절도|burglary
+Betrug|der|사기|fraud
+Haftung|die|책임, 보상 책임|liability
+Datenschutz|der|개인정보 보호|data protection
+Einwilligung|die|동의(법적)|consent
+Zugriff|der|접근(전산)|access (IT)
+Medien|die|언론 매체|media
+Bericht|der|보고서, 보도|report
+Berichterstattung|die|보도|news coverage
+Schlagzeile|die|머리기사|headline
+Öffentlichkeit|die|대중|the public
+Publikum|das|청중, 관객|audience
+Aufführung|die|공연|performance
+Gemälde|das|회화 작품|painting
+Roman|der|장편소설|novel
+Verlag|der|출판사|publisher
+Auflage|die|판(출판), 조건|edition, condition
+beeinflussen||영향을 주다|to influence
+berücksichtigen||고려하다|to take into account
+behaupten||주장하다|to claim
+begründen||근거를 대다|to justify
+widersprechen||반박하다, 모순되다|to contradict
+überlegen||곰곰이 생각하다|to think over
+betrachten||바라보다, 여기다|to regard
+bewerten||평가하다|to assess
+beurteilen||판단하다|to judge
+feststellen||확인하다, 알아차리다|to establish, notice
+untersuchen||조사하다, 진찰하다|to examine
+nachweisen||입증하다|to prove
+bezweifeln||의심하다|to doubt
+befürworten||지지하다|to support, favour
+fordern||요구하다|to demand
+fördern||지원하다, 촉진하다|to promote
+verhindern||막다|to prevent
+bewirken||초래하다, 이뤄 내다|to bring about
+führen||이끌다, ~로 이어지다|to lead
+beitragen||기여하다|to contribute
+beruhen||~에 근거하다|to be based on
+entstehen||생겨나다|to arise
+bestehen||존재하다, (시험에) 붙다, 이루어지다|to exist, pass, consist
+gelten||유효하다, 적용되다|to be valid
+betreffen||관계되다|to concern
+verzichten||포기하다, 참다|to do without
+sich eignen||적합하다|to be suitable
+sich verlassen||믿고 의지하다|to rely
+sich beteiligen||참여하다|to participate
+sich bemühen||애쓰다|to make an effort
+sich auswirken||영향을 미치다|to have an effect
+erheblich||상당한|considerable
+wesentlich||본질적인, 훨씬|essential, substantially
+bedeutend||중요한, 저명한|significant
+entscheidend||결정적인|decisive
+angemessen||적절한|appropriate
+sinnvoll||타당한, 의미 있는|sensible
+umstritten||논란이 있는|controversial
+offensichtlich||명백한, 분명히|obvious
+ausführlich||자세한|detailed
+vielfältig||다양한|diverse
+vorläufig||잠정적인|provisional
+Wohnungsmarkt|der|주택 시장|housing market
+Kaution|die|보증금|deposit
+Mietvertrag|der|임대 계약서|tenancy agreement
+Heizung|die|난방|heating
+Strom|der|전기|electricity
+Reparatur|die|수리|repair
+Handwerker|der|수리 기사, 장인|tradesman
+Termindruck|der|마감 압박|time pressure
+Feierabend|der|퇴근(후 시간)|end of the working day
+Elternzeit|die|육아 휴직|parental leave
+Probezeit|die|수습 기간|probation
+Krankenkasse|die|건강보험 조합|health insurer
+Sprechstunde|die|진료·상담 시간|consultation hours
+Nebenwirkung|die|부작용|side effect
+Vorsorge|die|예방|prevention, provision
+Überweisungsschein|der|진료 의뢰서|referral slip
+Facharzt|der|전문의|specialist
+Geschwindigkeit|die|속도|speed
+Führerschein|der|운전면허|driving licence
+Parkplatz|der|주차장, 주차 자리|parking space
+Anschluss|der|연결(편), 접속|connection
+Reiseziel|das|여행지|destination
+Unterkunft|die|숙소|accommodation
+Buchung|die|예약|booking
+Rückerstattung|die|환불|refund
+Anspruch|der|권리, 요구|claim, entitlement
+Kenntnisnahme|die|확인, 통지 수령|acknowledgement
+Anlage|die|첨부, 시설|enclosure, facility
+Rückfrage|die|추가 문의|query
+Absender|der|보내는 사람|sender
+Empfänger|der|받는 사람|recipient
+Verständnis|das|이해|understanding
+Entschädigung|die|보상(금)|compensation
+Vertragsbedingung|die|계약 조건|terms of contract
+Mahnung|die|독촉장|reminder notice
+Kontoauszug|der|계좌 명세서|bank statement
+Zinsen|die|이자|interest
+Spende|die|기부금|donation
+Freiwillige|der|자원봉사자|volunteer
+Gemeinschaft|die|공동체|community
+Integration|die|통합|integration
+Einwanderung|die|이민(유입)|immigration
+Heimat|die|고향|home(land)
+Herkunft|die|출신|origin
+Rolle|die|역할|role
+Alltag|der|일상|everyday life
+Gewohnheitssache|die|습관 문제|matter of habit
+Selbstvertrauen|das|자신감|self-confidence
+Aufmerksamkeit|die|주의, 관심|attention
+Konzentration|die|집중|concentration
+Geduld|die|인내심|patience
+Vorwurf|der|비난|reproach
+Ausrede|die|핑계|excuse
+Gerücht|das|소문|rumour
+Geheimnis|das|비밀|secret
+Missverständnis|das|오해|misunderstanding
+Rückmeldung|die|피드백, 회신|feedback
+Anregung|die|제안, 아이디어|suggestion
+Ablauf|der|진행 순서|procedure, sequence
+Überblick|der|개관, 전체 파악|overview
+Schwerpunkt|der|중점|focus
+Hinweis|der|안내, 힌트|note, hint
+Ratschlag|der|조언|piece of advice
+Fähre|die|연락선, 페리|ferry
+Gegenwart|die|현재|present
+Mangel|der|부족, 결함|lack, defect
+Überfluss|der|과잉|abundance
+Vielfalt|die|다양성|variety
+Grundlage|die|기초, 근거|basis
+Vorbild|das|본보기, 롤모델|role model
+Leidenschaft|die|열정|passion
+Ehrgeiz|der|야망, 의욕|ambition
+Stromausfall|der|정전|power cut
+Warteschlange|die|대기 줄|queue
+Fundbüro|das|분실물 센터|lost property office
+Ratenzahlung|die|할부|payment by instalments
+Kundendienst|der|고객 서비스|customer service
+Zustellung|die|배달|delivery
+Wartezeit|die|대기 시간|waiting time
+Wohngemeinschaft|die|셰어하우스, 공동 주거|shared flat
+Mülltrennung|die|쓰레기 분리배출|waste separation
+#W C1
+Abwägung|die|비교 형량, 저울질|weighing up
+Ansatz|der|접근법, 단초|approach
+Aspekt|der|측면|aspect
+Annahme|die|가정, 수락|assumption, acceptance
+Befund|der|소견, 조사 결과|finding
+Befugnis|die|권한|authority
+Bedenken|das|우려, 거리낌|reservations
+Beharrlichkeit|die|끈기|persistence
+Belastung|die|부담|burden
+Bereicherung|die|풍요롭게 함, 부당 이득|enrichment
+Beschluss|der|결의, 결정|resolution
+Bestandteil|der|구성 요소|component
+Beurteilung|die|평가|assessment
+Bezug|der|관련|reference
+Bilanz|die|대차대조표, 결산|balance sheet, result
+Brisanz|die|민감성, 긴박함|explosiveness
+Charakteristikum|das|특징|characteristic
+Dimension|die|차원, 규모|dimension
+Diskrepanz|die|괴리|discrepancy
+Ermessen|das|재량|discretion
+Eingriff|der|개입, 수술|intervention
+Einschätzung|die|판단, 평가|estimate, view
+Einschränkung|die|제한, 단서|restriction
+Erkenntnis|die|깨달음, 연구 성과|insight, finding
+Erörterung|die|논술, 검토|discussion
+Fassung|die|(문서) 판본, 평정|version, composure
+Folgerung|die|추론, 결론|conclusion
+Gefüge|das|구조, 체계|structure
+Gegebenheit|die|실정, 여건|circumstance
+Gewichtung|die|비중 두기|weighting
+Grundsatz|der|원칙|principle
+Gutachten|das|감정서, 전문가 소견|expert report
+Hemmnis|das|장애(물)|obstacle
+Hierarchie|die|위계|hierarchy
+Indiz|das|정황 증거, 징후|indication
+Initiative|die|주도, 운동|initiative
+Instanz|die|(법) 심급, 기관|authority, instance
+Intention|die|의도|intention
+Konsens|der|합의, 공감대|consensus
+Konsequenz|die|결과, 일관성|consequence, consistency
+Kontroverse|die|논쟁|controversy
+Kriterium|das|기준|criterion
+Legitimation|die|정당성, 자격 증명|legitimacy
+Maßstab|der|척도, 축척|standard, scale
+Mentalität|die|사고방식|mentality
+Missbrauch|der|남용, 학대|abuse
+Nachweis|der|증명(서)|proof, certificate
+Neigung|die|성향, 경사|inclination
+Niveau|das|수준|level
+Optimierung|die|최적화|optimisation
+Paradigma|das|패러다임|paradigm
+Perspektive|die|관점, 전망|perspective
+Präzedenzfall|der|선례|precedent
+Prävention|die|예방|prevention
+Priorität|die|우선순위|priority
+Prognose|die|예측|forecast
+Ressource|die|자원|resource
+Restriktion|die|규제, 제한|restriction
+Rahmen|der|틀, 범위|frame, scope
+Relevanz|die|중요성, 관련성|relevance
+Resonanz|die|반향|response
+Sachverhalt|der|사실관계|facts of the case
+Souveränität|die|주권, 침착함|sovereignty, poise
+Spannungsfeld|das|긴장 관계|area of tension
+Strategie|die|전략|strategy
+Tendenz|die|경향|tendency
+These|die|논제, 주장|thesis
+Tragweite|die|파장, 중대성|implications
+Transparenz|die|투명성|transparency
+Umstand|der|상황, 사정|circumstance
+Verfügbarkeit|die|이용 가능성|availability
+Verflechtung|die|얽힘, 연계|interconnection
+Verhältnis|das|비율, 관계|ratio, relationship
+Verhältnismäßigkeit|die|비례성|proportionality
+Versäumnis|das|태만, 누락|omission
+Vorbehalt|der|유보, 조건|reservation
+Vorurteil|das|편견|prejudice
+Wahrnehmung|die|인식, 지각|perception
+Widerstand|der|저항, 반발|resistance
+Zielsetzung|die|목표 설정|objective
+Zugeständnis|das|양보|concession
+Zusammenspiel|das|상호작용|interplay
+Zuverlässigkeit|die|신뢰성|reliability
+Zwiespalt|der|갈등, 양가감정|inner conflict
+abwägen||저울질하다|to weigh up
+anerkennen||인정하다|to recognise
+anstreben||지향하다, 추구하다|to strive for
+aufheben||폐지하다, 보관하다, 주워 올리다|to lift, keep
+aufschlussreich||시사하는 바가 큰|revealing
+ausschlaggebend||결정적인|decisive
+beabsichtigen||의도하다|to intend
+beanspruchen||요구하다, (시간을) 차지하다|to claim, take up
+bedingen||초래하다, 전제하다|to cause, require
+befassen||다루다|to deal with
+belegen||입증하다, (자리를) 차지하다|to prove, occupy
+bemängeln||흠을 지적하다|to criticise
+berufen||임명하다, 근거로 내세우다|to appoint, refer to
+bestreiten||부인하다, 비용을 대다|to deny, finance
+bezichtigen||비난하다|to accuse
+durchsetzen||관철하다|to enforce
+einbeziehen||포함시키다, 참여시키다|to include
+einräumen||인정하다, 정리해 넣다|to concede
+einschätzen||가늠하다|to estimate
+erachten||간주하다|to consider
+erfordern||필요로 하다|to require
+erläutern||풀이하다|to explain
+ermitteln||수사하다, 산출하다|to investigate, determine
+ermöglichen||가능하게 하다|to enable
+erörtern||논하다|to discuss
+erschließen||개발하다, 추론하다|to develop, deduce
+ersuchen||(정중히) 요청하다|to request
+gewährleisten||보장하다|to guarantee
+heranziehen||끌어다 쓰다, 참고하다|to draw on
+hervorheben||강조하다|to emphasise
+hinterfragen||되묻고 따져 보다|to question
+implizieren||함축하다|to imply
+nachvollziehen||이해하고 수긍하다|to understand, follow
+obliegen||(의무로) 지다|to be incumbent on
+offenlegen||공개하다|to disclose
+relativieren||상대화하다|to put into perspective
+unterstellen||(근거 없이) 뒤집어씌우다|to insinuate
+veranlassen||시키다, 유발하다|to cause, arrange
+verdeutlichen||분명히 하다|to make clear
+vermitteln||중재하다, 전달하다|to convey, mediate
+veranschaulichen||시각적으로 보여 주다|to illustrate
+verschärfen||강화하다, 악화시키다|to tighten, worsen
+vertreten||대표하다, 주장하다|to represent
+voranbringen||진척시키다|to advance
+widerlegen||반박하다|to refute
+zurückführen||~탓으로 돌리다|to attribute
+zuschreiben||~에게 돌리다|to ascribe
+Eigenverantwortung|die|자기 책임|personal responsibility
+Selbstbestimmung|die|자기 결정|self-determination
+Teilhabe|die|참여, 향유|participation
+Chancengleichheit|die|기회 균등|equal opportunity
+Wertschätzung|die|존중, 높이 평가|appreciation
+Unmut|der|불만|displeasure
+Zuversicht|die|낙관, 확신|confidence
+Gelassenheit|die|침착, 여유|composure
+Aufgeschlossenheit|die|열린 마음|open-mindedness
+Zurückhaltung|die|자제, 신중함|restraint
+Verzicht|der|포기, 절제|renunciation
+Zumutung|die|무리한 요구|imposition
+Willkür|die|자의, 전횡|arbitrariness
+Sorgfalt|die|주의, 꼼꼼함|care
+Fahrlässigkeit|die|과실|negligence
+Vorsatz|der|고의, 결심|intent, resolution
+Rechtsstaat|der|법치국가|constitutional state
+Gewaltenteilung|die|권력 분립|separation of powers
+Meinungsfreiheit|die|표현의 자유|freedom of speech
+Zivilcourage|die|시민적 용기|civil courage
+Ehrenamtliche|der|자원봉사자|volunteer
+Daseinsvorsorge|die|공공 서비스 보장|public services
+Strukturwandel|der|산업 구조 변화|structural change
+Digitalisierung|die|디지털화|digitalisation
+Globalisierung|die|세계화|globalisation
+Verstädterung|die|도시화|urbanisation
+Alterung|die|고령화|ageing
+Wohlfahrt|die|복지|welfare
+Bedürftige|der|도움이 필요한 사람|person in need
+Solidarität|die|연대|solidarity
+Eigentümer|der|소유주|owner
+Treuhänder|der|수탁자|trustee
+Vermögen|das|재산, 능력|assets, wealth
+Haushaltsplan|der|예산안|budget plan
+Subvention|die|보조금|subsidy
+Zoll|der|관세, 세관|customs, duty
+Lieferkette|die|공급망|supply chain
+Fachgebiet|das|전문 분야|specialist field
+Lehrstuhl|der|(대학) 교수직|chair (university)
+Veröffentlichung|die|출판, 공개|publication
+Quelle|die|출처, 샘|source, spring
+Zitat|das|인용|quotation
+Fragestellung|die|연구 문제, 질문 설정|research question
+Methodik|die|방법론|methodology
+Stichprobe|die|표본, 무작위 검사|sample, spot check
+Versuch|der|시도, 실험|attempt, experiment
+Hypothese|die|가설|hypothesis
+Wirksamkeit|die|효력, 효과|effectiveness
+Bedeutung|die|의미, 중요성|meaning, importance
+Auffassung|die|견해, 이해|view
+Ausmaß|das|규모, 정도|extent
+Umfang|der|범위, 분량|scope
+Höhepunkt|der|절정|climax, highlight
+Tiefpunkt|der|바닥, 최저점|low point
+Wendepunkt|der|전환점|turning point
+Weichenstellung|die|방향 설정, 결정|course-setting
+Errungenschaft|die|성취, 업적|achievement
+Vorreiter|der|선구자|pioneer
+Nachholbedarf|der|따라잡을 필요|need to catch up
+Spielraum|der|여지, 재량|leeway
+Engpass|der|병목, 부족|bottleneck
+Störung|die|장애|disruption
+Ausfall|der|결항, 고장|failure, cancellation
+Verzögerung|die|지체|delay
+Vorwand|der|구실|pretext
+Verheimlichung|die|은폐|concealment
+Glaubwürdigkeit|die|신뢰도|credibility
+Unvoreingenommenheit|die|편견 없음|impartiality
+Sachlichkeit|die|객관성|objectivity
+Ironie|die|아이러니, 반어|irony
+Anspielung|die|암시|allusion
+Redewendung|die|관용구|idiom
+Sprichwort|das|속담|proverb
+Mehrdeutigkeit|die|중의성|ambiguity
+Gepflogenheit|die|관례|custom
+Höflichkeit|die|예의|politeness
+Umgangsformen|die|예절|manners
+nachhaltig||지속 가능한, 오래가는|sustainable
+umfassend||포괄적인|comprehensive
+unerlässlich||필수 불가결한|indispensable
+zwangsläufig||필연적인|inevitable
+maßgeblich||주도적인|significant, decisive
+beträchtlich||상당한|considerable
+fragwürdig||의심스러운|questionable
+widersprüchlich||모순되는|contradictory
+nachvollziehbar||이해할 만한|understandable
+unverzichtbar||없어서는 안 될|indispensable
+zweckmäßig||실용적인, 적합한|expedient
+beiläufig||지나가는 말의|casual
+geläufig||잘 알려진, 익숙한|familiar
+ambivalent||양면적인|ambivalent
+vehement||격렬한|vehement
+prekär||불안정한|precarious
+obsolet||쓸모없어진|obsolete
+restriktiv||제한적인|restrictive
+pragmatisch||실용주의적인|pragmatic
+differenziert||세분해서 보는|nuanced
+exemplarisch||본보기가 되는|exemplary
+stichhaltig||타당한, 빈틈없는|sound
+schlüssig||일관성 있는|coherent
+akribisch||극도로 꼼꼼한|meticulous
+tiefgreifend||근본적인|profound
+hinreichend||충분한|sufficient
+seitens||~측에서|on the part of
+hinsichtlich||~에 관하여|with respect to
+angesichts||~를 감안하여|in view of
+zwecks||~할 목적으로|for the purpose of
+infolge||~의 결과로|as a result of
+zugunsten||~에게 유리하게|in favour of
+anhand||~을 근거로|by means of
+mangels||~이 없어서|for lack of
+inmitten||~한가운데|amid
+jenseits||~너머|beyond
+kraft||~의 힘으로, 권한으로|by virtue of
+obgleich||비록 ~지만|although
+sodass||그래서 ~하게|so that
+indessen||그런 동안, 그러나|meanwhile, however
+gleichwohl||그럼에도|nevertheless
+Fachwissen|das|전문 지식|specialist knowledge
+#W C2
+Gratwanderung|die|아슬아슬한 줄타기|balancing act
+Binsenweisheit|die|뻔한 진리|truism
+Augenwischerei|die|눈속임|window dressing
+Fingerspitzengefühl|das|세심한 감각|tact, delicate touch
+Spitzfindigkeit|die|트집, 지나친 따짐|hair-splitting
+Unbehagen|das|불편함|unease
+Wehmut|die|아련한 그리움|wistfulness
+Fernweh|das|먼 곳에 대한 동경|wanderlust
+Heimweh|das|향수병|homesickness
+Schadenfreude|die|남의 불행을 고소해함|schadenfreude
+Zeitgeist|der|시대정신|spirit of the age
+Weltschmerz|der|세상에 대한 비애|world-weariness
+Feierlichkeit|die|의식, 엄숙함|ceremony
+Kleinod|das|보석 같은 것|gem
+Sinnbild|das|상징|symbol
+Überlieferung|die|전승|tradition
+Vermächtnis|das|유산|legacy
+Nachlass|der|유고, 유품, 할인|estate, discount
+Sachlage|die|사정, 상황|state of affairs
+Unterfangen|das|(어려운) 시도|undertaking
+Gepräge|das|특색|character
+Gebaren|das|행동거지|conduct
+Gebärde|die|몸짓|gesture
+Duktus|der|필치, 문체|style
+Impetus|der|추진력, 동인|impetus
+Aphorismus|der|경구|aphorism
+Allegorie|die|우화적 비유|allegory
+Metapher|die|은유|metaphor
+Paradoxon|das|역설|paradox
+Dilemma|das|딜레마|dilemma
+Ambivalenz|die|양면성|ambivalence
+Skepsis|die|회의|scepticism
+Polemik|die|논쟁적 공격|polemic
+Euphorie|die|도취감|euphoria
+Lethargie|die|무기력|lethargy
+Akribie|die|꼼꼼함|meticulousness
+Nonchalance|die|태연함|nonchalance
+Integrität|die|청렴, 진실성|integrity
+Demut|die|겸손|humility
+Hochmut|der|교만|arrogance
+Muße|die|여가, 한가로움|leisure
+Besonnenheit|die|신중함|prudence
+Gleichmut|der|평정심|equanimity
+Argwohn|der|의심|suspicion
+Groll|der|원한|resentment
+Häme|die|비아냥|malice
+Aufruhr|der|소요|uproar
+Zerwürfnis|das|불화|rift
+Eintracht|die|화합|harmony
+Zwist|der|반목|discord
+Beschwichtigung|die|달래기|appeasement
+Ungemach|das|곤란, 화|adversity
+Schlamassel|der|난장판|mess
+Kuddelmuddel|das|뒤죽박죽|muddle
+Sammelsurium|das|잡동사니|hotchpotch
+Spagat|der|양립, 다리 찢기|splits, balancing
+Drahtseilakt|der|위험한 줄타기|tightrope act
+Zankapfel|der|분쟁거리|bone of contention
+Stolperstein|der|걸림돌|stumbling block
+Lichtblick|der|한 줄기 빛|ray of hope
+Schattenseite|die|어두운 면|downside
+Kehrseite|die|이면|flip side
+Widerhall|der|반향|echo
+Nachklang|der|여운|aftertaste, echo
+Vorbote|der|전조|harbinger
+Menetekel|das|불길한 경고|ominous warning
+Kassandraruf|der|흉조 예언|cry of doom
+Schlaglicht|das|부각|spotlight
+Scheideweg|der|갈림길|crossroads
+Gründlichkeit|die|철저함|thoroughness
+Kurzweil|die|심심풀이, 즐거움|pastime
+Überschwang|der|넘치는 기분|exuberance
+Gutdünken|das|임의, 재량|discretion
+Ermangelung|die|결여|absence
+Zuhilfenahme|die|도움을 빌림|aid
+Inanspruchnahme|die|이용, 청구|utilisation
+Außerachtlassung|die|무시, 간과|disregard
+Vorwegnahme|die|선취, 앞지름|anticipation
+Unterschätzung|die|과소평가|underestimation
+Mäßigung|die|절제|moderation
+Fügung|die|섭리, 인연|twist of fate
+Habgier|die|탐욕|greed
+Anmaßung|die|건방짐|presumption
+beschwichtigen||달래다|to appease
+bezirzen||홀리다|to charm
+brüskieren||무례하게 대하다|to snub
+desavouieren||체면을 깎다|to disavow, discredit
+echauffieren||흥분시키다|to get worked up
+evozieren||불러일으키다|to evoke
+exemplifizieren||예시하다|to exemplify
+goutieren||즐기다, 용인하다|to appreciate
+hadern||불만을 품다|to quarrel (with fate)
+kaschieren||숨기다, 가리다|to conceal
+konstatieren||확인하다, 지적하다|to state
+kolportieren||(소문을) 퍼뜨리다|to spread (rumours)
+lamentieren||한탄하다|to lament
+laborieren||(병·문제로) 고생하다|to suffer from
+lavieren||요령껏 헤쳐 나가다|to manoeuvre
+mokieren||비웃다|to mock
+monieren||이의를 제기하다|to object to
+nivellieren||평준화하다|to level
+oktroyieren||강요하다|to impose
+paraphrasieren||바꿔 말하다|to paraphrase
+perpetuieren||영속시키다|to perpetuate
+pikieren||기분 상하게 하다|to offend
+porträtieren||묘사하다|to portray
+rekapitulieren||요약해 되짚다|to recap
+reüssieren||성공하다|to succeed
+sinnieren||곰곰이 생각하다|to muse
+sondieren||탐색하다|to sound out
+süffisant||잘난 체하며 비꼬는|smug
+lapidar||간결한, 툭 던지는|terse
+larmoyant||신세타령하는|whining
+profund||깊은|profound
+diffus||막연한|diffuse
+eklatant||눈에 띄게 심한|flagrant
+frappierend||놀라운|striking
+fulminant||눈부신|brilliant
+lakonisch||간결한|laconic
+opulent||호화로운|opulent
+perfide||음흉한|insidious
+pointiert||요점을 날카롭게 찌른|pointed
+renitent||반항적인|recalcitrant
+sakrosankt||신성불가침의|sacrosanct
+subtil||미묘한|subtle
+süffig||술술 넘어가는|easy-drinking
+tunlichst||가급적, 반드시|if at all possible
+unumwunden||솔직히, 거리낌 없이|frankly
+vermeintlich||(잘못) 여겨진|supposed
+vollmundig||호언장담하는, 풍미 진한|full-bodied, boastful
+weidlich||실컷|thoroughly
+wohlweislich||신중을 기해, 일부러|wisely
+augenscheinlich||겉보기에, 분명히|apparently
+beileibe||결코(~아니다)|by no means
+geflissentlich||일부러, 애써|deliberately
+gemeinhin||흔히, 일반적으로|commonly
+hinlänglich||충분히|sufficiently
+mitnichten||전혀 ~아니다|by no means
+peu à peu||조금씩|little by little
+Behelf|der|임시방편|makeshift
+Notbehelf|der|궁여지책|stopgap
+Zwickmühle|die|진퇴양난|quandary
+Zerreißprobe|die|혹독한 시험|acid test
+Unwägbarkeit|die|예측 불가 요소|imponderable
+Gemengelage|die|뒤얽힌 상황|complex situation
+Tragik|die|비극성|tragedy (quality)
+Komik|die|희극성|comedy (quality)
+Pathos|das|비장함, 과장된 감정|pathos
+Ethos|das|윤리 정신|ethos
+Kontemplation|die|관조|contemplation
+Introspektion|die|성찰|introspection
+Autonomie|die|자율|autonomy
+Hegemonie|die|패권|hegemony
+Ideologie|die|이데올로기|ideology
+Dogma|das|교조|dogma
+Utopie|die|이상향|utopia
+Dystopie|die|암울한 미래상|dystopia
+Narrativ|das|서사 틀|narrative
+Deutungshoheit|die|해석 주도권|interpretive authority
+Gemeinplatz|der|상투어|platitude
+Euphemismus|der|완곡어법|euphemism
+Hyperbel|die|과장법|hyperbole
+Zynismus|der|냉소|cynicism
+Sarkasmus|der|빈정거림|sarcasm
+Entrüstung|die|분개|indignation
+Ohnmacht|die|무력감, 실신|powerlessness
+Resignation|die|체념|resignation
+Unerschrockenheit|die|대담함|fearlessness
+Weitsicht|die|선견지명|foresight
+Kurzsichtigkeit|die|근시안|short-sightedness
+Scharfsinn|der|예리함|acumen
+Starrsinn|der|고집불통|obstinacy
+Leichtsinn|der|경솔함|recklessness
+Wagemut|der|대담한 용기|boldness
+Wankelmut|der|변덕|fickleness
+Gleichgültigkeit|die|무관심|indifference
+Selbstgefälligkeit|die|자만|complacency
+Hartnäckigkeit|die|끈덕짐|tenacity
+Gutgläubigkeit|die|순진한 믿음|credulity
+Redlichkeit|die|정직|honesty, probity
+Unsitte|die|나쁜 관습|bad habit
+Gepränge|das|화려함|pomp
+Wirrwarr|der|뒤죽박죽|chaos
+Palaver|das|긴 잡담|palaver
+Gewimmel|das|북적임|bustle
+Gewähr|die|보증|guarantee
+Obhut|die|보호, 돌봄|care, custody
+Geheiß|das|명령, 분부|behest
+Ansinnen|das|(무리한) 요구|request, demand
+Vorbedacht|der|미리 생각함|forethought
+abwiegeln||대수롭지 않게 여기다|to play down
+anprangern||규탄하다|to denounce
+beschönigen||미화하다|to gloss over
+einlenken||(양보해) 물러서다|to give in
+entkräften||(논거를) 무력화하다|to invalidate
+ergründen||밝혀내다|to fathom
+erheischen||요구하다(문어)|to demand
+fabulieren||이야기를 지어내다|to spin yarns
+frönen||탐닉하다|to indulge in
+gängeln||쥐고 흔들다|to keep in leading strings
+hintertreiben||몰래 방해하다|to thwart
+kredenzen||(음료를) 대접하다|to serve
+maßregeln||징계하다, 훈계하다|to reprimand
+nachgerade||거의, 그야말로|virtually
+preisgeben||누설하다, 포기하다|to reveal
+räsonieren||불평조로 따지다|to grumble, argue
+sinnfällig||눈에 띄게 알 수 있는|evident
+stutzig||의아해하는|puzzled
+tradieren||전승하다|to hand down
+verbrämen||그럴듯하게 꾸미다|to dress up
+verhehlen||감추다|to hide (feelings)
+verprellen||(고객 등을) 멀어지게 하다|to alienate
+verbrieft||문서로 보장된|chartered, guaranteed
+vonnöten||필요한|needed
+vortäuschen||가장하다|to feign
+zaudern||머뭇거리다|to hesitate
+zementieren||고착시키다|to cement
+zerreden||말만 하다 흐지부지하다|to talk to death
+zuvorkommend||친절하고 세심한|obliging
+kurzerhand||선뜻, 곧바로|without further ado
+allenthalben||곳곳에서|everywhere
+mitunter||때때로|occasionally
+schlechterdings||도무지, 전혀|utterly
+freilich||물론, 그러나|admittedly, of course
+Lippenbekenntnis|das|말뿐인 다짐|lip service
+Trugschluss|der|그릇된 결론|fallacy
+Augenmaß|das|균형 감각|sense of proportion
+Gegenwind|der|역풍, 반대|headwind
+Rückenwind|der|순풍, 지지|tailwind
+Stillstand|der|정체|standstill
+Aufbruch|der|출발, 새 출발의 기운|departure, new start
+Umbruch|der|격변|upheaval
+Verfall|der|쇠퇴|decay
+Niedergang|der|몰락|decline
+Sachzwang|der|현실적 제약|practical constraint
+Dünkel|der|우월감|conceit
+Befindlichkeit|die|기분 상태, 감정|state of mind, sensitivity
+Deutung|die|해석|interpretation
+Mutmaßung|die|추측|conjecture
+Zerrbild|das|왜곡된 모습|distorted picture
+Gegenentwurf|der|대안 구상|alternative concept
+Schieflage|die|기울어짐, 불균형|imbalance
+Flickwerk|das|땜질|patchwork
+Stückwerk|das|미완의 조각|piecemeal work
+Augenweide|die|눈의 즐거움|feast for the eyes
+Ohrwurm|der|귀에 맴도는 노래|earworm
+Feingefühl|das|섬세함|sensitivity
+Schicksalsschlag|der|운명의 타격|blow of fate
+Ebenbild|das|닮은꼴|likeness, spitting image
+Weltanschauung|die|세계관|worldview
+Erwartungshaltung|die|기대 심리|attitude of expectation
+Zweischneidigkeit|die|양날의 성격|two-edged nature
+#P A1
+ein Glas Wasser||물 한 잔|a glass of water
+Brot mit Butter||버터 바른 빵|bread and butter
+Kaffee mit Milch||우유 넣은 커피|coffee with milk
+eine Tasse Kaffee||커피 한 잔|a cup of coffee
+grüner Tee||녹차|green tea
+ein Glas Saft||주스 한 잔|a glass of juice
+ein kaltes Bier||시원한 맥주|a cold beer
+ein Glas Wein||와인 한 잔|a glass of wine
+Fleisch braten||고기를 굽다|to fry meat
+frischer Fisch||신선한 생선|fresh fish
+ein gekochtes Ei||삶은 달걀|a boiled egg
+Brot mit Käse||치즈를 얹은 빵|bread with cheese
+ein Stück Butter||버터 한 조각|a piece of butter
+Reis mit Gemüse||채소를 곁들인 밥|rice with vegetables
+Kartoffeln schälen||감자 껍질을 벗기다|to peel potatoes
+frisches Gemüse||신선한 채소|fresh vegetables
+Obst und Gemüse||과일과 채소|fruit and vegetables
+einen Apfel essen||사과를 먹다|to eat an apple
+eine reife Banane||잘 익은 바나나|a ripe banana
+eine heiße Suppe||뜨거운 수프|a hot soup
+Salz und Pfeffer||소금과 후추|salt and pepper
+ohne Zucker||설탕 없이|without sugar
+ein Stück Kuchen||케이크 한 조각|a piece of cake
+zum Frühstück||아침 식사로|for breakfast
+beim Mittagessen||점심 먹을 때|at lunch
+das Abendessen kochen||저녁을 짓다|to cook dinner
+eine große Familie||대가족|a big family
+die Mutter anrufen||어머니께 전화하다|to call one's mother
+Vater und Sohn||아버지와 아들|father and son
+bei den Eltern||부모님 댁에서|at one's parents'
+ein kleines Kind||어린아이|a small child
+mein ältester Sohn||내 큰아들|my oldest son
+eine erwachsene Tochter||다 큰 딸|a grown-up daughter
+mein großer Bruder||우리 형(오빠)|my big brother
+meine kleine Schwester||내 여동생|my little sister
+bei der Großmutter||할머니 댁에서|at grandmother's
+der Garten vom Großvater||할아버지네 정원|grandfather's garden
+mein Mann||우리 남편|my husband
+Frau Müller||뮐러 씨(여)|Mrs/Ms Müller
+ein kleiner Junge||꼬마 남자아이|a little boy
+ein nettes Mädchen||상냥한 여자아이|a nice girl
+ein guter Freund||좋은 친구|a good friend
+meine beste Freundin||나의 가장 친한 친구(여)|my best friend
+der Vorname und der Nachname||이름과 성|first and last name
+den Lehrer fragen||선생님께 묻다|to ask the teacher
+beim Arzt||병원에서|at the doctor's
+zu Hause||집에|at home
+eine Wohnung mieten||집을 빌리다|to rent a flat
+ein Zimmer buchen||방을 예약하다|to book a room
+in der Küche helfen||부엌일을 돕다|to help in the kitchen
+ein Bad nehmen||목욕하다|to take a bath
+auf die Toilette gehen||화장실에 가다|to go to the toilet
+an der Tür||문 앞에|at the door
+am Fenster||창가에|by the window
+am Tisch sitzen||식탁에 앉아 있다|to sit at the table
+auf dem Stuhl||의자 위에|on the chair
+ins Bett gehen||잠자리에 들다|to go to bed
+im Schrank||장 안에|in the cupboard
+die Lampe anmachen||등을 켜다|to switch on the lamp
+im Garten arbeiten||정원을 가꾸다|to work in the garden
+den Schlüssel verlieren||열쇠를 잃어버리다|to lose the key
+ein Buch lesen||책을 읽다|to read a book
+in der Zeitung||신문에|in the newspaper
+einen Brief bekommen||편지를 받다|to get a letter
+das Handy laden||휴대폰을 충전하다|to charge the phone
+den Computer anmachen||컴퓨터를 켜다|to turn on the computer
+in der Tasche||가방 안에|in the bag
+Geld wechseln||돈을 바꾸다|to change money
+um acht Uhr||여덟 시에|at eight o'clock
+viel Zeit||많은 시간|a lot of time
+eine halbe Stunde||30분|half an hour
+zehn Minuten zu spät||10분 늦게|ten minutes late
+den ganzen Tag||하루 종일|all day
+nächste Woche||다음 주에|next week
+jeden Monat||매달|every month
+nächstes Jahr||내년에|next year
+am Vormittag||오전에|in the morning
+Guten Abend||좋은 저녁이에요|good evening
+Gute Nacht||잘 자요|good night
+am Montag||월요일에|on Monday
+ein schönes Wochenende||즐거운 주말|a nice weekend
+jeden Sonntag||일요일마다|every Sunday
+im Sommer||여름에|in summer
+ein kalter Winter||추운 겨울|a cold winter
+schlechtes Wetter||나쁜 날씨|bad weather
+in der Sonne||햇볕에서|in the sun
+im Regen||빗속에|in the rain
+viel Schnee||많은 눈|a lot of snow
+in der Stadt||시내에|in town
+auf dem Dorf||시골 마을에서|in the village
+auf der Straße||길에서|in the street
+Platz nehmen||자리에 앉다|to take a seat
+in der Schule||학교에서|at school
+zur Arbeit fahren||출근하다|to go to work
+im Büro||사무실에서|in the office
+ein kleines Geschäft||작은 가게|a small shop
+im Supermarkt einkaufen||슈퍼에서 장을 보다|to shop at the supermarket
+auf dem Markt||시장에서|at the market
+in der Bäckerei||빵집에서|at the bakery
+im Restaurant essen||식당에서 먹다|to eat at a restaurant
+ein gemütliches Café||아늑한 카페|a cosy café
+im Hotel übernachten||호텔에서 묵다|to stay at a hotel
+auf der Bank sitzen||벤치에 앉아 있다|to sit on the bench
+mit der Post||우편으로|by post
+in der Apotheke||약국에서|at the pharmacy
+ins Krankenhaus fahren||병원에 가다|to go to hospital
+im Kino||영화관에서|at the cinema
+im Park spazieren gehen||공원을 산책하다|to take a walk in the park
+am Bahnhof||기차역에서|at the station
+am Flughafen||공항에서|at the airport
+mit dem Zug||기차로|by train
+mit dem Bus fahren||버스를 타고 가다|to go by bus
+mit dem Auto||차로|by car
+Fahrrad fahren||자전거를 타다|to ride a bike
+mit dem Flugzeug||비행기로|by plane
+eine Fahrkarte kaufen||표를 사다|to buy a ticket
+an der Haltestelle||정류장에서|at the stop
+eine Reise machen||여행을 하다|to take a trip
+im Urlaub||휴가 중에|on holiday
+den Koffer packen||짐을 싸다|to pack the suitcase
+auf dem Land||시골에서|in the countryside
+am Meer||바닷가에서|by the sea
+in den Bergen||산속에서|in the mountains
+unter dem Baum||나무 아래에|under the tree
+Blumen schenken||꽃을 선물하다|to give flowers
+mit dem Hund spazieren gehen||개를 산책시키다|to walk the dog
+eine schwarze Katze||검은 고양이|a black cat
+den Kopf schütteln||고개를 젓다|to shake one's head
+die Augen zumachen||눈을 감다|to close one's eyes
+ins Ohr sagen||귀에 대고 말하다|to whisper in someone's ear
+sich die Nase putzen||코를 풀다|to blow one's nose
+mit vollem Mund||입에 음식을 가득 문 채|with one's mouth full
+die Zähne putzen||이를 닦다|to brush one's teeth
+die Hände waschen||손을 씻다|to wash one's hands
+zu Fuß||걸어서|on foot
+das linke Bein||왼쪽 다리|the left leg
+auf dem Bauch liegen||엎드려 있다|to lie on one's stomach
+eine kurze Hose||반바지|shorts
+ein Hemd bügeln||셔츠를 다리다|to iron a shirt
+eine warme Jacke||따뜻한 재킷|a warm jacket
+ein rotes Kleid||빨간 원피스|a red dress
+neue Schuhe||새 신발|new shoes
+in allen Farben||온갖 색으로|in all colours
+zu Hause sein||집에 있다|to be at home
+Hunger haben||배가 고프다|to be hungry
+alt werden||늙다|to get old
+Hausaufgaben machen||숙제를 하다|to do homework
+spazieren gehen||산책하다|to go for a walk
+nach Hause kommen||집에 오다|to come home
+langsam fahren||천천히 운전하다|to drive slowly
+zu Mittag essen||점심을 먹다|to have lunch
+Tee trinken||차를 마시다|to drink tea
+gut schlafen||잘 자다|to sleep well
+in Berlin wohnen||베를린에 살다|to live in Berlin
+viel arbeiten||일을 많이 하다|to work a lot
+für die Prüfung lernen||시험공부를 하다|to study for the exam
+langsam sprechen||천천히 말하다|to speak slowly
+Danke sagen||고맙다고 하다|to say thank you
+nach dem Weg fragen||길을 묻다|to ask the way
+auf eine Frage antworten||질문에 대답하다|to answer a question
+laut lesen||소리 내어 읽다|to read aloud
+eine E-Mail schreiben||이메일을 쓰다|to write an email
+Radio hören||라디오를 듣다|to listen to the radio
+gut sehen||잘 보이다, 눈이 좋다|to see well
+es gibt||~이 있다|there is, there are
+sich Zeit nehmen||시간을 내다|to take the time
+nach Hause bringen||집에 바래다주다|to take home
+Hilfe holen||도움을 청해 오다|to get help
+eine Lösung finden||해결책을 찾다|to find a solution
+Arbeit suchen||일자리를 구하다|to look for work
+billig kaufen||싸게 사다|to buy cheaply
+bar bezahlen||현금으로 내다|to pay in cash
+viel kosten||돈이 많이 들다|to cost a lot
+die Tür öffnen||문을 열다|to open the door
+die Augen schließen||눈을 감다|to close one's eyes
+Klavier spielen||피아노를 치다|to play the piano
+Suppe kochen||국을 끓이다|to make soup
+beim Kochen helfen||요리를 돕다|to help with the cooking
+lange warten||오래 기다리다|to wait a long time
+Zeit brauchen||시간이 걸리다|to need time
+sehr mögen||아주 좋아하다|to like very much
+das Leben lieben||삶을 사랑하다|to love life
+Bescheid wissen||사정을 알고 있다|to be in the know
+die Stadt gut kennen||그 도시를 잘 알다|to know the city well
+an die Zukunft denken||미래를 생각하다|to think of the future
+an Gott glauben||신을 믿다|to believe in God
+falsch verstehen||오해하다|to misunderstand
+Deutsch können||독일어를 할 줄 알다|to know German
+früh aufstehen müssen||일찍 일어나야 하다|to have to get up early
+mitkommen wollen||같이 가고 싶어 하다|to want to come along
+nicht dürfen||해서는 안 되다|not to be allowed
+anrufen sollen||전화하라는 말을 듣다|to be supposed to call
+gern möchten||꼭 하고 싶다|would very much like
+Schlange stehen||줄을 서다|to queue
+bequem sitzen||편히 앉다|to sit comfortably
+im Bett liegen||침대에 누워 있다|to lie in bed
+schnell laufen||빨리 달리다|to run fast
+schwimmen gehen||수영하러 가다|to go swimming
+tanzen gehen||춤추러 가다|to go dancing
+im Chor singen||합창단에서 노래하다|to sing in a choir
+über einen Witz lachen||농담에 웃다|to laugh at a joke
+Alles Gute||행운을 빌어요|all the best
+schlechte Laune||나쁜 기분|a bad mood
+groß und klein||크고 작은|big and small
+ein kleiner Hund||작은 개|a small dog
+ganz neu||완전히 새로운|brand new
+eine alte Kirche||오래된 교회|an old church
+jung und alt||젊은이와 노인|young and old
+schönes Wetter||좋은 날씨|nice weather
+ein heißer Tag||더운 날|a hot day
+kaltes Wasser||찬물|cold water
+warm anziehen||따뜻하게 입다|to dress warmly
+ein teures Auto||비싼 차|an expensive car
+billig einkaufen||싸게 장을 보다|to shop cheaply
+so schnell wie möglich||가능한 한 빨리|as fast as possible
+langsam gehen||천천히 걷다|to walk slowly
+lange Haare||긴 머리|long hair
+kurze Haare||짧은 머리|short hair
+leicht wie eine Feder||깃털처럼 가벼운|light as a feather
+ein schwerer Koffer||무거운 여행 가방|a heavy suitcase
+richtig schreiben||바르게 쓰다|to write correctly
+falsch liegen||잘못 생각하다|to be mistaken
+todmüde||녹초가 된|dead tired
+krank werden||병이 나다|to fall ill
+gesund bleiben||건강을 유지하다|to stay healthy
+glücklich sein||행복하다|to be happy
+ein trauriger Film||슬픈 영화|a sad film
+Das ist nett von dir||친절하기도 해라|that's kind of you
+ruhig bleiben||침착하게 있다|to stay calm
+laut sprechen||크게 말하다|to speak loudly
+voll von Menschen||사람으로 가득한|full of people
+ein leeres Zimmer||빈방|an empty room
+offen bleiben||열린 채로 있다|to stay open
+mit der Arbeit fertig||일을 끝낸|finished with work
+freie Zeit||여가|free time
+heute Abend||오늘 저녁|this evening
+bis morgen||내일 봐|see you tomorrow
+gestern Abend||어제저녁|last night
+jetzt gleich||지금 당장|right now
+immer wieder||자꾸만|again and again
+wie oft||얼마나 자주|how often
+manchmal auch||때로는 ~도|sometimes also
+noch nie||한 번도 ~한 적 없이|never yet
+hier und da||여기저기|here and there
+von dort||거기에서|from there
+links abbiegen||좌회전하다|to turn left
+rechts abbiegen||우회전하다|to turn right
+immer geradeaus||계속 곧장|straight on
+sehr gern||기꺼이|with pleasure
+sehr viel||아주 많이|very much
+viel Glück||행운을 빌어|good luck
+ein wenig||조금|a little
+ich auch||나도|me too
+noch einmal||한 번 더|once more
+schon wieder||또, 벌써 다시|yet again
+Wie bitte?||네? 뭐라고요?|Pardon?
+danke schön||정말 고마워요|thank you very much
+Hallo sagen||인사하다|to say hello
+Tschüss sagen||작별 인사를 하다|to say goodbye
+um Entschuldigung bitten||사과하다|to apologise
+eine Frage stellen||질문하다|to ask a question
+eine Antwort geben||대답하다|to give an answer
+ein neues Wort||새 단어|a new word
+eine Fremdsprache lernen||외국어를 배우다|to learn a foreign language
+#P A2
+eine warme Gemüsesuppe||따뜻한 채소 수프|a warm vegetable soup
+die Rechnung bezahlen||계산하다|to pay the bill
+Trinkgeld geben||팁을 주다|to give a tip
+auf der Speisekarte||메뉴판에|on the menu
+eine leichte Vorspeise||가벼운 전채|a light starter
+zum Nachtisch||후식으로|for dessert
+ein kaltes Getränk||차가운 음료|a cold drink
+Messer und Gabel||나이프와 포크|knife and fork
+ein scharfes Messer||잘 드는 칼|a sharp knife
+ein Löffel Zucker||설탕 한 숟갈|a spoonful of sugar
+ein voller Teller||가득 담은 접시|a full plate
+vor Hunger sterben||배고파 죽겠다|to be starving
+den Durst löschen||갈증을 풀다|to quench one's thirst
+nach meinem Geschmack||내 취향에 맞게|to my taste
+den Einkauf erledigen||장보기를 마치다|to get the shopping done
+den Verkäufer fragen||판매원에게 묻다|to ask the sales assistant
+ein guter Kunde||단골손님|a good customer
+zum halben Preis||반값에|at half price
+im Angebot||할인 중인|on offer
+in meiner Größe||내 치수로|in my size
+an der Kasse||계산대에서|at the checkout
+eine Quittung ausstellen||영수증을 발행하다|to issue a receipt
+eine alte Münze||옛날 동전|an old coin
+Geld auf dem Konto||계좌의 돈|money in the account
+ein hohes Gehalt||높은 월급|a high salary
+die Miete zahlen||집세를 내다|to pay the rent
+beim Nachbarn||이웃집에서|at the neighbour's
+mit dem Aufzug||엘리베이터로|by lift
+die Treppe hochgehen||계단을 올라가다|to go up the stairs
+auf den Boden fallen||바닥에 떨어지다|to fall on the floor
+an der Wand||벽에|on the wall
+eine warme Decke||따뜻한 담요|a warm blanket
+ein weiches Kissen||푹신한 베개|a soft pillow
+im Kühlschrank||냉장고에|in the fridge
+den Herd ausmachen||레인지를 끄다|to turn off the cooker
+die Waschmaschine einschalten||세탁기를 켜다|to start the washing machine
+den Müll trennen||쓰레기를 분리하다|to sort rubbish
+ein Stück Seife||비누 한 개|a bar of soap
+sich mit dem Handtuch abtrocknen||수건으로 몸을 닦다|to dry oneself with a towel
+in den Spiegel schauen||거울을 보다|to look in the mirror
+den Regenschirm aufmachen||우산을 펴다|to open the umbrella
+eine Brille tragen||안경을 쓰다|to wear glasses
+ein Geschenk einpacken||선물을 포장하다|to wrap a present
+zum Geburtstag gratulieren||생일을 축하하다|to wish someone a happy birthday
+zur Feier einladen||파티에 초대하다|to invite to the party
+an Weihnachten||크리스마스에|at Christmas
+zur Hochzeit einladen||결혼식에 초대하다|to invite to the wedding
+ein Gast aus Korea||한국에서 온 손님|a guest from Korea
+einen Termin vereinbaren||약속을 잡다|to make an appointment
+zu Besuch kommen||놀러 오다|to come to visit
+in den Kalender eintragen||달력에 적다|to enter in the calendar
+ein warmer Frühling||따뜻한 봄|a warm spring
+im Herbst||가을에|in autumn
+starker Wind||강한 바람|strong wind
+eine dunkle Wolke||먹구름|a dark cloud
+am Himmel||하늘에|in the sky
+am Fluss spazieren gehen||강가를 산책하다|to walk along the river
+am See||호숫가에서|by the lake
+im Wald||숲속에서|in the forest
+auf der Insel||섬에서|on the island
+am Strand||해변에서|on the beach
+an der Grenze||국경에서|at the border
+den Ausweis zeigen||신분증을 보여 주다|to show ID
+den Reisepass verlängern||여권을 갱신하다|to renew one's passport
+das Gepäck aufgeben||짐을 부치다|to check in luggage
+laut Fahrplan||시간표에 따르면|according to the timetable
+auf Gleis drei||3번 선로에서|on platform three
+mit Verspätung||지연되어|late
+bei Rot||빨간불에|at a red light
+über die Brücke||다리를 건너|across the bridge
+um die Ecke||모퉁이를 돌아|around the corner
+in die Kirche gehen||교회에 가다|to go to church
+ins Museum gehen||박물관에 가다|to go to the museum
+ein Buch ausleihen||책을 빌리다|to borrow a book
+an der Universität||대학에서|at university
+ein ausländischer Student||외국인 학생|a foreign student
+eine Prüfung bestehen||시험에 합격하다|to pass an exam
+einen Fehler machen||실수하다|to make a mistake
+zum Beispiel||예를 들어|for example
+einen Kurs besuchen||수업을 듣다|to attend a course
+eine Aufgabe lösen||과제를 풀다|to solve a task
+ein netter Kollege||친절한 동료|a nice colleague
+mit dem Chef sprechen||상사와 이야기하다|to speak with the boss
+in einer Besprechung||회의 중|in a meeting
+bei einer Firma||회사에|at a company
+von Beruf||직업이|by profession
+sich um eine Stelle bewerben||일자리에 지원하다|to apply for a job
+auf die Gesundheit achten||건강에 신경 쓰다|to look after one's health
+an einer Krankheit leiden||병을 앓다|to suffer from an illness
+hohes Fieber||높은 열|a high fever
+Husten haben||기침하다|to have a cough
+einen Schnupfen bekommen||코감기에 걸리다|to catch a cold
+starke Schmerzen||심한 통증|severe pain
+auf dem Rücken liegen||등을 대고 눕다|to lie on one's back
+Halsschmerzen haben||목이 아프다|to have a sore throat
+den Arm heben||팔을 들다|to raise one's arm
+mit dem Finger zeigen||손가락으로 가리키다|to point
+auf den Knien||무릎을 꿇고|on one's knees
+von ganzem Herzen||진심으로|with all one's heart
+Blut abnehmen||피를 뽑다|to take blood
+eine Tablette nehmen||알약을 먹다|to take a tablet
+ein Rezept ausprobieren||요리법을 시도하다|to try a recipe
+beim Zahnarzt||치과에서|at the dentist's
+klassische Musik||클래식 음악|classical music
+ein Lied singen||노래를 부르다|to sing a song
+ein Bild malen||그림을 그리다|to paint a picture
+ein Foto machen||사진을 찍다|to take a photo
+einen Film sehen||영화를 보다|to watch a film
+ein Spiel gewinnen||경기에 이기다|to win a game
+Sport treiben||운동하다|to do sport
+den Ball werfen||공을 던지다|to throw the ball
+eine Nachricht schicken||메시지를 보내다|to send a message
+im Internet||인터넷에서|on the internet
+das Passwort ändern||비밀번호를 바꾸다|to change the password
+am Bildschirm arbeiten||화면 앞에서 일하다|to work at a screen
+den Fernseher ausmachen||TV를 끄다|to turn off the TV
+im Wohnzimmer||거실에서|in the living room
+im Schlafzimmer||침실에서|in the bedroom
+im Keller||지하실에|in the cellar
+auf dem Balkon||발코니에서|on the balcony
+beim Umzug helfen||이사를 돕다|to help with the move
+mit dem Vermieter||집주인과|with the landlord
+einen Vertrag unterschreiben||계약서에 서명하다|to sign a contract
+ein Formular ausfüllen||서식을 작성하다|to fill in a form
+mit Unterschrift||서명과 함께|signed
+die Anmeldung zum Kurs||수업 등록|course registration
+früh aufstehen||일찍 일어나다|to get up early
+mit der Arbeit anfangen||일을 시작하다|to start work
+mit dem Rauchen aufhören||담배를 끊다|to quit smoking
+groß einkaufen||장을 많이 보다|to do a big shop
+bei der Bank anrufen||은행에 전화하다|to ring the bank
+zum Geburtstag einladen||생일에 초대하다|to invite to a birthday
+vom Bahnhof abholen||역으로 마중 가다|to meet at the station
+Blumen mitbringen||꽃을 가져오다|to bring flowers
+am Bahnhof ankommen||역에 도착하다|to arrive at the station
+pünktlich abfahren||정시에 출발하다|to leave on time
+in Köln umsteigen||쾰른에서 갈아타다|to change in Cologne
+in den Zug einsteigen||기차에 타다|to board the train
+aus dem Bus aussteigen||버스에서 내리다|to get off the bus
+Geld ausgeben||돈을 쓰다|to spend money
+Geld sparen||돈을 모으다|to save money
+viel Geld verdienen||돈을 많이 벌다|to earn a lot
+sich Geld leihen||돈을 빌리다|to borrow money
+per E-Mail schicken||이메일로 보내다|to send by email
+eine Antwort bekommen||답을 받다|to get an answer
+nicht vergessen||잊지 않다|not to forget
+sich an die Kindheit erinnern||어린 시절을 기억하다|to remember one's childhood
+die Grammatik erklären||문법을 설명하다|to explain the grammar
+eine Geschichte erzählen||이야기를 들려주다|to tell a story
+den Weg zeigen||길을 알려 주다|to show the way
+eine Pizza bestellen||피자를 주문하다|to order a pizza
+einen Tisch reservieren||테이블을 예약하다|to book a table
+die Schuhe anprobieren||신발을 신어 보다|to try on the shoes
+gut passen||잘 맞다|to fit well
+mir gefällt es||마음에 들어|I like it
+gut schmecken||맛있다|to taste good
+die Fenster putzen||창문을 닦다|to clean the windows
+Wäsche waschen||빨래하다|to do the laundry
+die Wohnung aufräumen||집을 정리하다|to tidy the flat
+das Auto reparieren lassen||차를 수리 맡기다|to have the car repaired
+Medizin studieren||의학을 전공하다|to study medicine
+bald heiraten||곧 결혼하다|to marry soon
+ins Ausland reisen||해외여행을 가다|to travel abroad
+nach Korea fliegen||비행기로 한국에 가다|to fly to Korea
+bei Freunden übernachten||친구 집에서 자다|to sleep over at friends'
+in den Alpen wandern||알프스를 걷다|to hike in the Alps
+viel Erfolg wünschen||성공을 빌다|to wish success
+auf gutes Wetter hoffen||좋은 날씨를 바라다|to hope for good weather
+sich über ein Geschenk freuen||선물을 받고 기뻐하다|to be pleased with a present
+sich über den Chef ärgern||상사 때문에 화나다|to be annoyed with the boss
+sich mit Freunden treffen||친구들과 만나다|to meet up with friends
+einen Freund besuchen||친구를 찾아가다|to visit a friend
+auf dem Balkon rauchen||발코니에서 담배 피우다|to smoke on the balcony
+eine schwierige Frage||어려운 질문|a difficult question
+eine einfache Fahrt||편도|a one-way trip
+für mich wichtig||나에게 중요한|important to me
+eine interessante Idee||흥미로운 생각|an interesting idea
+ein langweiliger Film||지루한 영화|a boring film
+ein lustiger Abend||즐거운 저녁|a fun evening
+fleißig lernen||열심히 공부하다|to study hard
+ein fauler Tag||게으른 하루|a lazy day
+freundlich grüßen||상냥하게 인사하다|to greet kindly
+höflich fragen||공손히 묻다|to ask politely
+ehrlich gesagt||솔직히 말해서|to be honest
+pünktlich kommen||제시간에 오다|to come on time
+zu spät kommen||지각하다|to be late
+morgen früh||내일 아침 일찍|early tomorrow
+in der Nähe||근처에|nearby
+weit weg||멀리 떨어진|far away
+ein hoher Turm||높은 탑|a high tower
+dunkle Haare||짙은 색 머리|dark hair
+ein helles Zimmer||밝은 방|a bright room
+sauber machen||청소하다|to clean
+schmutzige Wäsche||더러운 빨래|dirty laundry
+nass werden||젖다|to get wet
+trockene Luft||건조한 공기|dry air
+ein weiches Bett||푹신한 침대|a soft bed
+hart arbeiten||힘들게 일하다|to work hard
+frische Luft||맑은 공기|fresh air
+ein süßes Baby||귀여운 아기|a sweet baby
+auf jemanden sauer sein||누구에게 화나다|to be cross with someone
+scharfes Essen||매운 음식|spicy food
+zu salzig||너무 짠|too salty
+#P B1
+Erfahrung sammeln||경험을 쌓다|to gain experience
+eine Bewerbung schreiben||지원서를 쓰다|to write an application
+ein tabellarischer Lebenslauf||표 형식 이력서|a tabular CV
+zum Vorstellungsgespräch einladen||면접에 부르다|to invite to an interview
+eine Ausbildung machen||직업 교육을 받다|to do an apprenticeship
+einen Abschluss machen||졸업하다|to graduate
+ein gutes Zeugnis||좋은 성적표|a good report
+den Arbeitsplatz verlieren||일자리를 잃다|to lose one's job
+Überstunden machen||초과 근무를 하다|to work overtime
+in eine Gewerkschaft eintreten||노조에 가입하다|to join a union
+die Kündigung einreichen||사직서를 내다|to hand in one's notice
+in Rente gehen||은퇴하다|to retire
+eine Versicherung abschließen||보험에 들다|to take out insurance
+Steuern zahlen||세금을 내다|to pay taxes
+bei der Behörde||관청에서|at the office
+einen Antrag stellen||신청하다|to file an application
+eine Genehmigung erteilen||허가를 내주다|to grant a permit
+während des Aufenthalts||체류 중에|during the stay
+die Staatsangehörigkeit beantragen||국적을 신청하다|to apply for citizenship
+in der Gesellschaft||사회에서|in society
+die neue Regierung||새 정부|the new government
+die Wahl haben||선택권이 있다|to have the choice
+gegen das Gesetz verstoßen||법을 어기다|to break the law
+im Recht sein||옳다(권리가 있다)|to be in the right
+in Freiheit leben||자유롭게 살다|to live in freedom
+aus Sicherheitsgründen||안전상의 이유로|for safety reasons
+die Umwelt schonen||환경을 아끼다|to protect the environment
+das Klima schützen||기후를 보호하다|to protect the climate
+die Verschmutzung der Meere||바다 오염|pollution of the seas
+Abfall vermeiden||쓰레기를 줄이다|to avoid waste
+erneuerbare Energie||재생 에너지|renewable energy
+öffentlicher Verkehr||대중교통|public transport
+im Stau stehen||길이 막히다|to be stuck in traffic
+einen Unfall haben||사고를 당하다|to have an accident
+die Polizei rufen||경찰을 부르다|to call the police
+bei der Feuerwehr||소방서에서|in the fire brigade
+im Notfall||비상시에|in an emergency
+eine Untersuchung machen||검사를 하다|to carry out an examination
+in Behandlung sein||치료 중이다|to be under treatment
+ein Medikament verschreiben||약을 처방하다|to prescribe a medicine
+eine Impfung bekommen||접종을 받다|to get vaccinated
+nach der Operation||수술 후에|after the operation
+auf die Ernährung achten||식생활에 신경 쓰다|to watch one's diet
+aus Gewohnheit||습관적으로|out of habit
+unter Stress stehen||스트레스를 받다|to be under stress
+zur Entspannung||긴장을 풀기 위해|to relax
+eine Beziehung führen||연애를 하다|to be in a relationship
+Vertrauen haben||믿다|to trust
+einen Streit beenden||다툼을 끝내다|to end a quarrel
+meiner Meinung nach||내 생각에는|in my opinion
+einen Vorschlag machen||제안하다|to make a suggestion
+eine Entscheidung treffen||결정하다|to make a decision
+nach einer Lösung suchen||해결책을 찾다|to look for a solution
+ein Ziel erreichen||목표를 이루다|to reach a goal
+aus diesem Grund||이런 이유로|for this reason
+zur Folge haben||결과를 낳다|to result in
+von Vorteil sein||유리하다|to be an advantage
+zum Nachteil von||~에게 불리하게|to the detriment of
+einen Unterschied machen||차이를 만들다|to make a difference
+ein komisches Gefühl||이상한 느낌|a strange feeling
+Angst haben vor||~을 두려워하다|to be afraid of
+vor Freude weinen||기뻐서 울다|to cry with joy
+Ärger bekommen||혼나다, 곤란해지다|to get into trouble
+sich Sorgen machen||걱정하다|to worry
+eine Überraschung planen||깜짝 파티를 준비하다|to plan a surprise
+in Erinnerung bleiben||기억에 남다|to stay in one's memory
+einen Traum erfüllen||꿈을 이루다|to fulfil a dream
+in Zukunft||앞으로|in future
+in der Vergangenheit||과거에|in the past
+bei Gelegenheit||기회가 되면|when the chance arises
+Erfolg haben||성공하다|to be successful
+eine gute Leistung||좋은 성과|a good performance
+sprachliche Fähigkeiten||언어 능력|language skills
+zur Kenntnis nehmen||알아두다|to take note of
+aus der Übung sein||감이 떨어지다|to be out of practice
+in der Forschung arbeiten||연구직에서 일하다|to work in research
+die Wissenschaft fördern||학문을 지원하다|to promote science
+moderne Technik||현대 기술|modern technology
+ein Gerät bedienen||기기를 다루다|to operate a device
+persönliche Daten||개인 정보|personal data
+eine Datei speichern||파일을 저장하다|to save a file
+soziale Netzwerke||소셜 미디어|social networks
+Werbung machen||광고하다|to advertise
+eine Sendung verfolgen||배송을 추적하다|to track a shipment
+viele Zuschauer||많은 관객|a large audience
+eine Ausstellung besuchen||전시회에 가다|to visit an exhibition
+an einer Veranstaltung teilnehmen||행사에 참가하다|to take part in an event
+in einem Verein sein||동호회에 속해 있다|to belong to a club
+Mitglied werden||회원이 되다|to become a member
+ein Ehrenamt übernehmen||봉사직을 맡다|to take on voluntary work
+unter der Bedingung||~라는 조건으로|on the condition that
+nach Vereinbarung||약속에 따라, 예약제|by arrangement
+eine Frist einhalten||기한을 지키다|to meet a deadline
+gegen Gebühr||유료로|for a fee
+sich beschweren über||~에 불만을 말하다|to complain about
+einen Schaden melden||피해를 신고하다|to report damage
+als Ersatz||대신으로|as a replacement
+kostenlose Lieferung||무료 배송|free delivery
+die Ware umtauschen||상품을 교환하다|to exchange goods
+zum Umtausch bringen||교환하러 가져가다|to bring in for exchange
+einen Gutschein einlösen||상품권을 쓰다|to redeem a voucher
+per Überweisung||계좌 이체로|by bank transfer
+einen Kredit aufnehmen||대출을 받다|to take out a loan
+Schulden machen||빚을 지다|to run up debts
+ein festes Einkommen||고정 수입|a steady income
+die Ausgaben senken||지출을 줄이다|to cut expenses
+sich etwas vorstellen||상상하다|to imagine something
+sich online bewerben||온라인으로 지원하다|to apply online
+die Wohnung kündigen||임대 해지를 통보하다|to give notice on the flat
+sich für etwas entscheiden||~로 정하다|to decide on something
+sich verbessern||나아지다|to get better
+sich verändern||변하다|to change
+sich gut entwickeln||잘 자라다, 발전하다|to develop well
+ein Restaurant empfehlen||식당을 추천하다|to recommend a restaurant
+den Weg beschreiben||길을 설명하다|to give directions
+Preise vergleichen||가격을 비교하다|to compare prices
+jemanden überzeugen||누구를 설득하다|to convince someone
+einen Termin vorschlagen||날짜를 제안하다|to suggest a date
+dem Plan zustimmen||계획에 동의하다|to agree to the plan
+eine Einladung ablehnen||초대를 거절하다|to decline an invitation
+den Besuch erlauben||면회를 허락하다|to allow visitors
+streng verboten||엄금|strictly forbidden
+Stress vermeiden||스트레스를 피하다|to avoid stress
+Geld verlangen||돈을 요구하다|to ask for money
+ein Versprechen halten||약속을 지키다|to keep a promise
+den Zug erreichen||기차를 잡다|to catch the train
+eine Chance verpassen||기회를 놓치다|to miss a chance
+einen Preis gewinnen||상을 타다|to win a prize
+die Geduld verlieren||인내심을 잃다|to lose patience
+sich vor Kälte schützen||추위를 막다|to protect oneself from cold
+Blut spenden||헌혈하다|to give blood
+ein Projekt unterstützen||프로젝트를 지원하다|to support a project
+an einem Wettbewerb teilnehmen||대회에 참가하다|to enter a competition
+Einkäufe erledigen||장보기를 마치다|to do errands
+Urlaub beantragen||휴가를 신청하다|to request leave
+Geld überweisen||돈을 이체하다|to transfer money
+den Vertrag verlängern||계약을 연장하다|to extend the contract
+ein zuverlässiger Partner||믿을 만한 파트너|a reliable partner
+sich selbstständig machen||자영업을 시작하다|to set up on one's own
+arbeitslos werden||실직하다|to become unemployed
+berufstätige Mütter||일하는 어머니들|working mothers
+verantwortlich für||~을 책임지는|responsible for
+zufrieden mit||~에 만족하는|satisfied with
+stolz auf||~을 자랑스러워하는|proud of
+neugierig auf||~이 궁금한|curious about
+geduldig warten||참을성 있게 기다리다|to wait patiently
+so bald wie möglich||가능한 한 빨리|as soon as possible
+falls nötig||필요하면|if necessary
+wie üblich||평소처럼|as usual
+ein dringender Fall||급한 건|an urgent case
+nicht erlaubt||허용되지 않는|not allowed
+kostenloses WLAN||무료 와이파이|free Wi-Fi
+öffentliche Verkehrsmittel||대중교통수단|public transport
+Miete plus Nebenkosten||월세와 관리비|rent plus charges
+den Haushalt führen||살림을 하다|to run the household
+Möbel aufbauen||가구를 조립하다|to assemble furniture
+gute Nachbarschaft||좋은 이웃 관계|good neighbourliness
+Verantwortung übernehmen||책임을 지다|to take responsibility
+die deutsche Kultur||독일 문화|German culture
+Fortschritte machen||발전하다|to make progress
+die Mehrheit der Menschen||대부분의 사람들|the majority of people
+die Bevölkerung der Stadt||도시 주민|the population of the city
+ins Ausland gehen||외국에 가다|to go abroad
+die Wirtschaft stärken||경제를 살리다|to strengthen the economy
+ein großes Unternehmen||대기업|a large company
+neue Mitarbeiter einstellen||새 직원을 뽑다|to hire new staff
+um eine Gehaltserhöhung bitten||급여 인상을 요청하다|to ask for a raise
+in Teilzeit arbeiten||시간제로 일하다|to work part-time
+gute Stimmung||좋은 분위기|a good atmosphere
+eine Absage bekommen||거절 통지를 받다|to be turned down
+außerhalb der Öffnungszeiten||영업시간 외에|outside opening hours
+#P B2
+im Wettbewerb stehen||경쟁하다|to be in competition
+eine Herausforderung annehmen||도전을 받아들이다|to accept a challenge
+unter der Voraussetzung||~라는 전제하에|on the assumption that
+den Anforderungen entsprechen||요건을 충족하다|to meet the requirements
+in diesem Zusammenhang||이와 관련하여|in this context
+negative Auswirkungen||부정적 영향|negative effects
+Einfluss nehmen auf||~에 영향을 미치다|to exert influence on
+Maßnahmen ergreifen||조치를 취하다|to take measures
+ein neues Verfahren||새 방식|a new method
+sich an die Vorschriften halten||규정을 지키다|to follow the rules
+ein Verbot aufheben||금지를 풀다|to lift a ban
+mit Zustimmung||동의를 얻어|with consent
+Widerspruch einlegen||이의를 제기하다|to lodge an objection
+Kritik üben||비판하다|to criticise
+ein Argument widerlegen||논거를 반박하다|to refute an argument
+eine Debatte führen||토론하다|to hold a debate
+auf dem Standpunkt stehen||~라는 입장이다|to take the view
+meiner Ansicht nach||내 생각에는|in my view
+eine Behauptung aufstellen||주장을 내세우다|to make a claim
+als Beweis||증거로|as proof
+die Tatsache, dass||~라는 사실|the fact that
+unter Verdacht stehen||의심을 받다|to be under suspicion
+eine Vermutung äußern||추측을 말하다|to voice a guess
+die Erwartungen erfüllen||기대에 부응하다|to meet expectations
+Befürchtungen haben||우려하다|to have concerns
+ohne Zweifel||의심할 여지 없이|without doubt
+ein Risiko eingehen||위험을 감수하다|to take a risk
+außer Gefahr sein||위험에서 벗어나다|to be out of danger
+in der Krise stecken||위기에 처하다|to be in crisis
+einen Konflikt lösen||갈등을 해결하다|to resolve a conflict
+einen Kompromiss eingehen||타협하다|to make a compromise
+in Verhandlungen treten||협상에 들어가다|to enter negotiations
+ein Abkommen schließen||협정을 맺다|to conclude an agreement
+ein Bündnis schließen||동맹을 맺다|to form an alliance
+in guter Verfassung||컨디션이 좋은|in good shape
+im Parlament||의회에서|in parliament
+die Abgeordneten wählen||의원을 뽑다|to elect MPs
+einer Partei beitreten||정당에 가입하다|to join a party
+die Wähler überzeugen||유권자를 설득하다|to win over voters
+eine nationale Minderheit||소수 민족|a national minority
+für Gleichberechtigung eintreten||평등을 지지하다|to stand up for equality
+soziale Gerechtigkeit||사회 정의|social justice
+Armut bekämpfen||빈곤과 싸우다|to fight poverty
+in Wohlstand leben||풍요롭게 살다|to live in prosperity
+wirtschaftliches Wachstum||경제 성장|economic growth
+die Inflation bremsen||물가를 잡다|to curb inflation
+hohe Arbeitslosigkeit||높은 실업률|high unemployment
+Angebot und Nachfrage||수요와 공급|supply and demand
+Konkurrenz machen||경쟁 상대가 되다|to compete with
+den Umsatz steigern||매출을 올리다|to increase sales
+Gewinn machen||이익을 내다|to make a profit
+Verluste erleiden||손실을 입다|to suffer losses
+eine Investition tätigen||투자하다|to make an investment
+im Vertrieb||영업 부서에서|in sales
+in der Abteilung||부서에서|in the department
+mein Vorgesetzter||내 상사|my superior
+in enger Zusammenarbeit||긴밀히 협력하여|in close cooperation
+in die Zuständigkeit fallen||담당에 속하다|to fall within the remit
+bessere Arbeitsbedingungen||더 나은 근로 조건|better working conditions
+der Fachkräftemangel||전문 인력 부족|skills shortage
+an einer Fortbildung teilnehmen||교육에 참가하다|to attend a training course
+das Studium abschließen||학업을 마치다|to finish one's studies
+eine Hausarbeit abgeben||리포트를 내다|to hand in a paper
+eine Vorlesung besuchen||강의를 듣다|to attend a lecture
+sich um ein Stipendium bewerben||장학금에 지원하다|to apply for a scholarship
+wertvolle Gegenstände||귀중품|valuable objects
+ein führender Forscher||저명한 연구자|a leading researcher
+laut einer Studie||한 연구에 따르면|according to a study
+zu einem Ergebnis kommen||결론에 이르다|to reach a conclusion
+an einer Umfrage teilnehmen||설문에 참여하다|to take part in a survey
+laut Statistik||통계에 따르면|according to statistics
+einen Anteil an etwas haben||~에 몫이 있다|to have a share in
+eine starke Zunahme||급증|a sharp increase
+ein leichter Rückgang||소폭 감소|a slight decline
+die weitere Entwicklung||향후 전개|further developments
+in gutem Zustand||상태가 좋은|in good condition
+gute Eigenschaften||좋은 성품|good qualities
+sein Verhalten ändern||행동을 바꾸다|to change one's behaviour
+die Einstellungen ändern||설정을 바꾸다|to change the settings
+eine klare Haltung||분명한 태도|a clear stance
+das Bewusstsein verlieren||의식을 잃다|to lose consciousness
+aus dem Gedächtnis||기억을 더듬어|from memory
+den Verstand verlieren||정신이 나가다|to lose one's mind
+zur Vernunft kommen||정신을 차리다|to come to one's senses
+aus Überzeugung||신념에서|out of conviction
+mit Begeisterung||열정적으로|enthusiastically
+eine große Enttäuschung||큰 실망|a great disappointment
+zu meiner Erleichterung||다행히도|to my relief
+Sehnsucht haben nach||~을 그리워하다|to long for
+aus Neid||질투심에서|out of envy
+aus Eifersucht||질투 때문에|out of jealousy
+ein schlechtes Gewissen||양심의 가책|a guilty conscience
+schuld sein an||~의 탓이다|to be to blame for
+um Verzeihung bitten||용서를 구하다|to ask forgiveness
+Rücksicht nehmen auf||~을 배려하다|to show consideration for
+eine gewisse Vertrautheit||어느 정도의 친숙함|a certain familiarity
+im Gegensatz zu||~와 달리|in contrast to
+im Vergleich zu||~에 비해|compared with
+mit Ausnahme von||~을 제외하고|with the exception of
+in der Regel||보통|as a rule
+zu diesem Zweck||이 목적으로|for this purpose
+mit allen Mitteln||온갖 수단으로|by all means
+mit großem Aufwand||큰 공을 들여|at great effort
+von Nutzen sein||도움이 되다|to be of use
+Zugang haben zu||~에 접근할 수 있다|to have access to
+zur Verfügung stehen||이용할 수 있다|to be available
+im Bereich||~분야에서|in the field of
+auf diesem Gebiet||이 분야에서|in this field
+in der Umgebung||근처에서|in the area
+eine hügelige Landschaft||구릉 지대|a hilly landscape
+den Lebensraum schützen||서식지를 보호하다|to protect the habitat
+die Artenvielfalt erhalten||다양성을 지키다|to preserve biodiversity
+Treibhausgase reduzieren||온실가스를 줄이다|to cut greenhouse gases
+den Klimawandel bekämpfen||기후 변화에 맞서다|to fight climate change
+knappe Rohstoffe||희소 원자재|scarce raw materials
+auf Nachhaltigkeit achten||지속 가능성에 신경 쓰다|to pay attention to sustainability
+ein elektrisches Fahrzeug||전기차|an electric vehicle
+auf der Strecke||구간에서|on the route
+eine Umleitung fahren||우회하다|to take a detour
+auf der Baustelle||공사 현장에서|on the building site
+Lärm machen||시끄럽게 하다|to make noise
+neue Mieter||새 세입자|new tenants
+das Eigentum an||~의 소유권|ownership of
+auf dem Grundstück||부지 위에|on the plot
+einen Anwalt einschalten||변호사를 선임하다|to engage a lawyer
+vor Gericht||법정에서|in court
+ein Urteil fällen||판결을 내리다|to pass judgement
+zur Strafe||벌로|as punishment
+als Zeuge aussagen||증인으로 진술하다|to testify as a witness
+den Täter fassen||범인을 잡다|to catch the offender
+zum Opfer fallen||희생되다|to fall victim to
+ein Einbruch in die Wohnung||주거 침입|a break-in
+wegen Betrugs||사기 혐의로|for fraud
+die Haftung übernehmen||책임을 지다|to accept liability
+aus Datenschutzgründen||개인정보 보호를 위해|for data protection reasons
+die Einwilligung widerrufen||동의를 철회하다|to withdraw consent
+Zugriff haben auf||~에 접근하다|to have access to
+in den Medien||언론에서|in the media
+Bericht erstatten||보고하다|to report
+die Berichterstattung über||~에 대한 보도|coverage of
+Schlagzeilen machen||화제가 되다|to make headlines
+in der Öffentlichkeit||공공장소에서|in public
+vor Publikum||관객 앞에서|in front of an audience
+eine Aufführung besuchen||공연을 보다|to see a performance
+ein berühmtes Gemälde||유명한 그림|a famous painting
+einen Roman lesen||소설을 읽다|to read a novel
+bei einem Verlag||출판사에서|at a publisher
+in hoher Auflage||많은 부수로|in large numbers
+die Entscheidung beeinflussen||결정에 영향을 주다|to influence the decision
+alle Faktoren berücksichtigen||모든 요인을 고려하다|to consider all factors
+das Gegenteil behaupten||반대를 주장하다|to claim the opposite
+die Entscheidung begründen||결정의 이유를 대다|to justify the decision
+der Regel widersprechen||규칙에 어긋나다|to conflict with the rule
+es sich anders überlegen||마음을 바꾸다|to change one's mind
+genau betrachten||자세히 살피다|to look closely
+positiv bewerten||긍정적으로 평가하다|to rate positively
+die Lage beurteilen||상황을 판단하다|to assess the situation
+einen Fehler feststellen||오류를 확인하다|to detect an error
+den Patienten untersuchen||환자를 진찰하다|to examine the patient
+eine Wirkung nachweisen||효과를 입증하다|to prove an effect
+den Nutzen bezweifeln||효용을 의심하다|to question the benefit
+eine Maßnahme befürworten||조치를 지지하다|to favour a measure
+Rechte fordern||권리를 요구하다|to demand rights
+die Kreativität fördern||창의력을 키우다|to foster creativity
+einen Unfall verhindern||사고를 막다|to prevent an accident
+eine Änderung bewirken||변화를 이끌다|to bring about a change
+zu Problemen führen||문제로 이어지다|to lead to problems
+zum Frieden beitragen||평화에 기여하다|to contribute to peace
+auf Tatsachen beruhen||사실에 근거하다|to be based on facts
+neu entstehen||새로 생기다|to newly arise
+bestehen aus||~로 이루어지다|to consist of
+als Experte gelten||전문가로 여겨지다|to be considered an expert
+was mich betrifft||나로 말하자면|as far as I'm concerned
+auf etwas verzichten||~을 포기하다|to forgo something
+sich gut eignen||잘 맞다|to be well suited
+sich auf jemanden verlassen||누구를 믿다|to rely on someone
+sich an den Kosten beteiligen||비용을 분담하다|to share the costs
+sich um Arbeit bemühen||일자리를 구하려 애쓰다|to seek work
+sich positiv auswirken||긍정적 영향을 주다|to have a positive effect
+ein erheblicher Unterschied||상당한 차이|a considerable difference
+im Wesentlichen||본질적으로|essentially
+ein bedeutender Schritt||중요한 진전|a significant step
+von entscheidender Bedeutung||결정적으로 중요한|of vital importance
+ein angemessener Preis||적정 가격|a fair price
+eine sinnvolle Aufgabe||의미 있는 일|a meaningful task
+ein umstrittenes Thema||논쟁적 주제|a controversial topic
+ganz offensichtlich||아주 분명히|quite obviously
+eine ausführliche Antwort||자세한 답변|a detailed answer
+vielfältige Möglichkeiten||다양한 가능성|many possibilities
+bis auf Weiteres||당분간|until further notice
+auf dem Wohnungsmarkt||주택 시장에서|on the housing market
+eine Kaution hinterlegen||보증금을 맡기다|to pay a deposit
+den Mietvertrag kündigen||임대 계약을 해지하다|to terminate the lease
+die Heizung aufdrehen||난방을 올리다|to turn up the heating
+Strom sparen||전기를 아끼다|to save electricity
+in Reparatur||수리 중|being repaired
+einen Handwerker bestellen||기사를 부르다|to call a tradesman
+unter Termindruck||마감에 쫓겨|under deadline pressure
+nach Feierabend||퇴근 후에|after work
+in Elternzeit sein||육아 휴직 중이다|to be on parental leave
+in der Probezeit||수습 중에|during probation
+bei der Krankenkasse||건강보험에서|with the health insurer
+in die Sprechstunde kommen||상담 시간에 오다|to come during office hours
+ohne Nebenwirkungen||부작용 없이|without side effects
+zur Vorsorge gehen||검진을 받으러 가다|to go for a check-up
+ein Überweisungsschein vom Hausarzt||주치의의 의뢰서|a referral from the GP
+zum Facharzt gehen||전문의에게 가다|to see a specialist
+mit voller Geschwindigkeit||전속력으로|at full speed
+den Führerschein machen||면허를 따다|to take driving lessons
+auf dem Parkplatz||주차장에서|in the car park
+den Anschluss erreichen||환승편을 타다|to make the connection
+ein beliebtes Reiseziel||인기 여행지|a popular destination
+eine Unterkunft suchen||숙소를 찾다|to look for accommodation
+eine Buchung stornieren||예약을 취소하다|to cancel a booking
+Anspruch auf Rückerstattung||환불받을 권리|entitlement to a refund
+Anspruch haben auf||~의 권리가 있다|to be entitled to
+mit der Bitte um Kenntnisnahme||확인 부탁드립니다|please take note
+in der Anlage||첨부에|attached
+bei Rückfragen||문의 시|in case of queries
+an den Absender zurück||발신인에게 반송|return to sender
+der Empfänger der E-Mail||메일 수신자|the recipient of the email
+Verständnis haben für||~을 이해하다|to be understanding about
+als Entschädigung||보상으로|as compensation
+zu den Vertragsbedingungen||계약 조건에|on the terms
+eine Mahnung schicken||독촉장을 보내다|to send a reminder
+auf dem Kontoauszug||명세서에|on the statement
+Zinsen zahlen||이자를 내다|to pay interest
+um Spenden bitten||기부를 부탁하다|to ask for donations
+als Freiwilliger||자원봉사자로|as a volunteer
+in der Gemeinschaft||공동체 안에서|in the community
+die Integration fördern||통합을 돕다|to promote integration
+Einwanderung regeln||이민을 규제하다|to regulate immigration
+in der Heimat||고향에서|back home
+unbekannter Herkunft||출처 불명의|of unknown origin
+eine Rolle spielen||역할을 하다|to play a role
+im Alltag||일상에서|in everyday life
+reine Gewohnheitssache||순전히 습관 문제|purely a matter of habit
+mehr Selbstvertrauen||더 큰 자신감|more self-confidence
+Aufmerksamkeit erregen||관심을 끌다|to attract attention
+mit voller Konzentration||온전히 집중해|with full concentration
+Geduld haben||참을성을 갖다|to be patient
+jemandem Vorwürfe machen||누구를 탓하다|to blame someone
+eine Ausrede erfinden||핑계를 대다|to make up an excuse
+ein Gerücht verbreiten||소문을 퍼뜨리다|to spread a rumour
+ein Geheimnis verraten||비밀을 누설하다|to give away a secret
+ein Missverständnis aufklären||오해를 풀다|to clear up a misunderstanding
+eine Rückmeldung geben||피드백을 주다|to give feedback
+Anregungen sammeln||아이디어를 모으다|to gather suggestions
+der Ablauf der Frist||기한 만료|expiry of the deadline
+den Überblick behalten||상황을 파악하고 있다|to keep track
+den Schwerpunkt legen auf||~에 중점을 두다|to focus on
+einen Hinweis geben||귀띔하다|to give a hint
+einen Ratschlag befolgen||조언을 따르다|to follow advice
+die Fähre nehmen||페리를 타다|to take the ferry
+in der Gegenwart||현재에|in the present
+Mangel an||~의 부족|lack of
+im Überfluss||넘치게|in abundance
+kulturelle Vielfalt||문화 다양성|cultural diversity
+auf der Grundlage||~를 바탕으로|on the basis of
+ein Vorbild sein||본보기가 되다|to set an example
+mit Leidenschaft||열정을 다해|passionately
+aus Ehrgeiz||야망 때문에|out of ambition
+bei Stromausfall||정전 시에|in a power cut
+in der Warteschlange||대기 줄에서|in the queue
+im Fundbüro nachfragen||분실물 센터에 문의하다|to ask at lost property
+in Raten zahlen||할부로 내다|to pay in instalments
+den Kundendienst anrufen||고객 서비스에 전화하다|to ring customer service
+bei der Zustellung||배달 시에|on delivery
+eine lange Wartezeit||긴 대기 시간|a long wait
+in eine Wohngemeinschaft ziehen||셰어하우스로 이사하다|to move into a shared flat
+auf Mülltrennung achten||분리배출에 신경 쓰다|to take care to separate waste
+#P C1
+nach Abwägung aller Argumente||모든 논거를 따져 본 뒤|after weighing all arguments
+ein vielversprechender Ansatz||유망한 접근법|a promising approach
+unter diesem Aspekt||이런 관점에서|from this angle
+von der Annahme ausgehen||~라는 가정에서 출발하다|to proceed on the assumption
+ein ärztlicher Befund||의학적 소견|a medical finding
+die Befugnis überschreiten||권한을 넘다|to exceed one's authority
+Bedenken äußern||우려를 표하다|to express reservations
+mit großer Beharrlichkeit||끈질기게|with great persistence
+eine psychische Belastung||심리적 부담|psychological strain
+eine Bereicherung für alle||모두에게 유익한 것|an enrichment for all
+einen Beschluss fassen||결의하다|to pass a resolution
+ein fester Bestandteil||빠질 수 없는 부분|an integral part
+eine objektive Beurteilung||객관적 평가|an objective assessment
+in Bezug auf||~에 관하여|with regard to
+Bilanz ziehen||결산하다, 돌아보다|to take stock
+politische Brisanz||정치적 민감성|political explosiveness
+ein wesentliches Charakteristikum||본질적 특징|an essential feature
+eine globale Dimension||세계적 차원|a global dimension
+eine große Diskrepanz||큰 괴리|a large discrepancy
+nach eigenem Ermessen||자기 재량으로|at one's discretion
+ein Eingriff in die Privatsphäre||사생활 침해|an intrusion into privacy
+eine realistische Einschätzung||현실적 판단|a realistic assessment
+ohne Einschränkung||무조건|without restriction
+zu der Erkenntnis gelangen||깨닫게 되다|to come to realise
+eine sachliche Erörterung||객관적 논의|an objective discussion
+die Fassung bewahren||침착을 유지하다|to keep one's composure
+eine logische Folgerung||논리적 귀결|a logical conclusion
+das Gefüge der Gesellschaft||사회 구조|the fabric of society
+örtliche Gegebenheiten||현지 여건|local conditions
+eine andere Gewichtung||다른 비중|a different weighting
+im Grundsatz||원칙적으로|in principle
+ein Gutachten erstellen||감정서를 작성하다|to prepare a report
+ein großes Hemmnis||큰 장애|a major obstacle
+flache Hierarchien||수평적 조직|flat hierarchies
+ein Indiz für||~의 징후|a sign of
+auf Initiative von||~의 발의로|on the initiative of
+in letzter Instanz||최종적으로|in the last instance
+mit der Intention||~할 의도로|with the intention
+einen Konsens finden||합의를 찾다|to reach a consensus
+Konsequenzen ziehen||대응 조치를 취하다|to draw the consequences
+eine heftige Kontroverse||격렬한 논쟁|a fierce controversy
+ein Kriterium erfüllen||기준을 충족하다|to meet a criterion
+demokratische Legitimation||민주적 정당성|democratic legitimacy
+im großen Maßstab||대규모로|on a large scale
+eine typische Mentalität||전형적 사고방식|a typical mentality
+Missbrauch verhindern||남용을 막다|to prevent abuse
+ein Nachweis über||~에 대한 증명|proof of
+eine Neigung zu||~하는 성향|a tendency to
+auf hohem Niveau||높은 수준으로|at a high level
+die Optimierung der Prozesse||공정 최적화|process optimisation
+ein Paradigmenwechsel||패러다임 전환|a paradigm shift
+berufliche Perspektiven||직업 전망|career prospects
+einen Präzedenzfall schaffen||선례를 만들다|to set a precedent
+zur Prävention||예방을 위해|for prevention
+Prioritäten setzen||우선순위를 정하다|to set priorities
+eine Prognose wagen||예측해 보다|to venture a forecast
+natürliche Ressourcen||천연자원|natural resources
+strenge Restriktionen||엄격한 제한|strict restrictions
+im Rahmen von||~의 일환으로|as part of
+von Relevanz sein||중요하다|to be relevant
+große Resonanz finden||큰 호응을 얻다|to get a great response
+den Sachverhalt klären||사실관계를 규명하다|to clarify the facts
+die nationale Souveränität||국가 주권|national sovereignty
+im Spannungsfeld zwischen||~ 사이의 긴장 속에서|in the tension between
+eine langfristige Strategie||장기 전략|a long-term strategy
+mit steigender Tendenz||상승세로|on the rise
+eine These vertreten||주장을 펴다|to put forward a thesis
+von großer Tragweite||파장이 큰|far-reaching
+mehr Transparenz||더 큰 투명성|more transparency
+unter Umständen||경우에 따라서는|possibly
+je nach Verfügbarkeit||재고에 따라|subject to availability
+wirtschaftliche Verflechtung||경제적 연계|economic ties
+im Verhältnis zu||~에 비해|in relation to
+der Grundsatz der Verhältnismäßigkeit||비례 원칙|the principle of proportionality
+Versäumnisse einräumen||과실을 인정하다|to admit failings
+unter Vorbehalt||유보 조건으로|with reservations
+Vorurteile abbauen||편견을 없애다|to break down prejudices
+in der öffentlichen Wahrnehmung||대중의 인식에서|in public perception
+Widerstand leisten||저항하다|to resist
+eine klare Zielsetzung||분명한 목표|a clear objective
+Zugeständnisse machen||양보하다|to make concessions
+das Zusammenspiel von||~의 상호작용|the interplay of
+an Zuverlässigkeit gewinnen||신뢰성이 높아지다|to become more reliable
+im Zwiespalt sein||마음이 갈리다|to be torn
+Risiken abwägen||위험을 따지다|to weigh the risks
+Leistungen anerkennen||성과를 인정하다|to acknowledge achievements
+ein Ziel anstreben||목표를 추구하다|to pursue a goal
+sich gegenseitig aufheben||서로 상쇄되다|to cancel each other out
+ein aufschlussreicher Bericht||유익한 보고서|an informative report
+von ausschlaggebender Bedeutung||결정적으로 중요한|of decisive importance
+die beabsichtigte Wirkung||의도한 효과|the intended effect
+ein Recht beanspruchen||권리를 주장하다|to claim a right
+sich gegenseitig bedingen||서로 영향을 주다|to be interdependent
+sich mit etwas befassen||~을 다루다|to deal with something
+einen Kurs belegen||수업을 수강하다|to enrol in a course
+das Fehlen bemängeln||부재를 지적하다|to deplore the lack
+sich auf das Gesetz berufen||법을 근거로 들다|to invoke the law
+die Kosten bestreiten||비용을 충당하다|to cover the costs
+jemanden des Diebstahls bezichtigen||누구를 도둑으로 몰다|to accuse of theft
+sich durchsetzen||우위를 차지하다|to prevail
+in die Planung einbeziehen||계획에 포함시키다|to include in planning
+ein Versäumnis einräumen||과실을 인정하다|to admit an omission
+richtig einschätzen||정확히 판단하다|to judge correctly
+meines Erachtens||제 생각에는|in my opinion
+besondere Kenntnisse erfordern||특별한 지식을 요하다|to require special knowledge
+näher erläutern||더 자세히 설명하다|to elaborate
+den Sieger ermitteln||우승자를 가리다|to determine the winner
+jemandem etwas ermöglichen||누구에게 가능하게 해 주다|to enable someone
+eine Frage erörtern||문제를 논하다|to discuss a question
+neue Märkte erschließen||새 시장을 개척하다|to tap new markets
+um Auskunft ersuchen||안내를 요청하다|to request information
+den Betrieb gewährleisten||운영을 보장하다|to ensure operation
+zum Vergleich heranziehen||비교에 활용하다|to use for comparison
+besonders hervorheben||특히 강조하다|to stress particularly
+kritisch hinterfragen||비판적으로 따지다|to scrutinise
+stillschweigend implizieren||암암리에 뜻하다|to imply tacitly
+gut nachvollziehen können||충분히 이해하다|to fully understand
+dem Vorstand obliegen||이사회의 책임이다|to be the board's duty
+die Gründe offenlegen||이유를 공개하다|to disclose the reasons
+eine Aussage relativieren||발언을 한정하다|to qualify a statement
+jemandem etwas unterstellen||누구에게 ~라고 뒤집어씌우다|to impute to someone
+alles Nötige veranlassen||필요한 조치를 하다|to arrange what's needed
+anhand von Beispielen verdeutlichen||예로 분명히 하다|to illustrate with examples
+Wissen vermitteln||지식을 전달하다|to impart knowledge
+grafisch veranschaulichen||그래프로 보여 주다|to show in a chart
+den Konflikt verschärfen||갈등을 악화시키다|to aggravate the conflict
+die Ansicht vertreten||견해를 지니다|to take the view
+die Forschung voranbringen||연구를 진척시키다|to advance research
+eine Theorie widerlegen||이론을 반박하다|to disprove a theory
+auf eine Ursache zurückführen||원인으로 귀착시키다|to trace to a cause
+jemandem Verdienste zuschreiben||누구의 공으로 하다|to credit someone
+mehr Eigenverantwortung||더 큰 자율 책임|more personal responsibility
+das Recht auf Selbstbestimmung||자기 결정권|the right to self-determination
+gesellschaftliche Teilhabe||사회 참여|social participation
+für Chancengleichheit sorgen||기회 균등을 보장하다|to ensure equal opportunity
+Wertschätzung zeigen||존중을 보이다|to show appreciation
+seinen Unmut äußern||불만을 토로하다|to voice displeasure
+voller Zuversicht||희망에 차서|full of confidence
+mit Gelassenheit||느긋하게|calmly
+große Aufgeschlossenheit||큰 개방성|great openness
+Zurückhaltung üben||자제하다|to exercise restraint
+der Verzicht auf Fleisch||육식 포기|giving up meat
+eine Zumutung für alle||모두에게 무리|an imposition on everyone
+staatliche Willkür||국가의 전횡|state arbitrariness
+mit Sorgfalt||신중하게|with care
+grobe Fahrlässigkeit||중과실|gross negligence
+gute Vorsätze||새해 결심|good resolutions
+im Rechtsstaat||법치국가에서|under the rule of law
+das Prinzip der Gewaltenteilung||권력 분립 원칙|the principle of separation of powers
+die Meinungsfreiheit einschränken||표현의 자유를 제한하다|to restrict free speech
+Zivilcourage zeigen||용기를 내다|to show civil courage
+viele Ehrenamtliche||많은 자원봉사자|many volunteers
+öffentliche Daseinsvorsorge||공공 생활 서비스|public services
+den Strukturwandel bewältigen||구조 변화를 극복하다|to manage structural change
+die Digitalisierung vorantreiben||디지털화를 추진하다|to push digitalisation
+im Zuge der Globalisierung||세계화 흐름 속에서|in the course of globalisation
+rasche Verstädterung||빠른 도시화|rapid urbanisation
+die demografische Alterung||인구 고령화|demographic ageing
+die freie Wohlfahrt||민간 복지|voluntary welfare
+für Bedürftige||어려운 이를 위해|for the needy
+sich solidarisch zeigen||연대를 보이다|to show solidarity
+der rechtmäßige Eigentümer||정당한 소유주|the rightful owner
+als Treuhänder||수탁자로|as trustee
+ein großes Vermögen||막대한 재산|a great fortune
+im Haushaltsplan||예산안에|in the budget
+staatliche Subventionen||국가 보조금|state subsidies
+Zölle erheben||관세를 매기다|to levy tariffs
+globale Lieferketten||글로벌 공급망|global supply chains
+mein Fachgebiet||내 전문 분야|my field
+auf einen Lehrstuhl berufen||교수로 임용하다|to appoint to a chair
+wissenschaftliche Veröffentlichung||학술 논문|scholarly publication
+aus zuverlässiger Quelle||믿을 만한 출처에서|from a reliable source
+ein Zitat belegen||인용 출처를 밝히다|to cite a quotation
+eine klare Fragestellung||명확한 문제 설정|a clear research question
+die Methodik erläutern||방법을 설명하다|to explain the method
+eine repräsentative Stichprobe||대표 표본|a representative sample
+beim ersten Versuch||첫 시도에|at the first attempt
+eine Hypothese prüfen||가설을 검증하다|to test a hypothesis
+die Wirksamkeit prüfen||효과를 검증하다|to test effectiveness
+an Bedeutung gewinnen||중요해지다|to gain importance
+die Auffassung vertreten||견해를 갖다|to hold the view
+in vollem Ausmaß||전면적으로|to the full extent
+in vollem Umfang||전부|in full
+seinen Höhepunkt erreichen||절정에 이르다|to peak
+am Tiefpunkt||바닥에서|at rock bottom
+an einem Wendepunkt stehen||기로에 서다|to be at a turning point
+die Weichen stellen||방향을 정하다|to set the course
+soziale Errungenschaften||사회적 성과|social achievements
+eine Vorreiterrolle||선구적 역할|a pioneering role
+großen Nachholbedarf haben||뒤처져 있다|to lag far behind
+finanzieller Spielraum||재정 여력|financial leeway
+in einen Engpass geraten||부족에 빠지다|to run short
+eine Störung beheben||장애를 해결하다|to fix a fault
+wegen Ausfalls||결항 때문에|due to cancellation
+mit einer Verzögerung||지연되어|with a delay
+unter dem Vorwand||~라는 구실로|under the pretext
+die Verheimlichung von Daten||데이터 은폐|concealment of data
+an Glaubwürdigkeit verlieren||신뢰를 잃다|to lose credibility
+mit Unvoreingenommenheit||선입견 없이|without bias
+bei aller Sachlichkeit||아무리 객관적이어도|for all the objectivity
+die Ironie des Schicksals||운명의 장난|the irony of fate
+eine Anspielung auf||~을 빗댄 말|an allusion to
+eine deutsche Redewendung||독일어 관용구|a German idiom
+wie das Sprichwort sagt||속담대로|as the saying goes
+jede Mehrdeutigkeit vermeiden||모호함을 피하다|to avoid ambiguity
+nach den Gepflogenheiten||관례에 따라|by custom
+aus Höflichkeit||예의상|out of politeness
+gepflegte Umgangsformen||세련된 예절|refined manners
+nachhaltige Landwirtschaft||지속 가능한 농업|sustainable farming
+eine umfassende Beratung||포괄적 상담|comprehensive advice
+unerlässlich für||~에 필수인|essential for
+eine zwangsläufige Folge||필연적 결과|an inevitable consequence
+einen maßgeblichen Anteil haben||큰 몫을 하다|to have a major share
+eine beträchtliche Summe||상당한 금액|a considerable sum
+von fragwürdigem Nutzen||효용이 의문인|of questionable benefit
+widersprüchliche Angaben||엇갈리는 정보|conflicting information
+eine nachvollziehbare Begründung||납득할 근거|a comprehensible reason
+ein unverzichtbarer Teil||필수 요소|an essential part
+zweckmäßige Kleidung||실용적인 옷|practical clothing
+eine beiläufige Bemerkung||지나가는 한마디|a passing remark
+ein geläufiges Wort||흔히 쓰는 말|a common word
+ambivalente Gefühle||복잡한 감정|mixed feelings
+vehement ablehnen||단호히 거부하다|to reject vehemently
+prekäre Arbeit||불안정 노동|precarious work
+obsolet werden||구식이 되다|to become obsolete
+eine restriktive Politik||엄격한 정책|a restrictive policy
+eine pragmatische Lösung||실용적 해결|a pragmatic solution
+eine differenzierte Analyse||다각적 분석|a nuanced analysis
+exemplarisch für||~의 전형인|exemplary of
+stichhaltige Beweise||확실한 증거|solid evidence
+eine schlüssige Antwort||조리 있는 대답|a coherent answer
+akribisch prüfen||샅샅이 검토하다|to check meticulously
+tiefgreifender Wandel||근본적 변화|profound change
+hinreichende Gründe||충분한 이유|sufficient grounds
+seitens der Firma||회사 측에서|on the company's part
+hinsichtlich der Frage||그 질문에 관해|regarding the question
+angesichts der Kosten||비용을 고려하면|in view of the costs
+zwecks Prüfung||검토를 위해|for review
+infolge des Unfalls||사고의 여파로|due to the accident
+zugunsten der Kinder||아이들을 위해|for the benefit of the children
+anhand eines Beispiels||예를 들어|by way of an example
+mangels Interesse||관심 부족으로|for lack of interest
+inmitten der Menge||군중 속에서|amid the crowd
+jenseits der Grenze||국경 너머|beyond the border
+kraft Gesetzes||법에 의해|by law
+obgleich es spät war||늦었지만|although it was late
+sodass alle hören||모두 들리게|so that all hear
+er indessen||그러나 그는|he, however
+gleichwohl bleibt||여전히 남다|yet there remains
+fundiertes Fachwissen||탄탄한 전문 지식|sound specialist knowledge
+#P C2
+eine schwierige Gratwanderung||어려운 줄타기|a difficult balancing act
+eine alte Binsenweisheit||뻔한 옛말|an old truism
+reine Augenwischerei||순전한 눈속임|pure eyewash
+viel Fingerspitzengefühl||뛰어난 눈치|great tact
+juristische Spitzfindigkeiten||법률적 말장난|legal hair-splitting
+wachsendes Unbehagen||커지는 불안|growing unease
+ein Anflug von Wehmut||스치는 아련함|a touch of wistfulness
+unstillbares Fernweh||달랠 수 없는 방랑벽|insatiable wanderlust
+starkes Heimweh||심한 향수병|bad homesickness
+hämische Schadenfreude||심술궂은 고소함|malicious glee
+der Zeitgeist der Epoche||시대의 정신|the spirit of the era
+jugendlicher Weltschmerz||청춘의 비애|youthful world-weariness
+mit großer Feierlichkeit||엄숙하게|with great solemnity
+ein architektonisches Kleinod||건축의 보석|an architectural gem
+zum Sinnbild werden||상징이 되다|to become a symbol
+mündliche Überlieferung||구전|oral tradition
+sein geistiges Vermächtnis||정신적 유산|his intellectual legacy
+aus dem Nachlass||유고에서|from the estate
+bei dieser Sachlage||이런 상황에서|given the situation
+ein aussichtsloses Unterfangen||가망 없는 시도|a hopeless undertaking
+ein besonderes Gepräge||독특한 특색|a distinctive character
+ein seltsames Gebaren||이상한 태도|strange behaviour
+eine abwehrende Gebärde||막는 몸짓|a defensive gesture
+im Duktus der Zeit||시대 문체로|in the style of the time
+kritischer Impetus||비판적 동인|critical impetus
+ein kluger Aphorismus||현명한 경구|a clever aphorism
+eine Allegorie auf||~에 대한 비유|an allegory of
+eine treffende Metapher||딱 맞는 은유|an apt metaphor
+ein scheinbares Paradoxon||겉보기 역설|a seeming paradox
+ein moralisches Dilemma||도덕적 딜레마|a moral dilemma
+eine tiefe Ambivalenz||깊은 양면성|deep ambivalence
+gesunde Skepsis||건전한 회의|healthy scepticism
+scharfe Polemik||날카로운 공격|sharp polemic
+in Euphorie verfallen||들뜨다|to fall into euphoria
+aus der Lethargie reißen||무기력에서 깨우다|to shake out of lethargy
+mit großer Akribie||극도로 꼼꼼하게|with great meticulousness
+mit gespielter Nonchalance||짐짓 태연하게|with feigned nonchalance
+persönliche Integrität||개인의 진실성|personal integrity
+in aller Demut||겸허히|in all humility
+aus Hochmut||교만해서|out of arrogance
+in aller Muße||여유롭게|at leisure
+zur Besonnenheit mahnen||신중을 당부하다|to urge prudence
+mit stoischem Gleichmut||초연하게|with stoic calm
+Argwohn hegen||의심을 품다|to harbour suspicion
+Groll hegen||원한을 품다|to harbour resentment
+voller Häme||비아냥에 차서|full of malice
+in Aufruhr geraten||술렁이다|to be thrown into uproar
+ein tiefes Zerwürfnis||깊은 불화|a deep rift
+in trauter Eintracht||화기애애하게|in close harmony
+einen Zwist beilegen||반목을 끝내다|to settle a quarrel
+zur Beschwichtigung||달래려고|by way of appeasement
+großes Ungemach||큰 곤경|great hardship
+im Schlamassel stecken||곤경에 빠지다|to be in a mess
+ein großes Kuddelmuddel||엉망진창|a big muddle
+ein buntes Sammelsurium||가지각색 잡동사니|a motley assortment
+der Spagat zwischen||~ 사이의 균형|balancing between
+ein politischer Drahtseilakt||정치적 줄타기|a political tightrope
+zum Zankapfel werden||분쟁거리가 되다|to become a bone of contention
+ein großer Stolperstein||큰 걸림돌|a big stumbling block
+der einzige Lichtblick||유일한 낙|the only bright spot
+die Schattenseiten des Ruhms||명성의 그늘|the downside of fame
+die Kehrseite der Medaille||동전의 뒷면|the other side of the coin
+Widerhall finden||호응을 얻다|to resonate
+ein wehmütiger Nachklang||아련한 여운|a wistful echo
+erste Vorboten||첫 조짐|first harbingers
+wie ein Menetekel||경고처럼|like an omen
+den Kassandrarufen glauben||경고를 믿다|to heed the warnings
+ein Schlaglicht werfen auf||~를 조명하다|to highlight
+am Scheideweg stehen||기로에 서다|to stand at a crossroads
+mit deutscher Gründlichkeit||철저하게|with German thoroughness
+zur Kurzweil||심심풀이로|as a pastime
+jugendlicher Überschwang||젊은 혈기|youthful exuberance
+nach Gutdünken||마음 내키는 대로|as one pleases
+in Ermangelung||~이 없어서|for want of
+unter Zuhilfenahme||~의 도움으로|with the aid of
+die Inanspruchnahme von Leistungen||급여 이용|claiming benefits
+unter Außerachtlassung||무시한 채|disregarding
+eine Vorwegnahme von||~의 선취|an anticipation of
+eine grobe Unterschätzung||심한 과소평가|a gross underestimate
+zur Mäßigung mahnen||자제를 당부하다|to urge moderation
+eine glückliche Fügung||운 좋은 우연|a happy twist of fate
+aus Habgier||탐욕 때문에|out of greed
+eine unerhörte Anmaßung||어처구니없는 월권|an outrageous presumption
+die Gemüter beschwichtigen||흥분을 가라앉히다|to calm tempers
+sich bezirzen lassen||홀리다|to be charmed
+jemanden brüskieren||누구를 모욕하다|to snub someone
+öffentlich desavouieren||공개적으로 부정하다|to disavow publicly
+sich echauffieren über||~에 열을 올리다|to get worked up about
+Bilder evozieren||이미지를 떠올리게 하다|to evoke images
+an einem Beispiel exemplifizieren||예로 들다|to illustrate by example
+etwas nicht goutieren||달갑게 여기지 않다|not to appreciate something
+mit dem Schicksal hadern||운명을 탓하다|to quarrel with fate
+Schwächen kaschieren||약점을 감추다|to conceal weaknesses
+nüchtern konstatieren||담담히 지적하다|to note soberly
+Gerüchte kolportieren||소문을 퍼뜨리다|to spread rumours
+ständig lamentieren||끊임없이 푸념하다|to complain constantly
+an einer Grippe laborieren||독감으로 고생하다|to be laid up with flu
+geschickt lavieren||요령 있게 처신하다|to manoeuvre skilfully
+sich mokieren über||~를 비웃다|to sneer at
+Mängel monieren||결함을 지적하다|to complain of defects
+Unterschiede nivellieren||격차를 평평하게 하다|to level differences
+jemandem etwas oktroyieren||누구에게 강요하다|to impose on someone
+einen Text paraphrasieren||글을 풀어 쓰다|to paraphrase a text
+Klischees perpetuieren||고정관념을 이어 가다|to perpetuate clichés
+pikiert reagieren||언짢아하다|to react touchily
+eine Figur porträtieren||인물을 그려 내다|to portray a character
+die Ereignisse rekapitulieren||사건을 되짚다|to recap events
+in einer Branche reüssieren||업계에서 성공하다|to make it in a field
+über etwas sinnieren||~을 사색하다|to muse on something
+die Lage sondieren||상황을 살피다|to sound out the situation
+ein süffisanter Ton||비꼬는 말투|a smug tone
+eine lapidare Antwort||짤막한 대답|a terse answer
+in larmoyantem Ton||징징대는 투로|in a whining tone
+profundes Wissen||깊은 지식|profound knowledge
+diffuses Licht||은은한 빛|diffuse light
+ein eklatanter Mangel||심각한 결함|a glaring lack
+frappierende Ähnlichkeit||놀라운 유사성|a striking likeness
+ein fulminanter Start||화려한 출발|a spectacular start
+lakonisch bemerken||간단히 말하다|to remark laconically
+eine opulente Ausstattung||화려한 장식|lavish decor
+eine perfide Methode||악랄한 수법|a perfidious method
+eine pointierte Kritik||날카로운 비평|a pointed critique
+renitentes Verhalten||반항 행동|unruly behaviour
+als sakrosankt gelten||성역으로 여겨지다|to be considered sacrosanct
+subtile Unterschiede||미묘한 차이|subtle differences
+ein süffiges Bier||부드러운 맥주|a smooth beer
+tunlichst schweigen||가급적 입 다물다|to keep quiet if possible
+unumwunden zugeben||솔직히 시인하다|to admit frankly
+ein vermeintlicher Vorteil||착각한 이점|a supposed advantage
+vollmundige Versprechen||호언장담|grandiose promises
+weidlich ausnutzen||한껏 이용하다|to exploit fully
+wohlweislich verschweigen||일부러 말 안 하다|to deliberately omit
+augenscheinlich falsch||분명히 틀린|obviously wrong
+beileibe nicht||결코 아니다|by no means
+geflissentlich übersehen||일부러 외면하다|to overlook deliberately
+wie gemeinhin bekannt||흔히 알려진 대로|as is commonly known
+hinlänglich bekannt||익히 아는|sufficiently known
+mitnichten der Fall||전혀 사실이 아닌|not the case at all
+sich peu à peu gewöhnen||차츰 익숙해지다|to get used gradually
+als Behelf||임시로|as a stopgap
+als Notbehelf||임시방편으로|as an emergency measure
+in der Zwickmühle stecken||진퇴양난에 빠지다|to be in a bind
+eine Zerreißprobe für die Koalition||연정의 시험대|a test for the coalition
+alle Unwägbarkeiten||온갖 변수|all the imponderables
+eine komplizierte Gemengelage||복잡한 정세|a complicated mix
+die Tragik der Geschichte||이야기의 비극|the tragedy of the story
+unfreiwillige Komik||의도치 않은 웃음|unintentional comedy
+falsches Pathos||거짓 감상|false pathos
+ein Berufsethos||직업 윤리|professional ethics
+in Kontemplation versunken||관조에 잠겨|lost in contemplation
+durch Introspektion||성찰을 통해|through introspection
+die Autonomie wahren||자율을 지키다|to preserve autonomy
+kulturelle Hegemonie||문화 패권|cultural hegemony
+eine starre Ideologie||경직된 이념|a rigid ideology
+ein starres Dogma||굳은 교조|a rigid dogma
+eine schöne Utopie||아름다운 이상|a beautiful utopia
+eine düstere Dystopie||어두운 미래상|a bleak dystopia
+ein neues Narrativ||새 이야기 틀|a new narrative
+um die Deutungshoheit ringen||해석권을 두고 다투다|to struggle for the narrative
+leere Gemeinplätze||공허한 상투어|empty platitudes
+ein beschönigender Euphemismus||미화하는 표현|a sugar-coating euphemism
+eine bewusste Hyperbel||의도한 과장|deliberate hyperbole
+beißender Zynismus||신랄한 냉소|biting cynicism
+bitterer Sarkasmus||쓴 빈정거림|bitter sarcasm
+ein Sturm der Entrüstung||분노의 폭풍|a storm of protest
+in Ohnmacht fallen||실신하다|to faint
+in Resignation verfallen||체념에 빠지다|to give up hope
+mit Unerschrockenheit||겁 없이|fearlessly
+politische Weitsicht||정치적 혜안|political foresight
+aus Kurzsichtigkeit||근시안으로|out of short-sightedness
+analytischer Scharfsinn||분석적 통찰|analytical acumen
+aus Starrsinn||고집 때문에|out of obstinacy
+aus Leichtsinn||경솔하게|carelessly
+mit großem Wagemut||과감하게|boldly
+der Wankelmut der Menge||대중의 변덕|the fickleness of the crowd
+aus Gleichgültigkeit||무관심해서|out of indifference
+voller Selbstgefälligkeit||자아도취에 빠져|full of complacency
+mit Hartnäckigkeit||끈질기게|tenaciously
+die Gutgläubigkeit ausnutzen||순진함을 이용하다|to exploit credulity
+wissenschaftliche Redlichkeit||학문적 정직|academic integrity
+eine verbreitete Unsitte||퍼진 악습|a common bad habit
+mit großem Gepränge||성대하게|with great pomp
+ein Wirrwarr von Regeln||규정의 난맥|a tangle of rules
+endloses Palaver||끝없는 잡담|endless palaver
+ein buntes Gewimmel||북적이는 인파|a colourful throng
+ohne Gewähr||보증 없이|without guarantee
+in die Obhut geben||맡기다|to place in someone's care
+auf Geheiß||분부에 따라|at the behest
+ein seltsames Ansinnen||이상한 요청|a strange request
+mit Vorbedacht||의도적으로|deliberately
+Kritik abwiegeln||비판을 일축하다|to brush off criticism
+Missstände anprangern||부조리를 고발하다|to denounce abuses
+die Lage beschönigen||상황을 미화하다|to gloss over the situation
+rechtzeitig einlenken||제때 물러서다|to back down in time
+Bedenken entkräften||우려를 불식하다|to allay concerns
+ein Geheimnis ergründen||비밀을 밝히다|to fathom a secret
+Beachtung erheischen||주목을 요하다|to demand attention
+wild fabulieren||마음껏 지어내다|to invent wildly
+einem Laster frönen||악습에 빠지다|to indulge a vice
+sich gängeln lassen||휘둘리다|to let oneself be bossed
+einen Plan hintertreiben||계획을 방해하다|to sabotage a plan
+ein Glas kredenzen||한 잔 대접하다|to offer a glass
+öffentlich maßregeln||공개 질책하다|to reprimand publicly
+nachgerade unmöglich||거의 불가능한|virtually impossible
+Geheimnisse preisgeben||비밀을 누설하다|to reveal secrets
+über alles räsonieren||매사에 따지다|to hold forth on everything
+sinnfällig darstellen||알기 쉽게 보여 주다|to show clearly
+stutzig werden||의심이 들다|to become suspicious
+Wissen tradieren||지식을 전하다|to pass down knowledge
+geschickt verbrämen||교묘히 포장하다|to disguise skilfully
+nicht verhehlen können||감출 수 없다|cannot conceal
+Wähler verprellen||유권자를 잃다|to alienate voters
+ein verbrieftes Recht||보장된 권리|an established right
+dringend vonnöten||절실히 필요한|urgently needed
+Interesse vortäuschen||관심 있는 척하다|to feign interest
+ohne zu zaudern||주저 없이|without hesitating
+Vorurteile zementieren||편견을 굳히다|to entrench prejudice
+ein Thema zerreden||주제를 지겹게 말하다|to talk a topic to death
+zuvorkommend bedienen||정성껏 대접하다|to serve attentively
+kurzerhand entscheiden||즉석에서 정하다|to decide on the spot
+allenthalben bekannt||널리 알려진|known everywhere
+mitunter auch||때로는 ~도|sometimes too
+schlechterdings nicht||전혀 아니다|not at all
+ja freilich||그럼요|of course
+reine Lippenbekenntnisse||순전한 말치레|mere lip service
+einem Trugschluss erliegen||착각에 빠지다|to fall for a fallacy
+mit Augenmaß||균형 있게|with a sense of proportion
+politischer Gegenwind||정치적 역풍|political headwind
+Rückenwind bekommen||탄력을 받다|to get a tailwind
+zum Stillstand kommen||멈추다|to come to a halt
+eine Zeit des Aufbruchs||새 출발의 시대|a time of new beginnings
+im Umbruch sein||격변 중이다|to be in upheaval
+dem Verfall preisgeben||황폐하게 두다|to leave to decay
+der Niedergang einer Branche||산업의 쇠퇴|the decline of an industry
+unter Sachzwängen||현실 제약 속에서|under constraints
+akademischer Dünkel||학자적 우월감|academic snobbery
+persönliche Befindlichkeiten||개인 감정|personal sensitivities
+eine neue Deutung||새로운 해석|a new interpretation
+Mutmaßungen anstellen||추측하다|to speculate
+ein Zerrbild zeichnen||왜곡해 그리다|to paint a caricature
+ein Gegenentwurf zu||~의 대안|a counter-model to
+in Schieflage geraten||기울다|to run into trouble
+reines Flickwerk||순전한 땜질|mere patchwork
+bloßes Stückwerk||조각난 일|mere piecemeal work
+eine wahre Augenweide||진정한 볼거리|a real treat to see
+ein echter Ohrwurm||중독성 노래|a real earworm
+mit viel Feingefühl||아주 섬세하게|with great sensitivity
+ein schwerer Schicksalsschlag||큰 시련|a severe blow
+nach seinem Ebenbild||자기 모습대로|in one's image
+eine offene Weltanschauung||열린 세계관|an open worldview
+eine hohe Erwartungshaltung||높은 기대|high expectations
+ein zweischneidiges Schwert||양날의 검|a double-edged sword
+#S A1
+Ich heiße Minji und komme aus Korea.||저는 민지이고 한국에서 왔어요.|My name is Minji and I come from Korea.
+Wie geht es dir heute?||오늘 기분이 어때?|How are you today?
+Ich wohne mit meiner Familie in einer kleinen Wohnung.||저는 작은 아파트에서 가족과 함께 살아요.|I live with my family in a small flat.
+Am Morgen trinke ich immer einen Kaffee.||아침에는 늘 커피를 한 잔 마셔요.|In the morning I always have a coffee.
+Mein Bruder arbeitet in einem großen Krankenhaus.||제 형(남동생)은 큰 병원에서 일해요.|My brother works in a large hospital.
+Kannst du mir bitte das Salz geben?||소금 좀 줄래?|Can you pass me the salt, please?
+Entschuldigung, wie komme ich zum Bahnhof?||실례합니다, 기차역에 어떻게 가나요?|Excuse me, how do I get to the station?
+Der Zug nach Berlin fährt um zehn Uhr ab.||베를린행 기차는 10시에 출발해요.|The train to Berlin leaves at ten.
+Am Wochenende besuche ich gern meine Großeltern.||주말에는 조부모님 찾아뵙는 걸 좋아해요.|At the weekend I like visiting my grandparents.
+Ich möchte zwei Brötchen und ein Stück Kuchen, bitte.||작은 빵 두 개와 케이크 한 조각 주세요.|I'd like two rolls and a piece of cake, please.
+Heute ist es kalt, aber die Sonne scheint.||오늘은 춥지만 해가 나요.|It's cold today, but the sun is shining.
+Ich habe einen Hund und zwei Katzen.||저는 개 한 마리와 고양이 두 마리를 키워요.|I have a dog and two cats.
+Um wie viel Uhr stehst du auf?||몇 시에 일어나?|What time do you get up?
+Das Kleid gefällt mir, aber es ist zu teuer.||원피스는 마음에 들지만 너무 비싸요.|I like the dress, but it's too expensive.
+Sprechen Sie bitte etwas langsamer.||조금만 더 천천히 말씀해 주세요.|Please speak a bit more slowly.
+Meine Freundin kann sehr gut Deutsch sprechen.||내 친구(여)는 독일어를 아주 잘해요.|My friend speaks German very well.
+Nach dem Abendessen sehen wir ein bisschen fern.||저녁 식사 후에는 TV를 조금 봐요.|After dinner we watch a little TV.
+Wo ist hier die nächste Apotheke?||여기서 가장 가까운 약국이 어디예요?|Where is the nearest pharmacy?
+Aller Anfang ist schwer.||모든 시작은 어렵다.|Every beginning is hard.
+Übung macht den Meister.||연습이 달인을 만든다.|Practice makes perfect.
+Ende gut, alles gut.||끝이 좋으면 다 좋다.|All's well that ends well.
+Morgenstund hat Gold im Mund.||이른 아침은 금을 물고 있다(일찍 일어나는 새).|The early bird catches the worm.
+Ohne Fleiß kein Preis.||노력 없이 대가 없다.|No pain, no gain.
+Wer zuerst kommt, mahlt zuerst.||먼저 온 사람이 먼저 빻는다(선착순).|First come, first served.
+#S A2
+Gestern habe ich bis acht Uhr gearbeitet.||어제는 8시까지 일했어요.|Yesterday I worked until eight.
+Wir sind mit dem Zug nach München gefahren.||우리는 기차로 뮌헨에 갔어요.|We went to Munich by train.
+Ich bleibe zu Hause, weil ich krank bin.||아파서 집에 있어요.|I'm staying at home because I'm ill.
+Wenn das Wetter schön ist, gehen wir in den Park.||날씨가 좋으면 공원에 가요.|If the weather is nice, we'll go to the park.
+Ich glaube, dass er morgen kommt.||그가 내일 올 거라고 생각해요.|I think that he's coming tomorrow.
+Können Sie mir sagen, wo die Post ist?||우체국이 어디인지 말씀해 주실 수 있어요?|Can you tell me where the post office is?
+Mein Zimmer ist größer als deins.||내 방이 네 방보다 커.|My room is bigger than yours.
+Im Winter ist es in Seoul kälter als in Berlin.||겨울에 서울은 베를린보다 추워요.|In winter Seoul is colder than Berlin.
+Als Kind hatte ich einen Hund.||어릴 때 개를 키웠어요.|As a child I had a dog.
+Ich habe meiner Mutter Blumen geschenkt.||어머니께 꽃을 선물했어요.|I gave my mother flowers.
+Du solltest mehr Wasser trinken.||물을 더 마시는 게 좋아.|You should drink more water.
+Ich freue mich darauf, dich zu sehen.||너를 만나는 게 기다려져.|I'm looking forward to seeing you.
+Wir müssen noch die Koffer packen.||아직 짐을 싸야 해요.|We still have to pack the suitcases.
+Heute Morgen bin ich zu spät aufgestanden.||오늘 아침에 늦게 일어났어요.|This morning I got up too late.
+Die Frau, die dort steht, ist meine Chefin.||저기 서 있는 여자분이 우리 상사예요.|The woman standing there is my boss.
+Wenn ich Zeit hätte, würde ich mehr lesen.||시간이 있으면 책을 더 읽을 텐데.|If I had time, I would read more.
+Ich weiß nicht, ob der Laden noch offen ist.||가게가 아직 열려 있는지 모르겠어요.|I don't know whether the shop is still open.
+Bevor ich schlafen gehe, lese ich noch ein bisschen.||자기 전에 책을 조금 읽어요.|Before I go to sleep I read a little.
+Kleinvieh macht auch Mist.||작은 것도 모이면 크다.|Every little helps.
+Lügen haben kurze Beine.||거짓말은 다리가 짧다(오래 못 간다).|Lies don't travel far.
+Viele Köche verderben den Brei.||요리사가 많으면 죽을 망친다(사공이 많으면).|Too many cooks spoil the broth.
+Der Apfel fällt nicht weit vom Stamm.||사과는 나무에서 멀리 떨어지지 않는다(부전자전).|Like father, like son.
+Wer rastet, der rostet.||쉬는 자는 녹슨다.|Use it or lose it.
+Aus den Augen, aus dem Sinn.||눈에서 멀어지면 마음에서도 멀어진다.|Out of sight, out of mind.
+Besser spät als nie.||늦더라도 안 하는 것보다 낫다.|Better late than never.
+Kommt Zeit, kommt Rat.||시간이 지나면 방법이 생긴다.|Time will bring a solution.
+#S B1
+Je länger ich Deutsch lerne, desto mehr verstehe ich.||독일어를 배울수록 더 많이 이해돼요.|The longer I learn German, the more I understand.
+Obwohl er krank war, ist er zur Arbeit gegangen.||그는 아팠는데도 출근했어요.|Although he was ill, he went to work.
+Ich habe mich entschieden, den Job anzunehmen.||그 일을 받아들이기로 했어요.|I've decided to accept the job.
+Nachdem wir gegessen hatten, sind wir spazieren gegangen.||식사를 하고 나서 산책했어요.|After we had eaten, we went for a walk.
+Die Wohnung, in der wir wohnen, ist sehr hell.||우리가 사는 집은 아주 밝아요.|The flat we live in is very bright.
+Es kommt darauf an, wie viel Zeit du hast.||시간이 얼마나 있느냐에 달렸어.|It depends on how much time you have.
+An deiner Stelle würde ich mit ihm reden.||내가 너라면 그와 이야기해 볼 거야.|If I were you, I'd talk to him.
+Das Paket muss bis Freitag abgeholt werden.||소포는 금요일까지 찾아가야 해요.|The parcel must be collected by Friday.
+Seitdem ich Sport mache, schlafe ich besser.||운동을 시작한 뒤로 잠을 더 잘 자요.|Since I started doing sport I've been sleeping better.
+Er tut so, als ob er alles wüsste.||그는 다 아는 척해요.|He acts as if he knew everything.
+Sowohl meine Schwester als auch ich sprechen Deutsch.||언니(동생)도 나도 독일어를 해요.|Both my sister and I speak German.
+Anstatt zu lernen, hat er den ganzen Abend ferngesehen.||그는 공부하는 대신 저녁 내내 TV를 봤어요.|Instead of studying, he watched TV all evening.
+Trotz des Regens sind wir wandern gegangen.||비가 왔는데도 우리는 등산을 갔어요.|Despite the rain we went hiking.
+Ich hätte nicht gedacht, dass das so schwierig ist.||이렇게 어려울 줄은 몰랐어요.|I wouldn't have thought it was so difficult.
+Sobald ich Bescheid weiß, melde ich mich bei dir.||알게 되는 대로 연락할게.|As soon as I know, I'll get in touch.
+Man sollte nicht nur arbeiten, sondern auch leben.||일만 하지 말고 삶도 누려야 해요.|One shouldn't only work but also live.
+Damit du nichts vergisst, schreib dir eine Liste.||아무것도 안 잊게 목록을 적어.|So you don't forget anything, write a list.
+Ich kann mich nicht daran erinnern, das gesagt zu haben.||그런 말을 한 기억이 없어요.|I can't remember having said that.
+Den Letzten beißen die Hunde.||꼴찌는 개에게 물린다(늦으면 손해).|The devil takes the hindmost.
+Man soll den Tag nicht vor dem Abend loben.||저녁이 되기 전에 하루를 칭찬하지 마라.|Don't count your chickens before they hatch.
+Es ist nicht alles Gold, was glänzt.||반짝인다고 다 금은 아니다.|All that glitters is not gold.
+Wer A sagt, muss auch B sagen.||A를 말한 사람은 B도 말해야 한다.|In for a penny, in for a pound.
+Man muss das Eisen schmieden, solange es heiß ist.||쇠는 뜨거울 때 두드려야 한다.|Strike while the iron is hot.
+In der Kürze liegt die Würze.||간결함에 맛이 있다.|Brevity is the soul of wit.
+Gleich und Gleich gesellt sich gern.||끼리끼리 어울린다.|Birds of a feather flock together.
+Wo ein Wille ist, ist auch ein Weg.||뜻이 있는 곳에 길이 있다.|Where there's a will there's a way.
+Hunde, die bellen, beißen nicht.||짖는 개는 물지 않는다.|Barking dogs seldom bite.
+Ein Unglück kommt selten allein.||불행은 혼자 오지 않는다.|It never rains but it pours.
+#S B2
+Es wird immer schwieriger, eine bezahlbare Wohnung zu finden.||감당할 만한 집을 구하기가 점점 어려워져요.|It is getting harder and harder to find an affordable flat.
+Je nachdem, wie das Wetter wird, fahren wir ans Meer oder bleiben hier.||날씨에 따라 바다에 가거나 여기 남아요.|Depending on the weather, we'll go to the seaside or stay here.
+Ohne deine Hilfe hätte ich das niemals geschafft.||네 도움 없이는 절대 못 해냈을 거야.|Without your help I would never have managed it.
+Die Zahl der Bewerber, die sich melden, nimmt ständig zu.||지원하는 사람 수가 계속 늘고 있어요.|The number of applicants getting in touch keeps rising.
+Er hat mir angeboten, mich bis zum Bahnhof mitzunehmen.||그는 저를 역까지 태워 주겠다고 했어요.|He offered to give me a lift to the station.
+Das Problem lässt sich nicht so einfach lösen.||그 문제는 그렇게 쉽게 풀리지 않아요.|The problem can't be solved that easily.
+Kaum war ich eingeschlafen, klingelte das Telefon.||막 잠들었는데 전화가 울렸어요.|I had hardly fallen asleep when the phone rang.
+Soweit ich weiß, ist das Amt heute geschlossen.||제가 알기로는 관청이 오늘 문을 닫았어요.|As far as I know, the office is closed today.
+Anders als erwartet verlief alles ohne Probleme.||예상과 달리 모든 게 문제없이 진행됐어요.|Contrary to expectations, everything went smoothly.
+Es handelt sich um ein Missverständnis.||그건 오해예요.|It is a matter of a misunderstanding.
+Die Mieten sind so hoch, dass viele wegziehen.||월세가 너무 높아서 많은 사람이 이사를 가요.|Rents are so high that many people move away.
+Indem man täglich liest, erweitert man seinen Wortschatz.||매일 읽으면 어휘가 늘어요.|By reading daily you expand your vocabulary.
+Statt sich zu beschweren, sollte man etwas tun.||불평하는 대신 뭔가를 해야 해요.|Instead of complaining, one should do something.
+Falls Sie Fragen haben, wenden Sie sich bitte an uns.||질문이 있으면 저희에게 문의해 주세요.|If you have any questions, please contact us.
+Was mich am meisten überrascht hat, war seine Ruhe.||가장 놀라웠던 건 그의 차분함이었어요.|What surprised me most was his calm.
+Um ehrlich zu sein, habe ich damit nicht gerechnet.||솔직히 말해 그건 예상 못 했어요.|To be honest, I didn't expect that.
+Von allen Vorschlägen gefällt mir dieser am besten.||모든 제안 중에 이게 제일 마음에 들어요.|Of all the suggestions I like this one best.
+Was du heute kannst besorgen, das verschiebe nicht auf morgen.||오늘 할 수 있는 일을 내일로 미루지 마라.|Never put off till tomorrow what you can do today.
+Der frühe Vogel fängt den Wurm.||일찍 일어나는 새가 벌레를 잡는다.|The early bird catches the worm.
+Man sieht den Wald vor lauter Bäumen nicht.||나무에 가려 숲을 못 본다.|Can't see the wood for the trees.
+Reden ist Silber, Schweigen ist Gold.||말은 은, 침묵은 금.|Speech is silver, silence is golden.
+Unkraut vergeht nicht.||잡초는 죽지 않는다(나쁜 놈은 오래간다).|A bad penny always turns up.
+Wer nicht wagt, der nicht gewinnt.||도전하지 않으면 얻지 못한다.|Nothing ventured, nothing gained.
+Scherben bringen Glück.||깨진 조각은 행운을 가져온다.|Broken shards bring luck.
+Lieber den Spatz in der Hand als die Taube auf dem Dach.||지붕 위 비둘기보다 손안의 참새가 낫다.|A bird in the hand is worth two in the bush.
+Der Ton macht die Musik.||말투가 중요하다.|It's not what you say but how you say it.
+Einem geschenkten Gaul schaut man nicht ins Maul.||선물 받은 말의 입은 들여다보지 않는다.|Don't look a gift horse in the mouth.
+#S C1
+Hätte man rechtzeitig gehandelt, wäre der Schaden deutlich geringer ausgefallen.||제때 대응했더라면 피해는 훨씬 작았을 거예요.|Had action been taken in time, the damage would have been far smaller.
+So verlockend das Angebot auch klingt, wir sollten es genau prüfen.||제안이 아무리 솔깃해도 꼼꼼히 봐야 해요.|However tempting the offer sounds, we should check it carefully.
+Die Ergebnisse legen nahe, dass ein Zusammenhang besteht.||결과는 연관이 있음을 시사해요.|The results suggest that there is a link.
+Es sei dahingestellt, ob diese Maßnahme wirklich sinnvoll ist.||이 조치가 정말 타당한지는 일단 접어 둡시다.|Whether this measure makes sense is left open.
+Je nach Lage der Dinge müssen wir unsere Pläne anpassen.||상황에 따라 계획을 조정해야 해요.|Depending on how things stand, we must adjust our plans.
+Das Gesetz sieht vor, dass jeder Antrag innerhalb von vier Wochen bearbeitet wird.||법은 모든 신청을 4주 안에 처리하도록 규정해요.|The law provides that every application is processed within four weeks.
+Von einer Einigung kann derzeit keine Rede sein.||지금으로서는 합의는 말도 안 돼요.|There can currently be no talk of agreement.
+Er ließ sich nichts anmerken, obwohl ihn die Nachricht tief getroffen hatte.||그 소식에 큰 충격을 받았지만 내색하지 않았어요.|He showed nothing, although the news had hit him hard.
+Ungeachtet aller Bedenken wurde das Projekt genehmigt.||여러 우려에도 사업은 승인됐어요.|Notwithstanding all concerns, the project was approved.
+Nicht zuletzt deshalb genießt die Organisation hohes Ansehen.||바로 그 때문에도 그 단체는 높은 평판을 누려요.|Not least for this reason the organisation is highly regarded.
+Man kann nicht umhin, ihm recht zu geben.||그의 말이 옳다고 인정하지 않을 수 없어요.|One cannot help agreeing with him.
+Die Frage, inwiefern das zutrifft, bleibt offen.||어느 정도 맞는지는 여전히 열린 문제예요.|The question of to what extent this applies remains open.
+Mit Blick auf die kommenden Jahre ist Vorsicht geboten.||향후 몇 년을 생각하면 신중해야 해요.|Looking to the coming years, caution is called for.
+Wie dem auch sei, wir müssen eine Entscheidung treffen.||어쨌든 결정은 해야 해요.|Be that as it may, we must decide.
+Sein Auftreten ließ keinen Zweifel daran, dass er es ernst meinte.||그의 태도는 진심임을 의심할 여지 없게 했어요.|His manner left no doubt that he was serious.
+Die Stimmung schlug um, kaum dass er den Raum betreten hatte.||그가 방에 들어서자마자 분위기가 바뀌었어요.|The mood changed as soon as he had entered the room.
+Er versteht es, komplizierte Sachverhalte verständlich darzustellen.||그는 복잡한 일을 알기 쉽게 설명할 줄 알아요.|He knows how to present complicated matters clearly.
+Ob wir wollen oder nicht, die Veränderungen kommen.||원하든 말든 변화는 와요.|Whether we like it or not, the changes are coming.
+Der Krug geht so lange zum Brunnen, bis er bricht.||항아리는 깨질 때까지 우물에 간다(꼬리가 길면 밟힌다).|The pitcher goes to the well once too often.
+Wer im Glashaus sitzt, sollte nicht mit Steinen werfen.||유리 집에 사는 사람은 돌을 던지지 말아야 한다.|People in glass houses shouldn't throw stones.
+Die Axt im Haus erspart den Zimmermann.||집에 도끼가 있으면 목수가 필요 없다.|A handy person saves on tradesmen.
+Stille Wasser sind tief.||고요한 물이 깊다.|Still waters run deep.
+Was Hänschen nicht lernt, lernt Hans nimmermehr.||어릴 때 안 배우면 커서도 못 배운다.|You can't teach an old dog new tricks.
+Hochmut kommt vor dem Fall.||교만은 넘어지기 전에 온다.|Pride comes before a fall.
+Jeder ist seines Glückes Schmied.||누구나 자기 행복의 대장장이다.|Everyone is the architect of their own fortune.
+Der Zweck heiligt die Mittel.||목적은 수단을 정당화한다.|The end justifies the means.
+#S C2
+Es wäre vermessen zu behaupten, man habe alle Antworten.||모든 답을 안다고 주장한다면 주제넘은 일이에요.|It would be presumptuous to claim one has all the answers.
+Dem ist nichts hinzuzufügen.||더 덧붙일 말이 없어요.|There is nothing to add to that.
+Wie sehr er sich auch bemühte, es wollte ihm nicht gelingen.||아무리 애써도 그는 해내지 못했어요.|However hard he tried, he could not succeed.
+Er ist, gelinde gesagt, nicht gerade pünktlich.||좋게 말해도 그는 시간을 잘 지키는 편은 아니에요.|To put it mildly, he is not exactly punctual.
+Von Ausnahmen abgesehen, hat sich die Regelung bewährt.||예외를 빼면 그 규정은 효과가 입증됐어요.|Apart from exceptions, the rule has proved itself.
+Das Ganze mutet geradezu grotesk an.||이 모든 게 그야말로 기괴하게 느껴져요.|The whole thing seems downright grotesque.
+Ihm schwante nichts Gutes.||그는 좋지 않은 예감이 들었어요.|He had a bad feeling.
+So sei es denn, dann gehen wir eben ohne ihn.||그렇다면 좋아, 그 없이 가자.|So be it, then we'll simply go without him.
+Kaum ein Thema erhitzt die Gemüter so wie dieses.||이만큼 감정을 달구는 주제는 드물어요.|Hardly any topic stirs passions like this one.
+Es steht zu befürchten, dass sich die Lage zuspitzt.||상황이 첨예해질까 우려돼요.|It is to be feared that the situation will come to a head.
+Sie nahm die Nachricht auf, ohne eine Miene zu verziehen.||그녀는 표정 하나 바꾸지 않고 소식을 받았어요.|She took the news without moving a muscle.
+Er hat sich, wohl oder übel, damit abgefunden.||그는 좋든 싫든 받아들였어요.|Like it or not, he has come to terms with it.
+Weit davon entfernt, sich zu entschuldigen, ging er zum Angriff über.||사과하기는커녕 그는 공격으로 나갔어요.|Far from apologising, he went on the attack.
+Das sei hier nur am Rande bemerkt.||이건 여담으로만 말해 둬요.|This is noted only in passing.
+An Ideen mangelt es nicht, wohl aber an Mitteln.||아이디어는 부족하지 않지만 자금은 부족해요.|There is no lack of ideas, but there is of funds.
+Nichtsdestotrotz halten wir an unserem Plan fest.||그럼에도 우리는 계획을 고수해요.|Nevertheless we are sticking to our plan.
+Er redete um den heißen Brei herum.||그는 본론을 빙빙 돌렸어요.|He beat about the bush.
+Wer den Pfennig nicht ehrt, ist des Talers nicht wert.||푼돈을 아끼지 않으면 큰돈을 가질 자격이 없다.|Look after the pennies and the pounds will look after themselves.
+Die Ratten verlassen das sinkende Schiff.||쥐들은 가라앉는 배를 버린다.|Rats desert a sinking ship.
+Undank ist der Welt Lohn.||배은망덕이 세상의 보답이다.|Ingratitude is the way of the world.
+Noch ist nicht aller Tage Abend.||아직 끝난 게 아니다.|It's not over yet.
+Des einen Freud ist des andern Leid.||한 사람의 기쁨이 다른 사람의 슬픔이다.|One man's joy is another man's sorrow.
+Müßiggang ist aller Laster Anfang.||게으름은 모든 악의 시작이다.|Idleness is the root of all evil.
+Wes Brot ich ess, des Lied ich sing.||빵을 주는 사람의 노래를 부른다.|He who pays the piper calls the tune.
+Es wird nichts so heiß gegessen, wie es gekocht wird.||요리한 만큼 뜨겁게 먹지는 않는다(생각만큼 심각하지 않다).|Things are never as bad as they seem.

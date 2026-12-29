@@ -56,7 +56,7 @@ const ui=['ko','en'].includes(Q.get('ui'))?Q.get('ui'):(get('oml-home-ui')||((na
 const ko=ui==='ko',L=(en,k)=>ko?k:en;
 document.documentElement.lang=ui;
 // the course the learner came from: the level list continues into it
-const HOME={es:{ko:'spanish-for-korean',en:'spanish-for-english'},pl:{ko:'polish',en:'polish'},el:{ko:'greek-for-korean'},it:{ko:'italian-for-korean',en:'italian-for-english'},ko:{en:'korean-for-english'}};
+const HOME={es:{ko:'spanish-for-korean',en:'spanish-for-english'},pl:{ko:'polish',en:'polish'},el:{ko:'greek-for-korean'},de:{ko:'german-for-korean'},it:{ko:'italian-for-korean',en:'italian-for-english'},ko:{en:'korean-for-english'}};
 const from=/^[a-z-]+$/.test(Q.get('from')||'')&&Q.get('from')!=='start'?Q.get('from'):'',first=lang;
 let slow=false,tab=['abc','num','word','talk','quiz'].includes(Q.get('t'))?Q.get('t'):'abc',turn=0,cur=null,kind=0;
 const D=()=>A0[lang];
