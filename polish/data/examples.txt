@@ -1837,3 +1837,43 @@ odprawa bagażowa|Odprawa bagażowa zaczyna się o ósmej.|수하물 수속은 8
 odprawa online|Odprawa online jest szybsza.|온라인 체크인이 더 빨라요.|Online check-in is quicker.
 dzienna dawka|Jaka jest dzienna dawka?|하루 복용량이 얼마예요?|What is the daily dose?
 przekroczyć dawkę|Proszę uważać, żeby nie przekroczyć dawki.|복용량을 넘기지 않도록 조심하세요.|Please be careful not to exceed the dose.
+ładowarka do telefonu|Czy ma pan ładowarkę do telefonu?|휴대폰 충전기 있으세요?|Do you have a phone charger?
+pożyczyć ładowarkę|Czy mogę pożyczyć ładowarkę?|충전기 좀 빌려도 돼요?|May I borrow a charger?
+suszarka do włosów|W hotelu jest suszarka do włosów.|호텔에 헤어드라이어가 있어요.|There is a hairdryer in the hotel.
+suszarka na pranie|Suszarka na pranie stoi na balkonie.|빨래 건조대는 발코니에 있어요.|The clothes rack is on the balcony.
+włączyć odkurzacz|Nie włączaj teraz odkurzacza.|지금 청소기 켜지 마.|Don't switch on the vacuum cleaner now.
+nowy odkurzacz|Musimy kupić nowy odkurzacz.|새 청소기를 사야 해.|We have to buy a new vacuum cleaner.
+iść do drogerii|Muszę iść do drogerii po szampon.|샴푸 사러 드럭스토어에 가야 해요.|I need to go to the drugstore for shampoo.
+w drogerii|To kupisz w drogerii.|그건 드럭스토어에서 살 수 있어.|You can buy that at the drugstore.
+iść chodnikiem|Lepiej iść chodnikiem.|인도로 걷는 게 좋아.|It is better to walk on the pavement.
+śliski chodnik|Uwaga, śliski chodnik!|조심해, 길이 미끄러워!|Careful, the pavement is slippery!
+zniżka dla studentów|Czy jest zniżka dla studentów?|학생 할인 있어요?|Is there a student discount?
+dostać zniżkę|Dzięki karcie można dostać zniżkę.|카드가 있으면 할인받을 수 있어요.|With the card you can get a discount.
+zejść do piwnicy|Muszę zejść do piwnicy po rower.|자전거 가지러 지하실에 내려가야 해.|I have to go down to the cellar for the bike.
+trzymać w piwnicy|Zimowe opony trzymamy w piwnicy.|겨울 타이어는 지하실에 보관해요.|We keep winter tyres in the cellar.
+nowe meble|Kupiliśmy nowe meble do kuchni.|부엌에 새 가구를 샀어요.|We bought new kitchen furniture.
+skręcać meble|Nie lubię skręcać mebli.|가구 조립하는 건 싫어.|I don't like assembling furniture.
+kupować przez internet|Często kupuję przez internet.|저는 인터넷으로 자주 사요.|I often buy online.
+kupować bilety|Bilety można kupować w aplikacji.|표는 앱에서 살 수 있어요.|Tickets can be bought in the app.
+ważyć bagaż|Przed lotem zawsze ważę bagaż.|비행 전에는 항상 짐 무게를 재요.|I always weigh my luggage before a flight.
+ile to waży|Ile to waży?|이거 무게가 얼마예요?|How much does this weigh?
+ulga podatkowa|Czy przysługuje mi ulga podatkowa?|제가 세금 감면 대상인가요?|Am I entitled to tax relief?
+bilet z ulgą|Do biletu z ulgą trzeba mieć legitymację.|할인표를 쓰려면 학생증 같은 증명이 필요해요.|You need an ID card for a concession ticket.
+spłata w ratach|Czy możliwa jest spłata w ratach?|분할 상환이 가능한가요?|Is repayment in instalments possible?
+termin spłaty|Termin spłaty mija w piątek.|상환 기한이 금요일까지예요.|The repayment date is Friday.
+założyć lokatę|Chcę założyć lokatę na rok.|1년짜리 정기 예금을 들고 싶어요.|I want to open a one-year deposit.
+oprocentowanie lokaty|Jakie jest oprocentowanie lokaty?|예금 금리가 얼마예요?|What is the deposit interest rate?
+w załączniku|Przesyłam dokumenty w załączniku.|서류를 첨부해 보냅니다.|I am sending the documents as an attachment.
+otworzyć załącznik|Nie mogę otworzyć załącznika.|첨부 파일이 안 열려요.|I can't open the attachment.
+przystawić pieczątkę|Proszę przystawić pieczątkę tutaj.|여기에 도장을 찍어 주세요.|Please stamp here.
+pieczątka firmy|Na umowie brakuje pieczątki firmy.|계약서에 회사 직인이 없어요.|The company stamp is missing from the contract.
+mieć uprawnienia|Czy on ma uprawnienia do tej pracy?|그 사람은 이 일을 할 자격이 있나요?|Is he qualified for this job?
+zdobyć uprawnienia|Chcę zdobyć uprawnienia elektryka.|전기 기술자 자격을 따고 싶어요.|I want to get an electrician's licence.
+wspólnota mieszkaniowa|Wspólnota mieszkaniowa ma zebranie w marcu.|주택 소유자 조합 회의는 3월에 있어요.|The housing community meets in March.
+opłaty do wspólnoty|Opłaty do wspólnoty płacę co miesiąc.|조합 관리비는 매달 내요.|I pay the community fees monthly.
+odbywać staż|Teraz odbywam staż w banku.|지금 은행에서 인턴을 하고 있어요.|I am doing an internship at a bank now.
+staż pracy|Urlop zależy od stażu pracy.|휴가 일수는 근속 기간에 따라 달라요.|Holiday entitlement depends on length of service.
+odczyt licznika|Odczyt licznika jest jutro rano.|검침은 내일 아침이에요.|The meter reading is tomorrow morning.
+podać odczyt|Proszę podać odczyt przez telefon.|검침값을 전화로 알려 주세요.|Please report the reading by phone.
+zatrudniać pracowników|Firma nie chce teraz zatrudniać pracowników.|회사는 지금 직원을 뽑지 않으려 해요.|The company does not want to hire staff now.
+zatrudniać na umowę|Wolą zatrudniać na umowę zlecenia.|그들은 위임 계약으로 고용하는 걸 선호해요.|They prefer to hire on a commission contract.
