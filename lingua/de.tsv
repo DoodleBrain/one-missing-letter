@@ -641,6 +641,15 @@ Teilzeit|die|시간제 근무|part-time work
 Stimmung|die|기분, 분위기|mood, atmosphere
 Absage|die|거절 통지, 취소|rejection, cancellation
 Öffnungszeiten|die|영업시간|opening hours
+Kita|die|어린이집|day-care centre
+Feiertag|der|공휴일|public holiday
+Pfand|das|보증금(병·컵)|deposit (on bottles)
+Hausordnung|die|생활 규칙(건물)|house rules
+Ruhezeit|die|정숙 시간|quiet hours
+Krankmeldung|die|병가 신고|sick note
+Nebenjob|der|아르바이트, 부업|side job
+Bußgeld|das|과태료|fine
+Girokonto|das|입출금 계좌|current account
 #W B2
 Herausforderung|die|도전, 난제|challenge
 Voraussetzung|die|전제 조건|prerequisite
@@ -913,6 +922,15 @@ Zustellung|die|배달|delivery
 Wartezeit|die|대기 시간|waiting time
 Wohngemeinschaft|die|셰어하우스, 공동 주거|shared flat
 Mülltrennung|die|쓰레기 분리배출|waste separation
+Kündigungsfrist|die|해지 통보 기간|notice period
+Steuererklärung|die|세금 신고(서)|tax return
+Haftpflichtversicherung|die|배상 책임 보험|liability insurance
+Gewährleistung|die|법정 품질 보증|statutory warranty
+Kostenvoranschlag|der|견적서|cost estimate
+Dauerauftrag|der|자동 이체(정기)|standing order
+Meldebescheinigung|die|거주 등록 증명서|registration certificate
+Widerrufsrecht|das|청약 철회권|right of withdrawal
+Sperrmüll|der|대형 폐기물|bulky waste
 #W C1
 Abwägung|die|비교 형량, 저울질|weighing up
 Ansatz|der|접근법, 단초|approach
@@ -2058,6 +2076,15 @@ in Teilzeit arbeiten||시간제로 일하다|to work part-time
 gute Stimmung||좋은 분위기|a good atmosphere
 eine Absage bekommen||거절 통지를 받다|to be turned down
 außerhalb der Öffnungszeiten||영업시간 외에|outside opening hours
+einen Kitaplatz suchen||어린이집 자리를 구하다|to look for a day-care place
+an Feiertagen||공휴일에|on public holidays
+das Pfand zurückbekommen||보증금을 돌려받다|to get the deposit back
+sich an die Hausordnung halten||생활 규칙을 지키다|to follow the house rules
+während der Ruhezeit||정숙 시간 동안|during quiet hours
+sich krankmelden||병가를 내다|to call in sick
+einen Nebenjob suchen||아르바이트를 구하다|to look for a side job
+ein Bußgeld bekommen||과태료를 부과받다|to be fined
+ein Girokonto eröffnen||입출금 계좌를 만들다|to open a current account
 #P B2
 im Wettbewerb stehen||경쟁하다|to be in competition
 eine Herausforderung annehmen||도전을 받아들이다|to accept a challenge
@@ -2330,6 +2357,15 @@ bei der Zustellung||배달 시에|on delivery
 eine lange Wartezeit||긴 대기 시간|a long wait
 in eine Wohngemeinschaft ziehen||셰어하우스로 이사하다|to move into a shared flat
 auf Mülltrennung achten||분리배출에 신경 쓰다|to take care to separate waste
+die Kündigungsfrist einhalten||통보 기간을 지키다|to observe the notice period
+eine Steuererklärung abgeben||세금 신고서를 내다|to file a tax return
+eine Haftpflichtversicherung haben||배상 책임 보험에 들어 있다|to have liability insurance
+Anspruch auf Gewährleistung||보증을 받을 권리|a right to warranty
+um einen Kostenvoranschlag bitten||견적을 요청하다|to ask for an estimate
+einen Dauerauftrag einrichten||자동 이체를 설정하다|to set up a standing order
+eine Meldebescheinigung beantragen||거주 증명서를 신청하다|to apply for a registration certificate
+vom Widerrufsrecht Gebrauch machen||철회권을 행사하다|to use the right of withdrawal
+Sperrmüll anmelden||대형 폐기물 수거를 신청하다|to book a bulky-waste collection
 #P C1
 nach Abwägung aller Argumente||모든 논거를 따져 본 뒤|after weighing all arguments
 ein vielversprechender Ansatz||유망한 접근법|a promising approach
