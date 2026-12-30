@@ -1,5 +1,6 @@
 """Rule-based Hangul reading hints for Spanish, Greek, Italian and German (approximate, for Korean learners)."""
-import unicodedata
+import re, unicodedata
+import de_read
 
 CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'
 JUNG = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ'
@@ -195,8 +196,24 @@ def it_word(w):
     return compose(p)
 
 def de_word(w):
-    """spelling rules only: compounds and loan words can come out wrong"""
-    s = w.lower()
+    """spelling rules; compounds and loan words come from the hand lists in de_read.py"""
+    w = w.lower()
+    if w in de_read.READ: return de_read.READ[w]
+    parts = de_read.PARTS.get(w)
+    if not parts:  # -lich, -heit, -keit, -schaft start a new part wherever they are
+        m = re.fullmatch(r'(\w{3,}?)(lich|heit|keit|schaft)(e|en|er|es|em|ste|sten)?', w)
+        parts = [m[1], m[2] + (m[3] or '')] if m else None
+    if not parts and (m := re.fullmatch(r'(ver|zer)([^aeiouäöü]\w{2,})', w)): parts = [m[1], m[2]]
+    if not parts: return de_part(w)
+    out = ''
+    for x in parts:
+        r = de_word(x)
+        if x[0] == 'l' and out and (ord(out[-1]) - 0xAC00) % 588 == 504:  # 트 + 리 -> 틀리
+            out = out[:-1] + chr(ord(out[-1]) + JONG.index('ㄹ'))
+        out += r
+    return out
+
+def de_part(s):
     at = lambda k: s[k] if 0 <= k < len(s) else ''
     vowel = lambda k: at(k) != '' and at(k) in 'aeiouäöüy'
     p, i = P(), 0
@@ -205,7 +222,10 @@ def de_word(w):
         c, nx = s[i], at(i + 1)
         two, three = s[i:i + 2], s[i:i + 3]
         end = i + 1 >= len(s)
-        if two == 'er' and not vowel(i + 2) and any(vowel(k) for k in range(i)): p.append('E'); i += 2  # aber: 아버
+        if i and c == 'h' and s[i - 2:i] in ('ie', 'ei', 'au', 'eu', 'äu') and at(i + 1) in ('', 'e', 'u', 'n', 't'): i += 1; continue  # ziehen, Verzeihung
+        if s[i:i + 4] == 'tsch': p.append('ㅊ'); i += 4; continue
+        if two == 'ti' and at(i + 2) == 'o': p += ['ㅊ', 'i']; i += 2  # Station: 치온
+        elif two == 'er' and s[i + 2:] in ('', 'n', 's', 'm') and any(vowel(k) for k in range(i)): p.append('E'); i += 2  # aber: 아버
         elif two == 'ig' and not vowel(i + 2) and i: p += ['i', 'ㅎ', 'i']; i += 2
         elif two in ('ei', 'ai', 'ey', 'ay'): p += ['a', 'i']; i += 2
         elif two in ('eu', 'äu'): p += ['o', 'i']; i += 2
@@ -252,13 +272,16 @@ def de_word(w):
         elif c == 'j': p.append('Y' if vowel(i + 1) else 'i'); i += 1
         elif c in 'bdgptkfvwmnhxc':
             final = end or (not vowel(i + 1) and nx not in 'rl' and nx != c and c in 'bdg')
-            j = dict(b='ㅂ', d='ㄷ', g='ㄱ', p='ㅍ', t='ㅌ', k='ㅋ', f='ㅍ', v='ㅍ', w='ㅂ', m='ㅁ', n='ㄴ', h='ㅎ', c='ㅋ')
+            # v is f in German words, v in loan words (Universität, Video)
+            f_v = end or (i == 0 and s.startswith(('ver', 'vor', 'viel', 'vier', 'vieh', 'von', 'vom', 'voll', 'vat', 'vät', 'vog', 'vög', 'volk', 'völk')))
+            j = dict(b='ㅂ', d='ㄷ', g='ㄱ', p='ㅍ', t='ㅌ', k='ㅋ', f='ㅍ', v='ㅍ' if f_v else 'ㅂ', w='ㅂ', m='ㅁ', n='ㄴ', h='ㅎ', c='ㅋ')
             if c == 'x': p += ['ㄱ', 'ㅅ']
             else: p.append(dict(b='ㅍ', d='ㅌ', g='ㅋ').get(c, j[c]) if final else j[c])
             i += 1 + (nx == c or (c == 'd' and nx == 't'))
         else:
             i += 1
-    return compose(p)
+    r = compose(p)
+    return r[:-1] + '른' if s.endswith('eln') and r.endswith('느') else r  # Kartoffeln: 카르토펠른
 
 def hangul(lang, text):
     f = dict(es=es_word, el=el_word, it=it_word, de=de_word)[lang]
