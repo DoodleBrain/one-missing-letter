@@ -33,6 +33,9 @@ def it(ko):
         f'<p>{t("대부분의 동사는 avere를 써요. andare·venire·arrivare 같은 이동 동사, 상태 변화, 재귀동사는 essere를 써요(camminare·viaggiare는 avere). essere를 쓰면 과거분사를 주어의 성·수에 맞춰요.", "Most verbs take avere. Verbs like andare, venire, arrivare, change of state and reflexive verbs take essere (but camminare, viaggiare take avere). With essere, the participle agrees with the subject.")}</p>',
         table([t('예문', 'Example'), t('뜻', 'Meaning')], [f"{a}|{t(b, c)}" for a, b, c in (x.split('|') for x in ex)]),
         f'<p>{t("흔한 실수", "Common mistake")}: Ho andato → Sono andato</p>',
+        f'<h2>passato prossimo / imperfetto</h2>',
+        f'<p>{t("passato prossimo는 끝난 일, 한 번 일어난 일을 말해요. imperfetto는 과거의 습관, 계속되던 상태, 다른 일이 일어날 때의 배경을 말해요.", "The passato prossimo tells a finished, single event. The imperfetto describes habits, continuing states and the background to another event.")}</p>',
+        table([t('예문', 'Example'), t('쓰임', 'Use')], [f"Ieri ho letto il giornale.|{t('한 번, 끝남', 'once, finished')}", f"Da bambino leggevo ogni sera.|{t('습관', 'habit')}", f"Pioveva e faceva freddo.|{t('배경·상태', 'background, state')}", f"Leggevo quando hai chiamato.|{t('배경 + 사건', 'background + event')}"]),
     ])
 
 def de(ko):
@@ -52,4 +55,7 @@ def it_pl():
         '<p>Większość czasowników łączy się z avere. Czasowniki ruchu, takie jak andare, venire, arrivare, czasowniki zmiany stanu i zwrotne łączą się z essere (ale camminare, viaggiare z avere). Przy essere imiesłów zgadza się z podmiotem.</p>',
         table(['Przykład', 'Znaczenie'], ['Ho mangiato una pizza.|Zjadłem pizzę.', 'Maria è andata a Roma.|Maria pojechała do Rzymu.', 'I ragazzi sono arrivati.|Chłopcy przyjechali.', 'Mi sono svegliato alle sette.|Obudziłem się o siódmej.']),
         '<p>Częsty błąd: Ho andato → Sono andato</p>',
+        '<h2>passato prossimo / imperfetto</h2>',
+        '<p>Passato prossimo mówi o czynności zakończonej, jednorazowej (jak czas przeszły dokonany). Imperfetto opisuje zwyczaje, trwające stany i tło innego zdarzenia (jak niedokonany).</p>',
+        table(['Przykład', 'Użycie'], ['Ieri ho letto il giornale.|raz, zakończone', 'Da bambino leggevo ogni sera.|zwyczaj', 'Pioveva e faceva freddo.|tło, stan', 'Leggevo quando hai chiamato.|tło + zdarzenie']),
     ])
