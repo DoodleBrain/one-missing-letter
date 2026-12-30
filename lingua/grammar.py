@@ -24,8 +24,6 @@ def el(ko):
         '<h2>격변화 (관사와 함께)</h2><p>주격: 주어 · 속격: ~의 · 대격: 목적어, 전치사 뒤 · 호격: 부를 때</p>',
         table(['', '남성 (친구)', '여성 (고양이)', '중성 (아이)'], ['주격|ο φίλος|η γάτα|το παιδί', '속격|του φίλου|της γάτας|του παιδιού', '대격|τον φίλο|τη γάτα|το παιδί', '호격|φίλε|γάτα|παιδί', '복수 주격|οι φίλοι|οι γάτες|τα παιδιά', '복수 속격|των φίλων|των γατών|των παιδιών', '복수 대격|τους φίλους|τις γάτες|τα παιδιά']),
         '<h2>동사 현재형</h2>', table(['', 'είμαι (~이다)', 'έχω (가지다)', 'μιλάω (말하다)'], ['나|είμαι|έχω|μιλάω', '너|είσαι|έχεις|μιλάς', '그/그녀|είναι|έχει|μιλάει', '우리|είμαστε|έχουμε|μιλάμε', '너희|είστε|έχετε|μιλάτε', '그들|είναι|έχουν|μιλάνε']),
-        '<h2>과거 두 시제</h2><p>αόριστος는 끝난 한 번의 일(χθες έφαγα), παρατατικός는 과거의 습관·배경(μικρός έτρωγα). Ενώ μαγείρευα, πήραν τηλέφωνο. (내가 요리하는 동안 전화가 왔어요.)</p>',
-        table(['μιλάω', 'αόριστος', 'παρατατικός'], ['나|μίλησα|μιλούσα', '너|μίλησες|μιλούσες', '그/그녀|μίλησε|μιλούσε', '우리|μιλήσαμε|μιλούσαμε', '너희|μιλήσατε|μιλούσατε', '그들|μίλησαν|μιλούσαν']),
         '<p>그리스어의 물음표는 ; 예요.</p>',
     ])
 
@@ -36,8 +34,6 @@ def it(ko):
         '<h2>passato prossimo: essere / avere</h2>',
         f'<p>{t("대부분의 동사는 avere를 써요. andare·venire·arrivare 같은 이동 동사, 상태 변화, 재귀동사는 essere를 써요(camminare·viaggiare는 avere). essere를 쓰면 과거분사를 주어의 성·수에 맞춰요.", "Most verbs take avere. Verbs like andare, venire, arrivare, change of state and reflexive verbs take essere (but camminare, viaggiare take avere). With essere, the participle agrees with the subject.")}</p>',
         table([t('예문', 'Example'), t('뜻', 'Meaning')], [f"{a}|{t(b, c)}" for a, b, c in (x.split('|') for x in ex)]),
-        f'<h2>{t("과거 두 시제", "Two past tenses")}</h2><p>{t("passato prossimo는 끝난 일(ieri ho mangiato), imperfetto는 과거의 습관·배경·상태(da bambino mangiavo).", "Passato prossimo: a finished event (ieri ho mangiato). Imperfetto: habit, background, state (da bambino mangiavo).")} Mentre cucinavo, hanno chiamato. ({t("내가 요리하는 동안 전화가 왔어요.", "While I was cooking, they called.")})</p>',
-        table(['parlare', 'passato prossimo', 'imperfetto'], ['io|ho parlato|parlavo', 'tu|hai parlato|parlavi', 'lui / lei|ha parlato|parlava', 'noi|abbiamo parlato|parlavamo', 'voi|avete parlato|parlavate', 'loro|hanno parlato|parlavano']),
         f'<p>{t("흔한 실수", "Common mistake")}: Ho andato → Sono andato</p>',
     ])
 
@@ -57,7 +53,5 @@ def it_pl():
         '<h2>passato prossimo: essere / avere</h2>',
         '<p>Większość czasowników łączy się z avere. Czasowniki ruchu, takie jak andare, venire, arrivare, czasowniki zmiany stanu i zwrotne łączą się z essere (ale camminare, viaggiare z avere). Przy essere imiesłów zgadza się z podmiotem.</p>',
         table(['Przykład', 'Znaczenie'], ['Ho mangiato una pizza.|Zjadłem pizzę.', 'Maria è andata a Roma.|Maria pojechała do Rzymu.', 'I ragazzi sono arrivati.|Chłopcy przyjechali.', 'Mi sono svegliato alle sette.|Obudziłem się o siódmej.']),
-        '<h2>Dwa czasy przeszłe</h2><p>Passato prossimo: zakończone zdarzenie (ieri ho mangiato). Imperfetto: zwyczaj, tło, stan (da bambino mangiavo). Mentre cucinavo, hanno chiamato. (Kiedy gotowałem, zadzwonili.)</p>',
-        table(['parlare', 'passato prossimo', 'imperfetto'], ['io|ho parlato|parlavo', 'tu|hai parlato|parlavi', 'lui / lei|ha parlato|parlava', 'noi|abbiamo parlato|parlavamo', 'voi|avete parlato|parlavate', 'loro|hanno parlato|parlavano']),
         '<p>Częsty błąd: Ho andato → Sono andato</p>',
     ])
