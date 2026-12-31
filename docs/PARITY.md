@@ -49,10 +49,10 @@
 ## 담당 (2026-12-27부터)
 | 에이전트 | 브랜치 | 고치는 파일 |
 |---|---|---|
-| (Agt 1.3.8) 공통 기능 | auto/parity-engine | lingua/*.py, lingua/template.html, italian/build.py·template.html, tests/, index.html·map·sitemap·sw.js |
-| (Agt 1.3.9) 스페인어 내용 | auto/parity-es | lingua/es*.tsv |
-| (Agt 1.3.10) 그리스어 내용 | auto/parity-el | lingua/el*.tsv |
-| (Agt 1.3.11) 이탈리아어 내용 | auto/parity-it | lingua/it*.tsv |
-| (Agt 1.3.12) 독일어 내용 (새 언어, 우선 한국어 사용자용) | auto/parity-de | lingua/de*.tsv |
+| [게임_단어 202] 공통 기능 | auto/parity-engine | lingua/*.py, lingua/template.html, italian/build.py·template.html, tests/, index.html·map·sitemap·sw.js |
+| [게임_단어 203] 스페인어 내용 | auto/parity-es | lingua/es*.tsv |
+| [게임_단어 204] 그리스어 내용 | auto/parity-el | lingua/el*.tsv |
+| [게임_단어 205] 이탈리아어 내용 | auto/parity-it | lingua/it*.tsv |
+| [게임_단어 206] 독일어 내용 (새 언어, 우선 한국어 사용자용) | auto/parity-de | lingua/de*.tsv |
 
 다른 에이전트는 이 작업이 끝날 때까지 스페인어·그리스어·이탈리아어·독일어 내용 파일을 고치지 않는다.
