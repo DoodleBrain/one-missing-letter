@@ -1405,6 +1405,21 @@ polizza|polisa
 promozione|awans; promocja
 disdetta|wypowiedzenie (umowy)
 spese condominiali|opłaty za części wspólne budynku
+anatra|kaczka
+pecora|owca
+bilancia|waga
+zerbino|wycieraczka
+attaccapanni|wieszak
+lumaca|ślimak
+scoiattolo|wiewiórka
+cigno|łabędź
+muratore|murarz
+sottopassaggio|przejście podziemne
+rotonda|rondo
+gabbiano|mewa
+lucertola|jaszczurka
+imbianchino|malarz pokojowy
+falegname|stolarz
 #P
 acqua frizzante|woda gazowana
 pane fresco|świeży chleb
@@ -2811,6 +2826,21 @@ rinnovare la polizza|odnowić polisę
 ottenere una promozione|dostać awans
 dare la disdetta|złożyć wypowiedzenie
 pagare le spese condominiali|zapłacić opłaty za części wspólne
+dare il pane alle anatre|dawać chleb kaczkom
+un gregge di pecore|stado owiec
+salire sulla bilancia|wejść na wagę
+sotto lo zerbino|pod wycieraczką
+appeso all'attaccapanni|powieszony na wieszaku
+lento come una lumaca|powolny jak ślimak
+vedere uno scoiattolo|zobaczyć wiewiórkę
+elegante come un cigno|elegancki jak łabędź
+chiamare un muratore|wezwać murarza
+passare per il sottopassaggio|przejść przejściem podziemnym
+alla rotonda|na rondzie
+il verso del gabbiano|krzyk mewy
+una lucertola al sole|jaszczurka na słońcu
+chiamare l'imbianchino|wezwać malarza
+andare dal falegname|iść do stolarza
 #S
 Mi chiamo Anna e sono coreana.|Nazywam się Anna i jestem Koreanką.
 Abito a Seul con la mia famiglia.|Mieszkam w Seulu z rodziną.
@@ -4372,6 +4402,21 @@ Ho dimenticato di pagare le spese condominiali.|Zapomniałem zapłacić opłaty 
 Rischi di avere uno scontro se guardi il telefono.|Jeśli patrzysz w telefon, ryzykujesz zderzenie.
 Puoi raccogliere con la paletta?|Możesz to zebrać na szufelkę?
 Devo mettere i panni sullo stendino.|Muszę powiesić pranie na suszarce.
+L'anatra nuota nello stagno.|Kaczka pływa w stawie.
+La pecora dà la lana.|Owca daje wełnę.
+La bilancia è in bagno.|Waga jest w łazience.
+Lo zerbino è bagnato.|Wycieraczka jest mokra.
+L'attaccapanni è vicino alla porta.|Wieszak stoi przy drzwiach.
+C'è una lumaca sulla foglia.|Na liściu jest ślimak.
+Lo scoiattolo sale sull'albero.|Wiewiórka wchodzi na drzewo.
+Sul lago nuota un cigno.|Po jeziorze pływa łabędź.
+Il muratore costruisce il muro.|Murarz stawia mur.
+Il sottopassaggio è buio.|Przejście podziemne jest ciemne.
+La rotonda è nuova.|Rondo jest nowe.
+Un gabbiano vola sul porto.|Nad portem lata mewa.
+La lucertola scappa veloce.|Jaszczurka szybko ucieka.
+L'imbianchino dipinge le pareti.|Malarz maluje ściany.
+Il falegname lavora il legno.|Stolarz obrabia drewno.
 #PEX
 Per me acqua frizzante, grazie.|Dla mnie wodę gazowaną, dziękuję.
 C'è del pane fresco?|Jest świeży chleb?
@@ -5778,6 +5823,21 @@ Ho dimenticato di pagare le spese condominiali.|Zapomniałem zapłacić opłaty 
 Rischi di avere uno scontro se guardi il telefono.|Jeśli patrzysz w telefon, ryzykujesz zderzenie.
 Puoi raccogliere con la paletta?|Możesz to zebrać na szufelkę?
 Devo mettere i panni sullo stendino.|Muszę powiesić pranie na suszarce.
+Al parco i bambini vogliono dare il pane alle anatre.|W parku dzieci chcą dawać chleb kaczkom.
+Sulla strada c'è un gregge di pecore.|Na drodze jest stado owiec.
+Non mi piace salire sulla bilancia.|Nie lubię wchodzić na wagę.
+La chiave è sotto lo zerbino.|Klucz jest pod wycieraczką.
+Il cappotto è appeso all'attaccapanni.|Płaszcz wisi na wieszaku.
+Oggi il traffico è lento come una lumaca.|Dziś ruch jest powolny jak ślimak.
+Nel parco è facile vedere uno scoiattolo.|W parku łatwo zobaczyć wiewiórkę.
+La ballerina è elegante come un cigno.|Tancerka jest elegancka jak łabędź.
+Per riparare il muro bisogna chiamare un muratore.|Żeby naprawić ścianę, trzeba wezwać murarza.
+Per arrivare al binario due bisogna passare per il sottopassaggio.|Żeby dojść na peron drugi, trzeba przejść przejściem podziemnym.
+Alla rotonda prendi la seconda uscita.|Na rondzie wybierz drugi zjazd.
+La mattina sento il verso del gabbiano.|Rano słyszę krzyk mewy.
+Sul muro c'è una lucertola al sole.|Na murze wygrzewa się jaszczurka.
+Prima di traslocare voglio chiamare l'imbianchino.|Przed przeprowadzką chcę wezwać malarza.
+Per un tavolo su misura devi andare dal falegname.|Po stół na wymiar trzeba iść do stolarza.
 #WHY
 acqua frizzante|acqua jest rodzaju żeńskiego; frizzante stoi po rzeczowniku i ma jedną formę dla obu rodzajów.
 pane fresco|pane jest rodzaju męskiego, więc fresco. del pane to „trochę chleba” (rodzajnik cząstkowy).
@@ -7338,3 +7398,18 @@ pagare le spese condominiali|dimenticare di + bezokolicznik.
 avere uno scontro|rischiare di + bezokolicznik.
 raccogliere con la paletta|con wskazuje narzędzie.
 mettere sullo stendino|sullo = su + lo, bo stendino zaczyna się od s + spółgłoski.
+dare il pane alle anatre|dare coś a komuś; a + le = alle.
+un gregge di pecore|gregge jest w liczbie pojedynczej (c'è), potem di + l.mn.
+salire sulla bilancia|su + la = sulla.
+sotto lo zerbino|Przed z stoi lo; sotto nie łączy się z rodzajnikiem.
+appeso all'attaccapanni|attacca + panni: rodzaj męski, nieodmienne; a + l' = all'.
+lento come una lumaca|come + rodzajnik = jak; lento zgadza się z podmiotem.
+vedere uno scoiattolo|Przed s + spółgłoską: uno i lo.
+elegante come un cigno|gn czyta się jak „ń”; elegante ma jedną formę.
+chiamare un muratore|Od muro (mur); po bisogna bezokolicznik.
+passare per il sottopassaggio|sotto + passaggio; per = przez.
+alla rotonda|Od rotondo (okrągły); a + la = alla.
+il verso del gabbiano|verso to głos zwierzęcia; di + il = del.
+una lucertola al sole|al sole = na słońcu; c'è dla jednej rzeczy.
+chiamare l'imbianchino|Od bianco (biały); artysta to pittore.
+andare dal falegname|Do osoby: da + il = dal; męski mimo -e.
