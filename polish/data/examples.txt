@@ -1877,3 +1877,102 @@ odczyt licznika|Odczyt licznika jest jutro rano.|검침은 내일 아침이에�
 podać odczyt|Proszę podać odczyt przez telefon.|검침값을 전화로 알려 주세요.|Please report the reading by phone.
 zatrudniać pracowników|Firma nie chce teraz zatrudniać pracowników.|회사는 지금 직원을 뽑지 않으려 해요.|The company does not want to hire staff now.
 zatrudniać na umowę|Wolą zatrudniać na umowę zlecenia.|그들은 위임 계약으로 고용하는 걸 선호해요.|They prefer to hire on a commission contract.
+śledzić przesyłkę|Możesz śledzić przesyłkę w aplikacji.|앱에서 배송 조회할 수 있어.|You can track the shipment in the app.
+darmowa przesyłka|Od stu złotych jest darmowa przesyłka.|100즈워티부터 무료 배송이야.|Delivery is free from 100 złoty.
+remont mieszkania|Remont mieszkania trwa już dwa miesiące.|집수리가 벌써 두 달째야.|The renovation has been going on for two months.
+zamknięte z powodu remontu|Basen jest zamknięty, wisi kartka: zamknięte z powodu remontu.|수영장에 "공사로 휴관" 안내가 붙어 있어.|The pool has a sign: closed for renovation.
+wezwać hydraulika|Cieknie rura, trzeba wezwać hydraulika.|배관이 새, 배관공 불러야 해.|The pipe is leaking; we need a plumber.
+czekać na hydraulika|Cały dzień będę czekać na hydraulika.|하루 종일 배관공을 기다려야 해.|I'll be waiting for the plumber all day.
+zrobić przelew|Zaraz mogę zrobić przelew.|바로 이체할 수 있어.|I can make the transfer right away.
+potwierdzenie przelewu|Wyślij mi potwierdzenie przelewu.|이체 확인증 보내 줘.|Send me the proof of transfer.
+dwa lata gwarancji|Na pralkę są dwa lata gwarancji.|세탁기는 보증이 2년이야.|The washing machine has a two-year warranty.
+karta gwarancyjna|Gdzie jest karta gwarancyjna?|보증서 어디 있어?|Where is the warranty card?
+iść do przychodni|Z takim kaszlem musisz iść do przychodni.|그런 기침이면 병원에 가야 해.|With that cough you need to go to the clinic.
+rejestracja w przychodni|Rejestracja w przychodni jest od siódmej.|진료소 접수는 7시부터야.|Registration at the clinic opens at seven.
+szukać noclegu|Spóźniliśmy się i musimy szukać noclegu.|늦어서 묵을 데를 찾아야 해.|We're late and need somewhere to stay.
+nocleg ze śniadaniem|Ile kosztuje nocleg ze śniadaniem?|조식 포함 1박에 얼마예요?|How much is bed and breakfast?
+odwoływać spotkanie|Nie lubię odwoływać spotkania w ostatniej chwili.|막판에 약속 취소하는 건 싫어.|I don't like cancelling at the last minute.
+odwoływać lot|Linia zaczęła odwoływać loty przez pogodę.|날씨 때문에 항공사가 결항시키기 시작했어.|The airline began cancelling flights because of the weather.
+potwierdzać rezerwację|Czy muszę potwierdzać rezerwację?|예약 확인을 해야 하나요?|Do I need to confirm the booking?
+potwierdzać odbiór|Kurier każe potwierdzać odbiór podpisem.|택배 기사가 서명으로 수령 확인하래.|The courier wants a signature on receipt.
+wypełniać formularz|Nie cierpię wypełniać formularzy.|서류 작성하는 거 정말 싫어.|I hate filling in forms.
+wypełniać ankietę|Nie musisz wypełniać ankiety.|설문은 안 해도 돼.|You don't have to fill in the survey.
+brak zasięgu|W windzie jest brak zasięgu.|엘리베이터 안은 안 터져.|There's no signal in the lift.
+stracić zasięg|W tunelu możemy stracić zasięg.|터널에서는 끊길 수 있어.|We may lose signal in the tunnel.
+na skrzyżowaniu|Na skrzyżowaniu skręć w lewo.|교차로에서 왼쪽으로 돌아.|Turn left at the crossroads.
+ruchliwe skrzyżowanie|Uważaj, to ruchliwe skrzyżowanie.|조심해, 차 많은 교차로야.|Careful, it's a busy junction.
+jechać objazdem|Musimy jechać objazdem.|우회해서 가야 해.|We have to take the diversion.
+objazd z powodu remontu|Na naszej ulicy jest objazd z powodu remontu.|우리 길은 공사로 우회해야 해.|There's a diversion on our street for roadworks.
+wpłacić zaliczkę|Trzeba wpłacić zaliczkę do środy.|수요일까지 계약금을 내야 해.|The deposit is due by Wednesday.
+zwrot zaliczki|Czy możliwy jest zwrot zaliczki?|계약금 환불이 되나요?|Can the advance be refunded?
+pomóc w przeprowadzce|Możesz mi pomóc w przeprowadzce?|이사 좀 도와줄래?|Can you help me move?
+firma od przeprowadzek|Znasz dobrą firmę od przeprowadzek?|괜찮은 이삿짐 업체 알아?|Do you know a good removal firm?
+stan licznika|Proszę podać stan licznika.|계량기 수치를 알려 주세요.|Please give the meter reading.
+licznik prądu|Licznik prądu jest na klatce.|전기 계량기는 계단실에 있어.|The electricity meter is in the stairwell.
+włączyć zmywarkę|Włącz zmywarkę przed snem.|자기 전에 식기세척기 돌려.|Run the dishwasher before bed.
+włożyć do zmywarki|Tego kubka nie można włożyć do zmywarki.|이 컵은 식기세척기에 넣으면 안 돼.|This mug can't go in the dishwasher.
+zadzwonić domofonem|Jak przyjdziesz, możesz zadzwonić domofonem.|도착하면 인터폰 눌러.|Ring the intercom when you arrive.
+zepsuty domofon|Mamy zepsuty domofon, napisz SMS.|인터폰 고장이야, 문자해.|The intercom is broken, text me.
+odkurzać dywan|Trzeba częściej odkurzać dywan.|카펫은 더 자주 청소기로 밀어야 해.|The carpet needs vacuuming more often.
+odkurzać mieszkanie|W sobotę zwykle muszę odkurzać mieszkanie.|토요일엔 보통 청소기를 돌려야 해.|On Saturdays I usually have to vacuum.
+oddawać książki|Pamiętaj oddawać książki na czas.|책은 제때 반납해.|Remember to return books on time.
+oddawać pieniądze|Nie lubi oddawać pieniędzy.|그 사람은 돈 갚는 걸 싫어해.|They don't like paying money back.
+wyjąć wtyczkę|Przed wyjściem wyjmij wtyczkę żelazka.|나가기 전에 다리미 플러그를 뽑아.|Unplug the iron before you leave.
+inna wtyczka|W tym kraju jest inna wtyczka.|이 나라는 플러그 모양이 달라요.|The plug is different in this country.
+wymienić żarówkę|Trzeba wymienić żarówkę w kuchni.|부엌 전구를 갈아야 해.|The kitchen bulb needs changing.
+przepalona żarówka|To tylko przepalona żarówka.|그냥 전구가 나간 거야.|It is just a burnt-out bulb.
+wziąć parasol|Weź parasol, będzie padać.|비 올 거니까 우산 챙겨.|Take an umbrella, it's going to rain.
+pod parasolem|Chodź pod parasol, pod parasolem zmieścimy się oboje.|이리 와, 우산 같이 쓰면 둘 다 들어가.|Come on, we both fit under the umbrella.
+brać kąpiel w wannie|Lubię wieczorem brać kąpiel w wannie.|저녁에 욕조에서 목욕하는 게 좋아.|I like taking a bath in the evening.
+mieszkanie z wanną|Szukamy mieszkania z wanną.|욕조 있는 집을 찾고 있어요.|We are looking for a flat with a bathtub.
+wziąć wózek|Weź wózek, będzie dużo zakupów.|살 게 많으니까 카트 가져와.|Get a trolley, we have a lot to buy.
+pchać wózek|Ciężko pchać wózek po schodach.|계단에서 유모차 미는 건 힘들어.|It is hard to push a pram on stairs.
+dodać do koszyka|Możesz to dodać do koszyka.|그거 장바구니에 담아도 돼.|You can add it to the basket.
+pełny koszyk|Mam pełny koszyk, a miałem kupić tylko chleb.|빵만 사려 했는데 바구니가 꽉 찼어.|My basket is full and I only meant to buy bread.
+włączać światło|Nie musisz włączać światła, jeszcze widno.|아직 밝으니까 불 안 켜도 돼.|No need to switch on the light, it's still bright.
+włączać telewizor|Rano nie lubię włączać telewizora.|아침에는 TV 켜는 거 싫어.|I don't like switching on the TV in the morning.
+ciepła kołdra|Zimą potrzebna jest ciepła kołdra.|겨울엔 따뜻한 이불이 필요해.|You need a warm duvet in winter.
+pod kołdrą|Najchętniej zostałbym pod kołdrą.|이불 속에 그냥 있고 싶어.|I'd rather stay under the duvet.
+wymienić w kantorze|Euro najlepiej wymienić w kantorze.|유로는 환전소에서 바꾸는 게 제일 좋아.|It's best to change euros at an exchange office.
+kurs w kantorze|Jaki jest dziś kurs w kantorze?|오늘 환전소 환율이 얼마예요?|What's the rate at the exchange today?
+dać napiwek|Czy w Polsce trzeba dać napiwek?|폴란드에선 팁을 줘야 해?|Do you have to tip in Poland?
+bez napiwku|Rachunek jest bez napiwku.|계산서에는 팁이 빠져 있어.|The bill doesn't include a tip.
+na wyprzedaży|Kupiłam tę kurtkę na wyprzedaży.|이 재킷 세일 때 샀어.|I bought this jacket in the sale.
+zimowa wyprzedaż|W styczniu zaczyna się zimowa wyprzedaż.|1월에 겨울 세일이 시작돼.|The winter sale starts in January.
+nastawić budzik|Nie zapomnij nastawić budzika.|알람 맞추는 거 잊지 마.|Don't forget to set the alarm.
+nie słyszeć budzika|Przepraszam, mogłem nie słyszeć budzika.|미안, 알람을 못 들었나 봐.|Sorry, I may not have heard the alarm.
+pomoc w holowaniu|Potrzebuję pomocy w holowaniu samochodu.|차 견인 도움이 필요해요.|I need help towing the car.
+koszt holowania|Jaki jest koszt holowania?|견인비가 얼마예요?|How much is towing?
+przegląd samochodu|Przegląd samochodu kończy mi się w maju.|자동차 검사가 5월에 만료돼.|My car inspection runs out in May.
+zrobić przegląd|Muszę zrobić przegląd przed wyjazdem.|떠나기 전에 점검을 받아야 해.|I need a service before the trip.
+zgłosić kradzież|Chcę zgłosić kradzież portfela.|지갑 도난 신고를 하고 싶어요.|I want to report my wallet stolen.
+kradzież roweru|Kradzież roweru to tu częsty problem.|여긴 자전거 도난이 흔해.|Bike theft is common here.
+iść na wesele|W sobotę idziemy na wesele kuzyna.|토요일에 사촌 결혼식 잔치에 가.|On Saturday we're going to my cousin's wedding.
+prezent na wesele|Co kupić na prezent na wesele?|결혼 선물로 뭘 사지?|What should I buy as a wedding present?
+podpisać się tutaj|Proszę się tu podpisać.|여기에 서명해 주세요.|Please sign here.
+zajęcie przez komornika|Grozi mu zajęcie konta przez komornika.|그의 계좌가 압류될 수 있어.|His account may be seized by a bailiff.
+pismo od komornika|Dostałem pismo od komornika.|집행관한테서 통지서를 받았어.|I got a letter from the bailiff.
+bez prowizji|Czy można wypłacić bez prowizji?|수수료 없이 출금할 수 있나요?|Can I withdraw without a fee?
+pobierać prowizję|Bank będzie pobierać prowizję od przelewu.|은행이 이체 수수료를 뗄 거야.|The bank will charge a transfer fee.
+sprawdzić saldo|Sprawdź saldo, zanim zapłacisz.|결제 전에 잔액 확인해.|Check your balance before paying.
+ujemne saldo|Na koncie mam ujemne saldo.|계좌가 마이너스야.|My account is overdrawn.
+spłacić zaległość|Muszę spłacić zaległość do piątku.|금요일까지 연체금을 갚아야 해.|I must pay the arrears by Friday.
+zaległości w czynszu|Nie mamy zaległości w czynszu.|월세 밀린 거 없어요.|We have no rent arrears.
+nałożyć grzywnę|Sąd może nałożyć grzywnę.|법원이 벌금을 부과할 수 있어.|The court may impose a fine.
+pod groźbą grzywny|Nie wolno tu palić pod groźbą grzywny.|여기서 흡연하면 벌금이야.|No smoking here on pain of a fine.
+złożyć skargę|Chcę złożyć skargę na obsługę.|서비스에 대해 민원을 넣고 싶어요.|I want to file a complaint about the service.
+skarga na sąsiada|To już druga skarga na sąsiada.|이웃 민원이 벌써 두 번째야.|That's the second complaint about the neighbour.
+przedłużyć wizę|Muszę przedłużyć wizę przed latem.|여름 전에 비자를 연장해야 해.|I have to extend my visa before summer.
+wiza pracownicza|Czy potrzebna jest wiza pracownicza?|취업 비자가 필요한가요?|Is a work visa needed?
+po porodzie|Po porodzie mama dostaje urlop.|출산 후에 엄마는 휴가를 받아.|The mother gets leave after the birth.
+szkoła rodzenia przed porodem|Chodzimy do szkoły rodzenia przed porodem.|출산 전 교실에 다녀.|We go to antenatal classes.
+jechać w delegację|W przyszłym tygodniu muszę jechać w delegację.|다음 주에 출장 가야 해.|I have to travel for work next week.
+być w delegacji|Szef ma dziś być w delegacji.|상사는 오늘 출장이래.|The boss is supposed to be away today.
+przyznać rentę|ZUS może przyznać rentę po wypadku.|사고 후에는 ZUS가 연금을 인정할 수 있어.|ZUS may grant a pension after an accident.
+być na rencie|Sąsiad od roku musi być na rencie.|이웃은 1년째 연금으로 지내야 해.|Our neighbour has had to live on a pension for a year.
+w szufladzie|Paszport leży w szufladzie.|여권은 서랍에 있어.|The passport is in the drawer.
+otworzyć szufladę|Nie mogę otworzyć szuflady.|서랍이 안 열려.|I can't open the drawer.
+powiesić na wieszaku|Możesz powiesić kurtkę na wieszaku.|재킷은 옷걸이에 걸면 돼.|You can hang your jacket on the rack.
+pusty wieszak|Jest tu jakiś pusty wieszak?|여기 빈 옷걸이 있어?|Is there an empty hanger here?
+mała portmonetka|Szukam małej portmonetki na drobne.|잔돈 넣을 작은 동전 지갑을 찾아요.|I am looking for a small purse for change.
+w portmonetce|W portmonetce mam tylko drobne.|지갑에는 잔돈만 있어.|I only have change in my purse.

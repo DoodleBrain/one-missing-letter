@@ -431,6 +431,12 @@ maniglia|la|손잡이|handle
 vetrina|la|진열창|shop window
 fontana|la|분수|fountain
 panchina|la|벤치|bench
+lenzuolo|il|침대 시트|sheet
+officina|l'|정비소|garage, workshop
+gomma|la|타이어; 지우개; 고무|tyre; rubber
+ingorgo|l'|교통 정체|traffic jam
+paletta|la|쓰레받기|dustpan
+stendino|lo|빨래 건조대|clothes rack
 #W B1
 mangiare||먹다|to eat
 bere||마시다|to drink
@@ -612,6 +618,11 @@ grandine|la|우박|hail
 pozzanghera|la|물웅덩이|puddle
 martello|il|망치|hammer
 chiodo|il|못|nail
+turno|il|차례, 교대|turn, shift
+funerale|il|장례식|funeral
+mancata consegna|la|배달 실패|missed delivery
+scadere||만료되다|to expire
+scontro|lo|충돌|collision
 #W B2
 viaggio|il|여행|trip
 stazione|la|역|station
@@ -893,6 +904,10 @@ lampione|il|가로등|street lamp
 bancarella|la|노점, 가판|stall
 edicola|l'|신문 가판대|newsstand
 calzolaio|il|구두 수선공|cobbler
+polizza|la|보험 증권|insurance policy
+promozione|la|승진; 판촉 할인|promotion
+disdetta|la|해지 통보|cancellation notice
+spese condominiali|le|공동 관리비|building charges
 #W C1
 salute|la|건강|health
 pensiero|il|생각|thought
@@ -1827,6 +1842,12 @@ la maniglia della porta||문손잡이|the door handle
 in vetrina||진열창에|in the window
 davanti alla fontana||분수 앞에서|in front of the fountain
 seduto su una panchina||벤치에 앉아|sitting on a bench
+cambiare le lenzuola||시트를 갈다|to change the sheets
+portare in officina||정비소에 맡기다|to take to the garage
+bucare una gomma||타이어에 펑크가 나다|to get a flat tyre
+restare in un ingorgo||정체에 갇히다|to get stuck in a jam
+raccogliere con la paletta||쓰레받기로 쓸어 담다|to pick up with the dustpan
+mettere sullo stendino||건조대에 널다|to hang on the rack
 #P B1
 mangiare fuori||외식하다|to eat out
 offrire da bere||술·음료를 사다|to buy a drink
@@ -2008,6 +2029,11 @@ chicchi di grandine||우박 알갱이|hailstones
 saltare nelle pozzanghere||웅덩이에서 첨벙 뛰다|to jump in puddles
 piantare con il martello||망치로 박다|to drive in with a hammer
 appendere a un chiodo||못에 걸다|to hang on a nail
+fare il turno di notte||야간 근무를 하다|to work nights
+andare a un funerale||장례식에 가다|to go to a funeral
+avviso di mancata consegna||부재 배달 안내|missed-delivery notice
+sta per scadere||곧 만료되다|is about to expire
+avere uno scontro||충돌 사고가 나다|to have a collision
 #P B2
 buon viaggio||좋은 여행 되세요|have a good trip
 alla stazione||역에서, 역에|at / to the station
@@ -2289,6 +2315,10 @@ sotto il lampione||가로등 아래에서|under the street lamp
 a una bancarella||노점에서|at a stall
 in edicola||신문 가판대에서|at the newsstand
 portare dal calzolaio||수선집에 맡기다|to take to the cobbler
+rinnovare la polizza||보험을 갱신하다|to renew the policy
+ottenere una promozione||승진하다|to get a promotion
+dare la disdetta||해지를 통보하다|to give notice
+pagare le spese condominiali||관리비를 내다|to pay the building charges
 #P C1
 in buona salute||건강한|in good health
 il pensiero di||…라는 생각|the thought of

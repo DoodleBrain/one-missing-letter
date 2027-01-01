@@ -1520,3 +1520,160 @@ Z pustego i Salomon nie naleje.~pustego:pusty:G:p:z;Salomon:Salomon:N:s:-
 Polacy nie gęsi, iż swój język mają.~Polacy:Polak:Np:s:-;gęsi:gęś:Np:s:-;swój:swój:A:a:język;język:język:A:v:mają
 Szlachetne zdrowie, nikt się nie dowie, jako smakujesz, aż się zepsujesz.~Szlachetne:szlachetny:V:a:zdrowie;zdrowie:zdrowie:V:f:-
 Czytanie książek to najpiękniejsza zabawa, jaką sobie ludzkość wymyśliła.~Czytanie:czytanie:N:s:-;książek:książka:Gp:n:Czytanie;najpiękniejsza:najpiękniejszy:N:a:zabawa;zabawa:zabawa:N:s:-;jaką:jaki:A:v:wymyśliła;ludzkość:ludzkość:N:s:-
+paragon fiskalny~paragon:paragon:N:s:paragon;fiskalny:fiskalny:N:a:paragon
+czy mogę dostać paragon~paragon:paragon:A:v:dostać
+stać w kolejce~kolejce:kolejka:L:p:w
+długa kolejka~kolejka:kolejka:N:s:kolejka;długa:długi:N:a:kolejka
+płacić czynsz~czynsz:czynsz:A:v:płacić
+wysoki czynsz~czynsz:czynsz:N:s:czynsz;wysoki:wysoki:N:a:czynsz
+duże zakupy~zakupy:zakupy:Np:s:zakupy;duże:duży:Np:a:zakupy
+lista zakupów~lista:lista:N:s:lista;zakupów:zakupy:Gp:n:lista
+bagaż podręczny~bagaż:bagaż:N:s:bagaż;podręczny:podręczny:N:a:bagaż
+odebrać bagaż~bagaż:bagaż:A:v:odebrać
+pociąg ma opóźnienie~pociąg:pociąg:N:s:ma;opóźnienie:opóźnienie:A:v:ma
+przepraszam za opóźnienie~opóźnienie:opóźnienie:A:p:za
+zamawiać pizzę~pizzę:pizza:A:v:zamawiać
+zamawiać przez internet~internet:internet:A:p:przez
+pożyczać pieniądze~pieniądze:pieniądz:Ap:v:pożyczać
+pożyczać od kolegi~kolegi:kolega:G:p:od
+naprawiać rower~rower:rower:A:v:naprawiać
+naprawiać błędy~błędy:błąd:Ap:v:naprawiać
+tylko gotówka~gotówka:gotówka:N:s:gotówka
+wypłacić gotówkę~gotówkę:gotówka:A:v:wypłacić
+odebrać paczkę~paczkę:paczka:A:v:odebrać
+wysłać paczkę~paczkę:paczka:A:v:wysłać
+biała koperta~koperta:koperta:N:s:koperta;biała:biały:N:a:koperta
+włożyć do koperty~koperty:koperta:G:p:do
+najbliższy bankomat~bankomat:bankomat:N:s:bankomat;najbliższy:bliski:N:a:bankomat
+wypłacić z bankomatu~bankomatu:bankomat:G:p:z
+peron drugi~peron:peron:N:s:peron;drugi:drugi:N:a:peron
+czekać na peronie~peronie:peron:L:p:na
+mieć katar~katar:katar:A:v:mieć
+krople na katar~krople:kropla:Np:s:krople;katar:katar:A:p:na
+wyrzucić śmieci~śmieci:śmieć:Ap:v:wyrzucić
+kosz na śmieci~kosz:kosz:N:s:kosz;śmieci:śmieć:Ap:p:na
+wysyłać wiadomości~wiadomości:wiadomość:Ap:v:wysyłać
+wysyłać zdjęcia~zdjęcia:zdjęcie:Ap:v:wysyłać
+odbierać telefon~telefon:telefon:A:v:odbierać
+odbierać dzieci~dzieci:dziecko:Ap:v:odbierać
+sprawdzać pocztę~pocztę:poczta:A:v:sprawdzać
+sprawdzać godzinę~godzinę:godzina:A:v:sprawdzać
+parkować przed domem~domem:dom:I:p:przed
+parkować na ulicy~ulicy:ulica:L:p:na
+ładowarka do telefonu~ładowarka:ładowarka:N:s:ładowarka;telefonu:telefon:G:p:do
+pożyczyć ładowarkę~ładowarkę:ładowarka:A:v:pożyczyć
+suszarka do włosów~suszarka:suszarka:N:s:suszarka;włosów:włos:Gp:p:do
+suszarka na pranie~suszarka:suszarka:N:s:suszarka;pranie:pranie:A:p:na
+włączyć odkurzacz~odkurzacz:odkurzacz:A:v:włączyć
+nowy odkurzacz~odkurzacz:odkurzacz:N:s:odkurzacz;nowy:nowy:N:a:odkurzacz
+iść do drogerii~drogerii:drogeria:G:p:do
+w drogerii~drogerii:drogeria:L:p:w
+iść chodnikiem~chodnikiem:chodnik:I:v:iść
+śliski chodnik~chodnik:chodnik:N:s:chodnik;śliski:śliski:N:a:chodnik
+zniżka dla studentów~zniżka:zniżka:N:s:zniżka;studentów:student:Gp:p:dla
+dostać zniżkę~zniżkę:zniżka:A:v:dostać
+zejść do piwnicy~piwnicy:piwnica:G:p:do
+trzymać w piwnicy~piwnicy:piwnica:L:p:w
+nowe meble~meble:mebel:Np:s:meble;nowe:nowy:Np:a:meble
+skręcać meble~meble:mebel:Ap:v:skręcać
+kupować przez internet~internet:internet:A:p:przez
+kupować bilety~bilety:bilet:Ap:v:kupować
+ważyć bagaż~bagaż:bagaż:A:v:ważyć
+mieć doświadczenie~doświadczenie:doświadczenie:A:v:mieć
+z doświadczenia~doświadczenia:doświadczenie:G:p:z
+umiejętności językowe~umiejętności:umiejętność:Np:s:umiejętności;językowe:językowy:Np:a:umiejętności
+rozwijać umiejętności~umiejętności:umiejętność:Ap:v:rozwijać
+dokonać wyboru~wyboru:wybór:G:v:dokonać
+nie mieć wyboru~wyboru:wybór:G:x:mieć
+podjąć decyzję~decyzję:decyzja:A:v:podjąć
+trudna decyzja~decyzja:decyzja:N:s:decyzja;trudna:trudny:N:a:decyzja
+ochrona środowiska~ochrona:ochrona:N:s:ochrona;środowiska:środowisko:G:n:ochrona
+środowisko pracy~środowisko:środowisko:N:s:środowisko;pracy:praca:G:n:środowisko
+na zdrowie!~zdrowie:zdrowie:A:p:na
+dbać o zdrowie~zdrowie:zdrowie:A:p:o
+członek społeczeństwa~członek:członek:N:s:członek;społeczeństwa:społeczeństwo:G:n:członek
+w społeczeństwie~społeczeństwie:społeczeństwo:L:p:w
+rozmowa kwalifikacyjna~rozmowa:rozmowa:N:s:rozmowa;kwalifikacyjna:kwalifikacyjny:N:a:rozmowa
+prowadzić rozmowę~rozmowę:rozmowa:A:v:prowadzić
+wysłać wiadomość~wiadomość:wiadomość:A:v:wysłać
+dobra wiadomość~wiadomość:wiadomość:N:s:wiadomość;dobra:dobry:N:a:wiadomość
+w podróży~podróży:podróż:L:p:w
+szczęśliwej podróży!~podróży:podróż:G:f:życzyć;szczęśliwej:szczęśliwy:G:a:podróży
+w wyniku czegoś~wyniku:wynik:L:p:w;czegoś:coś:G:n:wyniku
+dobry wynik~wynik:wynik:N:s:wynik;dobry:dobry:N:a:wynik
+główna przyczyna~przyczyna:przyczyna:N:s:przyczyna;główna:główny:N:a:przyczyna
+z tej przyczyny~przyczyny:przyczyna:G:p:z;tej:ten:G:a:przyczyny
+znaleźć rozwiązanie~rozwiązanie:rozwiązanie:A:v:znaleźć
+rozwiązanie problemu~rozwiązanie:rozwiązanie:N:s:rozwiązanie;problemu:problem:G:n:rozwiązanie
+zmiana klimatu~zmiana:zmiana:N:s:zmiana;klimatu:klimat:G:n:zmiana
+na zmianę~zmianę:zmiana:A:p:na
+mieć możliwość~możliwość:możliwość:A:v:mieć
+w miarę możliwości~miarę:miara:A:p:w;możliwości:możliwość:G:n:miarę
+to zależy od ciebie~ciebie:ty:G:p:od
+zależy mi na tym~mi:ja:D:v:zależy;tym:to:L:p:na
+porównać ceny~ceny:cena:Ap:v:porównać
+porównać coś z czymś~coś:coś:A:v:porównać;czymś:coś:I:p:z
+wyjaśnić sytuację~sytuację:sytuacja:A:v:wyjaśnić
+wyjaśnić nieporozumienie~nieporozumienie:nieporozumienie:A:v:wyjaśnić
+uczestniczyć w spotkaniu~spotkaniu:spotkanie:L:p:w
+uczestniczyć w kursie~kursie:kurs:L:p:w
+oczekiwać pomocy~pomocy:pomoc:G:v:oczekiwać
+oczekiwać na odpowiedź~odpowiedź:odpowiedź:A:p:na
+wyjąć wtyczkę~wtyczkę:wtyczka:A:v:wyjąć
+inna wtyczka~wtyczka:wtyczka:N:s:wtyczka
+wymienić żarówkę~żarówkę:żarówka:A:v:wymienić
+przepalona żarówka~żarówka:żarówka:N:s:żarówka;przepalona:przepalony:N:a:żarówka
+wziąć parasol~parasol:parasol:A:v:wziąć
+pod parasolem~parasolem:parasol:I:p:pod
+brać kąpiel w wannie~kąpiel:kąpiel:A:v:brać;wannie:wanna:L:p:w
+mieszkanie z wanną~wanną:wanna:I:p:z
+wziąć wózek~wózek:wózek:A:v:wziąć
+pchać wózek~wózek:wózek:A:v:pchać
+dodać do koszyka~koszyka:koszyk:G:p:do
+pełny koszyk~koszyk:koszyk:A:v:mieć;pełny:pełny:A:a:koszyk
+włączać światło~światło:światło:A:v:włączać
+włączać telewizor~telewizor:telewizor:A:v:włączać
+ciepła kołdra~kołdra:kołdra:N:s:kołdra;ciepła:ciepły:N:a:kołdra
+pod kołdrą~kołdrą:kołdra:I:p:pod
+wymienić w kantorze~kantorze:kantor:L:p:w
+kurs w kantorze~kurs:kurs:N:s:kurs;kantorze:kantor:L:p:w
+dać napiwek~napiwek:napiwek:A:v:dać
+bez napiwku~napiwku:napiwek:G:p:bez
+na wyprzedaży~wyprzedaży:wyprzedaż:L:p:na
+zimowa wyprzedaż~wyprzedaż:wyprzedaż:N:s:wyprzedaż;zimowa:zimowy:N:a:wyprzedaż
+nastawić budzik~budzik:budzik:A:v:nastawić
+nie słyszeć budzika~budzika:budzik:G:x:słyszeć
+pomoc w holowaniu~holowaniu:holowanie:L:p:w
+koszt holowania~holowania:holowanie:G:n:koszt
+przegląd samochodu~przegląd:przegląd:N:s:przegląd;samochodu:samochód:G:n:przegląd
+zrobić przegląd~przegląd:przegląd:A:v:zrobić
+zgłosić kradzież~kradzież:kradzież:A:v:zgłosić
+kradzież roweru~kradzież:kradzież:N:s:kradzież;roweru:rower:G:n:kradzież
+iść na wesele~wesele:wesele:A:p:na
+prezent na wesele~prezent:prezent:N:s:prezent;wesele:wesele:A:p:na
+zajęcie przez komornika~zajęcie:zajęcie:N:s:zajęcie;komornika:komornik:A:p:przez
+pismo od komornika~pismo:pismo:N:s:pismo;komornika:komornik:G:p:od
+bez prowizji~prowizji:prowizja:G:p:bez
+pobierać prowizję~prowizję:prowizja:A:v:pobierać
+sprawdzić saldo~saldo:saldo:A:v:sprawdzić
+ujemne saldo~saldo:saldo:A:v:mieć;ujemne:ujemny:A:a:saldo
+spłacić zaległość~zaległość:zaległość:A:v:spłacić
+zaległości w czynszu~zaległości:zaległość:G:x:mieć;czynszu:czynsz:L:p:w
+nałożyć grzywnę~grzywnę:grzywna:A:v:nałożyć
+pod groźbą grzywny~groźbą:groźba:I:p:pod;grzywny:grzywna:G:n:groźbą
+złożyć skargę~skargę:skarga:A:v:złożyć
+skarga na sąsiada~skarga:skarga:N:s:skarga;sąsiada:sąsiad:A:p:na
+przedłużyć wizę~wizę:wiza:A:v:przedłużyć
+wiza pracownicza~wiza:wiza:N:s:wiza;pracownicza:pracowniczy:N:a:wiza
+po porodzie~porodzie:poród:L:p:po
+szkoła rodzenia przed porodem~szkoła:szkoła:N:s:szkoła;rodzenia:rodzenie:G:n:szkoła;porodem:poród:I:p:przed
+jechać w delegację~delegację:delegacja:A:p:w
+być w delegacji~delegacji:delegacja:L:p:w
+przyznać rentę~rentę:renta:A:v:przyznać
+być na rencie~rencie:renta:L:p:na
+w szufladzie~szufladzie:szuflada:L:p:w
+otworzyć szufladę~szufladę:szuflada:A:v:otworzyć
+powiesić na wieszaku~wieszaku:wieszak:L:p:na
+pusty wieszak~wieszak:wieszak:N:s:wieszak;pusty:pusty:N:a:wieszak
+mała portmonetka~portmonetka:portmonetka:N:s:portmonetka;mała:mały:N:a:portmonetka
+w portmonetce~portmonetce:portmonetka:L:p:w
