@@ -663,6 +663,11 @@ Beerdigung|die|장례식|funeral
 Panne|die|(차·기계) 고장|breakdown
 Schicht|die|교대 근무|shift
 Schalter|der|창구; 스위치|counter; switch
+Arbeitszeugnis|das|경력 증명서(근무 평가서)|employer's reference
+Nachzahlung|die|추가 납부액|additional payment
+Rücksendung|die|반품|return shipment
+Lieferadresse|die|배송 주소|delivery address
+Sprachkurs|der|어학 강좌|language course
 #W B2
 Herausforderung|die|도전, 난제|challenge
 Voraussetzung|die|전제 조건|prerequisite
@@ -946,6 +951,14 @@ Widerrufsrecht|das|청약 철회권|right of withdrawal
 Sperrmüll|der|대형 폐기물|bulky waste
 Beförderung|die|승진|promotion
 Diebstahl|der|절도|theft
+Aufenthaltserlaubnis|die|체류 허가|residence permit
+Krankenversicherung|die|건강보험|health insurance
+Rentenversicherung|die|연금 보험|pension insurance
+Selbstbeteiligung|die|자기 부담금|excess, deductible
+Reklamation|die|(상품) 불만 제기, 교환 요청|complaint about goods
+Betriebskostenabrechnung|die|관리비 정산서|service charge statement
+Bewerbungsfrist|die|지원 마감(접수 기간)|application deadline
+Probearbeit|die|시험 근무|trial work day
 #W C1
 Abwägung|die|비교 형량, 저울질|weighing up
 Ansatz|der|접근법, 단초|approach
@@ -2113,6 +2126,11 @@ zur Beerdigung gehen||장례식에 가다|to go to the funeral
 eine Panne haben||고장이 나다|to break down
 die Schicht tauschen||근무를 바꾸다|to swap shifts
 am Schalter fragen||창구에서 물어보다|to ask at the counter
+um ein Arbeitszeugnis bitten||경력 증명서를 요청하다|to ask for a reference
+eine Nachzahlung leisten||추가 금액을 납부하다|to make an additional payment
+ein Paket zurückschicken||소포를 반송하다|to send a parcel back
+die Lieferadresse ändern||배송 주소를 바꾸다|to change the delivery address
+sich für einen Sprachkurs anmelden||어학 강좌에 등록하다|to sign up for a language course
 #P B2
 im Wettbewerb stehen||경쟁하다|to be in competition
 eine Herausforderung annehmen||도전을 받아들이다|to accept a challenge
@@ -2396,6 +2414,14 @@ vom Widerrufsrecht Gebrauch machen||철회권을 행사하다|to use the right o
 Sperrmüll anmelden||대형 폐기물 수거를 신청하다|to book a bulky-waste collection
 eine Beförderung bekommen||승진하다|to get promoted
 einen Diebstahl melden||도난을 신고하다|to report a theft
+die Aufenthaltserlaubnis verlängern||체류 허가를 연장하다|to extend the residence permit
+eine Krankenversicherung abschließen||건강보험에 가입하다|to take out health insurance
+in die Rentenversicherung einzahlen||연금 보험료를 내다|to pay into the pension scheme
+eine Selbstbeteiligung vereinbaren||자기 부담금을 정하다|to agree on an excess
+eine Reklamation einreichen||상품 불만을 접수하다|to file a complaint
+die Betriebskostenabrechnung prüfen||정산서를 확인하다|to check the statement
+die Bewerbungsfrist verpassen||지원 마감을 놓치다|to miss the application deadline
+zur Probearbeit eingeladen werden||시험 근무에 불리다|to be invited for a trial day
 #P C1
 nach Abwägung aller Argumente||모든 논거를 따져 본 뒤|after weighing all arguments
 ein vielversprechender Ansatz||유망한 접근법|a promising approach
