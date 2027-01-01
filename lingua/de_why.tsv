@@ -181,7 +181,7 @@ lange warten|mussten은 müssen의 과거(움라우트 없음).|mussten is the p
 Zeit brauchen|etwas = 약간. 관사 없음.|etwas = a little; no article.
 sehr mögen|mögen: ich mag. 여성 4격 deine neue.|mögen: ich mag. Feminine accusative deine neue.
 das Leben lieben|das Leben: leben의 명사화.|das Leben is the noun from leben.
-Bescheid wissen|wissen: ich weiß, du weißt.|wissen: ich weiß, du weißt.
+Bescheid wissen|Bescheid wissen은 '사정을 알고 있다'. wissen(알다)은 단수에서 모음이 바뀌어요: ich weiß, du weißt, er weiß(복수는 wir wissen). 질문이라 동사 weißt가 맨 앞이에요.|Bescheid wissen = to be in the know. wissen is irregular in the singular: ich weiß, du weißt, er weiß.
 die Stadt gut kennen|als + 직업은 관사 없음. kennen + 4격.|als + profession without article; kennen + accusative.
 an die Zukunft denken|denken an + 4격.|denken an + accusative.
 an Gott glauben|glauben an + 4격 = 존재를 믿다. Gott는 관사 없이.|glauben an + accusative; Gott without article.
@@ -195,7 +195,7 @@ gern möchten|mit + 3격 Ihnen.|mit + dative Ihnen.
 Schlange stehen|vor + 3격(위치). Schlange stehen: stehen이 두 번째.|vor + dative. In Schlange stehen the verb moves to second place.
 bequem sitzen|man + 조동사 + 원형.|man + modal + infinitive.
 im Bett liegen|liegen(누워 있다)은 위치라 im(3격).|liegen is position, so dative: im.
-schnell laufen|laufen: du läufst, er läuft.|laufen: du läufst, er läuft.
+schnell laufen|laufen(달리다)은 du와 er에서 a가 ä로 바뀌어요: du läufst, er läuft. schnell은 형용사 모양 그대로 '빨리'라는 부사가 돼요. kannst 뒤 원형 laufen은 끝에.|laufen changes a to ä: du läufst, er läuft. The infinitive goes last after kannst.
 schwimmen gehen|gehen + 원형 = ~하러 가다.|gehen + infinitive = go doing.
 tanzen gehen|원형 두 개: tanzen gehen이 끝.|Two infinitives at the end: tanzen gehen.
 im Chor singen|seit + 3격(einem Jahr) + 현재형.|seit + dative + present tense.
@@ -252,7 +252,7 @@ sehr viel|완료: hat … gekostet.|Perfect: hat … gekostet.
 viel Glück|bei(~할 때·~에서) + 3격: die Prüfung → der. '시험에서 행운을'.|bei + dative: der Prüfung.
 ein wenig|ein wenig은 변하지 않아요.|ein wenig does not change its form.
 ich auch|맞장구는 주어 격 + auch.|Agreement: subject pronoun + auch.
-noch einmal|noch einmal = nochmal.|noch einmal = nochmal.
+noch einmal|noch einmal(한 번 더)은 '아직·더'(noch) + '한 번'(einmal). 말할 때는 줄여서 nochmal이라고 해요. 다시 말해 달라고 부탁할 때 자주 써요.|noch einmal = once more; spoken short form nochmal.
 schon wieder|날씨는 '그것(es)'을 주어로 써요. es regnet. schon wieder는 '또'.|Weather uses impersonal es.
 Wie bitte?|완료: habe … verstanden(ge- 없음).|Participle verstanden has no ge-.
 danke schön|für(~에 대한 감사) + 4격: die Einladung. 3격을 쓰지 않아요.|Thanks for takes für + accusative.
@@ -323,7 +323,7 @@ am Fluss spazieren gehen|am = an dem(위치). spazieren은 끝.|am = an dem (loc
 am See|der See = 호수, die See = 바다.|der See = lake, die See = sea.
 im Wald|im Wald(3격), in den Wald(4격, 이동).|im Wald (there), in den Wald (into).
 auf der Insel|섬은 auf. 복수 부정 keine.|Islands take auf; plural negation keine.
-am Strand|am Strand = an dem Strand.|am Strand = on the beach.
+am Strand|am은 an dem을 줄인 말이에요. 해변 '가장자리에 있다'는 위치라 an + 3격이고, der Strand가 남성이라 dem. 해변으로 갈 때는 an den Strand(4격).|am = an dem (position, dative). Going there takes an den Strand.
 an der Grenze|수동태: wird + 과거분사.|Passive: wird + participle.
 den Ausweis zeigen|남성 4격 den Ausweis.|Masculine accusative den Ausweis.
 den Reisepass verlängern|남성 4격 meinen.|Masculine accusative meinen.
@@ -365,7 +365,7 @@ von ganzem Herzen|Herz의 3격은 Herzen.|Herz has the dative Herzen.
 Blut abnehmen|abnehmen 분리, 당하는 사람 3격 mir.|abnehmen splits; the patient is dative.
 eine Tablette nehmen|약을 '먹다'는 nehmen.|Medicine is "taken" (nehmen).
 ein Rezept ausprobieren|ausprobieren 분리.|ausprobieren is separable.
-beim Zahnarzt|beim = bei dem.|beim = bei dem.
+beim Zahnarzt|beim = bei dem. 의사·치과처럼 '그 사람에게(그 병원에) 있다'는 bei + 3격이에요. 가러 갈 때는 zum Zahnarzt gehen.|beim = bei dem: being at the dentist's. Going there is zum Zahnarzt.
 klassische Musik|여성, 관사 없으면 -e.|Feminine without article: -e.
 ein Lied singen|das Lied 중성 ein.|das Lied is neuter.
 ein Bild malen|malen(그리다)과 mahlen(갈다)은 발음이 같아요.|malen (paint) and mahlen (grind) sound alike.
@@ -388,21 +388,21 @@ mit dem Vermieter|mit은 늘 3격: der Vermieter → dem. ein Problem은 haben�
 einen Vertrag unterschreiben|unterschreiben은 비분리.|unterschreiben is inseparable.
 ein Formular ausfüllen|조동사 + 끝에 ausfüllen.|Modal + ausfüllen at the end.
 mit Unterschrift|mit + 3격, 관사 없음.|mit + dative without article.
-die Anmeldung zum Kurs|zum = zu dem.|zum = zu dem.
+die Anmeldung zum Kurs|zum = zu dem(der Kurs의 3격). '~에 대한 신청'은 Anmeldung zu + 3격으로 말해요. 주어는 die Anmeldung이고 möglich는 어미 없이 써요.|Anmeldung zu + dative; zum = zu dem. möglich takes no ending after ist.
 früh aufstehen|조동사와 함께면 aufstehen 붙여서.|aufstehen stays joined after a modal.
 mit der Arbeit anfangen|anfangen mit + 3격, an은 끝.|anfangen mit + dative; an goes last.
 mit dem Rauchen aufhören|aufhören mit + 3격.|aufhören mit + dative.
 groß einkaufen|vor + 복수 3격 Feiertagen.|vor + dative plural.
 bei der Bank anrufen|기관에 전화는 bei + 3격, 사람은 4격.|Institutions: bei + dative; people: accusative.
-zum Geburtstag einladen|einladen: er lädt … ein.|einladen: er lädt … ein.
-vom Bahnhof abholen|vom = von dem.|vom = von dem.
+zum Geburtstag einladen|einladen(초대하다)은 분리동사라 er lädt … ein으로 갈라지고, er에서는 a가 ä가 돼요. '생일에'는 zu + 3격: zum Geburtstag.|einladen is separable with a vowel change: er lädt … ein. The occasion takes zu + dative.
+vom Bahnhof abholen|vom = von dem. '역에서 (데려오다)'라는 출발점은 von + 3격. abholen은 können 뒤라 붙여 쓰고, dich는 4격 '너를'.|vom = von dem marks the starting point; abholen stays joined after kann.
 Blumen mitbringen|mitbringen 분리.|mitbringen is separable.
 am Bahnhof ankommen|ankommen은 am(3격), an은 끝.|ankommen takes am (dative); an goes last.
 pünktlich abfahren|sollen: 전해 들은 예정.|sollen reports what is scheduled.
 in Köln umsteigen|조동사 뒤 원형은 붙여서.|Infinitive stays joined after a modal.
 in den Zug einsteigen|타는 방향 in + 4격.|Boarding: in + accusative.
 aus dem Bus aussteigen|aus + 3격. Aussteigen은 명사화.|aus + dative; Aussteigen is a noun here.
-Geld ausgeben|ausgeben: er gibt … aus.|ausgeben: er gibt … aus.
+Geld ausgeben|ausgeben(돈을 쓰다)은 분리동사예요: man gibt … aus. er/man에서는 e가 i로 바뀌어요(ich gebe, er gibt). mehr Geld는 '더 많은 돈'.|ausgeben is separable and changes e to i: man gibt … aus.
 Geld sparen|für + 4격: ein Auto. 목표를 위해 '돈을 모으다'. Geld는 셀 수 없어 관사 없음.|für + accusative; Geld has no article.
 viel Geld verdienen|als + 직업, 관사 없음.|als + profession, no article.
 sich Geld leihen|빌릴 때는 sich(3격) etwas leihen.|To borrow: sich (dative) etwas leihen.
@@ -452,7 +452,7 @@ zu spät kommen|dass절은 동사가 끝: dass ich komme. zu spät는 '너무 �
 morgen früh|morgen früh = 내일 아침.|morgen früh = tomorrow morning.
 in der Nähe|es gibt 의문문: Gibt es …?|Question form: Gibt es …?
 weit weg|weg(떨어진 곳에)는 weit와 붙어 '아주 멀리'. e를 짧게 '벡'으로 읽어요. 길게 '베크'로 읽는 der Weg(길)와 달라요.|weg (away, short e) differs from der Weg (way).
-ein hoher Turm|hoch → hoher.|hoch → hoher before an ending.
+ein hoher Turm|hoch(높은)는 어미가 붙으면 c가 빠져 hoh-가 돼요: ein hoher Turm. 비교: Der Turm ist hoch(어미 없을 때). der Turm이 남성이라 -er.|hoch drops the c before an ending (hoher); without an ending: der Turm ist hoch.
 dunkle Haare|die Haare는 보통 복수. 관사 없는 복수 4격은 -e: dunkle.|Hair is usually plural in German.
 ein helles Zimmer|중성 ein helles.|Neuter ein helles.
 sauber machen|sauber machen: 형용사가 문장 끝.|In sauber machen the adjective goes last.
@@ -522,7 +522,7 @@ nach einer Lösung suchen|suchen nach + 3격.|suchen nach + dative.
 ein Ziel erreichen|werden + 원형 = 미래.|werden + infinitive = future.
 aus diesem Grund|aus + 3격: diesem.|aus + dative: diesem.
 zur Folge haben|etwas zur Folge haben = 결과를 낳다.|etwas zur Folge haben = to result in.
-von Vorteil sein|von Vorteil sein.|von Vorteil sein.
+von Vorteil sein|von Vorteil sein은 '유리하다'. von + 관사 없는 명사로 성질을 말하는 표현이에요(비교: von Nutzen sein). 주어가 복수라 sind.|von Vorteil sein = to be an advantage; the plural subject takes sind.
 zum Nachteil von|von + 3격 복수(-n).|von + dative plural (-n).
 einen Unterschied machen|남성 4격 einen großen.|Accusative einen großen.
 ein komisches Gefühl|so ein = 그런, 왠지.|so ein = such a.
@@ -579,7 +579,7 @@ sich für etwas entscheiden|sich entscheiden für + 4격.|sich entscheiden für 
 sich verbessern|sich verbessern 재귀, 완료 haben.|reflexive with haben.
 sich verändern|sich verändern 재귀.|sich verändern is reflexive.
 sich gut entwickeln|sich entwickeln(발달하다)은 재귀. das Baby는 3인칭이라 sich. gut는 부사.|Reflexive sich for third person.
-ein Restaurant empfehlen|empfehlen: er empfiehlt.|empfehlen: er empfiehlt.
+ein Restaurant empfehlen|empfehlen(추천하다)은 er에서 e가 ie로 바뀌어요: er empfiehlt. 여기서는 Können Sie 뒤라 원형이 문장 끝에 와요.|empfehlen changes to er empfiehlt; here the infinitive goes last after können.
 den Weg beschreiben|3격 mir + 4격 den Weg.|Dative mir + accusative.
 Preise vergleichen|복수 4격, 관사 없음.|Plural without article.
 jemanden überzeugen|es ist … zu 부정사.|es ist … zu-infinitive.
@@ -590,10 +590,10 @@ den Besuch erlauben|erlauben + 4격, 사람은 3격.|erlauben: thing accusative,
 streng verboten|verboten은 verbieten의 과거분사.|verboten is the participle of verbieten.
 Stress vermeiden|durch + 4격 = 수단.|durch + accusative for means.
 Geld verlangen|zu viel = 너무 많이.|zu viel = too much.
-ein Versprechen halten|halten: er hält.|halten: er hält.
+ein Versprechen halten|halten(지키다)은 du와 er에서 a가 ä가 돼요: du hältst, er hält. sein Versprechen은 '자기 약속'(중성 4격). Versprechen은 versprechen의 명사형.|halten: er hält. Versprechen is the verb used as a neuter noun.
 den Zug erreichen|wenn절 뒤 동사 먼저.|Verb first after wenn-clause.
 eine Chance verpassen|diese는 die Chance(여성) 4격. nicht는 동사 verpassen 앞.|diese matches feminine Chance.
-einen Preis gewinnen|beim = bei dem.|beim = bei dem.
+einen Preis gewinnen|beim = bei dem(der Wettbewerb). '대회에서'처럼 행사 중에는 bei를 써요. gewinnen의 과거분사는 gewonnen이고 문장 끝에 와요.|beim = bei dem for an event; participle gewonnen goes last.
 die Geduld verlieren|du 명령형 verlier.|du-imperative verlier.
 sich vor Kälte schützen|sich schützen vor + 3격.|sich schützen vor + dative.
 Blut spenden|gehen + 원형 = ~하러 가다.|gehen + infinitive.
@@ -604,7 +604,7 @@ Urlaub beantragen|Urlaub 관사 없음.|Urlaub without article.
 Geld überweisen|überweisen은 비분리.|überweisen is inseparable.
 den Vertrag verlängern|um + 숫자·기간은 '~만큼': um ein Jahr(1년). den Vertrag는 남성 4격.|um = by an amount.
 ein zuverlässiger Partner|suchen + 4격. 남성 einen 뒤 형용사 -en: zuverlässigen Partner.|After einen the adjective takes -en.
-sich selbstständig machen|sich selbstständig machen.|sich selbstständig machen.
+sich selbstständig machen|sich selbstständig machen은 '독립해 창업하다'. sich는 주어에 맞춰 바뀌어요(ich mache mich). will 뒤라 원형 machen은 끝에.|To set up on your own; the reflexive pronoun follows the subject (ich mache mich).
 arbeitslos werden|werden의 완료: sind … geworden.|Perfect of werden: sind … geworden.
 berufstätige Mütter|helfen + 3격 복수.|helfen + dative plural.
 verantwortlich für|verantwortlich für + 4격(~의 책임이 있는). deine Fehler는 복수 4격.|verantwortlich für + accusative plural.
@@ -617,7 +617,7 @@ falls nötig|falls(만약 ~라면)는 종속접속사인데 여기선 동사가 
 wie üblich|wie üblich는 삽입구.|wie üblich = as usual.
 ein dringender Fall|sein 뒤 1격, der Fall 남성이라 ein dringender. dringend는 dringen(밀고 들어가다)의 현재분사.|Masculine nominative ein … -er.
 nicht erlaubt|erlaubt는 erlauben의 과거분사.|erlaubt is the participle.
-kostenloses WLAN|das WLAN: kostenloses.|Neuter: kostenloses.
+kostenloses WLAN|WLAN은 중성(das)이에요. 관사가 없으면 형용사가 das의 어미를 대신 달아 kostenloses. es gibt 뒤는 4격이지만 중성은 1격과 같아요.|WLAN is neuter; without article the adjective takes -es. es gibt needs the accusative.
 öffentliche Verkehrsmittel|mit + 복수 3격(-n).|mit + dative plural (-n).
 Miete plus Nebenkosten|Nebenkosten은 복수만 있어요.|Nebenkosten is plural only.
 den Haushalt führen|bei euch = 너희 집에서는.|bei euch = at your place.
@@ -627,7 +627,7 @@ Verantwortung übernehmen|man은 단수 muss. übernehmen은 비분리라 원형
 die deutsche Kultur|interessieren: 사물이 주어, 사람 4격.|thing is subject, person accusative.
 Fortschritte machen|machen의 복수 4격 Fortschritte, 관사 없음. der Fortschritt의 복수.|Bare plural object.
 die Mehrheit der Menschen|der Menschen 2격 복수.|genitive plural.
-die Bevölkerung der Stadt|wachsen: er/sie wächst.|wachsen: wächst.
+die Bevölkerung der Stadt|der Stadt는 2격 '도시의'(die Stadt → der Stadt). wachsen(늘다)은 er/sie에서 ä: sie wächst. 주어 die Bevölkerung은 여성 단수.|der Stadt is genitive; wachsen: sie wächst.
 ins Ausland gehen|ins Ausland(방향).|ins Ausland (direction).
 die Wirtschaft stärken|stärken(강화하다)은 stark(강한)에서 온 동사. die Wirtschaft 여성 4격.|stärken comes from stark; feminine accusative.
 ein großes Unternehmen|중성 4격 ein großes.|Neuter accusative ein großes.
@@ -716,7 +716,7 @@ eine klare Haltung|in + 3격 여성 dieser.|in + dative dieser.
 das Bewusstsein verlieren|das Bewusstsein은 중성 4격(1격과 같음). 완료는 hat … verloren(불규칙 과거분사).|das is unchanged in the accusative; verloren is irregular.
 aus dem Gedächtnis|aus + 3격: das Gedächtnis → dem. '기억에서 꺼내'. spielen은 4격 das Stück(작품).|aus + dative dem Gedächtnis = from memory.
 den Verstand verlieren|bei + 3격 = ~ 때문에.|bei = with.
-zur Vernunft kommen|zur = zu der.|zur = zu der.
+zur Vernunft kommen|zur = zu der(die Vernunft 3격). zur Vernunft kommen은 '정신을 차리다'라는 관용 표현. 부사 endlich가 앞이라 kommt er 순서.|An idiom with zur = zu der; after endlich the verb comes before er.
 aus Überzeugung|aus + 무관사 명사는 '~ 때문에(동기)'. vegan은 형용사·부사로 어미 없음.|aus + bare noun gives the reason; vegan is uninflected.
 mit Begeisterung|mit + 관사 없는 추상명사는 '~하며(태도)'. die Begeisterung(-ung 여성)이라 관사를 쓰면 mit einer.|mit + bare noun describes manner: enthusiastically.
 eine große Enttäuschung|sein(war) 뒤는 1격. -ung이라 eine, groß에 여성 -e.|Nominative after war; feminine eine große.
@@ -730,7 +730,7 @@ um Verzeihung bitten|bitten + 4격 + um.|bitten + accusative + um.
 Rücksicht nehmen auf|Rücksicht auf + 4격.|auf + accusative.
 eine gewisse Vertrautheit|zwischen + 3격 uns.|zwischen + dative.
 im Gegensatz zu|im Gegensatz zu + 3격: ihm(er의 3격). 장소 표현처럼 앞에 두면 mag ich.|zu takes the dative: ihm; then verb before ich.
-im Vergleich zu|zum = zu dem.|zum = zu dem.
+im Vergleich zu|im Vergleich zu + 3격은 '~와 비교해'. zum = zu dem, das Vorjahr(작년)이라 zum Vorjahr. wärmer는 warm의 비교급(움라우트).|im Vergleich zu + dative; wärmer is the comparative of warm.
 mit Ausnahme von|von + 3격. 요일 Sonntag은 관사 없이 써요. täglich는 '매일'.|von + dative; weekdays take no article here.
 in der Regel|in + 3격, 그 뒤 동사.|verb right after the phrase.
 zu diesem Zweck|zu + 3격 diesem.|zu + dative.
@@ -780,7 +780,7 @@ eine Aufführung besuchen|besuchen + 4격 eine Aufführung(-ung 여성). 때를 
 ein berühmtes Gemälde|ein berühmtes(중성).|neuter.
 einen Roman lesen|lesen + 4격: der Roman → einen. vor dem Schlafen은 '자기 전에'(Schlafen은 동사의 명사화, 3격).|Masculine einen; vor dem Schlafen uses the verb as a noun.
 bei einem Verlag|bei + 3격: 회사·기관에서 일할 때. der Verlag(남성)이라 einem.|Employer takes bei + dative: einem Verlag.
-in hoher Auflage|hoch → hoher.|hoch → hoher.
+in hoher Auflage|in hoher Auflage는 '많은 부수로'. die Auflage가 여성이고 관사가 없어 3격 어미 -er, hoch는 hoh-로: hoher.|Bare feminine dative hoher; hoch becomes hoh- before an ending.
 die Entscheidung beeinflussen|beeinflussen + 4격. 명사 Einfluss는 auf를 쓰지만(Einfluss auf) 동사는 전치사 없이.|The verb takes a direct object, while the noun Einfluss needs auf.
 alle Faktoren berücksichtigen|alle + 복수 4격.|alle + plural.
 das Gegenteil behaupten|das Gegenteil 4격.|accusative.
@@ -789,7 +789,7 @@ der Regel widersprechen|widersprechen + 3격.|dative.
 es sich anders überlegen|es + sich(3격) + 과거분사.|es + dative sich.
 genau betrachten|wenn절 뒤 동사 먼저.|verb first after wenn-clause.
 positiv bewerten|bewerten은 비분리.|inseparable.
-die Lage beurteilen|von hier aus.|von hier aus.
+die Lage beurteilen|von hier aus는 '여기에서(보면)'. von … aus가 시작점을 감싸는 짝이에요. die Lage는 4격, nicht는 원형 beurteilen 앞.|von … aus frames the viewpoint: "from here"; die Lage is the object.
 einen Fehler feststellen|festgestellt: ge 중간.|ge inside.
 den Patienten untersuchen|Patient는 n변화: den Patienten.|Patient is an n-noun.
 eine Wirkung nachweisen|keine + 여성 4격.|keine.
@@ -813,7 +813,7 @@ sich an den Kosten beteiligen|sich beteiligen an + 3격: die Kosten(늘 복수) 
 sich um Arbeit bemühen|sich bemühen um + 4격.|um + accusative.
 sich positiv auswirken|sich auswirken auf + 4격.|auf + accusative.
 ein erheblicher Unterschied|남성 4격 einen -en.|accusative einen …-en.
-im Wesentlichen|sich einig sein.|sich einig sein.
+im Wesentlichen|im Wesentlichen은 '본질적으로'. wesentlich를 명사처럼 써서 대문자예요. sich einig sein(의견이 같다): wir sind uns einig.|im Wesentlichen = essentially; sich einig sein = to agree.
 ein bedeutender Schritt|sein 뒤 1격. der Schritt 남성이라 ein bedeutender(-er). bedeuten의 현재분사에서 온 '중요한'.|Masculine nominative -er; from bedeuten.
 von entscheidender Bedeutung|von + 3격 여성 -er.|von + dative feminine -er.
 ein angemessener Preis|주어 zehn Euro가 복수라 sind. 뒤의 보어는 단수여도 1격: ein angemessener Preis.|Plural sum takes sind; the complement stays nominative.
@@ -837,8 +837,8 @@ in der Probezeit|in der Probezeit: 기간 '안에'라 3격, die → der. 특정 
 bei der Krankenkasse|기관·회사에 전화할 때는 bei: bei der Krankenkasse anrufen. 사람에게는 전치사 없이 4격: ich rufe dich an.|Institutions take bei; people take the accusative directly.
 in die Sprechstunde kommen|in + 4격(가는 방향).|in + accusative.
 ohne Nebenwirkungen|kein + 중성 1격.|kein neuter.
-zur Vorsorge gehen|zur = zu der.|zur = zu der.
-ein Überweisungsschein vom Hausarzt|vom = von dem.|vom.
+zur Vorsorge gehen|zur = zu der(die Vorsorge). '검진 받으러 간다'는 목적지·목적을 zu + 3격으로 말해요. einmal im Jahr는 '일 년에 한 번'.|zur = zu der for the purpose of going; einmal im Jahr = once a year.
+ein Überweisungsschein vom Hausarzt|vom = von dem. der Hausarzt(주치의)'에게서 받은' 의뢰서라 von + 3격. haben의 목적어라 einen(남성 4격).|vom = von dem: a referral from the family doctor; einen is accusative.
 zum Facharzt gehen|sollen: 남의 권고.|sollen.
 mit voller Geschwindigkeit|mit + 3격 여성 -er.|dative feminine -er.
 den Führerschein machen|den Führerschein은 남성 4격. '면허를 따다'는 machen이에요(nehmen 아님).|German "makes" a licence: den Führerschein machen.
@@ -862,7 +862,7 @@ auf dem Kontoauszug|stehen auf + 3격.|auf + dative.
 Zinsen zahlen|Zinsen은 보통 복수.|usually plural.
 um Spenden bitten|bitten um + 4격.|um + accusative.
 als Freiwilliger|형용사 변화 명사: ein Freiwilliger.|adjectival noun.
-in der Gemeinschaft|sich wohl fühlen.|sich wohl fühlen.
+in der Gemeinschaft|sich wohl fühlen은 '편안하게 느끼다'. 일반 주어 man에는 sich를 써요. in der Gemeinschaft는 '공동체 안에서'(3격).|sich wohl fühlen = feel at ease; man takes sich.
 die Integration fördern|sollen은 목적 '~하기 위한 것'. fördern + 4격(돕다). fordern(요구하다)과 모음이 달라요.|fördern (promote) differs from fordern (demand).
 Einwanderung regeln|will … regeln. die Einwanderung(-ung) 여성. regeln은 Regel(규칙)의 동사.|regeln comes from die Regel; feminine object.
 in der Heimat|in der Heimat(고향에서): 위치 3격. 일반 주어 man은 3인칭 단수 feiert. das는 4격 '그것'.|man takes a singular verb; in + dative for place.
@@ -889,7 +889,7 @@ einen Ratschlag befolgen|befolgen은 비분리.|inseparable.
 die Fähre nehmen|die Fähre nehmen(교통수단은 nehmen). 관사 없는 나라는 방향에 nach: nach Norwegen. 관사 있는 나라는 in die Schweiz.|nach + country without article, but in die Schweiz.
 in der Gegenwart|zählen = 중요하다.|zählen = matter.
 Mangel an|Mangel an + 3격.|an + dative.
-im Überfluss|manche … andere.|manche … andere.
+im Überfluss|im = in dem. der Überfluss(풍족) 속이라 3격. manche … andere는 '어떤 사람들은 … 다른 사람들은 …'으로 대비해요.|im = in dem; manche … andere contrasts two groups.
 kulturelle Vielfalt|stolz auf + 4격.|auf + accusative.
 auf der Grundlage|der Daten 2격 복수.|genitive plural.
 ein Vorbild sein|복수 주어라도 ein Vorbild.|singular Vorbild with plural subject.
@@ -932,7 +932,7 @@ flache Hierarchien|haben의 4격 목적어인데 복수라 관사 없이 flache.
 ein Indiz für|'~을 가리키는 단서'는 Indiz für + 4격. 남성 Einbruch의 4격이라 einen Einbruch.|Indiz für + accusative: masculine Einbruch becomes einen Einbruch.
 auf Initiative von|der Eltern 2격 복수.|genitive plural.
 in letzter Instanz|in letzter Instanz는 관사 없는 3격. 관사가 없으면 형용사가 여성 3격 어미 -er를 직접 달아요.|No article, so the adjective carries the feminine dative ending -er: letzter.
-mit der Intention|mit der Intention + zu.|+ zu-infinitive.
+mit der Intention|die Intention(의도) 뒤에 그 내용을 zu 부정사로 붙여요: mit der Intention zu helfen. mit + 3격이라 der.|The intention is spelled out with zu + infinitive; mit takes the dative.
 einen Konsens finden|finden의 과거 fanden.|past of finden.
 Konsequenzen ziehen|ziehen의 4격 목적어 Konsequenzen은 복수이고 정해지지 않아 관사가 없어요. muss가 두 번째, ziehen은 끝.|Konsequenzen is an indefinite plural object, so no article; muss second, ziehen last.
 eine heftige Kontroverse|auslösen(불러일으키다)은 분리동사. 과거형 löste가 두 번째 자리에 가고 aus는 문장 끝에 남아요.|auslösen is separable: löste takes second position and aus moves to the end.
@@ -961,13 +961,13 @@ die nationale Souveränität|es geht um + 4격.|um + accusative.
 im Spannungsfeld zwischen|zwischen + 3격.|zwischen + dative.
 eine langfristige Strategie|brauchen + 4격. -ie 명사는 대부분 여성이라 eine langfristige.|brauchen takes the accusative; nouns in -ie are usually feminine.
 mit steigender Tendenz|mit + 3격 -er.|dative -er.
-eine These vertreten|vertreten: er vertritt.|er vertritt.
+eine These vertreten|vertreten(주장을 펴다)은 er에서 e가 i로: er vertritt, 여기서는 die Autorin vertritt. eine neue These는 여성 4격.|vertreten: er/sie vertritt; feminine accusative.
 von großer Tragweite|von + 3격 -er.|dative -er.
 mehr Transparenz|mehr는 모양이 변하지 않고, 뒤 명사에도 관사를 붙이지 않아요. '더 많은 투명성'.|mehr never changes and is followed by a bare noun.
 unter Umständen|unter + 복수 3격.|dative plural.
 je nach Verfügbarkeit|je nach + 3격.|je nach + dative.
 wirtschaftliche Verflechtung|주어(1격). die 뒤에서는 관사가 이미 성을 보여 주니 형용사는 -e만: die wirtschaftliche. ein이 아닌 die인 점에 주목.|Subject: after die the adjective only needs -e.
-im Verhältnis zu|zum = zu dem.|zum.
+im Verhältnis zu|im Verhältnis zu + 3격은 '~에 비하면'. zum = zu dem(der Aufwand: 들인 수고). wenig는 '적다'.|im Verhältnis zu + dative = compared with; zum = zu dem.
 der Grundsatz der Verhältnismäßigkeit|der Verhältnismäßigkeit는 '비례성의'라는 2격. -keit 명사는 여성이라 2격이 der.|der Verhältnismäßigkeit is genitive; nouns in -keit are feminine.
 Versäumnisse einräumen|einräumen(인정하다)의 복수 목적어라 관사 없는 4격. musste는 müssen의 과거로 움라우트가 없어요.|Indefinite plural object. musste is the past of müssen, without umlaut.
 unter Vorbehalt|unter Vorbehalt는 '조건을 달고'라는 굳은 표현이라 관사가 없어요. 상태를 말해 unter + 3격.|unter Vorbehalt is a fixed expression (dative) without article.
@@ -987,14 +987,14 @@ ein aufschlussreicher Bericht|schreiben의 남성 4격: einen. einen이 있으�
 von ausschlaggebender Bedeutung|von + 3격 명사로 성질 표현. 관사가 없어 형용사가 여성 3격 -er: ausschlaggebender.|von + dative describes a quality; the bare feminine adjective takes -er.
 die beabsichtigte Wirkung|beabsichtigt는 beabsichtigen(의도하다)의 과거분사를 형용사처럼 쓴 것. die 뒤 여성 4격이라 -e.|The participle of beabsichtigen used as adjective; after die (feminine accusative) it takes -e.
 ein Recht beanspruchen|für sich = 자기를 위해.|für sich.
-sich gegenseitig bedingen|sich gegenseitig.|mutual reflexive.
+sich gegenseitig bedingen|bedingen(원인·조건이 되다)에 sich와 gegenseitig(서로)을 붙여 '서로'를 분명히 해요. 주어가 둘이라 bedingen(복수).|sich … gegenseitig makes the meaning "each other"; two subjects take a plural verb.
 sich mit etwas befassen|sich befassen mit + 3격.|mit + dative.
 einen Kurs belegen|belegen(수강하다)은 전치사 없이 4격: einen Kurs. belegen에는 '자리를 차지하다'라는 뜻도 있어요.|belegen takes a direct accusative object: einen Kurs.
 das Fehlen bemängeln|das Fehlen은 동사 fehlen을 명사로 만든 것(중성, 대문자). '~의 없음'은 von + 3격 복수 Quellen(-n은 이미 있음).|das Fehlen is the verb fehlen used as a noun; "of" is von + dative plural.
 sich auf das Gesetz berufen|sich berufen auf + 4격(~을 근거로 내세우다). das Gesetz는 4격도 das. 재귀대명사 sich는 er에 맞춘 것.|sich berufen auf + accusative; sich agrees with er.
 die Kosten bestreiten|bestreiten의 두 뜻.|two meanings.
 jemanden des Diebstahls bezichtigen|bezichtigen은 사람은 4격(ihn), 죄목은 2격(des Diebstahls). 남성 2격 명사에는 -s가 붙어요.|The person is accusative, the offence genitive: des Diebstahls with -s.
-sich durchsetzen|sich durchsetzen.|reflexive.
+sich durchsetzen|sich durchsetzen은 '(결국) 이기다, 통하다'. 분리동사라 과거분사가 durchgesetzt(ge가 가운데), 완료는 hat sich.|Reflexive and separable: hat sich durchgesetzt, with ge inside.
 in die Planung einbeziehen|'계획 안으로 끌어들이다'라서 in + 4격(in die Planung). alle는 4격 목적어 '모두를'.|Drawing someone into planning is movement: in + accusative.
 ein Versäumnis einräumen|Versäumnis는 -nis로 끝나는 중성 명사라 ein(4격도 같음). musste … einräumen: 원형이 끝.|This -nis noun is neuter: ein in the accusative too; the infinitive is last.
 richtig einschätzen|eingeschätzt: ge 중간.|ge inside.
@@ -1060,7 +1060,7 @@ der rechtmäßige Eigentümer|suchen의 목적어 남성 4격: den rechtmäßige
 als Treuhänder|als(~로서) 뒤에 역할·직업을 말할 때는 관사를 붙이지 않아요. als Lehrer, als Kind처럼.|After als for a role there is no article.
 ein großes Vermögen|erben의 4격. das Vermögen은 중성(1·4격 ein)이라 형용사 -es: ein großes.|Neuter accusative equals nominative: ein großes.
 im Haushaltsplan|im = in dem(남성 Haushaltsplan 3격). 장소가 앞이면 동사 fehlt, 그 뒤에 주어 Geld.|im = in dem; the verb follows, then the subject Geld.
-staatliche Subventionen|erhalten: er erhält.|er erhält.
+staatliche Subventionen|erhalten(받다)은 er/sie에서 ä: er erhält. 주어 die Branche는 여성 단수. staatliche Subventionen은 관사 없는 복수 4격.|erhalten: sie erhält; bare plural object.
 Zölle erheben|erheben은 '(세금·요금을) 부과하다'. Zölle는 der Zoll의 복수이고 관사 없음. wollen … erheben.|erheben = levy; Zölle is the plural of der Zoll.
 globale Lieferketten|주어 복수에 관사가 없으면 형용사가 die의 어미 -e를 대신 달아요: globale Lieferketten.|Bare plural subject: the adjective takes -e like die would.
 mein Fachgebiet|gehören zu + 3격.|zu + dative.
@@ -1071,7 +1071,7 @@ ein Zitat belegen|das Zitat(중성)라 jedes. Sie 명령형은 동사 + Sie: bel
 eine klare Fragestellung|brauchen + 4격 eine klare(-ung 여성). man은 단수라 braucht.|Feminine accusative; man takes braucht.
 die Methodik erläutern|im zweiten: 서수 zweit-에 3격 어미 -en. 장소 표현이 앞이면 erläutert er.|Ordinal zweit- takes -en after im; then verb before er.
 eine repräsentative Stichprobe|für + 4격(die Studie), brauchen + 4격(eine … Stichprobe, 여성). man braucht.|Both für and braucht take the accusative.
-beim ersten Versuch|beim = bei dem.|beim.
+beim ersten Versuch|beim = bei dem. '첫 번째 시도에서'. der Versuch 앞 서수 erst-은 dem 뒤라 -en: ersten.|beim = bei dem; after it the ordinal takes -en.
 eine Hypothese prüfen|prüfen의 4격, Hypothese는 여성이라 eine. wollen … prüfen의 원형은 문장 끝.|Feminine accusative eine; infinitive at the end.
 die Wirksamkeit prüfen|muss + 원형 끝. die Wirksamkeit는 -keit 여성 4격. man은 '누군가(일반)'.|muss … prüfen; -keit nouns are feminine.
 an Bedeutung gewinnen|gewinnen an + 3격은 '~이 늘다'. 추상명사라 관사 없이 an Bedeutung. 반대는 an Bedeutung verlieren.|gewinnen an + dative = gain in; opposite: an Bedeutung verlieren.
@@ -1083,7 +1083,7 @@ am Tiefpunkt|am = an dem. '최저점에' 있다는 위치라 3격. 반대: auf d
 an einem Wendepunkt stehen|an einem Wendepunkt: 갈림길 '지점에' 서 있으니 3격(남성 einem). 그 지점으로 가면 an einen.|Position, so dative einem; movement would be einen.
 die Weichen stellen|수동 werden … gestellt.|passive.
 soziale Errungenschaften|sein 뒤 1격. -schaft 명사는 여성이라 eine, 형용사 둘 다 -e: wichtige soziale. 표제는 복수형 Errungenschaften.|Nouns in -schaft are feminine; both adjectives end in -e. The headword is the plural.
-eine Vorreiterrolle|beim = bei dem.|beim.
+eine Vorreiterrolle|beim = bei dem(der Radverkehr, 자전거 교통). '~ 분야에서'라는 뜻. eine Vorreiterrolle haben은 '앞서가다'.|beim marks the field: "in cycling"; a pioneering role.
 großen Nachholbedarf haben|haben의 남성 4격. der Nachholbedarf 앞에 관사가 없어 형용사가 den의 어미 -en: großen.|Bare masculine accusative: the adjective takes -en.
 finanzieller Spielraum|haben의 4격(남성 Spielraum), 관사 없어 finanziellen. kaum은 '거의 ~없는'.|Bare masculine accusative finanziellen; kaum = hardly.
 in einen Engpass geraten|'병목 속으로 빠지다'라서 in + 4격 einen Engpass. geraten은 du gerätst, er gerät.|Falling into a shortage is movement: in einen Engpass.
@@ -1128,7 +1128,7 @@ stichhaltige Beweise|keine은 복수 부정. keine 뒤 복수 형용사는 -en: 
 eine schlüssige Antwort|gab은 geben의 과거. eine schlüssige는 여성 4격.|gab is the past of geben; feminine accusative.
 akribisch prüfen|부사 akribisch.|adverb.
 tiefgreifender Wandel|erleben의 남성 4격 einen … Wandel, einen 뒤 형용사는 -en.|Masculine accusative einen tiefgreifenden.
-hinreichende Gründe|zur = zu der.|zur.
+hinreichende Gründe|zur = zu der(die Sorge). Grund zu + 3격은 '~할 이유'. hinreichende는 복수 4격이라 -e.|Gründe zu + dative = reasons for; hinreichende is plural.
 seitens der Firma|seitens + 2격.|+ genitive.
 hinsichtlich der Frage|hinsichtlich + 2격.|+ genitive.
 angesichts der Kosten|angesichts + 2격.|+ genitive.
@@ -1188,7 +1188,7 @@ aus Hochmut|aus + 무관사, 뒤 동사.|verb second.
 in aller Muße|in aller Muße(느긋하게)의 aller도 같은 꼴. kann이 두 번째, lesen은 끝.|Fixed pattern in aller + noun = at leisure; lesen goes last.
 zur Besonnenheit mahnen|mahnen zu + 3격.|zu + dative.
 mit stoischem Gleichmut|mit + 3격 -em.|dative -em.
-Argwohn hegen|beginnen + zu.|beginnen zu.
+Argwohn hegen|beginnen + zu 부정사는 '~하기 시작하다': Argwohn zu hegen. beginnen의 과거는 begannen. der Argwohn(의심)은 관사 없이.|beginnen + zu infinitive; past begannen.
 Groll hegen|keinen + 남성 4격.|keinen.
 voller Häme|voller + 무어미.|voller + bare noun.
 in Aufruhr geraten|lassen + 원형 geraten.|lassen + infinitive.
@@ -1199,7 +1199,7 @@ zur Beschwichtigung|zur + 명사 = 목적.|zur for purpose.
 großes Ungemach|das Ungemach(곤경)는 중성이고 관사가 없어 형용사가 das의 어미 -es를 대신 달아요. erlitten은 erleiden의 과거분사.|Bare neuter object: -es; erlitten is the participle of erleiden.
 im Schlamassel stecken|im = in dem, 남성 Schlamassel(진창)의 3격. stecken은 '빠져 있다'는 상태라 3격. 빠지는 동작은 in den geraten.|A state takes the dative (im); getting into it takes the accusative.
 ein großes Kuddelmuddel|herrschen + 주어.|subject follows.
-ein buntes Sammelsurium|bergen: er birgt.|er birgt.
+ein buntes Sammelsurium|bergen(품다, 담고 있다)은 er/es에서 e가 i로: es birgt. Regal이 중성이라 das. ein buntes는 중성 4격.|bergen: es birgt; neuter accusative ein buntes.
 der Spagat zwischen|zwischen + 3격 무관사.|zwischen + dative.
 ein politischer Drahtseilakt|sein 뒤 1격. 합성어 -akt는 남성(der Akt)이라 ein politischer.|The compound ends in der Akt, hence politischer.
 zum Zankapfel werden|zu + 3격, 2격 der.|zu + dative; genitive.
@@ -1215,7 +1215,7 @@ den Kassandrarufen glauben|glauben + 3격 복수 -n.|dative plural.
 ein Schlaglicht werfen auf|werfen: er wirft. auf + 4격.|auf + accusative.
 am Scheideweg stehen|am = an dem. 갈림길 '지점에' 서 있으니 3격. der Scheideweg는 남성(der Weg).|am = an dem, a position (dative).
 mit deutscher Gründlichkeit|mit + 3격 -er.|dative -er.
-zur Kurzweil|zur = zu der.|zur.
+zur Kurzweil|zur = zu der(die Kurzweil, 심심풀이). zu는 목적 '~하려고'를 나타내요. 문장 앞에 두면 erzählte er 순서.|zur expresses purpose; verb before er.
 jugendlicher Überschwang|in + 3격, der Überschwang 앞에 관사가 없어 형용사가 dem의 어미 -em: jugendlichem. 문장 앞이라 versprach er 순서.|Bare masculine dative jugendlichem; then verb before er.
 nach Gutdünken|nach(~에 따라)는 3격 지배. Gutdünken(마음대로)은 통째로 쓰는 표현이라 관사 없음. werden … festgelegt는 수동.|nach + bare noun in a set phrase; the verb is passive.
 in Ermangelung|Ermangelung(~이 없음) 뒤는 2격. 복수 besserer Ideen처럼 관사가 없으면 형용사가 -er을 달아요.|In Ermangelung + genitive; bare plural adjective takes -er.
@@ -1224,7 +1224,7 @@ die Inanspruchnahme von Leistungen|von + 3격 복수(Leistungen, -n 이미 있�
 unter Außerachtlassung|unter + 관사 없는 명사 + 2격. der Fakten은 복수 2격(die Fakten → der Fakten).|der Fakten is the genitive plural.
 eine Vorwegnahme von|2격 des Urteils.|genitive.
 eine grobe Unterschätzung|der Lage는 여성 2격(~의): '상황의 과소평가' = 상황을 과소평가한 것. war는 sein의 과거.|der Lage is an objective genitive: underestimating the situation.
-zur Mäßigung mahnen|zur = zu der.|zur.
+zur Mäßigung mahnen|mahnen zu + 3격은 '~하라고 당부하다'. die Mäßigung(절제)이라 zur(zu der).|mahnen zu + dative = urge; zur = zu der.
 eine glückliche Fügung|es war 뒤는 1격. -ung 명사는 여성이라 eine glückliche.|-ung nouns are feminine; nominative after es war.
 aus Habgier|betrügen 과거분사.|participle betrogen.
 eine unerhörte Anmaßung|so etwas = 그런 것.|so etwas = such a thing.
@@ -1278,7 +1278,7 @@ vollmundige Versprechen|hereinfallen auf + 4격.|auf + accusative.
 weidlich ausnutzen|ausnutzen 분리.|splits.
 wohlweislich verschweigen|verschwiegen 과거분사.|participle.
 augenscheinlich falsch|augenscheinlich(겉보기에 분명히)는 뒤의 형용사 falsch를 꾸미는 부사라 어미가 없어요.|An adverb modifying an adjective takes no ending.
-beileibe nicht|beileibe nicht.|beileibe nicht.
+beileibe nicht|beileibe nicht은 '결코 ~아니다'라는 강한 부정. nicht만 쓸 때보다 힘이 실려요. nicht alles는 '전부는 아니다'.|A strong denial: "by no means".
 geflissentlich übersehen|목적어 den Hinweis를 앞에 두면 '그 안내는' 하고 강조돼요. 주어 er는 동사 hat 뒤.|Fronted object for emphasis; subject after hat.
 wie gemeinhin bekannt|wie …bekannt(알려졌듯)는 문장 앞의 삽입 표현. 이 뒤에서도 동사가 먼저라 ist Übung wichtig.|The wie phrase occupies first position, so ist comes next.
 hinlänglich bekannt|sein(~이다) 뒤의 형용사는 성·격과 상관없이 어미가 없어요: bekannt. 비교: der bekannte Geiz.|Predicate adjectives are uninflected; compare der bekannte Geiz.
@@ -1301,7 +1301,7 @@ kulturelle Hegemonie|über + 4격(~에 관해). forschen은 über를 써요. kul
 eine starre Ideologie|2격 einer -en.|genitive.
 ein starres Dogma|werden zu + 3격.|zu + dative.
 eine schöne Utopie|bleiben + 1격.|bleiben + nominative.
-eine düstere Dystopie|entwerfen: er entwirft.|er entwirft.
+eine düstere Dystopie|entwerfen(그려 내다, 설계하다)은 er에서 e가 i로: er entwirft. eine düstere는 여성 4격(die Dystopie).|entwerfen: er entwirft; feminine accusative.
 ein neues Narrativ|brauchen의 4격. das Narrativ(-iv) 중성이라 ein neues.|Neuter accusative ein neues.
 um die Deutungshoheit ringen|ringen um + 4격.|um + accusative.
 leere Gemeinplätze|bestehen aus + 3격(~로 이루어지다). 복수 3격은 형용사 -en, 명사 -n: Gemeinplätzen. 과거 bestand.|bestehen aus + dative plural; past bestand.
@@ -1337,7 +1337,7 @@ ein seltsames Ansinnen|zurückweisen 분리.|splits.
 mit Vorbedacht|mit + 관사 없는 명사는 방법: '미리 생각하고', 곧 일부러. wählte는 wählen의 과거. seine Worte는 복수 4격.|mit Vorbedacht = deliberately; seine Worte is accusative plural.
 Kritik abwiegeln|abzuwiegeln: zu 가운데.|zu inside.
 Missstände anprangern|anprangern 분리.|splits.
-die Lage beschönigen|Sinn haben + zu.|+ zu-infinitive.
+die Lage beschönigen|Es hat keinen Sinn(소용없다) 뒤에 zu 부정사로 내용을 말해요: die Lage zu beschönigen. keinen은 남성 Sinn의 4격.|Es hat keinen Sinn + zu infinitive; keinen is masculine accusative.
 rechtzeitig einlenken|einlenken 분리.|splits.
 Bedenken entkräften|entkräften(반박해 약화시키다) + 4격 die Bedenken(보통 복수로 쓰는 '우려').|entkräften takes the accusative; Bedenken is used in the plural.
 ein Geheimnis ergründen|das Geheimnis(-nis 중성) 4격. wollen … ergründen(원형 끝).|Neuter object; infinitive last.
@@ -1358,7 +1358,7 @@ geschickt verbrämen|부사 geschickt.|adverb.
 nicht verhehlen können|nicht + 원형 끝.|nicht before infinitive.
 Wähler verprellen|복수 4격 ihre: die Partei가 여성 단수라 '그 당의'는 ihr-. eigen은 '자기'라 -en(ihre 뒤).|ihre refers to the party; eigenen ends -en after the possessive.
 ein verbrieftes Recht|sein 뒤 1격. das Recht 중성이라 ein verbrieftes. verbrieft는 '문서로 보장된'.|Neuter nominative ein verbrieftes.
-dringend vonnöten|vonnöten sein.|vonnöten sein.
+dringend vonnöten|vonnöten sein은 '필요하다'라는 문어. 일상에서는 nötig sein. dringend는 '시급하게' 부사.|A formal way to say nötig sein.
 Interesse vortäuschen|vortäuschen 분리.|splits.
 ohne zu zaudern|ohne zu + 원형.|ohne zu.
 Vorurteile zementieren|복수 4격 Vorurteile(das Vorurteil). 주어 solche Witze도 복수.|Plural subject and plural object.
@@ -1367,14 +1367,14 @@ zuvorkommend bedienen|bedienen 4격 uns.|accusative uns.
 kurzerhand entscheiden|absagen(취소하다)은 분리: sagte … ab. den Flug 남성 4격. kurzerhand는 '선뜻'.|absagen splits around the object den Flug.
 allenthalben bekannt|bekannt는 sein 뒤라 어미 없음. allenthalben은 '어디에서나' 부사.|bekannt is uninflected after ist; allenthalben = everywhere.
 mitunter auch|mitunter(때때로) auch(~도)는 덧붙이는 말이라 동사를 다시 쓰지 않아요. am Sonntag은 an dem의 축약.|An added remark without a second verb; am = an dem.
-schlechterdings nicht|schlechterdings nicht.|schlechterdings nicht.
+schlechterdings nicht|schlechterdings nicht은 '도무지 안 된다'라는 문어 강조예요. 일상어로는 einfach nicht.|A formal emphatic "simply not"; everyday: einfach nicht.
 ja freilich|ja freilich는 남부에서 쓰는 '물론이지'. komm은 du 명령형, doch mit은 권유의 부드러움.|Southern "of course"; komm … mit is the du imperative of mitkommen.
 reine Lippenbekenntnisse|주어 das(그것은)는 앞 내용을 받지만 뒤의 보어가 복수라 동사는 sind. 복수 1격이라 관사 없이 reine.|The plural complement makes the verb sind; bare plural reine.
 einem Trugschluss erliegen|erliegen + 3격.|dative.
 mit Augenmaß|mit + 관사 없는 명사는 특성: eine Politik mit Augenmaß(균형 잡힌 정책).|mit + bare noun describes the quality of the policy.
 politischer Gegenwind|spüren + 4격. der Gegenwind 남성이고 관사 없어 politischen.|Bare masculine accusative -en.
 Rückenwind bekommen|durch + 4격은 원인·수단: den Sieg(남성). bekam은 bekommen의 과거.|durch + accusative; bekam is past of bekommen.
-zum Stillstand kommen|zum = zu dem.|zum.
+zum Stillstand kommen|zum = zu dem(der Stillstand, 정지). zum Stillstand kommen은 '멈추게 되다'. kam은 kommen의 과거.|An idiom: come to a standstill; kam is past.
 eine Zeit des Aufbruchs|2격 des Aufbruchs.|genitive.
 im Umbruch sein|im = in dem(남성 Umbruch 3격). sein + in + 3격은 '~ 중이다'.|sein im + noun = be in the middle of.
 dem Verfall preisgeben|preisgeben + 3격.|dative.
@@ -1385,7 +1385,7 @@ persönliche Befindlichkeiten|zurückstellen 분리.|separable.
 eine neue Deutung|erlauben은 4격: eine neue Deutung. -ung 여성.|erlauben takes the accusative; -ung is feminine.
 Mutmaßungen anstellen|keine은 복수 부정. anstellen은 sollte 뒤라 한 단어.|keine negates the plural; anstellen stays joined.
 ein Zerrbild zeichnen|zeichnen + 4격 ein Zerrbild(중성, 일그러진 상). -bild은 das Bild라 중성.|Neuter because of das Bild.
-ein Gegenentwurf zu|zum = zu dem.|zum.
+ein Gegenentwurf zu|Gegenentwurf zu + 3격은 '~에 맞서는 대안'. zum = zu dem(der Zeitgeist). 영어의 to와 비슷해요.|zu + dative: an alternative to; zum = zu dem.
 in Schieflage geraten|geraten in + 4격: '~한 상태로 빠지다'. 관사 없는 관용 표현. 과거 geriet.|geraten in + accusative; past geriet.
 reines Flickwerk|bleiben + 1격.|nominative.
 bloßes Stückwerk|alles andere = 나머지.|alles andere.
@@ -1395,7 +1395,7 @@ mit viel Feingefühl|ansprechen 분리.|splits.
 ein schwerer Schicksalsschlag|verkraften(견디다) + 4격. 남성 einen … -en. musste는 müssen의 과거.|Masculine accusative einen schweren; musste is past.
 nach seinem Ebenbild|nach + 3격. Mensch는 n변화.|nach + dative.
 eine offene Weltanschauung|vertreten(지니다·대변하다): er vertritt. die Weltanschauung 여성 4격.|vertreten: er vertritt; feminine accusative.
-eine hohe Erwartungshaltung|unter Druck setzen.|unter Druck setzen.
+eine hohe Erwartungshaltung|unter Druck setzen은 '압박하다'. 압박 '아래에 놓는' 것이라 unter + 4격이지만 관사가 없어 모양이 안 드러나요. ihn은 4격.|unter Druck setzen = put under pressure; ihn is the object.
 ein zweischneidiges Schwert|sein 뒤 1격. das Schwert 중성이라 ein zweischneidiges(-es). '장단점이 함께'라는 비유.|Neuter nominative ein zweischneidiges; a figurative double-edged sword.
 Ich heiße Minji und komme aus Korea.|heißen은 '~라고 불리다'. 나라 '출신'은 aus. 주어가 같으면 und 뒤에서 생략.|heißen = to be called. Origin: aus. The repeated subject is dropped after und.
 Wie geht es dir heute?|'잘 지내?'는 es geht + 사람 3격(dir, 존칭 Ihnen).|"How are you" is es geht + dative person (dir, formal Ihnen).
@@ -1442,7 +1442,7 @@ Bevor ich schlafen gehe, lese ich noch ein bisschen.|bevor절 동사는 끝.|The
 Kleinvieh macht auch Mist.|das Kleinvieh(작은 가축)도 거름을 낸다는 뜻.|Literally small livestock also makes manure.
 Lügen haben kurze Beine.|복수 주어 Lügen + haben.|Plural subject.
 Viele Köche verderben den Brei.|der Brei의 4격 den. verderben: er verdirbt.|accusative den Brei.
-Der Apfel fällt nicht weit vom Stamm.|vom = von dem. fallen: er fällt.|vom = von dem.
+Der Apfel fällt nicht weit vom Stamm.|vom = von dem(der Stamm, 나무줄기). fallen은 er에서 ä: er fällt. '아이가 부모를 닮는다'는 속담.|vom = von dem; fallen: er fällt. A proverb about family likeness.
 Wer rastet, der rostet.|wer … der 구문. rasten = 쉬다.|wer … der construction.
 Aus den Augen, aus dem Sinn.|aus + 3격, 복수 den Augen(-n).|aus + dative.
 Besser spät als nie.|besser … als 비교.|comparative besser als.
@@ -1453,7 +1453,7 @@ Ich habe mich entschieden, den Job anzunehmen.|zu 부정사, 분리동사는 anz
 Nachdem wir gegessen hatten, sind wir spazieren gegangen.|nachdem + 과거완료, 주절은 완료.|nachdem + pluperfect; main clause perfect.
 Die Wohnung, in der wir wohnen, ist sehr hell.|전치사 + 관계대명사(in der).|Preposition + relative pronoun (in der).
 Es kommt darauf an, wie viel Zeit du hast.|es kommt darauf an + 간접의문.|es kommt darauf an + indirect question.
-An deiner Stelle würde ich mit ihm reden.|an deiner Stelle + würde.|an deiner Stelle + würde.
+An deiner Stelle würde ich mit ihm reden.|an deiner Stelle는 '내가 네 입장이라면'(3격). 가정이라 würde + 원형을 써요. 앞에 두면 würde ich 순서. mit ihm은 3격.|An deiner Stelle = if I were you, with würde + infinitive.
 Das Paket muss bis Freitag abgeholt werden.|조동사 + 과거분사 + werden(수동).|Modal + participle + werden (passive).
 Seitdem ich Sport mache, schlafe ich besser.|seitdem절 동사 끝.|Verb last after seitdem.
 Er tut so, als ob er alles wüsste.|als ob + 접속법 II.|als ob + Konjunktiv II.
@@ -1462,7 +1462,7 @@ Anstatt zu lernen, hat er den ganzen Abend ferngesehen.|anstatt … zu + 부정�
 Trotz des Regens sind wir wandern gegangen.|trotz(~에도 불구하고)는 2격: der Regen → des Regens. 앞에 두면 다음은 동사 sind. wandern gehen의 완료는 gegangen.|trotz + genitive des Regens; then the verb.
 Ich hätte nicht gedacht, dass das so schwierig ist.|과거 가정: hätte … gedacht.|Past conditional: hätte … gedacht.
 Sobald ich Bescheid weiß, melde ich mich bei dir.|sobald절 동사 끝; sich melden bei + 3격.|Verb last after sobald; sich melden bei.
-Man sollte nicht nur arbeiten, sondern auch leben.|nicht nur … sondern auch.|nicht nur … sondern auch.
+Man sollte nicht nur arbeiten, sondern auch leben.|nicht nur A, sondern auch B는 'A뿐 아니라 B도'. sollte는 권유의 '~해야 한다'. sondern 앞에는 쉼표.|nicht nur … sondern auch = not only … but also, with a comma.
 Damit du nichts vergisst, schreib dir eine Liste.|damit(~하도록), 동사 끝.|damit (so that) with verb last.
 Ich kann mich nicht daran erinnern, das gesagt zu haben.|daran + 완료 zu 부정사.|daran + perfect infinitive.
 Den Letzten beißen die Hunde.|4격 den Letzten이 문두, 주어는 die Hunde.|accusative first, subject die Hunde.
@@ -1509,7 +1509,7 @@ Es sei dahingestellt, ob diese Maßnahme wirklich sinnvoll ist.|es sei dahingest
 Je nach Lage der Dinge müssen wir unsere Pläne anpassen.|je nach + 3격.|je nach + dative.
 Das Gesetz sieht vor, dass jeder Antrag innerhalb von vier Wochen bearbeitet wird.|vorsehen 분리. innerhalb von + 3격.|vorsehen splits; innerhalb von + dative.
 Von einer Einigung kann derzeit keine Rede sein.|keine Rede von = 어림없다.|keine Rede sein von.
-Er ließ sich nichts anmerken, obwohl ihn die Nachricht tief getroffen hatte.|sich nichts anmerken lassen.|sich nichts anmerken lassen = not let it show.
+Er ließ sich nichts anmerken, obwohl ihn die Nachricht tief getroffen hatte.|sich nichts anmerken lassen은 '내색하지 않다'. lassen의 과거 ließ. obwohl절은 동사 hatte가 끝.|An idiom: show nothing; ließ is the past of lassen.
 Ungeachtet aller Bedenken wurde das Projekt genehmigt.|ungeachtet + 2격.|ungeachtet + genitive.
 Nicht zuletzt deshalb genießt die Organisation hohes Ansehen.|nicht zuletzt = 특히.|nicht zuletzt = not least.
 Man kann nicht umhin, ihm recht zu geben.|nicht umhinkönnen + zu 부정사.|nicht umhin + zu-infinitive.
@@ -1520,7 +1520,7 @@ Sein Auftreten ließ keinen Zweifel daran, dass er es ernst meinte.|daran + dass
 Die Stimmung schlug um, kaum dass er den Raum betreten hatte.|kaum dass = ~하자마자.|kaum dass = no sooner.
 Er versteht es, komplizierte Sachverhalte verständlich darzustellen.|es verstehen + zu 부정사.|es verstehen zu + infinitive.
 Ob wir wollen oder nicht, die Veränderungen kommen.|ob … oder nicht 양보절.|concessive ob … oder nicht.
-Der Krug geht so lange zum Brunnen, bis er bricht.|so lange … bis.|so lange … bis.
+Der Krug geht so lange zum Brunnen, bis er bricht.|so lange …, bis …는 '~할 때까지 계속 ~'. bis절은 동사 bricht가 끝. zum = zu dem(der Brunnen, 우물).|so lange … bis = goes on until; the verb ends the bis clause.
 Wer im Glashaus sitzt, sollte nicht mit Steinen werfen.|werfen mit + 3격.|werfen mit + dative.
 Die Axt im Haus erspart den Zimmermann.|실러의 『빌헬름 텔』에서 유명해진 말.|From Schiller's Wilhelm Tell.
 Stille Wasser sind tief.|복수 주어 Wasser.|plural subject.
@@ -1540,7 +1540,7 @@ Kaum ein Thema erhitzt die Gemüter so wie dieses.|kaum ein = 거의 없는.|kau
 Es steht zu befürchten, dass sich die Lage zuspitzt.|es steht zu befürchten (문어). sich zuspitzen 분리.|formal; sich zuspitzen.
 Sie nahm die Nachricht auf, ohne eine Miene zu verziehen.|ohne … zu. eine Miene verziehen 관용구.|ohne … zu; idiom.
 Er hat sich, wohl oder übel, damit abgefunden.|sich abfinden mit + 3격. wohl oder übel.|sich abfinden mit.
-Weit davon entfernt, sich zu entschuldigen, ging er zum Angriff über.|weit davon entfernt … zu. zum Angriff übergehen.|far from doing.
+Weit davon entfernt, sich zu entschuldigen, ging er zum Angriff über.|weit davon entfernt, … zu …는 '~하기는커녕'. davon이 뒤의 zu 부정사를 가리켜요. zum Angriff übergehen은 '공세로 돌아서다'.|Far from doing something: davon points to the zu clause.
 Das sei hier nur am Rande bemerkt.|접속법 I 수동형 관용.|fixed Konjunktiv I.
 An Ideen mangelt es nicht, wohl aber an Mitteln.|es mangelt an + 3격. wohl aber.|es mangelt an + dative.
 Nichtsdestotrotz halten wir an unserem Plan fest.|nichtsdestotrotz(구어·문어), festhalten an + 3격.|festhalten an + dative.
