@@ -236,4 +236,9 @@ for(const name of require('fs').readdirSync(path.join(__dirname,'fixtures')).fil
     ok=listed===2&&c.done===true&&c.m===1&&c.box===2&&c.n>0&&g.m===0&&g.done===true&&g.last===1000&&S.day.n===1&&S.streak===1&&tabs>=3&&wide<=360&&!errs.length;why=JSON.stringify({listed,c,g,day:S.day,streak:S.streak,tabs,wide,errs})}
   catch(e){why=e.message}
   console.log(ok?'PASS':'FAIL','italian-for-'+ui+' keeps the old record',ok?'':why);if(!ok)fail++}
+  // tab labels stay inside their tabs on narrow phones
+  for(const w of [360,320]){const bad=[];const dirs=require('fs').readdirSync(root).filter(d=>/-for-/.test(d)&&require('fs').existsSync(path.join(root,d,'index.html')));
+    const p=await (await b.newContext({viewport:{width:w,height:640},serviceWorkers:'block'})).newPage();await p.route(/gc\.zgo\.at|fonts\./,r=>r.abort());
+    for(const d of dirs){await p.goto('file://'+path.join(root,d,'index.html'));bad.push(...await p.$$eval('.tabs button',(a,d)=>a.filter(x=>x.offsetParent&&(x.scrollWidth>x.clientWidth+1||x.getBoundingClientRect().right>innerWidth)).map(x=>d+':'+x.textContent),d))}
+    console.log(bad.length?'FAIL':'PASS','tab labels fit at '+w+'px',bad.join(' '));if(bad.length)fail++}
   await b.close();process.exit(fail?1:0)})();
