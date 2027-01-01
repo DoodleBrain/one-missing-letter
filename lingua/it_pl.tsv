@@ -1390,6 +1390,21 @@ lampione|latarnia uliczna
 bancarella|stragan
 edicola|kiosk z gazetami
 calzolaio|szewc
+lenzuolo|prześcieradło
+officina|warsztat samochodowy
+gomma|opona; gumka; guma
+ingorgo|korek (na drodze)
+paletta|szufelka
+stendino|suszarka na pranie
+turno|kolej; zmiana (w pracy)
+funerale|pogrzeb
+mancata consegna|nieudane doręczenie
+scadere|tracić ważność
+scontro|zderzenie
+polizza|polisa
+promozione|awans; promocja
+disdetta|wypowiedzenie (umowy)
+spese condominiali|opłaty za części wspólne budynku
 #P
 acqua frizzante|woda gazowana
 pane fresco|świeży chleb
@@ -2781,6 +2796,21 @@ sotto il lampione|pod latarnią
 a una bancarella|na straganie
 in edicola|w kiosku
 portare dal calzolaio|zanieść do szewca
+cambiare le lenzuola|zmienić pościel
+portare in officina|oddać do warsztatu
+bucare una gomma|złapać gumę
+restare in un ingorgo|utknąć w korku
+raccogliere con la paletta|zebrać na szufelkę
+mettere sullo stendino|powiesić na suszarce
+fare il turno di notte|pracować na nocną zmianę
+andare a un funerale|iść na pogrzeb
+avviso di mancata consegna|awizo
+sta per scadere|zaraz straci ważność
+avere uno scontro|mieć zderzenie
+rinnovare la polizza|odnowić polisę
+ottenere una promozione|dostać awans
+dare la disdetta|złożyć wypowiedzenie
+pagare le spese condominiali|zapłacić opłaty za części wspólne
 #S
 Mi chiamo Anna e sono coreana.|Nazywam się Anna i jestem Koreanką.
 Abito a Seul con la mia famiglia.|Mieszkam w Seulu z rodziną.
@@ -4327,6 +4357,21 @@ Il lampione è spento.|Latarnia jest zgaszona.
 La bancarella vende libri usati.|Na tym straganie sprzedają używane książki.
 L'edicola apre alle sei.|Kiosk otwierają o szóstej.
 Il calzolaio ripara le suole.|Szewc naprawia podeszwy.
+Oggi devo cambiare le lenzuola.|Muszę dziś zmienić pościel.
+Domani devo portare in officina la macchina.|Jutro muszę oddać samochód do warsztatu.
+Ho fatto tardi: mi è capitato di bucare una gomma.|Spóźniłem się, bo złapałem gumę.
+Non voglio restare in un ingorgo.|Nie chcę utknąć w korku.
+Questa settimana mi tocca fare il turno di notte.|W tym tygodniu wypada mi nocna zmiana.
+Domani non ci sono, devo andare a un funerale.|Jutro mnie nie ma, muszę iść na pogrzeb.
+Ho trovato un avviso di mancata consegna.|Znalazłem awizo.
+Il mio permesso sta per scadere.|Moje pozwolenie zaraz straci ważność.
+Entro giugno dobbiamo rinnovare la polizza.|Do czerwca musimy odnowić polisę.
+Spero di ottenere una promozione quest'anno.|Mam nadzieję, że w tym roku dostanę awans.
+Ho deciso di dare la disdetta del contratto.|Postanowiłem wypowiedzieć umowę.
+Ho dimenticato di pagare le spese condominiali.|Zapomniałem zapłacić opłaty za części wspólne.
+Rischi di avere uno scontro se guardi il telefono.|Jeśli patrzysz w telefon, ryzykujesz zderzenie.
+Puoi raccogliere con la paletta?|Możesz to zebrać na szufelkę?
+Devo mettere i panni sullo stendino.|Muszę powiesić pranie na suszarce.
 #PEX
 Per me acqua frizzante, grazie.|Dla mnie wodę gazowaną, dziękuję.
 C'è del pane fresco?|Jest świeży chleb?
@@ -5718,6 +5763,21 @@ Ti aspetto sotto il lampione.|Czekam na ciebie pod latarnią.
 Ho comprato la sciarpa a una bancarella.|Kupiłem szalik na straganie.
 La rivista esce in edicola il lunedì.|Czasopismo pojawia się w kioskach w poniedziałki.
 Devo portare gli stivali dal calzolaio.|Muszę zanieść kozaki do szewca.
+Oggi devo cambiare le lenzuola.|Muszę dziś zmienić pościel.
+Domani devo portare in officina la macchina.|Jutro muszę oddać samochód do warsztatu.
+Ho fatto tardi: mi è capitato di bucare una gomma.|Spóźniłem się, bo złapałem gumę.
+Non voglio restare in un ingorgo.|Nie chcę utknąć w korku.
+Questa settimana mi tocca fare il turno di notte.|W tym tygodniu wypada mi nocna zmiana.
+Domani non ci sono, devo andare a un funerale.|Jutro mnie nie ma, muszę iść na pogrzeb.
+Ho trovato un avviso di mancata consegna.|Znalazłem awizo.
+Il mio permesso sta per scadere.|Moje pozwolenie zaraz straci ważność.
+Entro giugno dobbiamo rinnovare la polizza.|Do czerwca musimy odnowić polisę.
+Spero di ottenere una promozione quest'anno.|Mam nadzieję, że w tym roku dostanę awans.
+Ho deciso di dare la disdetta del contratto.|Postanowiłem wypowiedzieć umowę.
+Ho dimenticato di pagare le spese condominiali.|Zapomniałem zapłacić opłaty za części wspólne.
+Rischi di avere uno scontro se guardi il telefono.|Jeśli patrzysz w telefon, ryzykujesz zderzenie.
+Puoi raccogliere con la paletta?|Możesz to zebrać na szufelkę?
+Devo mettere i panni sullo stendino.|Muszę powiesić pranie na suszarce.
 #WHY
 acqua frizzante|acqua jest rodzaju żeńskiego; frizzante stoi po rzeczowniku i ma jedną formę dla obu rodzajów.
 pane fresco|pane jest rodzaju męskiego, więc fresco. del pane to „trochę chleba” (rodzajnik cząstkowy).
@@ -7263,3 +7323,18 @@ sotto il lampione|-one to zgrubienie; sotto nie łączy się z il.
 a una bancarella|banco ze zdrobnieniem; „na straganie” – a una bancarella.
 in edicola|Ogólnie o punkcie: in edicola, bez rodzajnika.
 portare dal calzolaio|Do osoby: da + il = dal.
+cambiare le lenzuola|Liczba mnoga od il lenzuolo jest żeńska: le lenzuola (komplet na łóżko).
+portare in officina|in officina mówi się bez rodzajnika.
+bucare una gomma|bucare = przedziurawić. mi è capitato di + bezokolicznik = zdarzyło mi się.
+restare in un ingorgo|Po volere stoi bezokolicznik: voglio restare.
+fare il turno di notte|mi tocca + bezokolicznik = wypada na mnie, muszę.
+andare a un funerale|andare a + wydarzenie. non ci sono = nie ma mnie.
+avviso di mancata consegna|mancato/a przed rzeczownikiem = coś, co nie doszło do skutku.
+sta per scadere|stare per + bezokolicznik = zaraz coś się stanie.
+rinnovare la polizza|entro = do (termin).
+ottenere una promozione|sperare di + bezokolicznik, gdy osoba jest ta sama.
+dare la disdetta|decidere di + bezokolicznik.
+pagare le spese condominiali|dimenticare di + bezokolicznik.
+avere uno scontro|rischiare di + bezokolicznik.
+raccogliere con la paletta|con wskazuje narzędzie.
+mettere sullo stendino|su + lo = sullo.

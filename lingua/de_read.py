@@ -18,7 +18,7 @@ wachs|tum wage|mut wahr|nehmung wankel|mut warte|schlange warte|zeit wasch|masch
 zahn|arzt zank|apfel zeit|geist zerr|bild zer|reden zer|reiß|probe zer|würfnis ziel|setzung zimmer|mann zivil|courage zu|erst zu|frieden zu|gang zu|geben zu|geständnis zu|geständnisse zu|griff zu|gunsten zu|hilfe|nahme zu|kunft zu|letzt zu|machen zu|mutung zu|nahme zu|rück zurück|bekommen zurück|führen zurück|haltung zusammen|arbeit zusammen|hang zusammen|spiel zu|schauer zu|schreiben zu|spitzt zu|stand zu|stellung zu|stimmen zu|stimmung zu|ständigkeit zu|trifft zu|verlässig zu|verlässiger zu|verlässigkeit zu|versicht zu|vor|kommend zwangs|läufig zwangs|läufige zweck|mäßig zweck|mäßige zwei|schneidiges zwei|schneidigkeit zwick|mühle zwie|spalt
 über|blick über|fluss über|legen über|lieferung über|nachten über|nehmen über|rascht über|raschung über|schreiten über|schwang über|sehen über|stunde über|stunden über|weisen über|weisung über|weisungs|schein über|zeugen über|zeugung
 zu|ver|lässig zu|ver|lässiger zu|ver|lässigkeit zu|ver|sicht un|ver|zichtbar un|ver|zichtbarer be|vor da|von groß|vater klein|vieh ob|jektive ob|jektiv
-ge|heim|nis ge|heim|nisse ge|heiß be|halten be|handlung be|harrlichkeit be|haupten be|hauptung be|heben be|helf be|hörde vor|be|halt ge|halt ge|handelt ge|hört"""
+ge|heim|nis ge|heim|nisse ge|heiß be|halten be|handlung be|harrlichkeit be|haupten be|hauptung be|heben be|helf be|hörde vor|be|halt ge|halt ge|handelt ge|hört werk|statt dieb|stahl be|erdigung"""
 
 PARTS = {w.replace('|', ''): w.split('|') for w in SPLITS.split()}
 
