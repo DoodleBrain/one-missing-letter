@@ -2075,4 +2075,4 @@ trzy złote|Woda kosztuje trzy złote.|물은 3즈워티야.|Water costs three z
 pierwszy raz|Jestem w Polsce pierwszy raz.|폴란드는 처음이야.|It's my first time in Poland.
 pierwsze piętro|Mieszkam na pierwszym piętrze.|나는 2층(폴란드식 1층)에 살아.|I live on the first floor.
 ostatni autobus|Uciekł mi ostatni autobus.|막차를 놓쳤어.|I missed the last bus.
-w ostatniej chwili|Zdążyłem w ostatniej chwili.|아슬아슬하게 맞췄어.|I made it at the last moment.
+w ostatniej chwili|Zdążyłem w ostatniej chwili.|간신히 시간에 맞췄어.|I made it at the last moment.
