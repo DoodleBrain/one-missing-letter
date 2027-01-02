@@ -1677,3 +1677,108 @@ powiesić na wieszaku~wieszaku:wieszak:L:p:na
 pusty wieszak~wieszak:wieszak:N:s:wieszak;pusty:pusty:N:a:wieszak
 mała portmonetka~portmonetka:portmonetka:N:s:portmonetka;mała:mały:N:a:portmonetka
 w portmonetce~portmonetce:portmonetka:L:p:w
+codzienne życie~życie:życie:N:s:życie
+całe życie~życie:życie:A:t:-
+cały świat~świat:świat:A:v:zwiedzić
+na świecie~świecie:świat:L:p:na
+ważna rzecz~rzecz:rzecz:N:s:rzecz
+moje rzeczy~rzeczy:rzecz:Np:s:rzecz
+pilna sprawa~sprawa:sprawa:N:s:sprawa
+to nie moja sprawa~sprawa:sprawa:N:s:sprawa
+dwie osoby~osoby:osoba:Np:q:dwie
+miła osoba~osoba:osoba:N:s:osoba
+mam problem~problem:problem:A:v:mam
+nie ma problemu~problemu:problem:G:x:nie ma
+koniec tygodnia~tygodnia:tydzień:G:n:koniec
+na końcu~końcu:koniec:L:p:na
+na początku~początku:początek:L:p:na
+początek roku~roku:rok:G:n:początek
+długa droga~droga:droga:N:s:droga
+po drodze~drodze:droga:L:p:po
+dobre serce~serce:serce:N:s:serce
+z całego serca~serca:serce:G:p:z
+w sobotę~sobotę:sobota:A:p:w
+sobota rano~sobota:sobota:N:s:sobota
+w piątek~piątek:piątek:A:p:w
+od piątku~piątku:piątek:G:p:od
+we wtorek~wtorek:wtorek:A:p:we
+do wtorku~wtorku:wtorek:G:p:do
+w środę~środę:środa:A:p:w
+przed środą~środą:środa:I:p:przed
+w czwartek~czwartek:czwartek:A:p:w
+do czwartku~czwartku:czwartek:G:p:do
+znać drogę~drogę:droga:A:v:znać
+znać język~język:język:A:v:znać
+grać w karty~karty:karta:Ap:p:w
+grać na gitarze~gitarze:gitara:L:p:na
+śpiewać w chórze~chórze:chór:L:p:w
+śpiewać pod prysznicem~prysznicem:prysznic:I:p:pod
+jechać tramwajem~tramwajem:tramwaj:I:v:jechać
+jechać do domu~domu:dom:G:p:do
+siedzieć na krześle~krześle:krzesło:L:p:na
+siedzieć w domu~domu:dom:L:p:w
+stać przed domem~domem:dom:I:p:przed
+stać przy oknie~oknie:okno:L:p:przy
+leżeć na kanapie~kanapie:kanapa:L:p:na
+leżeć na stole~stole:stół:L:p:na
+miły człowiek~miły:miły:N:a:człowiek
+miłego dnia~dnia:dzień:G:f:-
+szybki pociąg~szybki:szybki:N:a:pociąg
+szybkie śniadanie~szybkie:szybki:N:a:śniadanie
+ciemny pokój~ciemny:ciemny:N:a:pokój
+ciemny chleb~ciemny:ciemny:N:a:chleb
+jasny kolor~jasny:jasny:N:a:kolor
+jasne mieszkanie~jasne:jasny:N:a:mieszkanie
+czysta koszula~czysta:czysty:N:a:koszula
+czysta woda~czysta:czysty:N:a:woda
+brudne naczynia~brudne:brudny:Np:a:naczynia
+brudne ręce~brudne:brudny:Np:a:ręce
+ważny dzień~ważny:ważny:N:a:dzień
+ważny bilet~ważny:ważny:N:a:bilet
+gorąca herbata~gorąca:gorący:N:a:herbata
+gorący dzień~gorący:gorący:N:a:dzień
+wszystko w porządku~porządku:porządek:L:p:w
+trochę wody~wody:woda:G:q:trochę
+ile masz lat~lat:rok:Gp:q:ile
+który autobus~autobus:autobus:N:s:autobus
+która godzina~godzina:godzina:N:s:godzina
+każdy dzień~dzień:dzień:A:v:zaczynać
+inny kolor~inny:inny:N:a:kolor
+coś innego~innego:inny:G:f:coś
+jeden bilet~bilet:bilet:A:v:poproszę
+jeden raz~raz:raz:A:t:-
+dwa koty~koty:kot:Ap:q:dwa
+dwa razy~razy:raz:Ap:t:-
+trzy dni~dni:dzień:Ap:q:trzy
+trzy złote~złote:złoty:Ap:q:trzy
+pierwszy raz~raz:raz:A:t:-
+pierwsze piętro~piętro:piętro:N:s:piętro
+ostatni autobus~autobus:autobus:N:s:autobus
+w ostatniej chwili~chwili:chwila:L:p:w
+dom kultury~kultury:kultura:G:n:dom
+zgodnie z tradycją~tradycją:tradycja:I:p:z
+kultywować tradycję~tradycję:tradycja:A:v:kultywować
+historia Polski~Polski:Polska:G:n:historia
+opowiedzieć historię~historię:historia:A:v:opowiedzieć
+nauka języka~języka:język:G:n:nauka
+w nauce~nauce:nauka:L:p:w
+zdobywać wiedzę~wiedzę:wiedza:A:v:zdobywać
+podpisać umowę~umowę:umowa:A:v:podpisać
+umowa o pracę~pracę:praca:A:p:o
+w niebezpieczeństwie~niebezpieczeństwie:niebezpieczeństwo:L:p:w
+unikać niebezpieczeństwa~niebezpieczeństwa:niebezpieczeństwo:G:v:unikać
+ponosić odpowiedzialność~odpowiedzialność:odpowiedzialność:A:v:ponosić
+poczucie odpowiedzialności~odpowiedzialności:odpowiedzialność:G:n:poczucie
+mieć obowiązek~obowiązek:obowiązek:A:v:mieć
+zajmować się polityką~polityką:polityka:I:v:zajmować
+polityka firmy~firmy:firma:G:n:polityka
+w niskiej cenie~cenie:cena:L:p:w
+na koszt firmy~koszt:koszt:A:p:na;firmy:firma:G:n:koszt
+przynosić zysk~zysk:zysk:A:v:przynosić
+pracować w firmie~firmie:firma:L:p:w
+założyć firmę~firmę:firma:A:v:założyć
+rozmawiać z szefem~szefem:szef:I:p:z
+zatrudnić pracownika~pracownika:pracownik:A:v:zatrudnić
+obsługa klienta~klienta:klient:G:n:obsługa
+umówić się na spotkanie~spotkanie:spotkanie:A:p:na
+na spotkaniu~spotkaniu:spotkanie:L:p:na
