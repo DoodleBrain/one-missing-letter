@@ -265,6 +265,56 @@ Frage|die|질문|question
 Antwort|die|대답|answer
 Wort|das|단어, 말|word
 Sprache|die|언어|language
+Mensch|der|사람|person, human
+Leute|die|사람들|people
+Welt|die|세계|world
+Leben|das|삶, 생활|life
+Ding|das|물건, 것|thing
+Sache|die|일, 물건|thing, matter
+Seite|die|쪽, 면|page, side
+Nummer|die|번호|number
+Zahl|die|숫자|number, figure
+Herr|der|~씨(남성), 신사|Mr, gentleman
+Körper|der|몸|body
+Gesicht|das|얼굴|face
+Haar|das|머리카락|hair
+Baby|das|아기|baby
+Onkel|der|삼촌|uncle
+Tante|die|이모, 고모|aunt
+Oma|die|할머니|grandma
+Opa|der|할아버지|grandpa
+Tier|das|동물|animal
+Pferd|das|말(동물)|horse
+Vogel|der|새|bird
+Glas|das|유리컵, 유리|glass
+Flasche|die|병|bottle
+Tasse|die|잔, 찻잔|cup
+Salat|der|샐러드|salad
+Tomate|die|토마토|tomato
+Wurst|die|소시지|sausage
+Nudel|die|면, 국수|noodle, pasta
+Pizza|die|피자|pizza
+Adresse|die|주소|address
+Telefon|das|전화기|telephone
+Klasse|die|반, 학급|class
+Stift|der|펜, 필기구|pen, pencil
+Papier|das|종이|paper
+Kleidung|die|옷|clothing
+Pullover|der|스웨터|sweater
+Mantel|der|코트|coat
+rot||빨간|red
+blau||파란|blue
+grün||초록색의|green
+gelb||노란|yellow
+schwarz||검은|black
+weiß||흰|white
+wieder||다시|again
+zusammen||함께|together
+vielleicht||아마, 어쩌면|maybe
+natürlich||물론|of course
+leider||아쉽게도|unfortunately
+zuerst||먼저|first
+dann||그다음에|then
 #W A2
 Gemüsesuppe|die|채소 수프|vegetable soup
 Rechnung|die|계산서, 청구서|bill
@@ -1728,6 +1778,56 @@ eine Frage stellen||질문하다|to ask a question
 eine Antwort geben||대답하다|to give an answer
 ein neues Wort||새 단어|a new word
 eine Fremdsprache lernen||외국어를 배우다|to learn a foreign language
+jeder Mensch||모든 사람|every person
+junge Leute||젊은 사람들|young people
+auf der ganzen Welt||전 세계에서|all over the world
+ein neues Leben||새로운 삶|a new life
+viele Dinge||많은 것들|many things
+meine Sachen||내 물건들|my things
+auf der linken Seite||왼쪽에|on the left side
+die Nummer wählen||번호를 누르다|to dial the number
+eine große Zahl||큰 수|a large number
+ein älterer Herr||나이 지긋한 남성|an elderly gentleman
+am ganzen Körper||온몸에|all over one's body
+das Gesicht waschen||얼굴을 씻다|to wash one's face
+sich die Haare kämmen||머리를 빗다|to comb one's hair
+ein Baby bekommen||아기를 낳다|to have a baby
+mein Onkel und meine Tante||삼촌과 숙모|my uncle and aunt
+bei meiner Tante||이모 집에서|at my aunt's
+die Oma anrufen||할머니께 전화하다|to call grandma
+mit Opa spazieren gehen||할아버지와 산책하다|to go for a walk with grandpa
+Tiere im Zoo||동물원의 동물들|animals in the zoo
+ein Pferd reiten||말을 타다|to ride a horse
+ein kleiner Vogel||작은 새|a small bird
+ein sauberes Glas||깨끗한 컵|a clean glass
+eine Flasche Wasser||물 한 병|a bottle of water
+eine Tasse Tee||차 한 잔|a cup of tea
+ein gemischter Salat||모둠 샐러드|a mixed salad
+ein Kilo Tomaten||토마토 1킬로|a kilo of tomatoes
+Brot mit Wurst||소시지를 얹은 빵|bread with sausage
+Nudeln mit Tomatensoße||토마토소스 파스타|pasta with tomato sauce
+eine Pizza backen||피자를 굽다|to bake a pizza
+die Adresse aufschreiben||주소를 적다|to write down the address
+am Telefon||전화로|on the phone
+in der Klasse||반에서|in the class
+mit einem Stift schreiben||펜으로 쓰다|to write with a pen
+auf Papier schreiben||종이에 쓰다|to write on paper
+warme Kleidung||따뜻한 옷|warm clothes
+einen Pullover anziehen||스웨터를 입다|to put on a sweater
+den Mantel ausziehen||코트를 벗다|to take off one's coat
+ein roter Apfel||빨간 사과|a red apple
+eine blaue Jacke||파란 재킷|a blue jacket
+grüne Bohnen||껍질콩|green beans
+gelbe Blumen||노란 꽃|yellow flowers
+schwarzer Kaffee||블랙커피|black coffee
+ein weißes Hemd||흰 셔츠|a white shirt
+nie wieder||다시는 ~않다|never again
+alle zusammen||모두 함께|all together
+vielleicht morgen||아마 내일|maybe tomorrow
+ja, natürlich||네, 물론이죠|yes, of course
+leider nicht||아쉽지만 아니요|unfortunately not
+zuerst einmal||우선|first of all
+bis dann||그때 봐|see you then
 #P A2
 eine warme Gemüsesuppe||따뜻한 채소 수프|a warm vegetable soup
 die Rechnung bezahlen||계산하다|to pay the bill
