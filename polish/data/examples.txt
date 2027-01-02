@@ -1897,7 +1897,7 @@ potwierdzać rezerwację|Czy muszę potwierdzać rezerwację?|예약 확인을 �
 potwierdzać odbiór|Kurier każe potwierdzać odbiór podpisem.|택배 기사가 서명으로 수령 확인하래.|The courier wants a signature on receipt.
 wypełniać formularz|Nie cierpię wypełniać formularzy.|서류 작성하는 거 정말 싫어.|I hate filling in forms.
 wypełniać ankietę|Nie musisz wypełniać ankiety.|설문은 안 해도 돼.|You don't have to fill in the survey.
-brak zasięgu|W windzie jest brak zasięgu.|엘리베이터 안은 안 터져.|There's no signal in the lift.
+brak zasięgu|W windzie nie ma zasięgu.|엘리베이터 안은 안 터져.|There's no signal in the lift.
 stracić zasięg|W tunelu możemy stracić zasięg.|터널에서는 끊길 수 있어.|We may lose signal in the tunnel.
 na skrzyżowaniu|Na skrzyżowaniu skręć w lewo.|교차로에서 왼쪽으로 돌아.|Turn left at the crossroads.
 ruchliwe skrzyżowanie|Uważaj, to ruchliwe skrzyżowanie.|조심해, 차 많은 교차로야.|Careful, it's a busy junction.
@@ -1976,3 +1976,103 @@ powiesić na wieszaku|Możesz powiesić kurtkę na wieszaku.|재킷은 옷걸이
 pusty wieszak|Jest tu jakiś pusty wieszak?|여기 빈 옷걸이 있어?|Is there an empty hanger here?
 mała portmonetka|Szukam małej portmonetki na drobne.|잔돈 넣을 작은 동전 지갑을 찾아요.|I am looking for a small purse for change.
 w portmonetce|W portmonetce mam tylko drobne.|지갑에는 잔돈만 있어.|I only have change in my purse.
+codzienne życie|Codzienne życie w mieście jest drogie.|도시의 일상생활은 돈이 많이 들어.|Everyday life in the city is expensive.
+całe życie|Mieszkam tu całe życie.|나는 평생 여기 살았어.|I've lived here all my life.
+cały świat|Chcę zwiedzić cały świat.|온 세상을 여행하고 싶어.|I want to see the whole world.
+na świecie|To najlepsza zupa na świecie.|이건 세상에서 제일 맛있는 수프야.|It's the best soup in the world.
+ważna rzecz|Muszę ci powiedzieć ważną rzecz.|너한테 중요한 걸 말해야 해.|I have to tell you something important.
+moje rzeczy|Gdzie są moje rzeczy?|내 물건들 어디 있어?|Where are my things?
+pilna sprawa|Mam do ciebie pilną sprawę.|너한테 급한 볼일이 있어.|I need to talk to you about something urgent.
+to nie moja sprawa|To nie moja sprawa, sam zdecyduj.|내가 상관할 일이 아니야, 네가 정해.|It's not my business, you decide.
+dwie osoby|Stolik dla dwóch osób, proszę.|두 명 자리 부탁해요.|A table for two, please.
+miła osoba|Twoja mama to bardzo miła osoba.|너희 어머니 정말 좋은 분이야.|Your mum is a very nice person.
+mam problem|Mam problem z telefonem.|휴대폰에 문제가 있어.|I have a problem with my phone.
+nie ma problemu|Nie ma problemu, poczekam.|괜찮아, 기다릴게.|No problem, I'll wait.
+koniec tygodnia|Oddam ci to pod koniec tygodnia.|이번 주 끝날 때쯤 돌려줄게.|I'll give it back towards the end of the week.
+na końcu|Sklep jest na końcu ulicy.|가게는 길 끝에 있어.|The shop is at the end of the street.
+na początku|Na początku nic nie rozumiałem.|처음에는 아무것도 이해 못 했어.|At first I understood nothing.
+początek roku|Początek roku to dobry czas na naukę.|연초는 공부하기 좋은 때야.|The start of the year is a good time to study.
+długa droga|To długa droga, weź wodę.|먼 길이니까 물 챙겨.|It's a long way, take some water.
+po drodze|Po drodze kupię chleb.|가는 길에 빵 살게.|I'll buy bread on the way.
+dobre serce|Ona ma dobre serce.|그 사람은 마음씨가 착해.|She has a kind heart.
+z całego serca|Dziękuję z całego serca.|진심으로 감사해요.|Thank you from the bottom of my heart.
+w sobotę|W sobotę idziemy na zakupy.|토요일에 장 보러 가.|We're going shopping on Saturday.
+sobota rano|W sobotę rano lubię długo spać.|토요일 아침에는 늦잠 자는 게 좋아.|On Saturday mornings I like to sleep in.
+w piątek|W piątek mam egzamin.|금요일에 시험이 있어.|I have an exam on Friday.
+od piątku|Od piątku mam urlop.|금요일부터 휴가야.|I'm on leave from Friday.
+we wtorek|We wtorek idę do lekarza.|화요일에 병원에 가.|I'm seeing the doctor on Tuesday.
+do wtorku|Mam czas do wtorku.|화요일까지 시간이 있어.|I have until Tuesday.
+w środę|W środę pracuję w domu.|수요일에는 집에서 일해.|On Wednesday I work from home.
+przed środą|Zadzwonię przed środą.|수요일 전에 전화할게.|I'll call before Wednesday.
+w czwartek|W czwartek gramy w piłkę.|목요일에 우리는 축구해.|We play football on Thursday.
+do czwartku|Proszę odpisać do czwartku.|목요일까지 답장해 주세요.|Please reply by Thursday.
+tylko trochę|Mówię po polsku tylko trochę.|폴란드어는 조금만 해요.|I speak only a little Polish.
+nie tylko|Nie tylko ja tak myślę.|나만 그렇게 생각하는 게 아니야.|I'm not the only one who thinks so.
+naprawdę dobry|Ten film jest naprawdę dobry.|이 영화 정말 좋아.|This film is really good.
+naprawdę nie wiem|Naprawdę nie wiem, gdzie są klucze.|열쇠가 어디 있는지 정말 몰라.|I really don't know where the keys are.
+znać drogę|Czy znasz drogę na dworzec?|역 가는 길 알아?|Do you know the way to the station?
+znać język|Dobrze znam ten język.|나는 그 언어를 잘 알아.|I know that language well.
+grać w karty|Wieczorem lubimy grać w karty.|저녁에 우리는 카드놀이를 즐겨 해.|In the evenings we like to play cards.
+grać na gitarze|Mój brat gra na gitarze.|우리 형은 기타를 쳐.|My brother plays the guitar.
+śpiewać w chórze|Moja mama śpiewa w chórze.|우리 엄마는 합창단에서 노래해.|My mum sings in a choir.
+śpiewać pod prysznicem|Zawsze śpiewam pod prysznicem.|나는 샤워할 때 늘 노래해.|I always sing in the shower.
+jechać tramwajem|Do centrum jadę tramwajem.|시내에 트램 타고 가.|I take the tram to the centre.
+jechać do domu|Jestem zmęczona, jadę do domu.|피곤해서 집에 갈게.|I'm tired, I'm going home.
+siedzieć na krześle|Kot siedzi na krześle.|고양이가 의자에 앉아 있어.|The cat is sitting on the chair.
+siedzieć w domu|W weekend siedzę w domu.|주말에는 집에 있어.|I stay in at the weekend.
+stać przed domem|Samochód stoi przed domem.|차가 집 앞에 서 있어.|The car is parked in front of the house.
+stać przy oknie|Kto stoi przy oknie?|창가에 서 있는 사람 누구야?|Who's standing by the window?
+leżeć na kanapie|Tata leży na kanapie.|아빠는 소파에 누워 있어.|Dad is lying on the sofa.
+leżeć na stole|Twój telefon leży na stole.|네 휴대폰 탁자 위에 있어.|Your phone is on the table.
+miły człowiek|Nasz sąsiad to miły człowiek.|우리 이웃은 친절한 사람이야.|Our neighbour is a nice man.
+miłego dnia|Do widzenia, miłego dnia!|안녕히 가세요, 좋은 하루 되세요!|Goodbye, have a nice day!
+szybki pociąg|Jedziemy szybkim pociągiem.|우리는 빠른 기차를 타고 가.|We're taking a fast train.
+szybkie śniadanie|Zjem szybkie śniadanie i wychodzę.|아침 얼른 먹고 나갈게.|I'll have a quick breakfast and head out.
+ciemny pokój|Ten pokój jest za ciemny.|이 방은 너무 어두워.|This room is too dark.
+ciemny chleb|Wolę ciemny chleb.|난 흑빵이 더 좋아.|I prefer dark bread.
+jasny kolor|Wolę jasne kolory.|난 밝은 색이 더 좋아.|I prefer light colours.
+jasne mieszkanie|To duże i jasne mieszkanie.|크고 밝은 집이야.|It's a big, bright flat.
+czysta koszula|Nie mam czystej koszuli.|깨끗한 셔츠가 없어.|I don't have a clean shirt.
+czysta woda|W tym jeziorze jest czysta woda.|이 호수는 물이 깨끗해.|The water in this lake is clean.
+brudne naczynia|W zlewie są brudne naczynia.|싱크대에 설거지거리가 있어.|There are dirty dishes in the sink.
+brudne ręce|Masz brudne ręce, umyj je.|손이 더러우니 씻어.|Your hands are dirty, wash them.
+ważny dzień|Dzisiaj jest dla mnie ważny dzień.|오늘은 나한테 중요한 날이야.|Today is an important day for me.
+ważny bilet|Czy ma pan ważny bilet?|유효한 표 있으세요?|Do you have a valid ticket?
+gorąca herbata|Napijesz się gorącej herbaty?|따뜻한 차 마실래?|Would you like some hot tea?
+gorący dzień|To był bardzo gorący dzień.|정말 더운 날이었어.|It was a very hot day.
+wszystko w porządku|Wszystko w porządku?|다 괜찮아?|Is everything all right?
+to wszystko|Dziękuję, to wszystko.|감사합니다, 그게 다예요.|Thank you, that's all.
+nic nie wiem|Nic o tym nie wiem.|그건 아무것도 몰라.|I know nothing about it.
+nic nie szkodzi|Nic nie szkodzi, to drobiazg.|괜찮아, 별거 아니야.|It doesn't matter, it's nothing.
+trochę wody|Poproszę trochę wody.|물 좀 주세요.|A little water, please.
+trochę później|Przyjdę trochę później.|조금 이따가 갈게.|I'll come a bit later.
+gdzie jest|Przepraszam, gdzie jest toaleta?|실례지만 화장실이 어디예요?|Excuse me, where is the toilet?
+gdzie indziej|Poszukajmy gdzie indziej.|다른 데서 찾아보자.|Let's look somewhere else.
+od kiedy|Od kiedy tu mieszkasz?|언제부터 여기 살았어?|How long have you lived here?
+kiedy indziej|Spotkajmy się kiedy indziej.|다음에 만나자.|Let's meet another time.
+dlaczego nie|Dlaczego nie chcesz iść?|왜 가기 싫어?|Why don't you want to go?
+dlaczego tak|Dlaczego tak mówisz?|왜 그렇게 말해?|Why do you say that?
+jak się masz|Cześć, jak się masz?|안녕, 잘 지내?|Hi, how are you?
+jak długo|Jak długo będziesz w Polsce?|폴란드에 얼마나 있을 거야?|How long will you be in Poland?
+ile to kosztuje|Ile kosztuje ten chleb?|이 빵 얼마예요?|How much is this bread?
+ile masz lat|Ile masz lat?|너 몇 살이야?|How old are you?
+kto to|Kto to jest?|저 사람은 누구야?|Who is that?
+kto wie|Kto wie, może jutro.|누가 알아, 내일일지도.|Who knows, maybe tomorrow.
+co to|Co to jest?|이게 뭐야?|What is this?
+co słychać|Cześć, co słychać?|안녕, 요즘 어때?|Hi, how's it going?
+który autobus|Który autobus jedzie do centrum?|어느 버스가 시내에 가요?|Which bus goes to the centre?
+która godzina|Przepraszam, która jest godzina?|실례지만 지금 몇 시예요?|Excuse me, what time is it?
+każdy dzień|Każdy dzień zaczynam od kawy.|나는 매일 커피로 시작해.|I start every day with coffee.
+każdy wie|Każdy wie, gdzie to jest.|거기 어딘지는 다 알아.|Everyone knows where that is.
+inny kolor|Czy jest inny kolor?|다른 색 있어요?|Is there another colour?
+coś innego|Może zjemy coś innego?|다른 거 먹을까?|Shall we eat something else?
+jeden bilet|Poproszę jeden bilet.|표 한 장 주세요.|One ticket, please.
+jeden raz|Byłem tam tylko jeden raz.|거기 딱 한 번 가 봤어.|I've been there only once.
+dwa koty|Mamy w domu dwa koty.|우리 집에 고양이가 두 마리 있어.|We have two cats at home.
+dwa razy|Dzwoniłam dwa razy.|두 번 전화했어.|I called twice.
+trzy dni|Będę tu trzy dni.|여기 사흘 있을 거야.|I'll be here for three days.
+trzy złote|Woda kosztuje trzy złote.|물은 3즈워티야.|Water costs three zlotys.
+pierwszy raz|Jestem w Polsce pierwszy raz.|폴란드는 처음이야.|It's my first time in Poland.
+pierwsze piętro|Mieszkam na pierwszym piętrze.|나는 2층(폴란드식 1층)에 살아.|I live on the first floor.
+ostatni autobus|Uciekł mi ostatni autobus.|막차를 놓쳤어.|I missed the last bus.
+w ostatniej chwili|Zdążyłem w ostatniej chwili.|아슬아슬하게 맞췄어.|I made it at the last moment.
